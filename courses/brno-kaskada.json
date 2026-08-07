@@ -3,8 +3,17 @@
   "name": "Brno Kaskáda",
   "club": "Golf Club Brno",
   "country": "CZ",
-  "holeCount": 18,
+  "holeCount": 27,
   "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
     5,
     4,
     3,
@@ -14,53 +23,242 @@
     4,
     3,
     5,
-    4,
-    4,
     5,
     4,
     3,
-    5,
+    4,
+    4,
+    4,
     3,
     4,
-    4
+    5
   ],
   "tees": [
     {
       "id": "black",
-      "name": "Black",
-      "courseRating": 74.3,
-      "slopeRating": 140,
-      "par": 72,
-      "distance": 6495
+      "name": "Black"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
     },
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 77.8,
-      "slopeRating": 142,
-      "par": 72,
-      "distance": 5689
+      "name": "Blue"
+    },
+    {
+      "id": "red",
+      "name": "Red"
     }
   ],
   "strokeIndex": [
     6,
-    8,
-    16,
-    14,
     2,
-    12,
-    18,
+    7,
+    9,
     4,
-    10,
-    11,
+    1,
+    8,
     3,
-    13,
-    17,
+    5,
+    3,
+    4,
+    8,
     7,
     1,
-    15,
+    6,
+    9,
+    2,
     5,
-    9
+    4,
+    1,
+    6,
+    9,
+    3,
+    8,
+    2,
+    5,
+    7
+  ],
+  "loops": [
+    {
+      "id": "drevena",
+      "name": "Dřevěná",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        2,
+        7,
+        9,
+        4,
+        1,
+        8,
+        3,
+        5
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.8,
+          "slopeRating": 138,
+          "par": 36,
+          "distance": 3310
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.5,
+          "slopeRating": 137,
+          "par": 36,
+          "distance": 3254
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.7,
+          "slopeRating": 133,
+          "par": 36,
+          "distance": 3050
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 38.8,
+          "slopeRating": 137,
+          "par": 36,
+          "distance": 2854
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 37.4,
+          "slopeRating": 133,
+          "par": 36,
+          "distance": 2637
+        }
+      ]
+    },
+    {
+      "id": "kamenna",
+      "name": "Kamenná",
+      "holeCount": 9,
+      "strokeIndex": [
+        3,
+        4,
+        8,
+        7,
+        1,
+        6,
+        9,
+        2,
+        5
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.6,
+          "slopeRating": 150,
+          "par": 36,
+          "distance": 3185
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.5,
+          "slopeRating": 148,
+          "par": 36,
+          "distance": 3143
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.4,
+          "slopeRating": 141,
+          "par": 36,
+          "distance": 2950
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 38.8,
+          "slopeRating": 147,
+          "par": 36,
+          "distance": 2835
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 37.7,
+          "slopeRating": 145,
+          "par": 36,
+          "distance": 2649
+        }
+      ]
+    },
+    {
+      "id": "zelezna",
+      "name": "Železná",
+      "holeCount": 9,
+      "strokeIndex": [
+        4,
+        1,
+        6,
+        9,
+        3,
+        8,
+        2,
+        5,
+        7
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 36.4,
+          "slopeRating": 149,
+          "par": 36,
+          "distance": 3001
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.3,
+          "slopeRating": 147,
+          "par": 36,
+          "distance": 2974
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.4,
+          "slopeRating": 137,
+          "par": 36,
+          "distance": 2800
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 37.5,
+          "slopeRating": 142,
+          "par": 36,
+          "distance": 2615
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.6,
+          "slopeRating": 138,
+          "par": 36,
+          "distance": 2452
+        }
+      ]
+    }
   ],
   "lat": 49.279444,
   "lon": 16.526111,

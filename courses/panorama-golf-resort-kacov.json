@@ -3,10 +3,19 @@
   "name": "Panorama Golf Resort - Kácov",
   "club": "Český Golfový Klub",
   "country": "CZ",
-  "holeCount": 18,
+  "holeCount": 27,
   "pars": [
     4,
     4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
     3,
     4,
     5,
@@ -16,83 +25,268 @@
     4,
     4,
     4,
-    4,
-    3,
-    4,
-    4,
-    3,
     5,
-    5
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
   ],
   "tees": [
     {
       "id": "black",
-      "name": "Black",
-      "courseRating": 73.9,
-      "slopeRating": 139,
-      "par": 72,
-      "distance": 6006
+      "name": "Black"
     },
     {
       "id": "white",
-      "name": "White",
-      "courseRating": 72.8,
-      "slopeRating": 136,
-      "par": 72,
-      "distance": 5793
+      "name": "White"
     },
     {
       "id": "yellow",
-      "name": "Yellow",
-      "courseRating": 71,
-      "slopeRating": 129,
-      "par": 72,
-      "distance": 5441
+      "name": "Yellow"
     },
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 75.3,
-      "slopeRating": 137,
-      "par": 72,
-      "distance": 5119
+      "name": "Blue"
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 72.7,
-      "slopeRating": 129,
-      "par": 72,
-      "distance": 4749
+      "name": "Red"
     },
     {
       "id": "orange",
-      "name": "Orange",
-      "courseRating": 67.5,
-      "slopeRating": 117,
-      "par": 72,
-      "distance": 3975
+      "name": "Orange"
     }
   ],
   "strokeIndex": [
-    14,
-    4,
-    18,
-    6,
-    2,
-    12,
-    16,
-    8,
-    10,
-    9,
-    17,
-    3,
-    7,
-    13,
     5,
-    15,
+    9,
+    2,
+    4,
+    7,
+    3,
+    8,
     1,
-    11
+    6,
+    7,
+    2,
+    9,
+    3,
+    1,
+    6,
+    8,
+    4,
+    5,
+    6,
+    8,
+    1,
+    7,
+    4,
+    3,
+    2,
+    5,
+    9
+  ],
+  "loops": [
+    {
+      "id": "forest",
+      "name": "Forest",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        9,
+        2,
+        4,
+        7,
+        3,
+        8,
+        1,
+        6
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 38,
+          "slopeRating": 149,
+          "par": 36,
+          "distance": 3142
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.3,
+          "slopeRating": 145,
+          "par": 36,
+          "distance": 3021
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.3,
+          "slopeRating": 136,
+          "par": 36,
+          "distance": 2831
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 38.7,
+          "slopeRating": 145,
+          "par": 36,
+          "distance": 2685
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 37.5,
+          "slopeRating": 136,
+          "par": 36,
+          "distance": 2499
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "courseRating": 34.5,
+          "slopeRating": 122,
+          "par": 36,
+          "distance": 2056
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "name": "River",
+      "holeCount": 9,
+      "strokeIndex": [
+        7,
+        2,
+        9,
+        3,
+        1,
+        6,
+        8,
+        4,
+        5
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 35.9,
+          "slopeRating": 129,
+          "par": 36,
+          "distance": 2864
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.5,
+          "slopeRating": 126,
+          "par": 36,
+          "distance": 2772
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 34.7,
+          "slopeRating": 122,
+          "par": 36,
+          "distance": 2610
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.6,
+          "slopeRating": 128,
+          "par": 36,
+          "distance": 2434
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.3,
+          "slopeRating": 123,
+          "par": 36,
+          "distance": 2250
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "courseRating": 33,
+          "slopeRating": 112,
+          "par": 36,
+          "distance": 1919
+        }
+      ]
+    },
+    {
+      "id": "meadows",
+      "name": "Meadows",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        8,
+        1,
+        7,
+        4,
+        3,
+        2,
+        5,
+        9
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 38.2,
+          "slopeRating": 153,
+          "par": 36,
+          "distance": 3239
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.4,
+          "slopeRating": 149,
+          "par": 36,
+          "distance": 3111
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.6,
+          "slopeRating": 138,
+          "par": 36,
+          "distance": 2947
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 39,
+          "slopeRating": 147,
+          "par": 36,
+          "distance": 2753
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 37.3,
+          "slopeRating": 140,
+          "par": 36,
+          "distance": 2493
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "courseRating": 33.6,
+          "slopeRating": 123,
+          "par": 36,
+          "distance": 1926
+        }
+      ]
+    }
   ],
   "lat": 49.769722,
   "lon": 15.016389,

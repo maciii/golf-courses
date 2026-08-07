@@ -3,7 +3,7 @@
   "name": "Darovanský dvůr",
   "club": "Golf Klub Darovanský Dvůr",
   "country": "CZ",
-  "holeCount": 18,
+  "holeCount": 27,
   "pars": [
     4,
     4,
@@ -14,6 +14,15 @@
     4,
     3,
     4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
     4,
     4,
     4,
@@ -27,48 +36,173 @@
   "tees": [
     {
       "id": "white",
-      "name": "White",
-      "courseRating": 72.9,
-      "slopeRating": 140,
-      "par": 72,
-      "distance": 5927
+      "name": "White"
     },
     {
       "id": "yellow",
-      "name": "Yellow",
-      "courseRating": 70.7,
-      "slopeRating": 132,
-      "par": 72,
-      "distance": 5536
+      "name": "Yellow"
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 73.9,
-      "slopeRating": 131,
-      "par": 72,
-      "distance": 5073
+      "name": "Red"
     }
   ],
   "strokeIndex": [
-    11,
-    5,
-    15,
+    6,
+    3,
+    8,
     1,
-    17,
+    9,
+    4,
+    2,
+    7,
+    5,
     7,
     3,
-    13,
-    9,
-    12,
-    4,
-    16,
-    6,
-    10,
     2,
-    18,
     8,
-    14
+    6,
+    1,
+    9,
+    5,
+    4,
+    6,
+    2,
+    8,
+    3,
+    5,
+    1,
+    9,
+    4,
+    7
+  ],
+  "loops": [
+    {
+      "id": "panorama",
+      "name": "Panorama",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        3,
+        8,
+        1,
+        9,
+        4,
+        2,
+        7,
+        5
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.9,
+          "slopeRating": 143,
+          "par": 36,
+          "distance": 3017
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.9,
+          "slopeRating": 135,
+          "par": 36,
+          "distance": 2823
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 37.5,
+          "slopeRating": 129,
+          "par": 36,
+          "distance": 2538
+        }
+      ]
+    },
+    {
+      "id": "svata-anna",
+      "name": "Svatá Anna",
+      "holeCount": 9,
+      "strokeIndex": [
+        7,
+        3,
+        2,
+        8,
+        6,
+        1,
+        9,
+        5,
+        4
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.5,
+          "slopeRating": 139,
+          "par": 36,
+          "distance": 3045
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.5,
+          "slopeRating": 133,
+          "par": 36,
+          "distance": 2799
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.7,
+          "slopeRating": 137,
+          "par": 36,
+          "distance": 2507
+        }
+      ]
+    },
+    {
+      "id": "jezirka",
+      "name": "Jezírka",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        2,
+        8,
+        3,
+        5,
+        1,
+        9,
+        4,
+        7
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.1,
+          "slopeRating": 137,
+          "par": 36,
+          "distance": 2910
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 34.8,
+          "slopeRating": 130,
+          "par": 36,
+          "distance": 2713
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.6,
+          "slopeRating": 134,
+          "par": 36,
+          "distance": 2535
+        }
+      ]
+    }
   ],
   "lat": 49.833056,
   "lon": 13.526389,

@@ -12,16 +12,16 @@ dnech. Katalog se proto aktualizuje bez nasazování aplikace a naopak.
 
 ## Obsah
 
-307 hřišť, z toho 107 českých a 21 slovenských.
+350 hřišť, z toho 120 českých a 25 slovenských.
 
 | Země                | Hřišť |
 | ------------------- | ----- |
-| Česko               | 107   |
-| Španělsko           | 44    |
-| Rakousko            | 39    |
+| Česko               | 120   |
+| Španělsko           | 54    |
+| Rakousko            | 46    |
 | USA                 | 25    |
-| Slovensko           | 21    |
-| ostatní a neuvedeno | 71    |
+| Slovensko           | 25    |
+| ostatní a neuvedeno | 80    |
 
 ## Jak to funguje
 
@@ -91,12 +91,52 @@ Chyby build zastaví, podezření se jen vypíšou.
       "slopeRating": 132, // nepovinné, 55-155
       "par": 72, // nepovinné; bez něj se sečtou pary jamek
       "distance": 5834, // nepovinné, metry
+      "holeCount": 18, // nepovinné; kolika jamek se norma týká
     },
   ],
   "source": "manual",
   "attribution": "Scorekarta klubu",
 }
 ```
+
+### Resort: víc hřišť a víc devítek
+
+Areál nemusí být jedno hřiště, a hřiště nemusí mít devět nebo osmnáct jamek.
+
+**Dvě hřiště v areálu jsou dva soubory** se stejným `club` a názvem
+„areál – hřiště“ (`celadna-old-course.json`, `celadna-new-course.json`).
+V aplikaci se tak dají vybrat zvlášť a každé má vlastní normu.
+
+**Devítky jednoho hřiště jsou `loops`.** Jdou po sobě v pořadí uložených jamek
+a aplikace z nich kolo teprve složí – u hřiště nad osmnáct jamek povinně,
+protože žádnou „celou“ podobu nemá. Na pořadí záleží: Forest + River je jiná
+osmnáctka než River + Forest.
+
+```jsonc
+{
+  "id": "panorama-golf-resort-kacov",
+  "holeCount": 27, // devět, osmnáct, dvacet sedm - i šest nebo dvanáct
+  "pars": [...27 hodnot],
+  "strokeIndex": [...27 hodnot], // permutace celku, nebo 1-9 v každé devítce
+  "tees": [{ "id": "yellow", "name": "Yellow" }], // resort nemá normu na 27 jamek
+  "loops": [
+    {
+      "id": "forest",
+      "name": "Forest",
+      "holeCount": 9,
+      // Číslo první jamky, když se devítka hraje sama; bez hodnoty 1.
+      // Vyplňuje se jen u zadní devítky jedné osmnáctky (10).
+      "startHole": 1,
+      // Devítkové normy. Normu kombinace z nich aplikace složí:
+      // CR sečte, SR zprůměruje podle počtu jamek.
+      "tees": [{ "id": "yellow", "name": "Yellow", "courseRating": 36.3, "slopeRating": 136, "par": 36 }],
+    },
+  ],
+}
+```
+
+Součet `holeCount` všech smyček **musí** dát `holeCount` hřiště – jinak by
+aplikace ukrojila jamky mimo pole parů a smyčky by zahodila celé.
 
 Ukázky výš jsou komentované kvůli popisu; skutečný soubor musí být čistý JSON.
 
@@ -106,11 +146,15 @@ Ukázky výš jsou komentované kvůli popisu; skutečný soubor musí být čis
 hlídá, protože duplicita rozdělí rány špatně a projeví se až na penězích.
 
 **Devítky mívají SI podepsaný z mateřské osmnáctky** (1, 3, 5, … 17). Nechte
-to tak – aplikace si ho přepočítá na pořadí 1–9 sama.
+to tak – aplikace si ho přepočítá na pořadí 1–9 sama. U hřiště se smyčkami smí
+mít každá devítka vlastní SI 1–9; při skládání osmnáctky je aplikace
+prostřídá (první lichý, druhý sudý).
 
 **Norma odpaliště musí odpovídat počtu jamek.** Devítka potřebuje CR kolem 35,
 ne 71. Do vzorce pro hrací handicap vstupuje rozdíl `CR − par`, takže
-osmnáctijamková norma na devítce udělá handicap zhruba dvojnásobný.
+osmnáctijamková norma na devítce udělá handicap zhruba dvojnásobný. Když má
+klub podepsanou opravdu osmnáctijamkovou normu, patří k odpališti
+`"holeCount": 18` – aplikace ji pak zkrátí podílem hraných jamek.
 
 ### Co vypadá jako chyba a chyba to není
 

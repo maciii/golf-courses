@@ -3,15 +3,24 @@
   "name": "Karlštejn",
   "club": "Český Golfový Klub",
   "country": "CZ",
-  "holeCount": 18,
+  "holeCount": 27,
   "pars": [
+    5,
+    4,
+    3,
     4,
     4,
     3,
     5,
     4,
     4,
+    4,
+    4,
     3,
+    5,
+    3,
+    4,
+    4,
     5,
     4,
     4,
@@ -27,60 +36,204 @@
   "tees": [
     {
       "id": "white",
-      "name": "White",
-      "courseRating": 74.6,
-      "slopeRating": 143,
-      "par": 72,
-      "distance": 6400
+      "name": "White"
     },
     {
       "id": "yellow",
-      "name": "Yellow",
-      "courseRating": 71.8,
-      "slopeRating": 136,
-      "par": 72,
-      "distance": 5904
+      "name": "Yellow"
     },
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 75.6,
-      "slopeRating": 138,
-      "par": 72,
-      "distance": 5428
+      "name": "Blue"
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 72.4,
-      "slopeRating": 135,
-      "par": 72,
-      "distance": 4972
+      "name": "Red"
     }
   ],
   "strokeIndex": [
-    11,
+    6,
+    4,
+    9,
+    2,
     7,
-    17,
+    3,
+    1,
+    8,
+    5,
+    6,
+    4,
+    9,
     1,
     3,
-    15,
-    5,
-    13,
-    9,
-    12,
     8,
-    18,
     2,
-    4,
-    16,
+    7,
+    5,
     6,
-    14,
-    10
+    4,
+    9,
+    1,
+    2,
+    8,
+    3,
+    7,
+    5
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        4,
+        9,
+        2,
+        7,
+        3,
+        1,
+        8,
+        5
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.7,
+          "slopeRating": 142,
+          "par": 36,
+          "distance": 3171
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.1,
+          "slopeRating": 144,
+          "par": 36,
+          "distance": 2928
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 37.8,
+          "slopeRating": 141,
+          "par": 36,
+          "distance": 2661
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.1,
+          "slopeRating": 137,
+          "par": 36,
+          "distance": 2428
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        4,
+        9,
+        1,
+        3,
+        8,
+        2,
+        7,
+        5
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37,
+          "slopeRating": 145,
+          "par": 36,
+          "distance": 3126
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36,
+          "slopeRating": 143,
+          "par": 36,
+          "distance": 2914
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 37.9,
+          "slopeRating": 143,
+          "par": 36,
+          "distance": 2693
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.5,
+          "slopeRating": 133,
+          "par": 36,
+          "distance": 2468
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        4,
+        9,
+        1,
+        2,
+        8,
+        3,
+        7,
+        5
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.3,
+          "slopeRating": 143,
+          "par": 36,
+          "distance": 3200
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.9,
+          "slopeRating": 136,
+          "par": 36,
+          "distance": 2952
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 37.8,
+          "slopeRating": 135,
+          "par": 36,
+          "distance": 2714
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.2,
+          "slopeRating": 133,
+          "par": 36,
+          "distance": 2486
+        }
+      ]
+    }
   ],
   "lat": 49.919444,
   "lon": 14.164444,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard",
-  "updatedAt": "2026-08-05T10:44:58.695Z"
+  "attribution": "Ceska golfova federace current scorecard"
 }

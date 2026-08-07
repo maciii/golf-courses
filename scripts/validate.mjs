@@ -54,13 +54,47 @@ for (const file of files) {
     errors.push(`${at}: par mimo rozsah 3-6`)
   }
 
+  // Smyčky (devítky) musí beze zbytku pokrýt hřiště. Děravý seznam by
+  // v aplikaci ukrojil jamky mimo pole parů, takže by se zahodil celý.
+  const loops = Array.isArray(course.loops) ? course.loops : []
+  if (course.loops !== undefined && !Array.isArray(course.loops)) {
+    errors.push(`${at}: loops není pole`)
+  }
+  if (loops.length > 0) {
+    const ids = new Set()
+    let holes = 0
+    for (const loop of loops) {
+      const where = `${at}/${loop?.id ?? '?'}`
+      if (!loop?.id) errors.push(`${where}: smyčka bez id`)
+      else if (ids.has(loop.id)) errors.push(`${where}: duplicitní id smyčky`)
+      else ids.add(loop.id)
+      if (!loop?.name) warnings.push(`${where}: smyčka bez názvu`)
+      if (!Number.isInteger(loop?.holeCount) || loop.holeCount <= 0) {
+        errors.push(`${where}: holeCount smyčky není kladné celé číslo`)
+      } else {
+        holes += loop.holeCount
+      }
+    }
+    if (holes !== course.holeCount) {
+      errors.push(`${at}: smyčky mají ${holes} jamek, hřiště ${course.holeCount}`)
+    }
+    if (course.holeCount > 18 && loops.every((loop) => !loop?.tees?.length)) {
+      // Bez devítkových norem se z resortu nedá spočítat norma kombinace a
+      // aplikace by dělila normu hřiště počtem jamek, který nikdo nehraje.
+      warnings.push(`${at}: smyčky bez vlastních norem, handicap se nedopočítá`)
+    }
+  }
+
   // Stroke index musí být permutace. Dvě jamky se stejným SI rozdělí rány
-  // špatně a nikdo si toho nevšimne, dokud se nepočítají peníze.
+  // špatně a nikdo si toho nevšimne, dokud se nepočítají peníze. U hřiště se
+  // smyčkami je permutací buď celé hřiště, nebo každá smyčka zvlášť - devítky
+  // mívají vlastní SI 1-9 a aplikace je při skládání kola prostřídá.
   if (Array.isArray(course.strokeIndex) && course.strokeIndex.length > 0) {
     if (course.strokeIndex.length !== course.holeCount) {
       errors.push(`${at}: strokeIndex nemá délku ${course.holeCount}`)
     } else if (new Set(course.strokeIndex).size !== course.holeCount) {
-      errors.push(`${at}: strokeIndex má opakující se hodnoty`)
+      const perLoop = isPermutationPerLoop(course.strokeIndex, loops)
+      if (!perLoop) errors.push(`${at}: strokeIndex má opakující se hodnoty`)
     }
   } else {
     warnings.push(`${at}: bez stroke indexu, rány se rozdělí podle pořadí jamek`)
@@ -68,12 +102,69 @@ for (const file of files) {
 
   const parSum = course.pars.reduce((sum, par) => sum + par, 0)
 
-  for (const tee of course.tees ?? []) {
+  // Resort normuje devítky, ne všech 27 jamek - norma u hřiště tam chybí
+  // právem a aplikace ji skládá ze smyček.
+  const ratedLoops = loops.some((loop) => (loop?.tees ?? []).length > 0)
+  checkTees(course.tees, at, parSum, course.holeCount, ratedLoops)
+  let loopStart = 0
+  for (const loop of loops) {
+    const holeCount = Number.isInteger(loop?.holeCount) ? loop.holeCount : 0
+    const loopPar = course.pars
+      .slice(loopStart, loopStart + holeCount)
+      .reduce((sum, par) => sum + par, 0)
+    checkTees(loop?.tees, `${at}/${loop?.id ?? '?'}`, loopPar, holeCount)
+    loopStart += holeCount
+  }
+}
+
+/**
+ * Je stroke index permutací uvnitř každé smyčky?
+ *
+ * Devítka má SI 1-9 sama pro sebe a na resortu se stejná čísla opakují v každé
+ * devítce. Aplikace je při skládání osmnáctky prostřídá, takže je to platný
+ * zápis - ale jen když každá smyčka sama permutací je.
+ */
+function isPermutationPerLoop(strokeIndex, loops) {
+  if (loops.length === 0) return false
+
+  let start = 0
+  for (const loop of loops) {
+    const holeCount = loop?.holeCount ?? 0
+    const slice = strokeIndex.slice(start, start + holeCount)
+    if (new Set(slice).size !== holeCount) return false
+    start += holeCount
+  }
+  return true
+}
+
+/** Normy odpališť - stejná pravidla pro hřiště i pro jeho smyčky. */
+function checkTees(tees, at, parSum, holeCount, ratedElsewhere = false) {
+  for (const tee of tees ?? []) {
     const where = `${at}/${tee.id ?? tee.name ?? '?'}`
     const par = tee.par ?? parSum
 
+    // Devítka s podepsanou osmnáctijamkovou normou je běžná past. Aplikace ji
+    // umí použít, ale musí vědět, kolika jamek se norma týká.
+    if (tee.holeCount !== undefined) {
+      if (!Number.isInteger(tee.holeCount) || tee.holeCount <= 0) {
+        errors.push(`${where}: holeCount normy není kladné celé číslo`)
+      }
+    } else if (
+      tee.par !== undefined &&
+      parSum > 0 &&
+      (tee.par > parSum * 1.6 || tee.par < parSum * 0.65)
+    ) {
+      // Předsunutá odpaliště mívají jiný par než hřiště (Weitra 57 proti 72),
+      // ale skoro dvojnásobný par znamená normu na jiný počet jamek.
+      warnings.push(
+        `${where}: par normy ${tee.par} proti ${parSum} za ${holeCount} jamek - chybí holeCount?`,
+      )
+    }
+
     if (tee.slopeRating === undefined) {
-      warnings.push(`${where}: bez SR, handicap se nedopočítá z indexu`)
+      if (!ratedElsewhere) {
+        warnings.push(`${where}: bez SR, handicap se nedopočítá z indexu`)
+      }
     } else if (tee.slopeRating < 55 || tee.slopeRating > 155) {
       errors.push(`${where}: SR ${tee.slopeRating} je mimo rozsah 55-155`)
     }

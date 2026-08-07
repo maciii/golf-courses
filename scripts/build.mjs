@@ -47,10 +47,19 @@ for (const file of files) {
       ? { lat: course.lat, lon: course.lon }
       : {}),
     holeCount: course.holeCount,
+    // Kolik má hřiště devítek - podle toho je v nabídce poznat resort, ze
+    // kterého se kolo teprve skládá, ještě před stažením scorekarty.
+    ...(Array.isArray(course.loops) && course.loops.length > 0
+      ? { loops: course.loops.length }
+      : {}),
     tees: (course.tees ?? []).length,
     // Bez normy odpaliště se hrací handicap nedá spočítat z indexu, takže je
     // užitečné to poznat ještě před stažením.
-    rated: (course.tees ?? []).some((tee) => tee.slopeRating !== undefined),
+    rated:
+      (course.tees ?? []).some((tee) => tee.slopeRating !== undefined) ||
+      (course.loops ?? []).some((loop) =>
+        (loop.tees ?? []).some((tee) => tee.slopeRating !== undefined),
+      ),
   })
 }
 
