@@ -1,20 +1,11 @@
 {
   "id": "cornelia-gc-faldo-course",
-  "name": "Cornelia GC - Faldo Course",
+  "name": "Cornelia",
   "club": "Cornelia Golf Club",
   "country": "TR",
-  "holeCount": 18,
+  "holeCount": 27,
   "pars": [
     4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
-    5,
-    4,
-    4,
     5,
     3,
     4,
@@ -22,64 +13,195 @@
     3,
     4,
     4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
     4
   ],
   "tees": [
     {
       "id": "black",
-      "name": "Black",
-      "courseRating": 74.1,
-      "slopeRating": 146,
-      "par": 72,
-      "distance": 6324
+      "name": "Black"
     },
     {
       "id": "white",
-      "name": "White",
-      "courseRating": 71.1,
-      "slopeRating": 146,
-      "par": 72,
-      "distance": 5912
+      "name": "White"
     },
     {
       "id": "yellow",
-      "name": "Yellow",
-      "courseRating": 69.2,
-      "slopeRating": 127,
-      "par": 72,
-      "distance": 5468
+      "name": "Yellow"
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 71.2,
-      "slopeRating": 132,
-      "par": 72,
-      "distance": 4904
+      "name": "Red"
     }
   ],
   "strokeIndex": [
-    16,
     4,
-    18,
-    11,
-    5,
-    7,
-    14,
-    9,
     1,
+    6,
+    5,
+    2,
+    9,
+    8,
+    3,
+    7,
+    4,
+    1,
+    9,
+    7,
+    8,
+    6,
+    5,
+    3,
+    2,
     8,
     2,
-    12,
-    10,
-    3,
-    17,
-    15,
+    9,
     6,
-    13
+    3,
+    4,
+    7,
+    5,
+    1
+  ],
+  "loops": [
+    {
+      "id": "king",
+      "name": "King",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.35,
+          "slopeRating": 147,
+          "par": 36,
+          "distance": 3143
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.6,
+          "slopeRating": 150,
+          "par": 36,
+          "distance": 2927
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 34.6,
+          "slopeRating": 126,
+          "par": 36,
+          "distance": 2687
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.3,
+          "slopeRating": 128,
+          "par": 36,
+          "distance": 2371
+        }
+      ]
+    },
+    {
+      "id": "queen",
+      "name": "Queen",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.45,
+          "slopeRating": 147,
+          "par": 36,
+          "distance": 3230
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.4,
+          "slopeRating": 134,
+          "par": 36,
+          "distance": 3042
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.2,
+          "slopeRating": 132,
+          "par": 36,
+          "distance": 2851
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.3,
+          "slopeRating": 134,
+          "par": 36,
+          "distance": 2558
+        }
+      ]
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 36.75,
+          "slopeRating": 145,
+          "par": 36,
+          "distance": 3181
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.5,
+          "slopeRating": 142,
+          "par": 36,
+          "distance": 2985
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 34.6,
+          "slopeRating": 128,
+          "par": 36,
+          "distance": 2781
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.9,
+          "slopeRating": 136,
+          "par": 36,
+          "distance": 2533
+        }
+      ]
+    }
   ],
   "lat": 36.865833,
   "lon": 31.035556,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta a slope tabulka klubu (owltourism.com/EN/scorecards-slope-ratings-belek); devitkove normy dopoctene z osmnactijamkovych norem kombinaci King 74,8/147, Queen 74,2/146 a Prince 74,1/146 (cerne); cervena norma damska",
+  "updatedAt": "2026-08-09T00:00:00.000Z"
 }

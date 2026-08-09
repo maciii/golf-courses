@@ -1,7 +1,7 @@
 {
   "id": "maxx-royal",
-  "name": "Maxx Royal",
-  "club": "The Montgomerie",
+  "name": "Montgomerie",
+  "club": "Maxx Royal Belek Golf Resort",
   "country": "TR",
   "holeCount": 18,
   "pars": [
@@ -26,36 +26,61 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.3,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6522
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 70.9,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5862
+    },
+    {
       "id": "gold",
       "name": "Gold",
       "courseRating": 69.4,
       "slopeRating": 125,
       "par": 72,
-      "distance": 5528
+      "distance": 5527
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 4922
     }
   ],
   "strokeIndex": [
     7,
     17,
     13,
-    5,
-    11,
     9,
+    11,
     1,
+    5,
     15,
     3,
     16,
     10,
-    6,
     2,
+    8,
     14,
-    4,
+    6,
     18,
     12,
-    8
+    4
   ],
-  "lat": 36.855265,
-  "lon": 31.062745,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "lat": 36.854998,
+  "lon": 31.065044,
+  "source": "manual",
+  "attribution": "Scorekarta a slope tabulka klubu (owltourism.com/EN/scorecards-slope-ratings-belek); slope tabulka jmenuje stribrne a zlate odpaliste White a Yellow, scorekarta Silver a Gold; cervena norma damska",
+  "updatedAt": "2026-08-09T00:00:00.000Z"
 }

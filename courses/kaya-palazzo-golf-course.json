@@ -1,7 +1,7 @@
 {
   "id": "kaya-palazzo-golf-course",
-  "name": "Kaya Palazzo Golf Course",
-  "club": "Kaya Eagles Golf Club",
+  "name": "Kaya Palazzo",
+  "club": "Kaya Palazzo Golf Club",
   "country": "TR",
   "holeCount": 18,
   "pars": [
@@ -13,7 +13,7 @@
     3,
     4,
     4,
-    4,
+    5,
     4,
     3,
     4,
@@ -26,12 +26,36 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5942
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69.1,
+      "courseRating": 69.4,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5604
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5239
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.4,
       "slopeRating": 122,
-      "par": 71,
-      "distance": 5588
+      "par": 72,
+      "distance": 4911
     }
   ],
   "strokeIndex": [
@@ -54,6 +78,9 @@
     2,
     6
   ],
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "lat": 36.860434,
+  "lon": 30.999999,
+  "source": "manual",
+  "attribution": "Scorekarta a slope tabulka klubu (owltourism.com/EN/scorecards-slope-ratings-belek); modra a cervena normy damske (Back a Standard Tees Ladies)",
+  "updatedAt": "2026-08-09T00:00:00.000Z"
 }
