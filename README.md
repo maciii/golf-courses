@@ -139,6 +139,15 @@ osmnáctka než River + Forest.
 Součet `holeCount` všech smyček **musí** dát `holeCount` hřiště – jinak by
 aplikace ukrojila jamky mimo pole parů a smyčky by zahodila celé.
 
+**Dvě samostatné devítky se spojovat nemusí.** Devítijamkové hřiště je jeden
+záznam o devíti jamkách a nic víc s ním není potřeba dělat: osmnáctku z něj
+složí aplikace až při zakládání kola – buď tutéž devítku dvakrát dokola, nebo
+ji spáruje s jinou devítkou v telefonu. Odpaliště se přitom páruje podle `id`,
+takže se do složené osmnáctky dostanou jen barvy, které mají obě devítky.
+Norma se skládá stejně jako u smyček (CR se sčítá, SR průměruje). Devítka
+s normou podepsanou na osmnáct jamek se předtím zkrátí podle `tee.holeCount` –
+proto na něm záleží i tady, ne jen u kola na jednu devítku.
+
 Ukázky výš jsou komentované kvůli popisu; skutečný soubor musí být čistý JSON.
 
 ### Tři pasti
