@@ -12,13 +12,13 @@ dnech. Katalog se proto aktualizuje bez nasazování aplikace a naopak.
 
 ## Obsah
 
-372 hřišť, z toho 120 českých a 25 slovenských.
+369 hřišť, z toho 120 českých a 25 slovenských.
 
 | Země                | Hřišť |
 | ------------------- | ----- |
 | Česko               | 120   |
 | Španělsko           | 54    |
-| Rakousko            | 65    |
+| Rakousko            | 62    |
 | USA                 | 25    |
 | Slovensko           | 25    |
 | Turecko             | 16    |
