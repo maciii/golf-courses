@@ -12,13 +12,13 @@ dnech. Katalog se proto aktualizuje bez nasazování aplikace a naopak.
 
 ## Obsah
 
-357 hřišť, z toho 120 českých a 25 slovenských.
+372 hřišť, z toho 120 českých a 25 slovenských.
 
 | Země                | Hřišť |
 | ------------------- | ----- |
 | Česko               | 120   |
 | Španělsko           | 54    |
-| Rakousko            | 47    |
+| Rakousko            | 62    |
 | USA                 | 25    |
 | Slovensko           | 25    |
 | Turecko             | 16    |
@@ -97,8 +97,17 @@ Chyby build zastaví, podezření se jen vypíšou.
   ],
   "source": "manual",
   "attribution": "Scorekarta klubu",
+  // Doplňkové údaje, všechny nepovinné. Jsou jen tady, rejstřík je nenese.
+  "region": "Niederösterreich", // u Rakouska spolková země
+  "contact": { "web": "https://...", "phone": "+43 ...", "email": "office@..." }, // jen obecné kontakty klubu
+  "history": { "founded": 1988, "architect": "...", "notes": "...", "source": "https://..." },
+  "photos": [{ "url": "https://...", "page": "https://...", "author": "...", "license": "CC BY-SA 4.0" }],
 }
 ```
+
+Souřadnice rakouských hřišť jsou z OpenStreetMap (© OpenStreetMap contributors,
+ODbL) a ukazují střed areálu. U fotek je v katalogu jen odkaz, autor a licence;
+patří sem jen snímky, jejichž licence dovoluje další šíření.
 
 ### Resort: víc hřišť a víc devítek
 
