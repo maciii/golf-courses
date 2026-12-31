@@ -49,19 +49,56 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5754
+      "distance": 5754,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "par": 71
+        }
+      },
+      "courseRating": 70.7,
+      "slopeRating": 128
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 5516
+      "distance": 5516,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 136,
+          "par": 71
+        }
+      },
+      "courseRating": 69.4,
+      "slopeRating": 124
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 5146
+      "distance": 5146,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 113,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 131,
+          "par": 73
+        }
+      },
+      "courseRating": 72.9,
+      "slopeRating": 131
     }
   ],
   "women": {
@@ -107,8 +144,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.bsgc.co.uk/golf/course-overview/; chybi: CR a SR vsech odpalist, klub je na webu neuvadi; tabulka ma stroke index 11 dvakrat, jamka 8 ma podle sve stranky ze zlutych 12 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bsgc.co.uk/golf/course-overview/; tabulka ma stroke index 11 dvakrat, jamka 8 ma podle sve stranky ze zlutych 12 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno z England Golf, https://www.englandgolf.org/club-detail?clubId=100167, trat Bishops Stortford: norma White, norma Yellow, norma Red (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:30:00.000Z",
   "lat": 51.86837,
   "lon": 0.18837,
   "region": "Hertfordshire",

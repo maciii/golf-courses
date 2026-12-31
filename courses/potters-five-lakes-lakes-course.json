@@ -49,24 +49,56 @@
       "id": "gold",
       "name": "Gold",
       "par": 72,
-      "distance": 6158
+      "distance": 6158,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "courseRating": 72.9,
+      "slopeRating": 126
     },
     {
       "id": "silver",
       "name": "Silver",
       "par": 72,
-      "distance": 5758
+      "distance": 5758,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 123,
+          "par": 72
+        }
+      },
+      "courseRating": 71.0,
+      "slopeRating": 123
     },
     {
       "id": "bronze",
       "name": "Bronze",
       "par": 72,
-      "distance": 5235
+      "distance": 5235,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "courseRating": 68.0,
+      "slopeRating": 113
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.fivelakesgolfclub.co.uk/the_lakes_course_overview; normy klub na webu neuvadi; sloupec Green (6708) vynechan, popis hriste takova odpaliste neuvadi; text uvadi u Silver 6267 yardu (overeno v prohlizeci 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.fivelakesgolfclub.co.uk/the_lakes_course_overview; sloupec Green (6708) vynechan, popis hriste takova odpaliste neuvadi; text uvadi u Silver 6267 yardu (overeno v prohlizeci 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno z England Golf, https://www.englandgolf.org/club-detail?clubId=100636, trat Potters Resort Five Lakes-Lakes: norma Gold, norma Silver, norma Bronze, pary a SI zen (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:30:00.000Z",
   "lat": 51.78667,
   "lon": 0.80368,
   "region": "Essex",
@@ -78,5 +110,27 @@
   "history": {
     "architect": "Neil Coles",
     "source": "https://www.fivelakesgolfclub.co.uk/the_lakes_course_overview"
+  },
+  "women": {
+    "strokeIndex": [
+      7,
+      15,
+      11,
+      3,
+      13,
+      9,
+      17,
+      1,
+      5,
+      14,
+      10,
+      8,
+      16,
+      4,
+      2,
+      6,
+      18,
+      12
+    ]
   }
 }

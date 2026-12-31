@@ -49,7 +49,16 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5774
+      "distance": 5774,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "par": 71
+        }
+      },
+      "courseRating": 71.8,
+      "slopeRating": 132
     },
     {
       "id": "yellow",
@@ -61,12 +70,26 @@
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4794
+      "distance": 4794,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 130,
+          "par": 71
+        }
+      },
+      "courseRating": 70.8,
+      "slopeRating": 130
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://lqresorts.co.uk/golf/hole-1/; normy klub na webu neuvadi; delky ze stranek jednotlivych jamek (overeno v prohlizeci 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lqresorts.co.uk/golf/hole-1/; normy klub na webu neuvadi; delky ze stranek jednotlivych jamek (overeno v prohlizeci 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno z England Golf, https://www.englandgolf.org/club-detail?clubId=101774, trat Ufford Park Woodbridge Hotel, Golf & Spa: norma White, norma Red, pary a SI zen (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:30:00.000Z",
   "lat": 52.11552,
   "lon": 1.3475,
   "region": "Suffolk",
@@ -74,5 +97,27 @@
     "web": "https://lqresorts.co.uk/ufford-park/golf/",
     "phone": "+44 1394 383555",
     "email": "reservations@uffordpark.co.uk"
+  },
+  "women": {
+    "strokeIndex": [
+      11,
+      7,
+      17,
+      3,
+      13,
+      1,
+      15,
+      5,
+      9,
+      10,
+      8,
+      6,
+      18,
+      2,
+      16,
+      14,
+      4,
+      12
+    ]
   }
 }
