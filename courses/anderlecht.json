@@ -51,7 +51,17 @@
       "courseRating": 67.6,
       "slopeRating": 115,
       "par": 70,
-      "distance": 4876
+      "distance": 4876,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
@@ -59,12 +69,22 @@
       "courseRating": 69.3,
       "slopeRating": 115,
       "par": 70,
-      "distance": 4274
+      "distance": 4274,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 115
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-anderlecht.com/en/carte-de-score/; karta klubu má u jamky 14 stroke index 0, doplněno chybějící číslo 10; klub u každé barvy uvádí jednu normu a neurčuje, zda je pánská nebo dámská (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golf-anderlecht.com/en/carte-de-score/; karta klubu má u jamky 14 stroke index 0, doplněno chybějící číslo 10; klub u každé barvy uvádí jednu normu a neurčuje, zda je pánská nebo dámská (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; chybějící normy doplněny ze seznamu belgické federace z 11. 10. 2021: https://golfbelgium.be/wp-content/uploads/2021/10/course-rating-list-for-the-site-20211011.pdf",
+  "updatedAt": "2026-12-31T20:45:00.000Z",
   "lat": 50.8224,
   "lon": 4.26866,
   "region": "Bruxelles-Capitale",

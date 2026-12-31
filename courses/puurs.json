@@ -30,31 +30,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 29.8,
+      "slopeRating": 118,
       "par": 30,
-      "distance": 1713
+      "distance": 1713,
+      "ratings": {
+        "men": {
+          "courseRating": 29.8,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 29.3,
+      "slopeRating": 114,
       "par": 30,
-      "distance": 1557
+      "distance": 1557,
+      "ratings": {
+        "men": {
+          "courseRating": 29.3,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 30.9,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 28.7,
+      "slopeRating": 112,
       "par": 30,
-      "distance": 1429
+      "distance": 1429,
+      "ratings": {
+        "men": {
+          "courseRating": 28.7,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 30.2,
+          "slopeRating": 111
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 29.8,
+      "slopeRating": 106,
       "par": 30,
-      "distance": 1375
+      "distance": 1375,
+      "ratings": {
+        "men": {
+          "courseRating": 28.5,
+          "slopeRating": 107
+        },
+        "women": {
+          "courseRating": 29.8,
+          "slopeRating": 106
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfpuurs.be/club/baan/; údaje z plánků jamek na webu klubu, normy klub nezveřejňuje (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfpuurs.be/club/baan/; údaje z plánků jamek na webu klubu, normy klub nezveřejňuje (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; chybějící normy doplněny ze seznamu belgické federace z 11. 10. 2021: https://golfbelgium.be/wp-content/uploads/2021/10/course-rating-list-for-the-site-20211011.pdf",
+  "updatedAt": "2026-12-31T20:45:00.000Z",
   "lat": 51.04984,
   "lon": 4.32879,
   "region": "Antwerpen",
