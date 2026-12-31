@@ -1,0 +1,116 @@
+{
+  "id": "eckero-golf",
+  "name": "Eckerö Golf",
+  "club": "Eckerö Golf",
+  "country": "FI",
+  "region": "Ahvenanmaa",
+  "lat": 60.221,
+  "lon": 19.6111,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "tee-4",
+      "name": "Tee 4",
+      "courseRating": 71.5,
+      "slopeRating": 127,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "tee-3",
+      "name": "Tee 3",
+      "courseRating": 70.2,
+      "slopeRating": 123,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "tee-2",
+      "name": "Tee 2",
+      "courseRating": 66.5,
+      "slopeRating": 117,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "tee-1",
+      "name": "Tee 1",
+      "courseRating": 60.4,
+      "slopeRating": 104,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 60.4,
+          "slopeRating": 104
+        },
+        "women": {
+          "courseRating": 61.5,
+          "slopeRating": 111
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://www.eckerogolf.ax",
+    "phone": "+358 457 00 46532",
+    "email": "info@eckerogolf.ax"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.eckerogolf.ax, popis jamek; normy: http://www.eckerogolf.ax/banan/slope (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "na webu klubu je index 11 dvakrát a 14 chybí"
+    },
+    "distance": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybí u odpališť Tee 4, Tee 3, Tee 2, Tee 1"
+    }
+  },
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
