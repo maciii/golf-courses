@@ -1,6 +1,6 @@
 /** Správa katalogu: fronta návrhů, známky a stáří údajů. */
 import { dot, el, load, settings } from './spolecne.js'
-import { api, ApiError, onAccount, signIn } from './ucet.js'
+import { api, ApiError, onAccount, signInButton } from './ucet.js'
 
 const box = document.getElementById('sprava')
 const tabs = [...document.querySelectorAll('[data-tab]')]
@@ -137,7 +137,7 @@ onAccount(async (me) => {
   if (!me?.admin) {
     state.queue = null
     const button = el('button', { type: 'button', className: 'btn' }, 'Přihlásit se')
-    button.addEventListener('click', signIn)
+    signInButton(button, true)
     box.className = ''
     box.replaceChildren(el('div', { className: 'wrap' }, el('p', {}, me ? ERRORS.admin : 'Správu vidí jen přihlášený správce.'), me ? '' : el('div', {}, button)))
     return
