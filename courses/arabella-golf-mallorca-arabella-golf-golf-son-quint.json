@@ -26,20 +26,76 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.3,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 6021,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 79.3,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 71,
       "slopeRating": 133,
       "par": 71,
-      "distance": 5762
+      "distance": 5750,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.5,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5325,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72,
-      "slopeRating": 129,
+      "courseRating": 72.3,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 4987
+      "distance": 4987,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -62,9 +118,14 @@
     10,
     7
   ],
-  "lat": 39.587417,
-  "lon": 2.59925,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard",
-  "updatedAt": "2026-12-31T17:45:47.000Z"
+  "lat": 39.595426,
+  "lon": 2.603821,
+  "contact": {
+    "web": "https://arabellagolfmallorca.com/campos-de-golf/golf-son-quint/",
+    "phone": "+34 971 606 175",
+    "email": "golf.mallorca@arabellagolf.com"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://arabellagolfmallorca.com/wp-content/uploads/2023/12/SCORE-CARD-2023-SON-QUINT_web_nuevo.pdf, normy 31. 5. 2025 https://arabellagolfmallorca.com/wp-content/uploads/2025/07/BP18-3-GOLF-SON-QUINT-H-M-2025.pdf; poloha OpenStreetMap contributors (ODbL) (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }

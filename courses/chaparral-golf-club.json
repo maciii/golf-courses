@@ -26,20 +26,68 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.4,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 5649,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 72,
-      "slopeRating": 130,
+      "courseRating": 70.2,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 5402
+      "distance": 5402,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.8,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5049,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72,
-      "slopeRating": 131,
+      "courseRating": 70.1,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4594
+      "distance": 4594,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -62,8 +110,12 @@
     2,
     10
   ],
-  "lat": 36.513972,
-  "lon": 4.661306,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 36.513547,
+  "lon": -4.661493,
+  "contact": {
+    "web": "https://golfelchaparral.com/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta a tabulky klubu: https://golfelchaparral.com/en/club/course; poloha OpenStreetMap contributors (ODbL) (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }
