@@ -48,37 +48,89 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 75.0,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 6402
+      "distance": 6402,
+      "ratings": {
+        "men": {
+          "courseRating": 75.0,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.6,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 6108
+      "distance": 6108,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72.0,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5781
+      "distance": 5781,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5431
+      "distance": 5431,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 4915
+      "distance": 4915,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 135
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/halmstad-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/halmstad-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy: https://www.hgk.se/norrabanan/ (hodnoceni 2018-10-18, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "lat": 56.6569832,
   "lon": 12.747049,
   "region": "Halland",
@@ -87,11 +139,10 @@
     "phone": "+46 35 17 68 01",
     "email": "info@hgk.se"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo celý načíst, normy nejsou ani v Caddee"
-    }
+  "history": {
+    "founded": 1930,
+    "architect": "Rafael Sundblom, Nils Sköld, Frank Pennink, Donald Steel",
+    "notes": "Klub vznikl v roce 1930, v Tylösandu hraje od roku 1938.",
+    "source": "https://www.hgk.se/norrabanan/"
   }
 }
