@@ -280,12 +280,14 @@ function checkTees(tees, at, parSum, holeCount, ratedElsewhere = false) {
 }
 
 // Jednou vydané ID se nesmí znovu použít. Zrušená hřiště mají v
-// presmerovani.json převod starého ID na platné.
+// presmerovani.json převod { "id": platné ID, "sameLayout": true/false };
+// sameLayout říká, že pary i stroke indexy jsou shodné a kola jde spojit.
 const platna = new Set(files.map((file) => file.replace(/\.json$/, '')))
 const prevody = JSON.parse(readFileSync(new URL('../presmerovani.json', import.meta.url), 'utf8'))
-for (const [stare, nove] of Object.entries(prevody)) {
+for (const [stare, { id: nove, sameLayout }] of Object.entries(prevody)) {
   if (platna.has(stare)) errors.push(`presmerovani.json: zrušené ID ${stare} je znovu použité`)
   if (!platna.has(nove)) errors.push(`presmerovani.json: ${stare} vede na neexistující ${nove}`)
+  if (typeof sameLayout !== 'boolean') errors.push(`presmerovani.json: ${stare} nemá sameLayout`)
 }
 
 // Stejné pary i stroke indexy ve stejné zemi jsou skoro jistě totéž hřiště.
