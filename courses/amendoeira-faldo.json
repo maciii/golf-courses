@@ -48,37 +48,85 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 74.5,
+      "slopeRating": 142,
       "par": 72,
-      "distance": 6598
+      "distance": 6598,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.1,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 6296
+      "distance": 6296,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.9,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5858
+      "distance": 5858,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.3,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5334
+      "distance": 5334,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 4703
+      "distance": 4703,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.amendoeiraresort.com/uploads/files/cms_apps/pdf/scorecard2/Faldo_Scorecard.pdf; normy klub na webu neuvadi; poloha je stred celeho resortu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.amendoeiraresort.com/uploads/files/cms_apps/pdf/scorecard2/Faldo_Scorecard.pdf; poloha je stred celeho resortu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 37.15328,
   "lon": -8.36102,
   "region": "Algarve",

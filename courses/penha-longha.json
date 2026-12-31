@@ -27,34 +27,70 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.5,
+      "courseRating": 72.2,
       "slopeRating": 129,
       "par": 72,
-      "distance": 5944
+      "distance": 5944,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69.4,
-      "slopeRating": 124,
+      "courseRating": 69.8,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5524
+      "distance": 5524,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.4,
-      "slopeRating": 132,
+      "courseRating": 69.4,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5414
+      "distance": 5414,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.4,
-      "slopeRating": 128,
+      "courseRating": 72.8,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5092
+      "distance": 5092,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,7 +114,7 @@
     15
   ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; doplneno: zeme, region, kontakt a pravopis nazvu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Ceska golfova federace current scorecard; doplneno: zeme, region, kontakt a pravopis nazvu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
   "country": "PT",
   "lat": 38.75658,
   "lon": -9.39908,
@@ -86,5 +122,5 @@
   "contact": {
     "web": "https://www.penhalonga.com"
   },
-  "updatedAt": "2026-12-31T00:00:00.000Z"
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

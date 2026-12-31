@@ -24,35 +24,99 @@
     4,
     5
   ],
+  "strokeIndex": [
+    15,
+    11,
+    9,
+    1,
+    5,
+    13,
+    7,
+    17,
+    3,
+    12,
+    10,
+    4,
+    6,
+    16,
+    2,
+    18,
+    14,
+    8
+  ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 72.8,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6140
+      "distance": 6140,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "bronze",
       "name": "Bronze",
+      "courseRating": 70.1,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5640
+      "distance": 5640,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
+      "courseRating": 66,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4873
+      "distance": 4873,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 64.6,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4557
+      "distance": 4557,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.quintadolago.com/en/golf/golf-courses-north/; pary a delky ze strokesaveru 2020 na webu klubu; stroke index ani normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.quintadolago.com/en/golf/golf-courses-north/; pary a delky ze strokesaveru 2020 na webu klubu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index a normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 37.05225,
   "lon": -8.02145,
   "region": "Algarve",
