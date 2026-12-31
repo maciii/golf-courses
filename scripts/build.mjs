@@ -5,6 +5,7 @@
  *   courses/<id>.json   ->   dist/index.json
  *                            dist/course/<id>.json
  *                            dist/meta.json
+ *                            dist/chybi.json, dist/chybi/ (co hřištím chybí)
  *                            dist/index.html a další stránky webu (web.mjs)
  *
  * Zdrojem pravdy jsou soubory v `courses/`, které se upravují ručně. `dist/`
@@ -18,6 +19,7 @@
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { sestavChybi } from './chybi.mjs'
 import { sestavWeb } from './web.mjs'
 
 // fileURLToPath, ne .pathname - na Windows by z toho vypadlo "/D:/...".
@@ -32,11 +34,16 @@ const files = readdirSync(sourceDir)
   .filter((name) => name.endsWith('.json'))
   .sort()
 const index = []
+const courses = []
 
 for (const file of files) {
   const course = JSON.parse(readFileSync(join(sourceDir, file), 'utf8'))
 
-  writeFileSync(join(distDir, 'course', `${course.id}.json`), JSON.stringify(course))
+  courses.push(course)
+
+  // Důvody chybějících údajů patří do chybi.json, scorekarta pro aplikaci je nenese.
+  const { gaps, ...scorecard } = course
+  writeFileSync(join(distDir, 'course', `${course.id}.json`), JSON.stringify(scorecard))
 
   // Rejstřík nese jen to, podle čeho se hřiště hledá a vybírá. Scorekarta se
   // stahuje až u zvoleného hřiště, aby telefon netahal data, která neuvidí.
@@ -90,3 +97,4 @@ console.log(`rejstřík:  ${(bytes / 1024).toFixed(1)} kB`)
 
 // Web až nakonec: data pro aplikaci jsou v tu chvíli hotová a na webu nezávisí.
 sestavWeb(root, distDir)
+sestavChybi(courses, distDir)
