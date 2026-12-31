@@ -1,0 +1,74 @@
+{
+  "id": "golf-de-garonne",
+  "name": "Golf de Garonne",
+  "club": "CEDR Golf de Garonne",
+  "country": "FR",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    7,
+    9,
+    15,
+    13,
+    17,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "compact",
+      "name": "Compact",
+      "courseRating": 52,
+      "slopeRating": 90,
+      "par": 54,
+      "distance": 2310,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 52,
+          "slopeRating": 90
+        },
+        "women": {
+          "courseRating": 54.2,
+          "slopeRating": 90
+        }
+      }
+    },
+    {
+      "id": "pitch-and-putt",
+      "name": "Pitch And Putt",
+      "par": 27,
+      "distance": 600
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/cedr-golf-de-garonne (Golf de Garonne); chybi: CR a SR pro Pitch And Putt (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 43.62906,
+  "lon": 1.40581,
+  "region": "Occitanie",
+  "contact": {
+    "web": "https://www.golfdegaronne.fr",
+    "phone": "+33 5 62 30 10 02",
+    "email": "contact@golfdegaronne.fr"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "svaz uvadi jen pausalni CR 54"
+    }
+  }
+}
