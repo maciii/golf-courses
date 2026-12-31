@@ -55,3 +55,35 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Hotový web jako jeden balík ke stažení bez přihlášení. Vlastní server si ho
+  # stahuje sám (server/nasazeni/stahni.sh), GitHub k němu nemá žádný přístup.
+  # Nečeká na Pages: ty mají limit 1 GB a nasazení na server na něm nesmí záviset.
+  balik:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+      - name: Vydání balíku
+        run: |
+          set -euo pipefail
+          balik="web-${GITHUB_SHA}.tar.gz"
+          gzip -c artifact.tar > "$balik"
+          printf '%s %s\n' "$GITHUB_SHA" "$(sha256sum "$balik" | cut -d' ' -f1)" > verze.txt
+          gh release view web > /dev/null 2>&1 || gh release create web --latest=false \
+            --title 'Hotový web' --notes 'Poslední sestavení webu. Přepisuje se samo při každé změně v main.'
+          # Nejdřív balík, pak ukazatel na něj. Server tak nikdy nenajde ukazatel bez balíku.
+          gh release upload web "$balik" --clobber
+          gh release upload web verze.txt --clobber
+          # Zůstávají dva nejnovější balíky, aby se nepřerušilo rozběhnuté stahování.
+          gh release view web --json assets \
+            --jq '[.assets[] | select(.name | startswith("web-"))] | sort_by(.createdAt) | reverse | .[2:][].name' |
+            while read -r stary; do gh release delete-asset web "$stary" --yes; done
