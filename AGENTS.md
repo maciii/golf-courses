@@ -22,6 +22,9 @@ z webů klubů jedné země. Jsi-li jedním z nich, je tenhle návod pro tebe.
 5. **Nepřebírej data z cizích databází**: Golfshot, 18Birdies, placená API,
    adresáře federací, Golfamore. Smíš je použít jen k nalezení klubu, kontaktů jako je web, telefon, e-mail a jeho webu.
    Zdrojem parů, stroke indexů a norem je primárně klub.
+   **Výjimka:** když klub scorekartu nebo normy nezveřejňuje, smíš použít kartu
+   národního golfového svazu té země. Klub má vždy přednost a svaz s adresou uveď
+   v `attribution`. Na ostatní databáze se výjimka nevztahuje.
 6. **Web, který zakazuje roboty, nestahuj skriptem.** Platí pro zákaz v `robots.txt`
    (pro tvého robota i pro `*`) i pro web, který automatické stahování odmítá.
    Data dohledej v Chromu na počítači správce, viz krok 2. Neobcházej přihlášení,
@@ -33,6 +36,12 @@ z webů klubů jedné země. Jsi-li jedním z nich, je tenhle návod pro tebe.
 
 ### 1. Vyber si práci
 
+**Nejdřív zjisti, kolik hřišť v zemi je.** Porovnej víc nezávislých zdrojů: národní svaz,
+evropskou asociaci EGA, OpenStreetMap a adresáře. Rozliš kluby, areály a jednotlivá
+hřiště (18, 9, krátká) a sestav jmenný seznam toho, co v katalogu chybí. Žádný adresář
+sám není úplný. Počty se zdroji a datem dej do popisu pull requestu; čísla, která se
+rozcházejí, uveď vedle sebe a neprůměruj je.
+
 Jeden agent dělá jednu zemi, jeden pull request má nejvýš 10 hřišť. Před začátkem
 zkontroluj otevřené pull requesty, aby dva agenti nedělali totéž.
 
@@ -42,8 +51,8 @@ grep -l '"country": "PT"' courses/*.json     # co už země má
 grep -L '"country"' courses/*.json           # záznamy bez země, projdi i ty
 ```
 
-Seznam klubů sestav z OpenStreetMap (`leisure=golf_course`) nebo z adresáře
-národní federace. Vynech indoor, driving range, discgolf a zavřená hřiště.
+Weby klubů ti dá OpenStreetMap (`leisure=golf_course`, značka `website`) a adresář
+národního svazu. Vynech indoor, driving range, discgolf a zavřená hřiště.
 Hřiště hledej v katalogu podle názvu, klubu **i polohy**. Stejný areál se často
 jmenuje jinak a jiné jméno neznamená nové hřiště.
 
@@ -53,6 +62,8 @@ jmenuje jinak a jiné jméno neznamená nové hřiště.
 - Hledej scorekartu, birdiebook a zvlášť tabulku norem. Normy bývají na jiné
   stránce než délky: „course rating“, „slope“, „Vorgabentabelle“, „tabela de
   handicaps“, „tabla de slope“, „étalonnage“, „slopetabell“.
+- Úvodní stránka nestačí, otevři i podstránku hřiště. Když karta chybí, bývají par,
+  stroke index a délky na plánkách nebo stránkách jednotlivých jamek.
 - Spolehlivost: tabulka v HTML, pak PDF, pak obrázek.
 - PDF a obrázky **čti vizuálně**. Vytažený text posouvá řádky a sloupce,
   použij ho jen ke kontrole. Neumíš-li obrázky číst, hřiště přeskoč.
@@ -121,6 +132,8 @@ Tohle `npm run validate` nepozná, udělej to sám u každého hřiště:
 
 - Součet parů a délek každého odpaliště sedí s kartou po devítkách i celkem.
   Když ne, přečti kartu znovu. Je-li chyba na kartě, napiš ji do `attribution`.
+- Norma není jen výplň: 54/113, 54/100, 100/100, 1/1 nebo stejné hodnoty
+  zkopírované z jiného odpaliště či hřiště do záznamu nepatří.
 - Stroke index obsahuje přesně čísla 1 až 18 (u devítky 1 až 9, nebo devět různých
   čísel z mateřské osmnáctky).
 - Kratší odpaliště nemá delší jamku ani vyšší CR téhož pohlaví. Dámské CR ze
@@ -146,7 +159,11 @@ Složku `dist/` necommituj. Podezření u hřišť, na která jsi nesáhl, neře
 Do popisu dej:
 
 - tabulku hřišť: `id`, jamky, par, odpaliště, normy (muži / ženy), odkaz na scorekartu,
-- co klub neuvádí a zůstalo prázdné,
+- počet hřišť v zemi podle jednotlivých zdrojů a co v katalogu ještě chybí,
+- co klub neuvádí a zůstalo prázdné. Neúplné hřiště odevzdej také, stačí `gaps`,
+- u kterých hřišť jsi použil kartu svazu,
+- slevy, slevové karty a partnerské výhody, na které jsi narazil: hřiště, název, přínos,
+  platnost, odkaz. Do `courses/` ani `web/` je nezapisuj,
 - rozpory ve zdrojích a jak jsi je vyřešil,
 - kluby, které jsi vynechal, s důvodem,
 - výsledek kontrol,
@@ -161,7 +178,8 @@ chybu v datech. **Neslučuj.** Nemáš-li přístup k zápisu, předej správci 
 
 Během práce si průběžně zapisuj, co by dalšímu ušetřilo čas:
 
-- kde se v dané zemi dá najít úplný seznam klubů a jejich webů,
+- každý další zdroj hřišť: název, adresa, země, co obsahuje, jak se čte, podmínky
+  užití, `robots.txt` a datum,
 - jak se tam jmenuje scorekarta a tabulka norem a kde na webu bývají,
 - jednotky délek, zvyklosti barev odpališť, místní zvláštnosti norem a stroke indexů,
 - opakované chyby na kartách a jak se poznají,
@@ -178,6 +196,12 @@ určil správce. Odtud se obecné a zemské poznatky přebírají sem.
 - Tabulka norem bývá novější než scorekarta. Norma vytištěná na kartě se od ní může lišit.
 - Součty na kartě občas nesedí kvůli chybě tisku. Pomůže sečíst jamky každé devítky zvlášť.
 - Nominatim (OpenStreetMap) snese nejvýš jeden dotaz za sekundu.
+- Počty hřišť podle svazů má EGA: <https://www.ega-golf.ch/member-federations>. Svazy
+  počítají různě, porovnej je se jmenným seznamem.
+- Normy z tabulky v HTML čti po buňkách. V prostém textu prázdná buňka zmizí a normy
+  se posunou k jinému odpališti nebo pohlaví.
+- Přečtenou normu ověř prvním řádkem tabulky: herní handicap =
+  zaokrouhlit(HCP × slope / 113 + CR − par).
 - Wikimedia Commons při hromadných dotazech rychle odmítá. Fotky hledej po jednom hřišti.
 
 **Rakousko (AT)**
@@ -190,6 +214,11 @@ určil správce. Odtud se obecné a zemské poznatky přebírají sem.
 - Délky na kartě bývají v yardech. Ženy mívají jiný par i stroke index
   (`courses/strandhill-golf-club.json`).
 
+**Dánsko, Norsko, Island (DK, NO, IS)**
+- Kluby vedou karty v systému GolfBox: pary, stroke indexy, délky i normy obou pohlaví.
+  Pro Norsko funguje jen na `golfbox.no`, na `golfbox.dk` je stránka prázdná.
+- Karta na webu klubu bývá novější a má přednost.
+
 **Dánsko (DK)**
 - Falster má normy pro muže i ženy v tabulce na webu a délky v dokumentu „baneguide“
   (`courses/falster-golfklub.json`). Ověřeno zatím jen na tomto klubu.
@@ -198,6 +227,18 @@ určil správce. Odtud se obecné a zemské poznatky přebírají sem.
 - Karta je „scorekort“, popis jamek a často i délky „banguide“.
 - Odpaliště bývají číslovaná (49, 54 …), tabulka norem je někdy vede podle barev.
   Důvod přiřazení napiš do `attribution`; když se přiřadit nedají, normu vynech.
+
+**Německo, Švýcarsko (DE, CH)**
+- Karta a normy bývají dva různé dokumenty („Scorekarte“ a „Vorgabentabelle“,
+  „Course Handicaps“). Tabulka norem má přednost před kartou.
+- Chybí-li karta, hledej digitální birdie book klubu.
+
+**Finsko (FI)**
+- Karta je „tuloskortti“, normy „slopetaulukot“; „miehet“ jsou muži, „naiset“ ženy.
+- Odpaliště se často jmenují podle délky ve stovkách metrů (58 je asi 5800 m).
+
+**Itálie (IT)**
+- Modrá, červená a oranžová odpaliště bývají dámská. „Uomini“ jsou muži, „donne“ ženy.
 
 **Španělsko (ES)**
 - Součet na kartě často nesedí se součtem jamek (Alhaurín, Villanueva, Taradell).
