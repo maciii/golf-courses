@@ -31,7 +31,13 @@
       "courseRating": 76.9,
       "slopeRating": 155,
       "par": 75,
-      "distance": 6406
+      "distance": 6406,
+      "ratings": {
+        "men": {
+          "courseRating": 76.9,
+          "slopeRating": 155
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,17 @@
       "courseRating": 75.4,
       "slopeRating": 153,
       "par": 75,
-      "distance": 6105
+      "distance": 6105,
+      "ratings": {
+        "men": {
+          "courseRating": 75.4,
+          "slopeRating": 153
+        },
+        "women": {
+          "courseRating": 82.2,
+          "slopeRating": 153
+        }
+      }
     },
     {
       "id": "blue",
@@ -47,7 +63,17 @@
       "courseRating": 78.9,
       "slopeRating": 145,
       "par": 75,
-      "distance": 5810
+      "distance": 5810,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 145
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +81,17 @@
       "courseRating": 74.2,
       "slopeRating": 143,
       "par": 75,
-      "distance": 5372
+      "distance": 5372,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 143
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -80,6 +116,13 @@
   ],
   "lat": 48.402222,
   "lon": 17.020833,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://golf.sk/wp-content/uploads/2026/01/CourseHandicapTable.pdf (normy klubu 2026; delky z predchoziho zaznamu CGF; overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Bratislavský kraj",
+  "contact": {
+    "web": "https://golf.sk",
+    "phone": "+421 911 243 101",
+    "email": "club.malacky@golf.sk"
+  }
 }

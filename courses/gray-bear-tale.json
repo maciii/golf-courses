@@ -28,50 +28,102 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 74.4,
-      "slopeRating": 151,
+      "courseRating": 75.2,
+      "slopeRating": 147,
       "par": 71,
-      "distance": 6312
+      "distance": 6312,
+      "ratings": {
+        "men": {
+          "courseRating": 75.2,
+          "slopeRating": 147
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.5,
-      "slopeRating": 141,
+      "courseRating": 70.2,
+      "slopeRating": 135,
       "par": 71,
-      "distance": 5541
+      "distance": 5541,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "gold",
-      "name": "Gold",
-      "courseRating": 67.7,
-      "slopeRating": 133,
+      "name": "Grey",
+      "courseRating": 68.3,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 5037
+      "distance": 5037,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.6,
-      "slopeRating": 146,
+      "courseRating": 73.1,
+      "slopeRating": 140,
       "par": 71,
-      "distance": 5927
+      "distance": 5927,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 66.7,
+      "courseRating": 66.8,
       "slopeRating": 129,
       "par": 71,
-      "distance": 4804
+      "distance": 4804,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
       "courseRating": 59.1,
-      "slopeRating": 107,
-      "par": 72,
-      "distance": 2885
+      "slopeRating": 109,
+      "par": 71,
+      "distance": 2885,
+      "ratings": {
+        "men": {
+          "courseRating": 59.1,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 60,
+          "slopeRating": 103
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -96,6 +148,16 @@
   ],
   "lat": 48.869726,
   "lon": 19.591402,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.tale.sk/wp-content/uploads/2024/05/Vypocet-HCP-2024.pdf (normy 2024; delky z predchoziho zaznamu CGF, klub je v tabulce neuvadi; overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Banskobystrický kraj",
+  "contact": {
+    "web": "https://www.tale.sk"
+  },
+  "history": {
+    "founded": 2002,
+    "architect": "Bob Walton, Skip Malek",
+    "source": "https://www.tale.sk"
+  }
 }
