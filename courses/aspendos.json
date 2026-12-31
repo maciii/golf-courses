@@ -31,7 +31,13 @@
       "courseRating": 70.5,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5807
+      "distance": 5807,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,17 @@
       "courseRating": 68.1,
       "slopeRating": 118,
       "par": 72,
-      "distance": 5332
+      "distance": 5332,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
@@ -47,7 +63,13 @@
       "courseRating": 70.2,
       "slopeRating": 124,
       "par": 72,
-      "distance": 4808
+      "distance": 4808,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,6 +95,7 @@
   "lat": 36.863488,
   "lon": 30.973781,
   "source": "manual",
-  "attribution": "Scorekarta a slope tabulka klubu (owltourism.com/EN/scorecards-slope-ratings-belek); cerveny norma damska",
-  "updatedAt": "2026-08-09T00:00:00.000Z"
+  "attribution": "Scorekarta a slope tabulka klubu (https://owltourism.com/EN/scorecards-slope-ratings-belek); cerveny norma damska; pohlavi norem podle tabulek overeno 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Antalya"
 }

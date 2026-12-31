@@ -31,7 +31,13 @@
       "courseRating": 78,
       "slopeRating": 140,
       "par": 73,
-      "distance": 7030
+      "distance": 7030,
+      "ratings": {
+        "men": {
+          "courseRating": 78,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "white",
@@ -39,7 +45,13 @@
       "courseRating": 74.7,
       "slopeRating": 133,
       "par": 73,
-      "distance": 6398
+      "distance": 6398,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "gold",
@@ -47,7 +59,13 @@
       "courseRating": 71.7,
       "slopeRating": 126,
       "par": 73,
-      "distance": 5791
+      "distance": 5791,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +73,13 @@
       "courseRating": 73.6,
       "slopeRating": 130,
       "par": 73,
-      "distance": 5159
+      "distance": 5159,
+      "ratings": {
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
@@ -63,7 +87,17 @@
       "courseRating": 65.7,
       "slopeRating": 115,
       "par": 73,
-      "distance": 4762
+      "distance": 4762,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -89,6 +123,7 @@
   "lat": 36.832113,
   "lon": 31.187589,
   "source": "manual",
-  "attribution": "Scorekarta a slope tabulka klubu (owltourism.com/EN/scorecards-slope-ratings-belek); hriste je par 73, bila norma 74,7 ze slope tabulky (scorekarta uvadi 74,0), cervena norma damska, modra panska",
-  "updatedAt": "2026-08-09T00:00:00.000Z"
+  "attribution": "Scorekarta a slope tabulka klubu (https://owltourism.com/EN/scorecards-slope-ratings-belek); hriste je par 73, bila norma 74,7 ze slope tabulky (scorekarta uvadi 74,0), cervena norma damska, modra panska; pohlavi norem podle tabulek overeno 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Antalya"
 }

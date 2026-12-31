@@ -1,0 +1,132 @@
+{
+  "id": "sandnes-golfklubb",
+  "name": "Bærheim Golfpark",
+  "club": "Sandnes Golfklubb",
+  "country": "NO",
+  "region": "Rogaland",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    9,
+    15,
+    13,
+    3,
+    17,
+    7,
+    11,
+    12,
+    10,
+    8,
+    6,
+    4,
+    18,
+    14,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.5,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 5813,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 142
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 5691,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 4532,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 3413
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: karta a slope tabulky v PDF na https://www.sandnesgolfklubb.no (normy platne do 2027) (overeno 2026-12-31); tabulky znaci odpaliste delkou, 58 = bile, 57 = zlute, 45 = modre podle souctu jamek; cervene (3413 m) neodpovidaji tabulce 33 (muzi 61,6/117), proto bez norem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 58.87316,
+  "lon": 5.69378,
+  "contact": {
+    "web": "https://www.sandnesgolfklubb.no",
+    "phone": "+47 959 15 031"
+  },
+  "history": {
+    "founded": 2004,
+    "architect": "Atle Revheim Hansen",
+    "notes": "Hřiště otevřeno 2004.",
+    "source": "https://www.sandnesgolfklubb.no/berheim-golfpark/info-om-golfbanen/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "tabulka 33 neodpovida delce cervenych"
+    }
+  }
+}
