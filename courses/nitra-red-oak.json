@@ -28,50 +28,86 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73,
-      "slopeRating": 134,
+      "courseRating": 73.2,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 6140
+      "distance": 6140,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.3,
-      "slopeRating": 131,
+      "courseRating": 72.6,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5987
+      "distance": 5987,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69.7,
-      "slopeRating": 128,
+      "courseRating": 69.9,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5520
+      "distance": 5520,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.4,
-      "slopeRating": 132,
+      "courseRating": 74.7,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5306
+      "distance": 5306,
+      "ratings": {
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 66.3,
-      "slopeRating": 115,
+      "courseRating": 70.9,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 4759
+      "distance": 4759,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "courseRating": 65.4,
-      "slopeRating": 113,
+      "courseRating": 70,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4666
+      "distance": 4666,
+      "ratings": {
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -96,8 +132,13 @@
   ],
   "lat": 48.338994,
   "lon": 18.016368,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "region": "Nitriansky kraj"
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2024: https://www.redoakgolf.sk/s/score-card-2024-m.pdf (overeno v prohlizeci 2026-12-31); karta neuvadi, pro koho normy plati, urceno podle starsi tabulky klubu; delka oranzovych odpalist z predchoziho zaznamu CGF, na karte je 3052 m",
+  "updatedAt": "2026-12-31T19:00:00.000Z",
+  "region": "Nitriansky kraj",
+  "contact": {
+    "web": "https://www.redoakgolf.sk",
+    "phone": "+421 903 550 845",
+    "email": "info@redoakgolf.sk"
+  }
 }
