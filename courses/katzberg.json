@@ -1,0 +1,94 @@
+{
+  "id": "katzberg",
+  "name": "Golf am Katzberg",
+  "club": "Golf am Katzberg",
+  "country": "DE",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    5,
+    13,
+    1,
+    9,
+    15,
+    11,
+    7,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 66,
+      "distance": 4378,
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.1,
+      "slopeRating": 124,
+      "par": 66,
+      "distance": 4150,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.2,
+      "slopeRating": 124,
+      "par": 66,
+      "distance": 3672,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 124
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.katzberg.golf/golfplatz; normy: https://www.katzberg.golf/_files/ugd/2651b2_337547bb7046452ab726f39b9675bb69.pdf (overeno 2026-12-31); stranka barvy delek slovy neuvadi, prirazeny podle poradi a tabulky norem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 51.09884,
+  "lon": 6.93296,
+  "region": "Nordrhein-Westfalen",
+  "contact": {
+    "web": "https://www.katzberg.golf",
+    "phone": "+49 2173919741",
+    "email": "info@katzberg.golf"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybi u odpalist: bila"
+    }
+  }
+}
