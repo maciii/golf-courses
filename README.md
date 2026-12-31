@@ -97,7 +97,8 @@ na doménu webu a mít nastavený denní limit.
 volném tarifu limit 20 000 souborů, vyčerpal by se zhruba při 1 300 hřištích.
 
 **Zdroje a licence.** Obrysy zemí a regionů: Natural Earth (volné dílo), české
-kraje ČÚZK (CC BY 4.0). Leaflet: BSD 2-Clause. Písma Sofia Sans: OFL 1.1.
+kraje ČÚZK (CC BY 4.0), hrabství Severního Irska OSNI (obsahuje informace veřejného
+sektoru pod Open Government Licence v3.0). Leaflet: BSD 2-Clause. Písma Sofia Sans: OFL 1.1.
 
 ## Historie normování
 

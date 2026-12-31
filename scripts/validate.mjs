@@ -26,6 +26,9 @@ const errors = []
 const warnings = []
 const seen = new Set()
 
+// Region, který obrysy neznají, by se na mapě webu nevybarvil.
+const outlines = JSON.parse(readFileSync(new URL('../web/geo/regiony.json', import.meta.url), 'utf8'))
+
 for (const file of files) {
   const at = basename(file, '.json')
   let course
@@ -39,6 +42,10 @@ for (const file of files) {
   // Jméno souboru je zároveň id - jinak by build zapsal hřiště jinam, než kde
   // ho člověk hledá, a odkaz z rejstříku by nesedel.
   if (course.id !== at) errors.push(`${at}: id "${course.id}" nesedí na název souboru`)
+
+  if (course.region && outlines[course.country] && !outlines[course.country].some((region) => region.n === course.region)) {
+    warnings.push(`${at}: region "${course.region}" nemá obrys ve web/geo/regiony.json`)
+  }
   if (seen.has(course.id)) errors.push(`${at}: duplicitní id`)
   seen.add(course.id)
 
