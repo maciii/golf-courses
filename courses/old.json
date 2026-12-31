@@ -1,7 +1,7 @@
 {
   "id": "old",
-  "name": "Old",
-  "club": "Atalaya Golf and Country Club",
+  "name": "Atalaya – Old Course",
+  "club": "Atalaya Golf & Country Club",
   "country": "ES",
   "holeCount": 18,
   "pars": [
@@ -14,7 +14,7 @@
     3,
     5,
     4,
-    3,
+    4,
     3,
     4,
     4,
@@ -24,38 +24,167 @@
     5,
     4
   ],
+  "strokeIndex": [
+    10,
+    14,
+    4,
+    2,
+    16,
+    8,
+    18,
+    12,
+    6,
+    17,
+    13,
+    1,
+    5,
+    3,
+    9,
+    7,
+    15,
+    11
+  ],
+  "women": {
+    "strokeIndex": [
+      2,
+      11,
+      16,
+      3,
+      14,
+      10,
+      18,
+      8,
+      6,
+      17,
+      15,
+      5,
+      1,
+      4,
+      7,
+      12,
+      13,
+      9
+    ]
+  },
   "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 74.3,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6405,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 81,
+          "slopeRating": 147
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.3,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6097,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 139
+        }
+      }
+    },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.2,
-      "slopeRating": 131,
-      "par": 71,
-      "distance": 5875
+      "courseRating": 71.2,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5872,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.6,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5391,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5055,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "courseRating": 70.9,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4856,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 122
+        }
+      }
     }
   ],
-  "strokeIndex": [
-    10,
-    4,
-    8,
-    12,
-    2,
-    14,
-    18,
-    6,
-    16,
-    17,
-    11,
-    3,
-    5,
-    1,
-    13,
-    7,
-    15,
-    9
-  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2026 (https://www.atalaya-golf.com/, AT.ROC26); normy podle RFEG https://rfegolf.es/club/atalaya-golf-country-club-internacional-s-a; registr priradi zensky stroke index i muzum z modrych, cervenych a ruzovych (overeno 2026-12-31); drive udaje z Golfshotu",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 36.483075,
   "lon": -5.016234,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Andalucía",
+  "contact": {
+    "web": "https://www.atalaya-golf.com/",
+    "phone": "+34 952 88 28 12",
+    "email": "info@atalaya-golf.com"
+  }
 }
