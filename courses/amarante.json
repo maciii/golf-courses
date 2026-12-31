@@ -48,25 +48,57 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67,
+      "slopeRating": 130,
       "par": 68,
-      "distance": 5030
+      "distance": 5030,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 64.8,
+      "slopeRating": 126,
       "par": 68,
-      "distance": 4604
+      "distance": 4604,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 66.5,
+      "slopeRating": 121,
       "par": 68,
-      "distance": 4089
+      "distance": 4089,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfedeamarante.com/pt/course-tour; udaje z obrazku u jednotlivych jamek; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfedeamarante.com/pt/course-tour; udaje z obrazku u jednotlivych jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 41.25637,
   "lon": -8.11245,
   "region": "Norte",

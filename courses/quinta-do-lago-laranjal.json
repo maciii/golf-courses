@@ -24,41 +24,117 @@
     4,
     5
   ],
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    9,
+    3,
+    17,
+    1,
+    13,
+    7,
+    6,
+    18,
+    10,
+    16,
+    4,
+    8,
+    2,
+    14,
+    12
+  ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 74.3,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 6477
+      "distance": 6477,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "bronze",
       "name": "Bronze",
+      "courseRating": 71.1,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5834
+      "distance": 5834,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
+      "courseRating": 67.1,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 4977
+      "distance": 4977,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 65.8,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4699
+      "distance": 4699,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 64.8,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 3744
+      "distance": 3744,
+      "ratings": {
+        "men": {
+          "courseRating": 62,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 115
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.quintadolago.com/en/golf/golf-courses-laranjal/; pary a delky ze strokesaveru 2020 na webu klubu; stroke index ani normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.quintadolago.com/en/golf/golf-courses-laranjal/; pary a delky ze strokesaveru 2020 na webu klubu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index a normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 37.06474,
   "lon": -7.99961,
   "region": "Algarve",

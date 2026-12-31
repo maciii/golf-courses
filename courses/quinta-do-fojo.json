@@ -28,13 +28,25 @@
     {
       "id": "tee-1",
       "name": "Tee 1",
+      "courseRating": 58.1,
+      "slopeRating": 102,
       "par": 60,
-      "distance": 2874
+      "distance": 2874,
+      "ratings": {
+        "men": {
+          "courseRating": 58.1,
+          "slopeRating": 102
+        },
+        "women": {
+          "courseRating": 59.1,
+          "slopeRating": 100
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfojo.com/campogolfe/; sest jamek hranych trikrat z ruznych odpalist; stroke index ani normy klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfojo.com/campogolfe/; sest jamek hranych trikrat z ruznych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 41.12375,
   "lon": -8.63829,
   "region": "Norte",
@@ -47,5 +59,12 @@
     "founded": 1997,
     "notes": "Hřiště otevřeno v červenci 1997.",
     "source": "https://golfojo.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "pořadí jamek na kartě svazu se liší od karty klubu"
+    }
   }
 }
