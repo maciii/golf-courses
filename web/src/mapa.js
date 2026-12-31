@@ -1,5 +1,6 @@
 /** Hlavní stránka: hledání, filtry, seznam a mapa se shluky. */
-import { count, dot, el, load, page, settings, t } from './spolecne.js'
+import { count, decimal, dot, el, load, page, settings, star, t } from './spolecne.js'
+import { enabled, ratings } from './ucet.js'
 import { centre, clusterIcon, flagIcon, L, onPick, outline, pin, pinSize, shortName, zalozMapu } from './mapa-zaklad.js'
 
 const byId = (id) => document.getElementById(id)
@@ -12,7 +13,7 @@ const plain = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').to
 const query = new URLSearchParams(location.search)
 const state = {
   q: query.get('q') ?? '', country: query.get('country') ?? '', region: query.get('region') ?? '',
-  holes: query.get('holes') ?? '', card: query.get('card') ?? '', age: query.get('age') ?? '',
+  holes: query.get('holes') ?? '', card: query.get('card') ?? '', age: query.get('age') ?? '', stars: query.get('stars') ?? '',
   sort: query.get('sort') ?? 'name', course: query.get('course') ?? '', limit: PAGE,
 }
 let courses = []
@@ -24,12 +25,14 @@ let shown = []
 const place = (course) => [course.r, country(course.c)].filter(Boolean).join(', ')
 const month = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(settings.locale, { timeZone: 'UTC', month: 'numeric', year: 'numeric' })
 const fact = (course) => el('span', { className: 'fact' }, dot(course.h), `${count('holes', course.h)}, ${t('par').toLowerCase()} ${course.a}`)
+const mark = (course) => (course.s ? el('span', { className: 'fact' }, star(), decimal(course.s)) : null)
 const deal = (course) => (course.d ? el('span', { className: 'tag' }, course.d.map((id) => cards[id]).join(', ')) : null)
 
 const HOLES = { 9: (n) => n <= 9, 18: (n) => n > 9 && n <= 18, 27: (n) => n > 18 }
 const label = {
   holes: () => (state.holes === '27' ? t('or_more', { n: 27 }) : count('holes', +state.holes)),
   card: () => cards[state.card],
+  stars: () => t('better', { n: decimal(+state.stars) }),
   age: () => t(state.age === 'ok' ? 'age_ok' : 'age_none'),
 }
 
@@ -40,17 +43,19 @@ function vyber() {
     (!state.country || course.c === state.country) &&
     (!state.region || course.r === state.region) &&
     (!state.holes || HOLES[state.holes](course.h)) &&
+    (!state.stars || course.s >= +state.stars) &&
     (!state.card || course.d?.includes(state.card)) &&
     (state.age !== 'ok' || (course.u && Date.parse(course.u) >= year)) &&
     (state.age !== 'none' || !course.u) &&
     words.every((word) => course.search.includes(word)))
+  if (state.sort === 'rating') return list.sort((a, b) => (b.s ?? 0) - (a.s ?? 0))
   return state.sort === 'new' ? list.sort((a, b) => (b.u ?? '').localeCompare(a.u ?? '')) : list
 }
 
 /** Stav hledání je v adrese, takže jde poslat odkazem a přežije návrat zpět. */
 function adresa() {
   const next = new URLSearchParams()
-  for (const key of ['q', 'country', 'region', 'holes', 'card', 'age', 'course']) if (state[key]) next.set(key, state[key])
+  for (const key of ['q', 'country', 'region', 'holes', 'card', 'age', 'stars', 'course']) if (state[key]) next.set(key, state[key])
   if (state.sort !== 'name') next.set('sort', state.sort)
   const text = next.toString()
   history.replaceState(null, '', text ? `?${text}` : location.pathname)
@@ -63,7 +68,7 @@ function seznam() {
   list.replaceChildren(...shown.slice(0, state.limit).map((course) => {
     const row = el('button', { type: 'button' },
       el('b', {}, course.n), el('span', { className: 'place' }, place(course)), fact(course),
-      course.u ? el('span', { className: 'ok' }, t('verified', { d: month(course.u) })) : null, deal(course))
+      mark(course) ?? (course.u ? el('span', { className: 'ok' }, t('verified', { d: month(course.u) })) : null), deal(course))
     row.dataset.id = course.id
     row.setAttribute('aria-pressed', String(course.id === state.course))
     row.addEventListener('click', () => otevri(course, true))
@@ -121,7 +126,7 @@ function filtry() {
 }
 function reset() {
   const button = el('button', { type: 'button' }, t('clear'))
-  button.addEventListener('click', () => zmen({ holes: '', card: '', age: '' }))
+  button.addEventListener('click', () => zmen({ holes: '', card: '', age: '', stars: '' }))
   return button
 }
 
@@ -245,7 +250,7 @@ function otevri(course, move = false) {
   card.replaceChildren(...[
     course.f ? fotka(course) : null,
     el('div', {}, el('h2', {}, course.n),
-      el('span', { className: 'place' }, [course.k, place(course)].filter(Boolean).join(', ')), fact(course), deal(course),
+      el('span', { className: 'place' }, [course.k, place(course)].filter(Boolean).join(', ')), fact(course), mark(course), deal(course),
       course.p ? null : el('span', {}, t('no_gps')),
       el('a', { className: 'btn', href: page(`course/${course.id}/`) }, t('open_detail'))),
     close].filter(Boolean))
@@ -263,7 +268,7 @@ function otevri(course, move = false) {
   adresa()
 }
 function fotka(course) {
-  const image = el('img', { src: `${course.f}?width=500`, alt: '', referrerPolicy: 'no-referrer' })
+  const image = el('img', { src: course.f.includes('wikimedia.org') ? `${course.f}?width=500` : course.f, alt: '', referrerPolicy: 'no-referrer' })
   image.addEventListener('error', () => image.remove())
   return image
 }
@@ -325,7 +330,7 @@ function ovladani() {
   }
   byId('filtry').addEventListener('click', () => open(true))
   for (const button of panel.querySelectorAll('[data-close]')) button.addEventListener('click', () => open(false))
-  panel.querySelector('[data-reset]').addEventListener('click', () => zmen({ holes: '', card: '', age: '' }))
+  panel.querySelector('[data-reset]').addEventListener('click', () => zmen({ holes: '', card: '', age: '', stars: '' }))
   panel.addEventListener('keydown', (event) => { if (event.key === 'Escape') open(false) })
   byId('prepnout').addEventListener('click', () => {
     const finder = document.querySelector('.finder')
@@ -336,9 +341,10 @@ function ovladani() {
 }
 
 async function start() {
-  const data = await load('katalog.json')
+  const [data, marks] = await Promise.all([load('katalog.json'), ratings()])
   cards = Object.fromEntries(data.cards.map((card) => [card.id, card.nameKey ? t(card.nameKey) : card.name]))
   courses = data.courses
+  for (const course of courses) course.s = marks[course.id]?.average
   for (const course of courses) course.search = plain([course.n, course.k, course.r, country(course.c)].filter(Boolean).join(' '))
   // Adresu může poslat kdokoli, neznámé hodnoty se zahodí.
   if (!courses.some((course) => course.c === state.country)) state.country = ''
@@ -346,7 +352,8 @@ async function start() {
   if (!HOLES[state.holes]) state.holes = ''
   if (!cards[state.card]) state.card = ''
   if (!['ok', 'none'].includes(state.age)) state.age = ''
-  if (state.sort !== 'new') state.sort = 'name'
+  if (!['new', ...(enabled ? ['rating'] : [])].includes(state.sort)) state.sort = 'name'
+  if (!enabled || !['4', '4.5'].includes(state.stars)) state.stars = ''
 
   const missing = courses.filter((course) => !course.p).length
   view = zalozMapu(byId('mapa'), {

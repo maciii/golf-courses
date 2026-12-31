@@ -1,5 +1,6 @@
 /** Detail hřiště: volba devítky, odpaliště a normy, výpočet hracího handicapu. */
-import { settings, store, t } from './spolecne.js'
+import { count, decimal, el, settings, star, store, t } from './spolecne.js'
+import { account, api, enabled, fail, onAccount, ratings, signIn } from './ucet.js'
 
 const { parts, locale } = settings
 const state = { part: 0, tee: 0, sex: store.get('sex', 'men') }
@@ -73,3 +74,52 @@ if (index) {
   index.addEventListener('input', () => { store.set('hi', index.value); prekresli() })
 }
 prekresli()
+
+/** Známky hráčů. Nová známka čeká na schválení, průměr se proto hned nezmění. */
+function znamky() {
+  const id = settings.course
+  const place = byId('znamka')
+  const mine = byId('moje')
+  ratings().then((marks) => {
+    const mark = marks[id]
+    place.replaceChildren(...(mark
+      ? [el('strong', {}, decimal(mark.average)), el('span', {}, count('votes', mark.count))]
+      : [el('p', {}, t('no_votes'))]))
+  })
+  const save = async (stars) => {
+    try {
+      const own = account().ratings
+      if (stars) own[id] = await api('PUT', `/courses/${id}/rating`, { stars })
+      else {
+        await api('DELETE', `/courses/${id}/rating`)
+        delete own[id]
+      }
+      draw(account())
+      mine.querySelector(`[data-star="${stars || 1}"]`).focus()
+    } catch (error) {
+      fail(error)
+    }
+  }
+  const draw = (me) => {
+    if (!me) {
+      const button = el('button', { type: 'button', className: 'btn plain' }, t('signin_rate'))
+      button.addEventListener('click', signIn)
+      mine.replaceChildren(button)
+      return
+    }
+    const own = me.ratings[id]
+    const stars = [1, 2, 3, 4, 5].map((n) => {
+      const button = el('button', { type: 'button', className: 'rate', ariaLabel: t('star_of', { n }) }, star(n <= (own?.stars ?? 0), 34))
+      button.setAttribute('aria-pressed', String(n === own?.stars))
+      button.dataset.star = n
+      button.addEventListener('click', () => save(n))
+      return button
+    })
+    const remove = el('button', { type: 'button', className: 'textlink' }, t('unrate'))
+    remove.addEventListener('click', () => save(0))
+    mine.replaceChildren(el('span', { role: 'group', ariaLabel: t('been') }, ...stars),
+      ...(own ? [el('span', { role: 'status' }, own.waiting ? t('thanks') : ''), remove] : []))
+  }
+  onAccount(draw)
+}
+if (enabled) znamky()

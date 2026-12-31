@@ -77,6 +77,15 @@ web/vendor/              Leaflet a písma, uložené v repozitáři
 Region se bere z pole `region`. Když chybí, dopočítá se z polohy; do dat se
 nezapisuje. Odehraná hřiště a zvolený jazyk zůstávají jen v prohlížeči.
 
+**Účet, známky a návrhy** potřebují serverovou část ze složky [`server/`](server/README.md).
+Dokud ve `web/config.json` není `ucet`, na webu se nic z toho neobjeví.
+S místní databází a zkušebním přihlášením se dají vyzkoušet hned:
+
+```bash
+npm run preview -- --ucet
+npm test                   # testy serverové části
+```
+
 **Mapové podklady.** Přehledová mapa a OpenStreetMap fungují bez klíče.
 Mapy.com a Google se v nabídce objeví, když sestavení dostane klíče v proměnných
 `MAPY_KEY` a `GOOGLE_MAPS_KEY`. Při publikování je dodají tajné hodnoty

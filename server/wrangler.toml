@@ -1,0 +1,24 @@
+name = "fairsome-courses-api"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+# DNS domény spravuje Cloudflare, záznam pro tuhle adresu založí první nasazení.
+[[routes]]
+pattern = "courses-api.fairsome.golf"
+custom_domain = true
+
+[vars]
+SITE_URL = "https://courses.fairsome.golf"
+ORIGINS = "https://courses.fairsome.golf"
+FIREBASE_PROJECT_ID = "fairsome-d087b"
+GITHUB_REPO = "maciii/golf-courses"
+
+# Tajné hodnoty sem nepatří, zadávají se přes `wrangler secret put`:
+#   ADMIN_EMAILS   e-maily správců oddělené čárkou
+#   GITHUB_TOKEN   smí jen do tohoto repozitáře: Contents a Pull requests, zápis
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fairsome-courses"
+database_id = "doplnit po založení databáze"

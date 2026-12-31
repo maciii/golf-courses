@@ -55,6 +55,25 @@ export const store = {
 }
 
 export const played = () => store.get('played', {})
+/** Účet, pokud je přihlášený, si změnu převezme přes událost. */
+export function togglePlayed(id) {
+  const mine = played()
+  const on = !mine[id]
+  if (on) mine[id] = 1
+  else delete mine[id]
+  store.set('played', mine)
+  dispatchEvent(new CustomEvent('fsgc-toggle', { detail: { id, on } }))
+}
+
+const STAR = 'M12 2.500l2.900 6.200 6.700.8-5 4.600 1.400 6.700L12 17.400l-6 3.400 1.400-6.700-5-4.600 6.700-.8z'
+export function star(filled = true, size = 18) {
+  const box = document.createElement('span')
+  box.className = 'star'
+  box.innerHTML = `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24"><path d="${STAR}" fill="${filled ? '#FFD21F' : '#fff'}" stroke="#10241B" stroke-width="1.500" stroke-linejoin="round"/></svg>`
+  return box
+}
+export const decimal = (value, digits = 1) =>
+  value.toLocaleString(settings.locale, { minimumFractionDigits: digits, maximumFractionDigits: digits })
 
 function jazyky() {
   const menu = document.querySelector('.lang')

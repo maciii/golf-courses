@@ -11,24 +11,26 @@
  *   /course/achensee/      detail hřiště, hned vedle course/achensee.json
  *   /data/                 popis dat a licence
  *
+ * WEB_UCET=dev zapne účet se zkušebním přihlášením, používá ho místní náhled.
  * WEB_INDEX=1 píše odkazy včetně `index.html`, pro prohlížení bez serveru,
  * který by ho doplnil.
  */
 import { createHash } from 'node:crypto'
-import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { jazyk, LANGS, nacti } from './web/data.mjs'
 import { stranky } from './web/stranky.mjs'
 
 export function sestavWeb(root, distDir) {
   const data = nacti(root)
+  if (process.env.WEB_UCET === 'dev') data.config.ucet = { api: '/api', dev: true }
   const web = join(root, 'web')
   const assets = join(distDir, 'assets')
   mkdirSync(assets, { recursive: true })
   for (const [from, to] of [
-    ['src', ''], ['geo', 'geo'], ['ikony', 'ikony'], ['vendor/leaflet', 'leaflet'], ['vendor/fonts', 'fonts'],
+    ['src', ''], ['geo', 'geo'], ['ikony', 'ikony'], ['fotky', 'fotky'], ['vendor/leaflet', 'leaflet'], ['vendor/fonts', 'fonts'],
   ]) {
-    cpSync(join(web, from), join(assets, to), { recursive: true })
+    if (existsSync(join(web, from))) cpSync(join(web, from), join(assets, to), { recursive: true })
   }
 
   const catalogue = {
@@ -57,13 +59,14 @@ export function sestavWeb(root, distDir) {
   }))
 
   // Otisk obsahu v adrese: po vydání prohlížeč nesmí míchat starý skript s novými daty.
+  const scripts = readdirSync(join(web, 'src')).filter((name) => name.endsWith('.js'))
   const hash = createHash('sha256')
-  for (const name of ['app.css', 'spolecne.js', 'mapa.js', 'regiony.js', 'hriste.js', 'mapa-zaklad.js', 'katalog.json', 'geo/regiony.json', 'geo/zeme.json']) {
+  for (const name of [...scripts, 'app.css', 'katalog.json', 'geo/regiony.json', 'geo/zeme.json']) {
     hash.update(readFileSync(join(assets, name)))
   }
   const version = hash.digest('hex').slice(0, 8)
   // Moduly se importují navzájem, takže otisk patří i do jejich importů.
-  for (const name of ['spolecne.js', 'mapa.js', 'regiony.js', 'hriste.js', 'mapa-zaklad.js']) {
+  for (const name of scripts) {
     const path = join(assets, name)
     writeFileSync(path, readFileSync(path, 'utf8').replace(/(from '\.\/[\w-]+\.js)'/g, `$1?v=${version}'`))
   }
@@ -79,7 +82,7 @@ export function sestavWeb(root, distDir) {
       const file = join(distDir, page.file ?? join(path, 'index.html'))
       mkdirSync(dirname(file), { recursive: true })
       writeFileSync(file, page.html)
-      if (!page.file) urls.push(path)
+      if (!page.file && !page.hidden) urls.push(path)
       pages++
     }
   }
