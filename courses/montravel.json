@@ -1,0 +1,93 @@
+{
+  "id": "montravel",
+  "name": "Montravel",
+  "club": "Golf Club de Montravel",
+  "country": "FR",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    18,
+    6,
+    16,
+    10,
+    4,
+    12,
+    8,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 61.3,
+      "slopeRating": 103,
+      "par": 64,
+      "distance": 3580,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.3,
+          "slopeRating": 103
+        },
+        "women": {
+          "courseRating": 63.6,
+          "slopeRating": 108
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.7,
+      "slopeRating": 101,
+      "par": 64,
+      "distance": 3046,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 59.6,
+          "slopeRating": 99
+        },
+        "women": {
+          "courseRating": 60.7,
+          "slopeRating": 101
+        }
+      }
+    },
+    {
+      "id": "pitch-and-putt",
+      "name": "Pitch And Putt",
+      "par": 27,
+      "distance": 585
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-de-montravel (Saint Méard; etalonnage 2017); chybi: CR a SR pro Pitch And Putt (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 44.88107,
+  "lon": 0.16534,
+  "region": "Nouvelle-Aquitaine",
+  "contact": {
+    "web": "http://www.smgc.fr",
+    "phone": "+33 6 82 83 99 82",
+    "email": "contact@smgc.fr"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "svaz uvadi jen pausalni CR 54"
+    }
+  }
+}

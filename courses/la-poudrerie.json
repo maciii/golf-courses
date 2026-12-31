@@ -1,0 +1,93 @@
+{
+  "id": "la-poudrerie",
+  "name": "La Poudrerie",
+  "club": "Golf départemental de la Poudrerie",
+  "country": "FR",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    17,
+    5,
+    13,
+    7,
+    1,
+    11,
+    9,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 56,
+      "slopeRating": 98,
+      "par": 56,
+      "distance": 2036,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 56,
+          "slopeRating": 98
+        },
+        "women": {
+          "courseRating": 57.2,
+          "slopeRating": 98
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 55.1,
+      "slopeRating": 96,
+      "par": 56,
+      "distance": 1764,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 55.1,
+          "slopeRating": 96
+        },
+        "women": {
+          "courseRating": 56.1,
+          "slopeRating": 96
+        }
+      }
+    },
+    {
+      "id": "pitch-and-putt",
+      "name": "Pitch And Putt",
+      "par": 27,
+      "distance": 600
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-dpt-de-la-poudrerie (La Poudrerie; etalonnage 2004); chybi: CR a SR pro Pitch And Putt (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 48.93525,
+  "lon": 2.54464,
+  "region": "Île-de-France",
+  "contact": {
+    "web": "https://poudrerie.ucpa.com",
+    "phone": "+33 1 41 52 19 30",
+    "email": "hello-lapoudrerie@ucpa.asso.fr"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "svaz uvadi jen pausalni CR 54"
+    }
+  }
+}

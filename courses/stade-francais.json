@@ -1,0 +1,93 @@
+{
+  "id": "stade-francais",
+  "name": "Stade Français",
+  "club": "Stade Français",
+  "country": "FR",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    9,
+    13,
+    1,
+    15,
+    5,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 61.3,
+      "slopeRating": 120,
+      "par": 64,
+      "distance": 3830,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.3,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 64.4,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.6,
+      "slopeRating": 108,
+      "par": 64,
+      "distance": 3192,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 59.3,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 60.6,
+          "slopeRating": 108
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 32,
+      "distance": 1305
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/stade-francais (Haras Lupin; etalonnage 2013); chybi: CR a SR pro Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 48.84436,
+  "lon": 2.16114,
+  "region": "Île-de-France",
+  "contact": {
+    "web": "https://www.stadefrancais.com/sections/golf/",
+    "phone": "+33 1 47 01 15 04",
+    "email": "brunobellity@orange.fr"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "svaz uvadi jen pausalni CR 54"
+    }
+  }
+}
