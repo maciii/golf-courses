@@ -14,6 +14,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { zkontrolujGaps } from './chybi.mjs'
 
 // fileURLToPath, ne .pathname - na Windows by z toho vypadlo "/D:/...".
 const dir = process.argv[2] ?? join(fileURLToPath(new URL('..', import.meta.url)), 'courses')
@@ -101,6 +102,10 @@ for (const file of files) {
   }
 
   checkWomen(course, at, loops)
+
+  const gaps = zkontrolujGaps(course)
+  errors.push(...gaps.errors.map((message) => `${at}: ${message}`))
+  warnings.push(...gaps.warnings.map((message) => `${at}: ${message}`))
 
   const parSum = course.pars.reduce((sum, par) => sum + par, 0)
 
