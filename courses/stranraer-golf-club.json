@@ -29,20 +29,47 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.2,
+      "slopeRating": 132,
       "par": 70,
-      "distance": 5768
+      "distance": 5768,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 132,
+          "par": 70
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.0,
+      "slopeRating": 130,
       "par": 70,
-      "distance": 5538
+      "distance": 5538,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "par": 74,
-      "distance": 5172
+      "courseRating": 74.4,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5172,
+      "ratings": {
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
     }
   ],
   "women": {
@@ -70,7 +97,7 @@
   "lat": 54.92502,
   "lon": -5.06644,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.stranraergolfclub.net/course/score-card/; Course Rating ani Slope Rating klub na webu neuvadi; stroke index klub na webu neuvadi; barvu damskych odpalist karta neuvadi; soucet damskych jamek je 5656 yardu, karta uvadi 5666 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://www.stranraergolfclub.net/course/score-card/; stroke index klub na webu neuvadi; barvu damskych odpalist karta neuvadi; soucet damskych jamek je 5656 yardu, karta uvadi 5666 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://www.stranraergolfclub.net/wp-content/uploads/sites/6391/2022/04/SLOPE-RATING.pdf (2026-12-31); tabulka uvadi zenam par 72, karta 74",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "contact": {
     "web": "https://www.stranraergolfclub.net",
@@ -82,10 +109,6 @@
     "source": "https://www.stranraergolfclub.net/course/"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "not-published"

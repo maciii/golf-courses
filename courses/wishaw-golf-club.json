@@ -49,20 +49,47 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 124,
       "par": 69,
-      "distance": 5507
+      "distance": 5507,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 124,
+          "par": 69
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 69,
-      "distance": 5268
+      "courseRating": 68.2,
+      "slopeRating": 120,
+      "par": 68,
+      "distance": 5268,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 120,
+          "par": 68
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "par": 72,
-      "distance": 4857
+      "courseRating": 71.5,
+      "slopeRating": 126,
+      "par": 69,
+      "distance": 4857,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 126,
+          "par": 69
+        }
+      }
     }
   ],
   "women": {
@@ -110,7 +137,7 @@
   "lat": 55.78177,
   "lon": -3.93684,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://wishawgolfclub.com/scorecard/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi, jen SSS; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://wishawgolfclub.com/scorecard/ (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://wishawgolfclub.com/wp-content/uploads/2025/03/Course-HandicapTable-Wishaw-2020-2-1.xlsx (2026-12-31); bila se v tabulce jmenuji Medal; tabulka uvadi zlutym par 68 a zenam 69, karta 69 a 72",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "contact": {
     "web": "https://www.wishawgolfclub.com",
@@ -119,11 +146,5 @@
   "history": {
     "architect": "James Braid",
     "source": "https://www.wishawgolfclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

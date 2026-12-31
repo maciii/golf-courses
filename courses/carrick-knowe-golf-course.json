@@ -1,7 +1,7 @@
 {
   "id": "carrick-knowe-golf-course",
   "name": "Carrick Knowe Golf Course",
-  "club": "Carrick Vale Golf Club",
+  "club": "Carrick Knowe Golf Course",
   "country": "GB",
   "region": "City of Edinburgh",
   "holeCount": 18,
@@ -25,29 +25,125 @@
     4,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    7,
+    1,
+    16,
+    5,
+    4,
+    10,
+    18,
+    11,
+    14,
+    17,
+    2,
+    8,
+    12,
+    9,
+    15,
+    3,
+    13,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 115,
+      "par": 70,
+      "distance": 5608,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 115,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.7,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 5179,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 110,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.7,
+      "slopeRating": 106,
+      "par": 70,
+      "distance": 4803,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 106
+        },
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      5,
+      4,
+      3,
+      5,
+      3,
+      4,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      11,
+      5,
+      15,
+      3,
+      7,
+      1,
+      17,
+      13,
+      9,
+      12,
+      4,
+      8,
+      18,
+      2,
+      14,
+      6,
+      16,
+      10
+    ]
+  },
   "lat": 55.93841,
   "lon": -3.26283,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 70 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
+  "attribution": "Scorekarta klubu: https://www.edinburghleisure.co.uk/wp-content/uploads/2025/01/Carrick_Knowe_GC_6_Pager.pdf (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "contact": {
-    "web": "https://www.carrickvalegolfclub.co.uk/",
-    "phone": "+44 131 337 1932",
-    "email": "sec@carrickvalegolfclub.co.uk"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+    "web": "https://www.edinburghleisure.co.uk/venues/carrick-knowe-golf-course"
   }
 }
