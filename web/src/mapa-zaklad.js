@@ -39,7 +39,7 @@ async function googleLayer(map) {
   let text = ''
   const credit = async () => {
     const b = map.getBounds()
-    const query = new URLSearchParams({ session, key: settings.googleKey, zoom: map.getZoom(), north: b.getNorth(), south: b.getSouth(), east: b.getEast(), west: b.getWest() })
+    const query = new URLSearchParams({ session, key: settings.googleKey, zoom: Math.round(map.getZoom()), north: b.getNorth(), south: b.getSouth(), east: b.getEast(), west: b.getWest() })
     const answer = await fetch(`https://tile.googleapis.com/tile/v1/viewport?${query}`).then((r) => (r.ok ? r.json() : null)).catch(() => null)
     if (!answer?.copyright || !map.hasLayer(layer)) return
     map.attributionControl.removeAttribution(text)
