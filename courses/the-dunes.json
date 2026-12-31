@@ -24,16 +24,6 @@
     3,
     4
   ],
-  "tees": [
-    {
-      "id": "yellow",
-      "name": "Yellow",
-      "courseRating": 71.5,
-      "slopeRating": 116,
-      "par": 73,
-      "distance": 6001
-    }
-  ],
   "strokeIndex": [
     8,
     10,
@@ -54,8 +44,138 @@
     17,
     9
   ],
+  "women": {
+    "strokeIndex": [
+      5,
+      4,
+      15,
+      9,
+      12,
+      7,
+      2,
+      18,
+      10,
+      14,
+      11,
+      16,
+      17,
+      3,
+      1,
+      6,
+      13,
+      8
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.8,
+      "slopeRating": 139,
+      "par": 73,
+      "distance": 6427,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 139,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.5,
+      "slopeRating": 133,
+      "par": 73,
+      "distance": 6248,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 133,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.3,
+      "slopeRating": 127,
+      "par": 73,
+      "distance": 6001,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.4,
+      "slopeRating": 116,
+      "par": 73,
+      "distance": 5564,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 116,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 133,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.2,
+      "slopeRating": 126,
+      "par": 73,
+      "distance": 5233,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 110,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 126,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.5,
+      "slopeRating": 116,
+      "par": 73,
+      "distance": 6001
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://enniscronegolf.com/wp-content/uploads/2026/09/EGCScorecard2024290x145mmDunesv9_2.pdf; delky prevedeny z yardu; karta 2024; zluta odpaliste na ni nejsou, zaznam je starsi z Golfshotu a delkou odpovida bilym (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 54.205547,
   "lon": -9.117481,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Sligo",
+  "contact": {
+    "web": "https://enniscronegolf.com",
+    "phone": "+353 96 36297",
+    "email": "info@enniscronegolf.com"
+  },
+  "history": {
+    "founded": 1918,
+    "architect": "Eddie Hackett",
+    "notes": "Klub založen 1918, přestavba podle Eddieho Hacketta od roku 1970, osmnáct jamek od roku 1974.",
+    "source": "https://enniscronegolf.com/the-club/club-history/"
+  }
 }

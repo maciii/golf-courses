@@ -24,16 +24,6 @@
     4,
     4
   ],
-  "tees": [
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 71.9,
-      "slopeRating": 122,
-      "par": 71,
-      "distance": 6011
-    }
-  ],
   "strokeIndex": [
     9,
     15,
@@ -54,8 +44,91 @@
     2,
     10
   ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      5,
+      3,
+      5,
+      4,
+      5,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3,
+      5,
+      4,
+      3,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      14,
+      5,
+      3,
+      17,
+      11,
+      6,
+      9,
+      1,
+      16,
+      8,
+      4,
+      7,
+      15,
+      13,
+      2,
+      18,
+      12,
+      10
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 71,
+      "distance": 6544
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.9,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 6011
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 5829
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 75,
+      "distance": 5411
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://countysligogolfclub.ie/wp-content/uploads/2026/06/County-Sligo-GC-Scorecard-Colt-Championship-Course.pdf; delky prevedeny z yardu; normu karta neuvadi, u bilych zustava starsi udaj z Golfshotu bez urceni pohlavi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 54.315386,
   "lon": -8.565574,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Sligo",
+  "contact": {
+    "web": "https://countysligogolfclub.ie",
+    "phone": "+353 71 917 7134",
+    "email": "info@countysligogolfclub.ie"
+  },
+  "history": {
+    "founded": 1894,
+    "architect": "Harry Colt",
+    "notes": "Harry Colt hřiště přestavěl v roce 1927.",
+    "source": "https://countysligogolfclub.ie/courses/the-colt-championship-links/"
+  }
 }

@@ -113,6 +113,8 @@ hlubokou kopii hřiště, takže pozdější změna v katalogu nepřepočítá a
 
 ## Přidání nebo oprava hřiště
 
+Podrobný postup pro AI agenty, včetně hledání zdrojů a kontroly údajů, je v [AGENTS.md](AGENTS.md).
+
 1. Založit nebo upravit `courses/<id>.json`. Název souboru **musí** odpovídat
    poli `id`.
 2. `npm run validate` – musí projít bez chyb.
