@@ -34,11 +34,14 @@ zůstává v gitu: server do něj nepíše, schválený návrh jen předá jako 
    npx wrangler deploy
    ```
 
+   Nasazení patří do účtu Cloudflare, který spravuje doménu `fairsome.golf`: samo
+   založí adresu `courses-api.fairsome.golf`. Záznamu `courses` se to nedotkne.
+
 4. Do `web/config.json` doplnit `ucet`. Nastavení Firebase pro web není tajné:
 
    ```json
    "ucet": {
-     "api": "https://adresa-workeru/api",
+     "api": "https://courses-api.fairsome.golf/api",
      "sdk": "12.17.0",
      "firebase": { "apiKey": "…", "authDomain": "fairsome-d087b.firebaseapp.com", "projectId": "fairsome-d087b" }
    }

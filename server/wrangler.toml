@@ -1,6 +1,12 @@
 name = "fairsome-courses-api"
 main = "worker.mjs"
 compatibility_date = "2026-12-01"
+workers_dev = false
+
+# DNS domény spravuje Cloudflare, záznam pro tuhle adresu založí první nasazení.
+[[routes]]
+pattern = "courses-api.fairsome.golf"
+custom_domain = true
 
 [vars]
 SITE_URL = "https://courses.fairsome.golf"
