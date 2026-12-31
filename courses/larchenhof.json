@@ -1,0 +1,100 @@
+{
+  "id": "larchenhof",
+  "name": "Lärchenhof",
+  "club": "Golf- & Countryclub Lärchenhof",
+  "country": "AT",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    9,
+    3,
+    15,
+    7,
+    17,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 6382,
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6056,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5822,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 5504,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5148,
+      "holeCount": 18
+    }
+  ],
+  "source": "manual",
+  "attribution": "Planky jamek klubu (pary, stroke index, delky) a normy: https://www.gcclaerchenhof.com/platz.html (overeno 2026-12-31); delka je dvojnasobek devitky; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:28:45.000Z",
+  "lat": 47.58382,
+  "lon": 12.48818,
+  "region": "Tirol",
+  "contact": {
+    "web": "https://www.gcclaerchenhof.com/",
+    "phone": "+43 5352 8575",
+    "email": "golf@laerchenhof-tirol.at"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "Klub uvádí bílým nižší CR (72,0) než žlutým (72,7), u červených má překlep 7508 a normu oranžových, které na pláncích nejsou."
+    }
+  }
+}
