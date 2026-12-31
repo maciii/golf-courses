@@ -55,8 +55,9 @@ export const store = {
 }
 
 /** Zrušené ID hřiště nahradí platným. */
-export const current = (id) => settings.moved?.[id] ?? id
-export const played = () => Object.fromEntries(Object.keys(store.get('played', {})).map((id) => [current(id), 1]))
+export const current = (id) => settings.moved?.[id]?.id ?? id
+/** Odehrané zůstává odehrané jen u téže trati, přestavěné hřiště je jiné. */
+export const played = () => Object.fromEntries(Object.keys(store.get('played', {})).map((id) => [settings.moved?.[id]?.sameLayout ? current(id) : id, 1]))
 /** Účet, pokud je přihlášený, si změnu převezme přes událost. */
 export function togglePlayed(id) {
   const mine = played()

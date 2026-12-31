@@ -30,7 +30,8 @@ export function createApi({ db, verify, catalogue, publisher, isAdmin, origins, 
 
   /**
    * Katalog občas spojí dvě hřiště v jedno. Co lidé uložili pod zrušeným ID,
-   * se přepíše na platné. Kdo má známku u obou, tomu zůstane ta u platného.
+   * se přepíše na platné, ale jen když jde o tutéž trať. Kdo má známku u obou,
+   * tomu zůstane ta u platného.
    */
   let settled = -Infinity
   async function settle() {
@@ -39,7 +40,7 @@ export function createApi({ db, verify, catalogue, publisher, isAdmin, origins, 
     try {
       const moved = Object.entries(await catalogue.moved())
       const used = new Set((await db.all('SELECT course_id FROM ratings UNION SELECT course_id FROM played UNION SELECT course_id FROM proposals')).map((row) => row.course_id))
-      for (const [old, id] of moved.filter(([old]) => used.has(old))) {
+      for (const [old, { id }] of moved.filter(([old, { sameLayout }]) => sameLayout && used.has(old))) {
         await db.batch([
           ['INSERT INTO ratings (user_id, course_id, stars, waiting, updated_at) SELECT user_id, ?, stars, waiting, updated_at FROM ratings WHERE course_id = ? ON CONFLICT (user_id, course_id) DO NOTHING', id, old],
           ['INSERT INTO played (user_id, course_id, created_at) SELECT user_id, ?, created_at FROM played WHERE course_id = ? ON CONFLICT (user_id, course_id) DO NOTHING', id, old],

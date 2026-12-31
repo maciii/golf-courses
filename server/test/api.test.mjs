@@ -263,13 +263,20 @@ test('zrušené ID hřiště se převede na platné', async () => {
   await call('hrac', 'POST', '/played', { ids: ['austerlitz', 'brno-kaskada'] })
   await call('hrac', 'POST', '/proposals', fix(yellow))
 
-  moved = { austerlitz: 'brno-kaskada' }
+  moved = { austerlitz: { id: 'brno-kaskada', sameLayout: true } }
   clock += 301e3
   const { body } = await call('hrac', 'GET', '/me')
   assert.deepEqual(body.ratings, { 'brno-kaskada': { stars: 5, waiting: true } })
   assert.deepEqual(body.played, ['brno-kaskada'])
   assert.equal(body.proposals[0].course, 'brno-kaskada')
   assert.deepEqual((await call('spravce', 'GET', '/me')).body.ratings, { 'brno-kaskada': { stars: 3, waiting: true } })
+})
+
+test('známka staré trati se k přestavěnému hřišti nepřičte', async () => {
+  await call('hrac', 'PUT', '/courses/austerlitz/rating', { stars: 2 })
+  moved = { austerlitz: { id: 'brno-kaskada', sameLayout: false } }
+  clock += 301e3
+  assert.deepEqual((await call('hrac', 'GET', '/me')).body.ratings, { austerlitz: { stars: 2, waiting: true } })
 })
 
 test('bez převodní tabulky server běží dál', async () => {

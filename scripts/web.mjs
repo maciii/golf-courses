@@ -76,7 +76,7 @@ export function sestavWeb(root, distDir) {
     writeFileSync(path, readFileSync(path, 'utf8').replace(/(from '\.\/[\w-]+\.js)'/g, `$1?v=${version}'`))
   }
 
-  // Podle něj server převede známky a návrhy, aplikace uložená hřiště.
+  // Pevné rozhraní: čte ho server při převodu známek a aplikace u uložených hřišť.
   writeFileSync(join(distDir, 'presmerovani.json'), JSON.stringify(data.moved))
 
   const suffix = process.env.WEB_INDEX ? 'index.html' : ''
@@ -93,7 +93,7 @@ export function sestavWeb(root, distDir) {
       if (!page.file && !page.hidden) urls.push(path)
       pages++
     }
-    for (const [old, to] of Object.entries(data.moved)) {
+    for (const [old, { id: to }] of Object.entries(data.moved)) {
       const dir = join(distDir, lang === 'cs' ? '' : lang, 'course', old)
       mkdirSync(dir, { recursive: true })
       writeFileSync(join(dir, 'index.html'), odkazJinam(`../${to}/${suffix}`, `${data.config.url}/${lang === 'cs' ? '' : `${lang}/`}course/${to}/`))

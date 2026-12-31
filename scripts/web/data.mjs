@@ -31,7 +31,8 @@ function km(a, b) {
 }
 
 /**
- * Zrušená ID hřišť: staré ID na platné, z `presmerovani.json` v kořeni.
+ * Zrušená ID hřišť z `presmerovani.json` v kořeni: `{ "staré": { "id": "platné", "sameLayout": true } }`.
+ * `sameLayout` říká, že jde o tutéž trať (stejné pary i stroke indexy).
  * Řetěz (A na B, později B na C) se zkrátí rovnou na konec.
  */
 export function presmerovani(root, ids) {
@@ -40,12 +41,16 @@ export function presmerovani(root, ids) {
   return Object.fromEntries(Object.keys(source).map((old) => {
     if (ids.has(old)) throw new Error(`presmerovani.json: hřiště ${old} v katalogu pořád je`)
     let to = old
+    let sameLayout = true
     for (let i = 0; Object.hasOwn(source, to); i++) {
       if (i > 100) throw new Error(`presmerovani.json: ${old} se točí v kruhu`)
-      to = source[to]
+      const next = source[to]
+      if (typeof next?.id !== 'string' || typeof next.sameLayout !== 'boolean') throw new Error(`presmerovani.json: ${to} potřebuje id a sameLayout`)
+      sameLayout &&= next.sameLayout
+      to = next.id
     }
     if (!ids.has(to)) throw new Error(`presmerovani.json: ${old} vede na neznámé hřiště ${to}`)
-    return [old, to]
+    return [old, { id: to, sameLayout }]
   }))
 }
 
@@ -69,7 +74,7 @@ export function nacti(root) {
   const moved = presmerovani(root, new Set(names.map((name) => name.slice(0, -5))))
   // Údaj zapsaný u zrušeného ID platí dál, pokud ho platné hřiště nemá vlastní.
   for (const table of [exceptions, ...cards.map((card) => card.courses)]) {
-    for (const [old, to] of Object.entries(moved)) {
+    for (const [old, { id: to }] of Object.entries(moved)) {
       if (Object.hasOwn(table, old)) { table[to] ??= table[old]; delete table[old] }
     }
   }
