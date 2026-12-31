@@ -99,7 +99,7 @@ volném tarifu limit 20 000 souborů, vyčerpal by se zhruba při 1 300 hřišt�
 
 **Zdroje a licence.** Obrysy zemí a regionů: Natural Earth (volné dílo), české
 kraje ČÚZK (CC BY 4.0), hrabství Severního Irska OSNI (obsahuje informace veřejného
-sektoru pod Open Government Licence v3.0). Leaflet: BSD 2-Clause. Písma Sofia Sans: OFL 1.1.
+sektoru pod Open Government Licence v3.0), marocké kraje geoBoundaries (volné dílo). Leaflet: BSD 2-Clause. Písma Sofia Sans: OFL 1.1.
 
 ## Historie normování
 
