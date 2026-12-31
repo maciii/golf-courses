@@ -114,6 +114,7 @@ main.wrap>.bars>*,.content>.bars>*{grid-template-columns:minmax(0,190px) minmax(
 .flag{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}.cloth{fill:var(--cloth,#fff)}.flag[aria-pressed=true]{--cloth:var(--sun)}
 .deals,.deal{background:var(--pale);border-radius:8px;padding:16px 18px}.deals{display:grid;gap:12px}.deals .deal{padding:0}
 .deal{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline}.deal strong{font:var(--head);font-size:23px;flex:0 0 auto;min-width:160px}.deal span{flex:1 1 280px}
+.land{border-bottom:1px solid var(--line)}.land summary{min-height:52px;display:flex;align-items:center;gap:10px;cursor:pointer;font:var(--head);font-size:23px}.land summary::before{content:'';width:9px;height:9px;border:solid var(--ink);border-width:0 2.5px 2.5px 0;transform:rotate(-45deg);flex:none}.land[open] summary::before{transform:rotate(45deg)}.land summary::-webkit-details-marker{display:none}.land summary small{color:var(--muted);font:600 16px/1 inherit}.land .scroll{padding-bottom:16px}
 .hero{background:var(--deep);color:#fff}.hero figure{position:relative}.hero img{display:block;width:100%;height:clamp(240px,34vw,460px);object-fit:cover;object-position:50% 58%}
 .hero figcaption{position:absolute;right:0;bottom:0;background:var(--deep);padding:4px 12px;font-size:13px}.hero a:not(.btn){color:#fff}
 .hero img.place{height:clamp(200px,24vw,340px);background:#0E3329;object-position:50% 50%}
