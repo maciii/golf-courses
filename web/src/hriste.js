@@ -61,7 +61,7 @@ for (const node of all('[data-sex]')) node.addEventListener('click', () => {
 })
 
 // Fotky leží na Wikimedia Commons. Když se nenačte, nezůstane po ní prázdný rám.
-const photo = document.querySelector('.hero img')
+const photo = document.querySelector('.hero figure img')
 if (photo) {
   const remove = () => photo.closest('figure').remove()
   if (photo.complete && photo.naturalWidth === 0) remove()

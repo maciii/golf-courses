@@ -1,5 +1,7 @@
 /** Společné pro všechny stránky: nastavení, texty, volba jazyka a odehraná hřiště. */
-export const settings = JSON.parse(document.getElementById('nastaveni').textContent)
+const own = JSON.parse(document.getElementById('nastaveni').textContent)
+/** `window.FSGC` je z `assets/jazyk/<jazyk>.js`, stránka přidává jen to své. */
+export const settings = { ...window.FSGC, ...own, t: { ...window.FSGC.t, ...own.t } }
 
 const plurals = new Intl.PluralRules(settings.locale)
 
@@ -83,7 +85,7 @@ function jazyky() {
   const links = [...menu.querySelectorAll('a')]
   for (const link of links) {
     link.addEventListener('click', () => {
-      store.set('lang', link.dataset.lang)
+      store.set('lang', link.lang)
       // Rozdělané hledání se přenese i do druhého jazyka.
       link.search = location.search
     })
@@ -104,9 +106,9 @@ function jazyky() {
   const saved = store.get('lang')
   const wanted = saved ?? navigator.languages
     .map((code) => code.slice(0, 2).replace(/^(nb|nn)$/, 'no'))
-    .find((code) => links.some((link) => link.dataset.lang === code)) ?? 'en'
+    .find((code) => links.some((link) => link.lang === code)) ?? 'en'
   if (wanted === 'cs') return
-  const link = links.find((item) => item.dataset.lang === wanted)
+  const link = links.find((item) => item.lang === wanted)
   if (link) location.replace(link.href + location.search)
 }
 
