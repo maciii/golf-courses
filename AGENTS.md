@@ -17,8 +17,8 @@ přečti si ho před prvním zápisem.
 4. **Neměň formát**, skripty, web ani server. Když se ti údaj nemá kam uložit,
    popiš to v pull requestu.
 5. **Nepřebírej data z cizích databází**: Golfshot, 18Birdies, placená API,
-   adresáře federací, Golfamore. Smíš je použít jen k nalezení klubu a jeho webu.
-   Zdrojem parů, stroke indexů a norem je klub.
+   adresáře federací, Golfamore. Smíš je použít jen k nalezení klubu, kontaktů jako je web, telefon, e-mail a jeho webu.
+   Zdrojem parů, stroke indexů a norem je primárně klub.
 6. **Neobcházej zákazy webu**: `robots.txt` (pro svého robota i pro `*`), přihlášení,
    ochranu proti robotům, neplatný certifikát. Takové hřiště přeskoč a zapiš důvod.
 7. **Neukládej sem scorekarty, cizí fotky ani osobní kontakty.** Repozitář je veřejný.
