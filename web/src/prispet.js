@@ -1,6 +1,6 @@
 /** Formulář pro návrhy a přehled vlastních návrhů. */
 import { el, load, settings, store, t } from './spolecne.js'
-import { api, onAccount, problem, reload, signIn, signOut, fail } from './ucet.js'
+import { api, onAccount, problem, reload, signInButton, signOut, fail } from './ucet.js'
 import { chyby, hodnoty, normy } from './zmeny.js'
 
 const byId = (id) => document.getElementById(id)
@@ -231,7 +231,7 @@ async function start() {
   form.addEventListener('input', zmeny)
   field('card').addEventListener('change', prekresli)
   form.addEventListener('submit', odesli)
-  byId('prihlasit').addEventListener('click', signIn)
+  signInButton(byId('prihlasit'), true)
   byId('smazat').addEventListener('click', async () => {
     try {
       await api('DELETE', '/me')

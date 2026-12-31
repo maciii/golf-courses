@@ -30,7 +30,7 @@ export class ApiError extends Error {}
 
 export async function api(method, path, body) {
   const headers = {}
-  if (auth) headers.authorization = `Bearer ${await auth.token()}`
+  if (auth?.signedIn()) headers.authorization = `Bearer ${await auth.token()}`
   const form = body instanceof FormData
   if (body && !form) headers['content-type'] = 'application/json'
   const response = await fetch(`${config.api}${path}`, { method, headers, body: form || !body ? body : JSON.stringify(body) })
@@ -87,7 +87,14 @@ function dev() {
   }
 }
 
-const provider = async () => (auth ??= config.dev ? dev() : await firebase())
+let loading = null
+function provider() {
+  loading ??= (async () => (auth = config.dev ? dev() : await firebase()))().catch((error) => {
+    loading = null
+    throw error
+  })
+  return loading
+}
 
 /** Načte účet a sloučí hřiště odehraná před přihlášením s těmi na účtu. */
 async function open() {
@@ -104,7 +111,18 @@ async function open() {
 }
 export const reload = open
 
-export async function signIn() {
+/**
+ * Tlačítko pro přihlášení. Knihovna se stáhne už při dotyku, `early` hned:
+ * okno otevřené až po delším stahování mobilní prohlížeče zablokují.
+ */
+export function signInButton(button, early = false) {
+  const warm = () => provider().catch(console.error)
+  if (early) warm()
+  else for (const name of ['pointerenter', 'touchstart', 'focus']) button.addEventListener(name, warm, { once: true, passive: true })
+  button.addEventListener('click', signIn)
+}
+
+async function signIn() {
   try {
     const service = await provider()
     await service.signIn()
@@ -113,6 +131,8 @@ export async function signIn() {
     // Zavřené okno není chyba, člověk si to jen rozmyslel.
     if (error.message === 'cancel' || /popup-closed|cancelled-popup/.test(error.code ?? '')) return
     console.error(error)
+    // Knihovna už je stažená, druhé klepnutí okno otevře hned.
+    if (error.code === 'auth/popup-blocked') return again()
     note(t('signin_err'))
   }
 }
@@ -129,6 +149,13 @@ function note(text) {
   const status = el('p', { className: 'toast', role: 'alert' }, text)
   document.body.append(status)
   setTimeout(() => status.remove(), 6000)
+}
+function again() {
+  const button = el('button', { type: 'button', className: 'btn' }, t('signin'))
+  const box = el('div', { className: 'toast', role: 'alert' }, button)
+  button.addEventListener('click', () => { box.remove(); signIn() })
+  document.body.append(box)
+  setTimeout(() => box.remove(), 20000)
 }
 /** Text chyby ze serveru v jazyce stránky. */
 export function problem(error) {
@@ -147,7 +174,7 @@ function menu() {
     const button = el('button', { type: 'button', className: 'signin' }, el('span', {}, t('signin')))
     button.insertAdjacentHTML('afterbegin', '<svg aria-hidden="true" width="16" height="18" viewBox="0 0 16 18"><circle cx="8" cy="5" r="4" fill="#fff"/><path d="M0 18c0-5 3-8 8-8s8 3 8 8z" fill="#fff"/></svg>')
     button.ariaLabel = t('signin')
-    button.addEventListener('click', signIn)
+    signInButton(button)
     box.replaceChildren(button)
     return
   }

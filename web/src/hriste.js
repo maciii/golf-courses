@@ -1,6 +1,6 @@
 /** Detail hřiště: volba devítky, odpaliště a normy, výpočet hracího handicapu. */
 import { count, decimal, el, settings, star, store, t } from './spolecne.js'
-import { account, api, enabled, fail, onAccount, ratings, signIn } from './ucet.js'
+import { account, api, enabled, fail, onAccount, ratings, signInButton } from './ucet.js'
 
 const { parts, locale } = settings
 const state = { part: 0, tee: 0, sex: store.get('sex', 'men') }
@@ -103,7 +103,7 @@ function znamky() {
   const draw = (me) => {
     if (!me) {
       const button = el('button', { type: 'button', className: 'btn plain' }, t('signin_rate'))
-      button.addEventListener('click', signIn)
+      signInButton(button)
       mine.replaceChildren(button)
       return
     }
