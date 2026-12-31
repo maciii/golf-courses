@@ -1,0 +1,124 @@
+{
+  "id": "formby-golf-club",
+  "name": "Formby Golf Club",
+  "club": "Formby Golf Club",
+  "country": "GB",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    3,
+    15,
+    17,
+    5,
+    13,
+    7,
+    1,
+    16,
+    12,
+    4,
+    10,
+    6,
+    2,
+    18,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 76.6,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6518,
+      "ratings": {
+        "men": {
+          "courseRating": 76.6,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 74.7,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6232,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 73.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5945
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5453
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 72,
+      "distance": 4762
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.formbygolfclub.co.uk/the-course/course-overview/; pohlavi u norem porovnano s England Golf: https://www.englandgolf.org/club-detail?clubId=100656; u odpalist Yellow, Red, Silver plati norma klubu, England Golf uvadi jinou; chybi: CR a SR odpalist Red, Silver; pohlavi u norem odpalist Yellow (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 53.572229,
+  "lon": -3.081381,
+  "region": "Merseyside",
+  "contact": {
+    "web": "https://www.formbygolfclub.co.uk",
+    "phone": "+44 1704 835396"
+  },
+  "history": {
+    "architect": "Willie Park",
+    "source": "https://www.formbygolfclub.co.uk/the-course/course-overview/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "odpaliste Red, Silver"
+    },
+    "ratingsSex": {
+      "checked": "2026-12-31",
+      "reason": "unclear"
+    }
+  }
+}
