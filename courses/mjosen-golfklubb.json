@@ -67,37 +67,66 @@
     {
       "id": "tee-51",
       "name": "Tee 51",
+      "courseRating": 68.1,
+      "slopeRating": 122,
       "par": 70,
-      "distance": 5029
+      "distance": 5029,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "tee-49",
       "name": "Tee 49",
+      "courseRating": 67.1,
+      "slopeRating": 122,
       "par": 70,
-      "distance": 4751
+      "distance": 4751,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "tee-40",
       "name": "Tee 40",
+      "courseRating": 63.1,
+      "slopeRating": 114,
       "par": 70,
-      "distance": 3887
+      "distance": 3887,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 65.6,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://msgk.no/bane/scorekort; normy: https://msgk.no/bane/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); chybi normy z odpalist 51, 49 a 40, klub je ma na strance slope tabulek, cekaji na precteni v prohlizeci; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://msgk.no/bane/scorekort; normy: https://msgk.no/bane/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); dalsi normy ze stranky slope tabulek klubu, cteno v prohlizeci 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 60.94868,
   "lon": 10.69815,
   "contact": {
     "web": "https://msgk.no",
     "phone": "+47 62 36 95 01",
     "email": "post@msgk.no"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked",
-      "note": "klub normy ma na strance slope tabulek"
-    }
   }
 }

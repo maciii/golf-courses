@@ -104,12 +104,18 @@
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 3413
+      "distance": 3413,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 117
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: karta a slope tabulky v PDF na https://www.sandnesgolfklubb.no (normy platne do 2027) (overeno 2026-12-31); tabulky znaci odpaliste delkou, 58 = bile, 57 = zlute, 45 = modre podle souctu jamek; cervene (3413 m) neodpovidaji tabulce 33 (muzi 61,6/117), proto bez norem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: karta a slope tabulky v PDF na https://www.sandnesgolfklubb.no (normy platne do 2027) (overeno 2026-12-31); tabulky znaci odpaliste delkou, 58 = bile, 57 = zlute, 45 = modre podle souctu jamek; chybejici normy z verejne karty klubu v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=2c9e6d07-946b-4cad-bc10-b27b30bb9e72 (overeno 2026-12-31), cervene tam maji 3316 m a stejnou normu pro obe pohlavi, prevzata jen panska; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 58.87316,
   "lon": 5.69378,
   "contact": {
@@ -121,12 +127,5 @@
     "architect": "Atle Revheim Hansen",
     "notes": "Hřiště otevřeno 2004.",
     "source": "https://www.sandnesgolfklubb.no/berheim-golfpark/info-om-golfbanen/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "tabulka 33 neodpovida delce cervenych"
-    }
   }
 }

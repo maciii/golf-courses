@@ -70,25 +70,31 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 58.8,
+      "slopeRating": 105,
       "par": 64,
       "distance": 2952,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 58.8,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 60,
+          "slopeRating": 103
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.steinkjer-golfklubb.no, karta 2022; normy klubu platne do 2031 (overeno 2026-12-31); pro modre odpaliste klub normy neuvadi; muzska norma z cervenych pocita s parem 62; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.steinkjer-golfklubb.no, karta 2022; normy klubu platne do 2031 (overeno 2026-12-31); muzska norma z cervenych pocita s parem 62; chybejici normy z verejne karty klubu v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=817ba0bd-3b79-4def-a756-407ad5c24d93 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 64.02288,
   "lon": 11.5257,
   "contact": {
     "web": "https://www.steinkjer-golfklubb.no",
     "phone": "+47 932 72 194",
     "email": "post@steinkjer-golfklubb.no"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
