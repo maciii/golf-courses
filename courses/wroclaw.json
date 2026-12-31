@@ -48,16 +48,8 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 74.5,
-      "slopeRating": 139,
       "par": 72,
-      "distance": 6311,
-      "ratings": {
-        "men": {
-          "courseRating": 74.5,
-          "slopeRating": 139
-        }
-      }
+      "distance": 6311
     },
     {
       "id": "yellow",
@@ -115,8 +107,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Mapy jamek klubu 2026: https://wroclaw.golf/polegolfowe/18-dolkowe-pole-mistrzowskie/; CR a SR z tabulky svazu PZG 2017 (eagle.polski.golf), delky v tabulce jsou o 38 az 101 m kratsi; architekt Jeremy Pern (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "attribution": "Mapy jamek klubu 2026: https://wroclaw.golf/polegolfowe/18-dolkowe-pole-mistrzowskie/; CR a SR z tabulky svazu PZG 2017 (eagle.polski.golf), delky v tabulce jsou o 38 az 63 m kratsi; architekt Jeremy Pern (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:30:00.000Z",
   "lat": 51.1972,
   "lon": 17.06,
   "region": "Dolnośląskie",
@@ -124,5 +116,12 @@
     "web": "https://wroclaw.golf",
     "phone": "+48 71 750 69 60",
     "email": "recepcja@wroclaw.golf"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "bílá: délka 6311 m na mapách klubu nesedí s 6210 m v normě svazu 2017"
+    }
   }
 }
