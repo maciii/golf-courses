@@ -48,18 +48,34 @@
     {
       "id": "tee-54",
       "name": "Tee 54",
+      "courseRating": 69.6,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5400
+      "distance": 5400,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "tee-42",
       "name": "Tee 42",
+      "courseRating": 67.3,
+      "slopeRating": 118,
       "par": 72,
-      "distance": 4204
+      "distance": 4204,
+      "ratings": {
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.sonnertorpgolf.se/wp-content/uploads/2024/03/Scorekort.pdf; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://www.sonnertorpgolf.se/wp-content/uploads/2024/03/Scorekort.pdf; normy: https://www.sonnertorpgolf.se/banan/ (Tee 54 muzi, Tee 42 zeny; starsi tabulky klubu plati pro jina odpaliste a par 70) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 56.4264167,
   "lon": 12.7689554,
@@ -67,12 +83,5 @@
   "contact": {
     "web": "https://www.sonnertorpgolf.se",
     "email": "info@sonnertorpgolf.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "normy na webu platí pro par 70 a odpaliště 53, 47 a 43, karta uvádí par 72 a odpaliště 54 a 42"
-    }
   }
 }
