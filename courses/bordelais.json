@@ -48,31 +48,79 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 65.6,
+      "slopeRating": 117,
       "par": 67,
-      "distance": 4732
+      "distance": 4732,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 64.9,
+      "slopeRating": 117,
       "par": 67,
-      "distance": 4578
+      "distance": 4578,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 63.8,
+      "slopeRating": 115,
       "par": 67,
-      "distance": 4366
+      "distance": 4366,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 65.8,
+      "slopeRating": 113,
       "par": 67,
-      "distance": 3929
+      "distance": 3929,
+      "ratings": {
+        "men": {
+          "courseRating": 61.7,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 113
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-bordelais.fr/images/New_foler_parcours/CARTE_SCORES_2021_v5_officielle__Page_2.png; karta 2021; delka je soucet jamek, karta tiskne Yellow 4581 m; chybi: CR karta neuvadi, tiskne jen SR (muzi 117, 117, 115, 111; zeny 130, 128, 125, 113) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-bordelais.fr/images/New_foler_parcours/CARTE_SCORES_2021_v5_officielle__Page_2.png; karta 2021; delka je soucet jamek, karta tiskne Yellow 4581 m; chybi: CR karta neuvadi, tiskne jen SR (muzi 117, 117, 115, 111; zeny 130, 128, 125, 113) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bordelais (Bordelais; etalonnage 2011, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 44.86837,
   "lon": -0.62819,
   "region": "Nouvelle-Aquitaine",
@@ -84,12 +132,5 @@
   "history": {
     "founded": 1900,
     "source": "karta klubu"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "CR karta neuvadi, tiskne jen SR (muzi 117, 117, 115, 111; zeny 130, 128, 125, 113)"
-    }
   }
 }

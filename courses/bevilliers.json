@@ -15,24 +15,74 @@
     4,
     3
   ],
+  "strokeIndex": [
+    5,
+    8,
+    2,
+    3,
+    6,
+    4,
+    7,
+    1,
+    9
+  ],
   "tees": [
     {
       "id": "rep-1",
       "name": "Repère 1",
-      "par": 35,
-      "distance": 2537
+      "courseRating": 70.8,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5074,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "rep-2",
       "name": "Repère 2",
-      "par": 35,
-      "distance": 2386
+      "courseRating": 69.2,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 4772,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "rep-3",
       "name": "Repère 3",
-      "par": 35,
-      "distance": 2187
+      "courseRating": 67.3,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 4374,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "rep-4",
@@ -42,8 +92,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdebevilliers.fr/le-parcours/; barvy odpalist klub u delek neuvadi; chybi: stroke index klub na webu neuvadi, klub uvadi jen SR 131 bez odpaliste a CR (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdebevilliers.fr/le-parcours/; barvy odpalist klub u delek neuvadi; chybi: stroke index klub na webu neuvadi, klub uvadi jen SR 131 bez odpaliste a CR (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/as-agcn (Le Manoir; etalonnage 2020, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.51397,
   "lon": 0.21884,
   "region": "Normandie",
@@ -56,14 +106,10 @@
     "source": "https://golfdebevilliers.fr/le-parcours/"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "klub uvadi jen SR 131 bez odpaliste a CR"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

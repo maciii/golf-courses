@@ -48,13 +48,25 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.3,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5633
+      "distance": 5633,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 136
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.golfdeclairis.fr/wp-content/uploads/2018/02/carteScoreCLAIRIS-18.pdf; karta 2018 uvadi jen zluta odpaliste; CR a SR karta neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.golfdeclairis.fr/wp-content/uploads/2018/02/carteScoreCLAIRIS-18.pdf; karta 2018 uvadi jen zluta odpaliste; CR a SR karta neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-clairis (Forêt; etalonnage 2012, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.08738,
   "lon": 3.07161,
   "region": "Bourgogne-Franche-Comté",

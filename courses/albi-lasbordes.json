@@ -24,10 +24,137 @@
     4,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    10,
+    14,
+    17,
+    9,
+    16,
+    1,
+    12,
+    4,
+    15,
+    18,
+    5,
+    3,
+    7,
+    11,
+    13,
+    8,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.8,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6052,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5548,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5180,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4692,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 63.2,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4197,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 72,
+      "distance": 2700
+    },
+    {
+      "id": "autre-messieurs",
+      "name": "Autre Messieurs",
+      "courseRating": 72.8,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6052,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 132
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-albi/; klub uvadi celkovou delku 6052 m bez barvy odpaliste; chybi: stroke index klub na webu uvadi nepouzitelne hodnoty (opakuji se), odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-albi/; klub uvadi celkovou delku 6052 m bez barvy odpaliste; chybi: stroke index klub na webu uvadi nepouzitelne hodnoty (opakuji se), odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, odpaliste) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/ugolf-albi (Albi; etalonnage 2026, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.937154,
   "lon": 2.120915,
   "region": "Occitanie",
@@ -37,17 +164,10 @@
     "email": "albi@ugolf.eu"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unclear"
-    },
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

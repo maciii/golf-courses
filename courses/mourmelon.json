@@ -56,6 +56,10 @@
         "men": {
           "courseRating": 70.9,
           "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 138
         }
       }
     },
@@ -70,15 +74,25 @@
         "men": {
           "courseRating": 70,
           "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 135
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.6,
+      "slopeRating": 127,
       "par": 72,
       "distance": 5089,
       "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 127
+        },
         "women": {
           "courseRating": 73.1,
           "slopeRating": 129
@@ -93,6 +107,10 @@
       "par": 72,
       "distance": 4765,
       "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 124
+        },
         "women": {
           "courseRating": 70.8,
           "slopeRating": 127
@@ -102,8 +120,20 @@
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 62.6,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 4161
+      "distance": 4161,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "orange",
@@ -113,8 +143,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdemourmelon.com/wp-content/uploads/2026/10/Carte-de-parcours.jpg; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); u fialovych (62,6/121) a oranzovych (54/80) z karty pohlavi neplyne, normu nezapisujeme; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdemourmelon.com/wp-content/uploads/2026/10/Carte-de-parcours.jpg; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); u fialovych (62,6/121) a oranzovych (54/80) z karty pohlavi neplyne, normu nezapisujeme; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-mourmelon-csag (Napoléon III; etalonnage 2009, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.12909,
   "lon": 4.33476,
   "region": "Grand Est",
@@ -124,7 +154,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

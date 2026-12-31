@@ -24,35 +24,99 @@
     4,
     5
   ],
+  "strokeIndex": [
+    18,
+    15,
+    16,
+    4,
+    12,
+    1,
+    10,
+    6,
+    3,
+    9,
+    17,
+    11,
+    13,
+    5,
+    14,
+    7,
+    2,
+    8
+  ],
   "tees": [
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.1,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 6131
+      "distance": 6131,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5595
+      "distance": 5595,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.4,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5148
+      "distance": 5148,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 4749
+      "distance": 4749,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdelabresse.fr/fr/golf/parcours-18-trous/; par jamek 1, 2, 7, 10, 11, 14 a 17 web neuvadi, par 4 dopocitan z celkoveho paru 72; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdelabresse.fr/fr/golf/parcours-18-trous/; par jamek 1, 2, 7, 10, 11, 14 a 17 web neuvadi, par 4 dopocitan z celkoveho paru 72; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-la-bresse (La Bresse; etalonnage 2021, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 46.138472,
   "lon": 5.106926,
   "region": "Auvergne-Rhône-Alpes",
@@ -60,15 +124,5 @@
     "web": "https://golfdelabresse.fr",
     "phone": "+33 4 74 51 42 09",
     "email": "secretariat@golfdelabresse.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -44,7 +44,100 @@
     5,
     9
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72,
+      "slopeRating": 143,
+      "par": 71,
+      "distance": 5777,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.6,
+      "slopeRating": 139,
+      "par": 71,
+      "distance": 5490,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 148
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.9,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 4978,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.5,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 4497,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 63.1,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4090,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 71,
+      "distance": 2630
+    }
+  ],
   "loops": [
     {
       "id": "aller",
@@ -58,8 +151,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfhotel-saint-samson.com/parcours-de-golf/parcours-acces/le-parcours/; stroke index klub cisluje zvlast pro kazdou devitku; chybi: odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfhotel-saint-samson.com/parcours-de-golf/parcours-acces/le-parcours/; stroke index klub cisluje zvlast pro kazdou devitku; chybi: odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (odpaliste) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-saint-samson (Saint Samson; etalonnage 2022, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.803462,
   "lon": -3.513758,
   "region": "Bretagne",
@@ -76,11 +169,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

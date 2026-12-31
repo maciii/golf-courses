@@ -88,22 +88,282 @@
     {
       "id": "a",
       "name": "Parcours A",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.2,
+          "slopeRating": 144,
+          "par": 37,
+          "distance": 3084,
+          "ratings": {
+            "men": {
+              "courseRating": 37.2,
+              "slopeRating": 144
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.5,
+          "slopeRating": 144,
+          "par": 37,
+          "distance": 2979,
+          "ratings": {
+            "men": {
+              "courseRating": 36.5,
+              "slopeRating": 144
+            },
+            "women": {
+              "courseRating": 39.5,
+              "slopeRating": 146
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.4,
+          "slopeRating": 136,
+          "par": 37,
+          "distance": 2563,
+          "ratings": {
+            "men": {
+              "courseRating": 34.4,
+              "slopeRating": 136
+            },
+            "women": {
+              "courseRating": 37,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.5,
+          "slopeRating": 134,
+          "par": 37,
+          "distance": 2471,
+          "ratings": {
+            "men": {
+              "courseRating": 34,
+              "slopeRating": 134
+            },
+            "women": {
+              "courseRating": 36.5,
+              "slopeRating": 134
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 32.3,
+          "slopeRating": 130,
+          "par": 37,
+          "distance": 2167,
+          "ratings": {
+            "men": {
+              "courseRating": 32.3,
+              "slopeRating": 130
+            },
+            "women": {
+              "courseRating": 34.6,
+              "slopeRating": 130
+            }
+          }
+        }
+      ]
     },
     {
       "id": "b",
       "name": "Parcours B",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.2,
+          "slopeRating": 144,
+          "par": 36,
+          "distance": 3085,
+          "ratings": {
+            "men": {
+              "courseRating": 37.2,
+              "slopeRating": 144
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.5,
+          "slopeRating": 144,
+          "par": 36,
+          "distance": 2962,
+          "ratings": {
+            "men": {
+              "courseRating": 36.5,
+              "slopeRating": 144
+            },
+            "women": {
+              "courseRating": 39.5,
+              "slopeRating": 146
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.4,
+          "slopeRating": 136,
+          "par": 36,
+          "distance": 2558,
+          "ratings": {
+            "men": {
+              "courseRating": 34.4,
+              "slopeRating": 136
+            },
+            "women": {
+              "courseRating": 37,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.5,
+          "slopeRating": 134,
+          "par": 36,
+          "distance": 2488,
+          "ratings": {
+            "men": {
+              "courseRating": 34,
+              "slopeRating": 134
+            },
+            "women": {
+              "courseRating": 36.5,
+              "slopeRating": 134
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 32.4,
+          "slopeRating": 130,
+          "par": 36,
+          "distance": 2200,
+          "ratings": {
+            "men": {
+              "courseRating": 32.4,
+              "slopeRating": 130
+            },
+            "women": {
+              "courseRating": 34.7,
+              "slopeRating": 130
+            }
+          }
+        }
+      ]
     },
     {
       "id": "c",
       "name": "Parcours C",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 66,
+          "slopeRating": 125,
+          "par": 68,
+          "distance": 4886,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 66,
+              "slopeRating": 125
+            },
+            "women": {
+              "courseRating": 71.5,
+              "slopeRating": 120
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 64.6,
+          "slopeRating": 116,
+          "par": 68,
+          "distance": 4570,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 64.6,
+              "slopeRating": 116
+            },
+            "women": {
+              "courseRating": 69.6,
+              "slopeRating": 116
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 63.6,
+          "slopeRating": 114,
+          "par": 68,
+          "distance": 4372,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 63.6,
+              "slopeRating": 114
+            },
+            "women": {
+              "courseRating": 68.4,
+              "slopeRating": 113
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 65.8,
+          "slopeRating": 111,
+          "par": 68,
+          "distance": 4004,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 61.8,
+              "slopeRating": 110
+            },
+            "women": {
+              "courseRating": 65.8,
+              "slopeRating": 111
+            }
+          }
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 34,
+          "distance": 1200
+        }
+      ]
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-bitche.com/wp-content/uploads/2019/11/carte-de-scores.pdf; kombinace podle karty: Albatros A+B 74.3/143, 72.9/143, 74/136, 73/133; Ecureuil C+A 70.2/135, 68.8/129, 71.3/123, 69.5/120; Citadelle C+B 70.1/133, 68.6/130, 71.1/126, 69.4/123; Genets C+C 66/125, 64.6/116, 68.4/113, 65.8/111 (bila, zluta, modra, cervena); SI prepocitany na poradi v devitce; chybi: karta uvadi normy jen pro kombinace devitek, ne pro jednotlive devitky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-bitche.com/wp-content/uploads/2019/11/carte-de-scores.pdf; kombinace podle karty: Albatros A+B 74.3/143, 72.9/143, 74/136, 73/133; Ecureuil C+A 70.2/135, 68.8/129, 71.3/123, 69.5/120; Citadelle C+B 70.1/133, 68.6/130, 71.1/126, 69.4/123; Genets C+C 66/125, 64.6/116, 68.4/113, 65.8/111 (bila, zluta, modra, cervena); SI prepocitany na poradi v devitce; chybi: karta uvadi normy jen pro kombinace devitek, ne pro jednotlive devitky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy devitek z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-bitche (L'Albatros, Les Genets; etalonnage 2005, SR devitky je dvojnasobek pulky z karty, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.05177,
   "lon": 7.45352,
   "region": "Grand Est",
@@ -111,12 +371,5 @@
     "web": "https://www.golf-bitche.com",
     "phone": "+33 3 87 96 15 30",
     "email": "contact@golf-bitche.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "karta uvadi normy jen pro kombinace devitek, ne pro jednotlive devitky"
-    }
   }
 }

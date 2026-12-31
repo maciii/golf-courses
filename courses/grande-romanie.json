@@ -24,35 +24,103 @@
     3,
     5
   ],
+  "strokeIndex": [
+    2,
+    3,
+    5,
+    17,
+    13,
+    9,
+    16,
+    7,
+    11,
+    1,
+    4,
+    14,
+    18,
+    8,
+    10,
+    15,
+    12,
+    6
+  ],
   "tees": [
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.2,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6145
+      "distance": 6145,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 79.7,
+          "slopeRating": 150
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.7,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5476
+      "distance": 5476,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.4,
+      "slopeRating": 118,
       "par": 72,
-      "distance": 5225
+      "distance": 5225,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.9,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 4529
+      "distance": 4529,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.par72.net/parcours; tabulka na webu klubu z roku 2019; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.par72.net/parcours; tabulka na webu klubu z roku 2019; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-chalons-en-champagne (Grande Romanie; etalonnage 2012, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.00898,
   "lon": 4.567162,
   "region": "Grand Est",
@@ -60,15 +128,5 @@
     "web": "http://www.par72.net",
     "phone": "+33 3 26 66 65 97",
     "email": "contact@par72.net"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

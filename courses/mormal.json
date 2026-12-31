@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.5,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 6007
+      "distance": 6007,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.1,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5537
+      "distance": 5537,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.1,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 5133
+      "distance": 5133,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 4642
+      "distance": 4642,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdemormal.com/models/golfcourse/assets/9//9b46749a46646_carte-score.jpg; bila odpaliste: karta tiskne pro druhou devitku 3210 m, soucet jamek i tabulky na webu davaji 3120 m; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdemormal.com/models/golfcourse/assets/9//9b46749a46646_carte-score.jpg; bila odpaliste: karta tiskne pro druhou devitku 3210 m, soucet jamek i tabulky na webu davaji 3120 m; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-mormal (Mormal; etalonnage 2011, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 50.29012,
   "lon": 3.72069,
   "region": "Hauts-de-France",
@@ -80,11 +124,5 @@
     "web": "https://golfdemormal.com",
     "phone": "+33 3 27 63 07 00",
     "email": "info@golfdemormal.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

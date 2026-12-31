@@ -24,10 +24,127 @@
     4,
     3
   ],
-  "tees": [],
+  "strokeIndex": [
+    16,
+    7,
+    8,
+    14,
+    3,
+    5,
+    15,
+    17,
+    6,
+    10,
+    12,
+    11,
+    9,
+    13,
+    2,
+    1,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5728,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.3,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5425,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.8,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 5136,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.8,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4900,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 62.8,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 4196,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 72,
+      "distance": 2597
+    }
+  ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-metz/; klub uvadi celkovou delku 5800 m bez barvy odpaliste; chybi: stroke index klub na webu neuvadi, odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-metz/; klub uvadi celkovou delku 5800 m bez barvy odpaliste; chybi: stroke index klub na webu neuvadi, odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, odpaliste) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/gardengolf-de-metz-technopole (Metz Technopole; etalonnage 2012, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.098229,
   "lon": 6.226129,
   "region": "Grand Est",
@@ -37,17 +154,10 @@
     "email": "contact.metz@ugolf.eu"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

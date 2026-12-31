@@ -30,30 +30,83 @@
     {
       "id": "white",
       "name": "White",
-      "par": 32,
-      "distance": 2080
+      "courseRating": 63.6,
+      "slopeRating": 122,
+      "par": 64,
+      "distance": 4160,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 32,
-      "distance": 1965
+      "courseRating": 63,
+      "slopeRating": 115,
+      "par": 64,
+      "distance": 3930,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 121
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 32,
-      "distance": 1716
+      "courseRating": 61.5,
+      "slopeRating": 110,
+      "par": 64,
+      "distance": 3432,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.5,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 63,
+          "slopeRating": 112
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 32
+      "courseRating": 62.2,
+      "slopeRating": 108,
+      "par": 64,
+      "distance": 3216,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.5,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 62.2,
+          "slopeRating": 108
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfsaintmartindecrau.com/wp-content/uploads/2023/09/cartedescore-2023-1-650x650.jpg; delku 1. jamky z cervenych (karta tiskne 215 m, vic nez 157 m z bilych) neprevzate jako zrejmy preklep; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfsaintmartindecrau.com/wp-content/uploads/2023/09/cartedescore-2023-1-650x650.jpg; delku 1. jamky z cervenych (karta tiskne 215 m, vic nez 157 m z bilych) neprevzate jako zrejmy preklep; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (delka, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-saint-martin-de-crau (St Martinois; etalonnage 2021, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.63419,
   "lon": 4.78956,
   "region": "Provence-Alpes-Côte-d'Azur",
@@ -61,15 +114,5 @@
     "web": "https://golfsaintmartindecrau.com",
     "phone": "+33 4 86 52 03 41",
     "email": "contact@golfsaintmartindecrau.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

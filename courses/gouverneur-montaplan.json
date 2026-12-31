@@ -24,41 +24,113 @@
     4,
     4
   ],
+  "strokeIndex": [
+    8,
+    6,
+    2,
+    12,
+    14,
+    18,
+    16,
+    10,
+    4,
+    13,
+    1,
+    9,
+    3,
+    17,
+    7,
+    11,
+    5,
+    15
+  ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 72.6,
+      "slopeRating": 140,
       "par": 71,
-      "distance": 5935
+      "distance": 5935,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.4,
+      "slopeRating": 140,
       "par": 71,
-      "distance": 5909
+      "distance": 5909,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.2,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5447
+      "distance": 5447,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.1,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5220
+      "distance": 5220,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 4763
+      "distance": 4763,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.domainedugouverneur.fr/fr/golf/parcours-montaplan/; web uvadi celkovy par 69, soucet paru jamek je 71; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.domainedugouverneur.fr/fr/golf/parcours-montaplan/; web uvadi celkovy par 69, soucet paru jamek je 71; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-du-gouverneur (Montaplan; etalonnage 2020, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 45.968462,
   "lon": 4.935319,
   "region": "Auvergne-Rhône-Alpes",
@@ -66,15 +138,5 @@
     "web": "https://domainedugouverneur.fr",
     "phone": "+33 4 72 26 40 34",
     "email": "golf@domainedugouverneur.fr"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
