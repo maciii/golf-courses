@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.7,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 6230
+      "distance": 6230,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 121
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.5,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 6001
+      "distance": 6001,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.5,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5509
+      "distance": 5509,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 73.4,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5281
+      "distance": 5281,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gc-mariahof.at/platz/; delky z planku jamek, souhlasi se soucty na webu; normy klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gc-mariahof.at/platz/; delky z planku jamek, souhlasi se soucty na webu; normy klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (white, yellow, blue, red), ze svazu OGV: https://www.golf.at/golfclubs/x/624 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 47.106742,
   "lon": 14.3665135,
   "region": "Steiermark",

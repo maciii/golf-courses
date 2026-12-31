@@ -30,9 +30,17 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 74.7,
+      "slopeRating": 124,
       "par": 72,
       "distance": 6382,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "yellow",
@@ -46,6 +54,10 @@
         "men": {
           "courseRating": 72.7,
           "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 141
         }
       }
     },
@@ -61,27 +73,55 @@
         "men": {
           "courseRating": 71.3,
           "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 135
         }
       }
     },
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 70.5,
+      "slopeRating": 121,
       "par": 72,
       "distance": 5504,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 73.3,
+      "slopeRating": 126,
       "par": 72,
       "distance": 5148,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Planky jamek klubu (pary, stroke index, delky) a normy: https://www.gcclaerchenhof.com/platz.html (overeno 2026-12-31); delka je dvojnasobek devitky; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:28:45.000Z",
+  "attribution": "Planky jamek klubu (pary, stroke index, delky) a normy: https://www.gcclaerchenhof.com/platz.html (overeno 2026-12-31); delka je dvojnasobek devitky; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (white, yellow, blue, black, red), ze svazu OGV: https://www.golf.at/golfclubs/x/707 (overeno 2026-12-31); odpaliste black odpovida cervenym a red oranzovym ve svazu, prirazeno podle delky",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 47.58382,
   "lon": 12.48818,
   "region": "Tirol",
@@ -89,12 +129,5 @@
     "web": "https://www.gcclaerchenhof.com/",
     "phone": "+43 5352 8575",
     "email": "golf@laerchenhof-tirol.at"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "Klub uvádí bílým nižší CR (72,0) než žlutým (72,7), u červených má překlep 7508 a normu oranžových, které na pláncích nejsou."
-    }
   }
 }

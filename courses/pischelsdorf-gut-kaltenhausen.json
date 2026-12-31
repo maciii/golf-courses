@@ -48,20 +48,48 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.1,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 6109
+      "distance": 6109,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5885
+      "distance": 5885,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5559
+      "distance": 5559,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
@@ -83,8 +111,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-pischelsdorf.at/anlage/golfplatz/; normy podle pohlavi v ratings; bila a zluta bez normy, delky norem nesedi se scorekartou; modra normu nema (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-31T20:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclub-pischelsdorf.at/anlage/golfplatz/; normy podle pohlavi v ratings; bila a zluta bez normy, delky norem nesedi se scorekartou; modra normu nema (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30; normy, ktere klub neuvadi (white, yellow, blue), ze svazu OGV: https://www.golf.at/golfclubs/x/415 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 48.1268791,
   "lon": 13.1168664,
   "region": "Oberösterreich",

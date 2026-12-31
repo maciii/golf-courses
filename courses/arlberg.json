@@ -30,21 +30,45 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 59.9,
+      "slopeRating": 107,
       "par": 58,
       "distance": 2906,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 59.9,
+          "slopeRating": 107
+        },
+        "women": {
+          "courseRating": 61.6,
+          "slopeRating": 109
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 61.2,
+      "slopeRating": 108,
       "par": 58,
       "distance": 2816,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 59.6,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 61.2,
+          "slopeRating": 108
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary, stroke index a delky z webu klubu: http://www.golfarlberg.at/de/golfplatz/; delka je dvojnasobek devitky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:24:09.000Z",
+  "attribution": "Pary, stroke index a delky z webu klubu: http://www.golfarlberg.at/de/golfplatz/; delka je dvojnasobek devitky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (yellow, red), ze svazu OGV: https://www.golf.at/golfclubs/x/718 (overeno 2026-12-31); svaz pocita s parem 60 na dve kola, klub s 58, delky souhlasi",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 47.13454,
   "lon": 10.27019,
   "region": "Tirol",
@@ -52,11 +76,5 @@
     "web": "http://www.golfarlberg.at/",
     "phone": "+43 5446 2103",
     "email": "info@golfarlberg.at"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

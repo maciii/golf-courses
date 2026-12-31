@@ -48,20 +48,48 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 74,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 6127
+      "distance": 6127,
+      "ratings": {
+        "men": {
+          "courseRating": 74,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.4,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5727
+      "distance": 5727,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5233
+      "distance": 5233,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
@@ -71,6 +99,10 @@
       "par": 72,
       "distance": 4814,
       "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 120
+        },
         "women": {
           "courseRating": 72.1,
           "slopeRating": 131
@@ -79,8 +111,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfvelden.at/wp-content/uploads/2024/05/GCVK_Scorekarte_A6_6s_2021_WEB.pdf; norma cervena damska; karta 2021; bila, zluta a modra bez normy, delky norem na webu klubu nesedi se scorekartou (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfvelden.at/wp-content/uploads/2024/05/GCVK_Scorekarte_A6_6s_2021_WEB.pdf; norma cervena damska; karta 2021; bila, zluta a modra bez normy, delky norem na webu klubu nesedi se scorekartou (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (white, yellow, blue, red), ze svazu OGV: https://www.golf.at/golfclubs/x/204 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 46.6484419,
   "lon": 13.995652,
   "region": "Kärnten",

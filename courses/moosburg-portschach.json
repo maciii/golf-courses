@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.7,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 6116
+      "distance": 6116,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.2,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5862
+      "distance": 5862,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.8,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5443
+      "distance": 5443,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.7,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5137
+      "distance": 5137,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfmoosburg.at/wp-content/uploads/2019/03/Moosburg-18-Loch-Scorekarte-2017-webseite.pdf; karta 2017; normy prazdne, web uvadi CR 71,2 a slope 128 bez urceni odpaliste (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfmoosburg.at/wp-content/uploads/2019/03/Moosburg-18-Loch-Scorekarte-2017-webseite.pdf; karta 2017; normy prazdne, web uvadi CR 71,2 a slope 128 bez urceni odpaliste (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (white, yellow, blue, red), ze svazu OGV: https://www.golf.at/golfclubs/x/203 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 46.6667007,
   "lon": 14.1557983,
   "region": "Kärnten",

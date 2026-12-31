@@ -48,8 +48,16 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.4,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5985
+      "distance": 5985,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "yellow",
@@ -89,8 +97,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-marialankowitz.at/anlage/golfplatz/; normy podle pohlavi v ratings; bila bez normy, klub ji neuvadi (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-31T20:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-marialankowitz.at/anlage/golfplatz/; normy podle pohlavi v ratings; bila bez normy, klub ji neuvadi (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30; normy, ktere klub neuvadi (white), ze svazu OGV: https://www.golf.at/golfclubs/x/613 (overeno 2026-12-31); svaz uvadi delku white 5967 m",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 47.0590105,
   "lon": 15.055513,
   "region": "Steiermark",
