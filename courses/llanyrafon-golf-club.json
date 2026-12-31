@@ -30,24 +30,32 @@
     {
       "id": "club",
       "name": "Club",
+      "courseRating": 26.7,
+      "slopeRating": 77,
       "par": 27,
-      "distance": 1151
+      "distance": 1151,
+      "ratings": {
+        "men": {
+          "courseRating": 26.7,
+          "slopeRating": 77,
+          "par": 27
+        },
+        "women": {
+          "courseRating": 27.9,
+          "slopeRating": 83,
+          "par": 27
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.llanyravon.golf/the-golf-course/; klub uvadi jednu delku bez barvy odpaliste (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.llanyravon.golf/the-golf-course/; normy na 9 jamek z tabulek platnych od 8. 10. 2025 (https://www.llanyravon.golf/wp-content/uploads/2025/10/Mens-Course-Rating.pdf a tabulka zen); klub uvadi jednu delku bez barvy odpaliste (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:27:00.000Z",
   "lat": 51.6432,
   "lon": -3.008,
   "region": "Torfaen",
   "contact": {
     "web": "https://www.llanyravon.golf",
     "phone": "+44 1633 847700"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked"
-    }
   }
 }
