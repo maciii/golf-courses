@@ -40,10 +40,25 @@ jobs:
           MAPY_KEY: ${{ secrets.MAPY_KEY }}
           GOOGLE_MAPS_KEY: ${{ secrets.GOOGLE_MAPS_KEY }}
 
+      # Úplný web pro vlastní server. Balí se do jednoho souboru, je to tisíce malých.
+      - name: Balík webu
+        if: github.ref == 'refs/heads/main'
+        run: tar -czf web.tar.gz -C dist .
+      - uses: actions/upload-artifact@v7
+        if: github.ref == 'refs/heads/main'
+        with:
+          name: web
+          path: web.tar.gz
+          compression-level: 0
+          retention-days: 1
+
+      # Záloha na GitHub Pages, nad limitem 1 GB jen s částí jazyků.
+      - name: Záloha pro GitHub Pages
+        run: node scripts/zaloha.mjs dist zaloha
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main'
         with:
-          path: dist
+          path: zaloha
 
   deploy:
     needs: build
@@ -71,18 +86,19 @@ jobs:
     steps:
       - uses: actions/download-artifact@v8
         with:
-          name: github-pages
+          name: web
       - name: Vydání balíku
         run: |
           set -euo pipefail
           balik="web-${GITHUB_SHA}.tar.gz"
-          gzip -c artifact.tar > "$balik"
+          mv web.tar.gz "$balik"
+          tar -xzf "$balik" ./meta.json
           printf '%s %s\n' "$GITHUB_SHA" "$(sha256sum "$balik" | cut -d' ' -f1)" > verze.txt
           gh release view web > /dev/null 2>&1 || gh release create web --latest=false \
             --title 'Hotový web' --notes 'Poslední sestavení webu. Přepisuje se samo při každé změně v main.'
           # Nejdřív balík, pak ukazatel na něj. Server tak nikdy nenajde ukazatel bez balíku.
           gh release upload web "$balik" --clobber
-          gh release upload web verze.txt --clobber
+          gh release upload web verze.txt meta.json --clobber
           # Zůstávají dva nejnovější balíky, aby se nepřerušilo rozběhnuté stahování.
           gh release view web --json assets \
             --jq '[.assets[] | select(.name | startswith("web-"))] | sort_by(.createdAt) | reverse | .[2:][].name' |

@@ -1,0 +1,21 @@
+name: Hlídač webu
+
+# Když web neodpovídá nebo na něj nedorazila poslední verze, běh skončí chybou
+# a GitHub o ní pošle e-mail tomu, kdo tuto úlohu naposledy upravil.
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash scripts/hlidac.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
