@@ -1,0 +1,182 @@
+[
+  {
+    "id": "tirol",
+    "name": "Golf Tirol Card",
+    "type": "package",
+    "url": "https://www.kitzbueheler-alpen.com/de/bri/so/golf/golf-tirol-card.html",
+    "price": {
+      "value": 485,
+      "currency": "EUR"
+    },
+    "season": 2026,
+    "checked": "2026-12-31",
+    "courses": {
+      "achensee": {},
+      "eichenheim": {},
+      "innsbruck-igls-lans": {},
+      "innsbruck-igls-rinn": {},
+      "kitzbuhel-schwarzsee-reith": {},
+      "kossen": {},
+      "mieminger-plateau-championcourse": {},
+      "mieminger-plateau-parkcourse": {},
+      "westendorf-kitzbuheler-alpen": {},
+      "zillertal-uderns": {}
+    }
+  },
+  {
+    "id": "alpin",
+    "name": "Golf Alpin Card",
+    "type": "package",
+    "url": "https://www.salzburgerland.com/en/golf-alpin-partner-clubs/",
+    "price": {
+      "value": 425,
+      "currency": "EUR"
+    },
+    "season": 2026,
+    "checked": "2026-12-31",
+    "courses": {
+      "bad-gastein": {},
+      "eugendorf": {},
+      "goldegg": {},
+      "gut-altentann": {},
+      "gut-brandlhof": {},
+      "kitzsteinhorn": {},
+      "lungau": {},
+      "mittersill": {},
+      "pichlarn": {},
+      "radstadt": {},
+      "schmittenhohe": {},
+      "st-johann-alpendorf-blue": {},
+      "st-johann-alpendorf-blue-orange": {},
+      "st-johann-alpendorf-orange": {},
+      "urslautal": {}
+    }
+  },
+  {
+    "id": "vip",
+    "name": "VIP Golf Card",
+    "type": "discount",
+    "url": "https://www.extra.golf/extragolf-gruppe/vip-golf-card-2026/vip-partner-oesterreich",
+    "season": 2026,
+    "checked": "2026-12-31",
+    "courses": {
+      "enzesfeld": {
+        "percent": 30,
+        "days": [1, 5]
+      },
+      "lengenfeld-donauland": {
+        "percent": 20
+      },
+      "lengenfeld-kamptal": {
+        "percent": 20
+      },
+      "lungau": {
+        "percent": 30,
+        "days": [1, 7]
+      },
+      "mittersill": {
+        "percent": 40,
+        "days": [1, 2, 3, 4, 5]
+      },
+      "nassfeld": {
+        "percent": 40,
+        "days": [7]
+      },
+      "ottenstein": {
+        "percent": 30,
+        "days": [1, 2, 3, 4]
+      },
+      "pichlarn": {
+        "percent": 20
+      },
+      "stegersbach-panoramakurs": {
+        "percent": 40,
+        "days": [5]
+      },
+      "stegersbach-sudburgerlandkurs": {
+        "percent": 40,
+        "days": [5]
+      },
+      "weitra": {
+        "percent": 40,
+        "days": [3]
+      }
+    }
+  },
+  {
+    "id": "dva",
+    "nameKey": "c_two_name",
+    "type": "twoForOne",
+    "url": "https://www.golfovekupony.cz/",
+    "price": {
+      "value": 399,
+      "currency": "CZK"
+    },
+    "validTo": "2027-12-31",
+    "checked": "2026-12-31",
+    "courses": {
+      "alfredov": {
+        "days": [4]
+      },
+      "bitozeves": {},
+      "botanika": {
+        "days": [1, 2, 3],
+        "startBefore": "12:00"
+      },
+      "ceska-lipa": {
+        "days": [1, 2],
+        "startBefore": "12:00"
+      },
+      "cihelny": {
+        "days": [1, 2, 3, 4]
+      },
+      "golf-resort-lazne-bohdanec": {
+        "days": [1, 2]
+      },
+      "grabstejn": {
+        "days": [1]
+      },
+      "jested": {
+        "days": [1, 2, 3],
+        "holes": [18, 24]
+      },
+      "kuneticka-hora": {
+        "days": [1, 2, 3, 4]
+      },
+      "luby": {
+        "holes": [18]
+      },
+      "malevil": {
+        "days": [1, 2, 3]
+      },
+      "mlada-boleslav": {
+        "days": [3]
+      },
+      "most": {
+        "days": [1]
+      },
+      "mstetice": {
+        "days": [2]
+      },
+      "podebrady": {
+        "days": [3]
+      },
+      "roznov-pod-radhostem": {
+        "days": [1, 2],
+        "startBefore": "13:00"
+      },
+      "sokolov": {
+        "days": [1, 2, 3, 4]
+      },
+      "svobodne-hamry": {
+        "days": [1, 4]
+      },
+      "vinor": {
+        "days": [1, 2]
+      },
+      "zbraslav-prague-city-golf": {
+        "days": [1, 2]
+      }
+    }
+  }
+]

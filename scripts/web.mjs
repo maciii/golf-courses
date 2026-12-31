@@ -1,0 +1,96 @@
+/**
+ * Sestaví veřejný web do `dist/` vedle dat pro aplikaci.
+ *
+ * Volá se na konci `build.mjs`. Vznikají obyčejné HTML soubory pro každý jazyk
+ * bez serveru a bez závislostí, takže web poběží na GitHub Pages, Cloudflare
+ * i na vlastním serveru. `index.json`, `course/<id>.json` a `meta.json` patří
+ * aplikaci a tenhle skript na ně nesahá.
+ *
+ *   /                      mapa se seznamem (česky, ostatní jazyky v /en/, /de/ …)
+ *   /regions/at/tirol/     země a regiony
+ *   /course/achensee/      detail hřiště, hned vedle course/achensee.json
+ *   /data/                 popis dat a licence
+ *
+ * WEB_INDEX=1 píše odkazy včetně `index.html`, pro prohlížení bez serveru,
+ * který by ho doplnil.
+ */
+import { createHash } from 'node:crypto'
+import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { jazyk, LANGS, nacti } from './web/data.mjs'
+import { stranky } from './web/stranky.mjs'
+
+export function sestavWeb(root, distDir) {
+  const data = nacti(root)
+  const web = join(root, 'web')
+  const assets = join(distDir, 'assets')
+  mkdirSync(assets, { recursive: true })
+  for (const [from, to] of [
+    ['src', ''], ['geo', 'geo'], ['ikony', 'ikony'], ['vendor/leaflet', 'leaflet'], ['vendor/fonts', 'fonts'],
+  ]) {
+    cpSync(join(web, from), join(assets, to), { recursive: true })
+  }
+
+  const catalogue = {
+    courses: data.courses.map((course) => ({
+      id: course.id,
+      n: course.name,
+      ...(course.club && course.club !== course.name ? { k: course.club } : {}),
+      ...(course.country ? { c: course.country } : {}),
+      ...(course.region ? { r: course.region } : {}),
+      ...(course.located ? { p: [+course.lat.toFixed(5), +course.lon.toFixed(5)] } : {}),
+      h: course.holeCount,
+      a: course.par,
+      ...(course.verified ? { u: course.verified } : {}),
+      ...(course.cards.length > 0 ? { d: course.cards.map((card) => card.id) } : {}),
+      ...(course.photos?.length > 0 ? { f: course.photos[0].url } : {}),
+    })),
+    cards: data.cards.map(({ id, name, nameKey }) => ({ id, name, nameKey })),
+  }
+  writeFileSync(join(assets, 'katalog.json'), JSON.stringify(catalogue))
+
+  const icon = (name, size, purpose = 'any') => ({ src: `ikony/${name}.png`, sizes: `${size}x${size}`, type: 'image/png', purpose })
+  writeFileSync(join(assets, 'manifest.json'), JSON.stringify({
+    name: 'FairSome Golf Courses', short_name: 'Golf Courses', start_url: '../', scope: '../', display: 'browser',
+    background_color: '#ffffff', theme_color: '#123F33',
+    icons: [icon('icon-192', 192), icon('icon-512', 512), icon('icon-512-maskable', 512, 'maskable')],
+  }))
+
+  // Otisk obsahu v adrese: po vydání prohlížeč nesmí míchat starý skript s novými daty.
+  const hash = createHash('sha256')
+  for (const name of ['app.css', 'spolecne.js', 'mapa.js', 'regiony.js', 'hriste.js', 'mapa-zaklad.js', 'katalog.json', 'geo/regiony.json', 'geo/zeme.json']) {
+    hash.update(readFileSync(join(assets, name)))
+  }
+  const version = hash.digest('hex').slice(0, 8)
+  // Moduly se importují navzájem, takže otisk patří i do jejich importů.
+  for (const name of ['spolecne.js', 'mapa.js', 'regiony.js', 'hriste.js', 'mapa-zaklad.js']) {
+    const path = join(assets, name)
+    writeFileSync(path, readFileSync(path, 'utf8').replace(/(from '\.\/[\w-]+\.js)'/g, `$1?v=${version}'`))
+  }
+
+  const suffix = process.env.WEB_INDEX ? 'index.html' : ''
+  const today = new Date().toISOString().slice(0, 10)
+  const urls = []
+  let pages = 0
+  for (const lang of Object.keys(LANGS)) {
+    const context = { ...data, l: jazyk(lang, data.texts[lang]), version, suffix, today }
+    for (const page of stranky(context)) {
+      const path = (lang === 'cs' ? '' : `${lang}/`) + page.path
+      const file = join(distDir, page.file ?? join(path, 'index.html'))
+      mkdirSync(dirname(file), { recursive: true })
+      writeFileSync(file, page.html)
+      if (!page.file) urls.push(path)
+      pages++
+    }
+  }
+
+  const { url } = data.config
+  writeFileSync(
+    join(distDir, 'sitemap.xml'),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+      .map((path) => `<url><loc>${url}/${path}</loc></url>`)
+      .join('\n')}\n</urlset>\n`,
+  )
+  writeFileSync(join(distDir, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${url}/sitemap.xml\n`)
+  console.log(`web:       ${pages} stránek, ${Object.keys(LANGS).length} jazyků`)
+}

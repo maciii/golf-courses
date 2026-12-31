@@ -1,0 +1,91 @@
+/** Společné pro všechny stránky: nastavení, texty, volba jazyka a odehraná hřiště. */
+export const settings = JSON.parse(document.getElementById('nastaveni').textContent)
+
+const plurals = new Intl.PluralRules(settings.locale)
+
+export const t = (key, values = {}) =>
+  settings.t[key].replace(/\{(\w)\}/g, (_, name) => values[name])
+
+/** „1 hřiště“, „3 hřiště“, „12 hřišť“ */
+export function count(key, n) {
+  const forms = settings.t[key].split('~')
+  const rule = plurals.select(n)
+  return `${n} ${rule === 'one' ? forms[0] : rule === 'few' && forms.length > 2 ? forms[1] : forms.at(-1)}`
+}
+
+export const asset = (name) => `${settings.root}assets/${name}?v=${settings.version}`
+export const page = (path) => `${settings.base}${path}${settings.suffix}`
+
+export async function load(name) {
+  const response = await fetch(asset(name))
+  if (!response.ok) throw new Error(`${name}: ${response.status}`)
+  return response.json()
+}
+
+/** Prvek s textem. Texty z katalogu jdou vždy přes textContent, nikdy jako HTML. */
+export function el(tag, properties = {}, ...children) {
+  const node = document.createElement(tag)
+  for (const [name, value] of Object.entries(properties)) {
+    if (name in node && name !== 'style') node[name] = value
+    else node.setAttribute(name, value)
+  }
+  node.append(...children.filter((child) => child !== null && child !== undefined && child !== ''))
+  return node
+}
+
+export const kind = (holes) => (holes <= 9 ? 'j9' : holes <= 18 ? 'j18' : 'j27')
+export const dot = (holes) => el('i', { className: `dot ${kind(holes)}`, ariaHidden: 'true' })
+
+/** Uložiště může prohlížeč zakázat, web bez něj musí fungovat dál. */
+export const store = {
+  get(key, fallback = null) {
+    try {
+      return JSON.parse(localStorage.getItem(`fsgc.${key}`)) ?? fallback
+    } catch {
+      return fallback
+    }
+  },
+  set(key, value) {
+    try {
+      localStorage.setItem(`fsgc.${key}`, JSON.stringify(value))
+    } catch {
+      // Bez uložiště platí volba jen do zavření stránky.
+    }
+  },
+}
+
+export const played = () => store.get('played', {})
+
+function jazyky() {
+  const menu = document.querySelector('.lang')
+  const links = [...menu.querySelectorAll('a')]
+  for (const link of links) {
+    link.addEventListener('click', () => {
+      store.set('lang', link.dataset.lang)
+      // Rozdělané hledání se přenese i do druhého jazyka.
+      link.search = location.search
+    })
+  }
+  document.addEventListener('click', (event) => {
+    if (!menu.contains(event.target)) menu.open = false
+  })
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !menu.open) return
+    menu.open = false
+    menu.querySelector('summary').focus()
+  })
+
+  // Hlavní adresa je česká. Kdo přijde poprvé a česky nečte, dostane svůj jazyk;
+  // jakmile si jednou vybere, rozhoduje jeho volba.
+  const home = settings.lang === 'cs' && document.body.classList.contains('map-page')
+  if (!home) return
+  const saved = store.get('lang')
+  const wanted = saved ?? navigator.languages
+    .map((code) => code.slice(0, 2).replace(/^(nb|nn)$/, 'no'))
+    .find((code) => links.some((link) => link.dataset.lang === code)) ?? 'en'
+  if (wanted === 'cs') return
+  const link = links.find((item) => item.dataset.lang === wanted)
+  if (link) location.replace(link.href + location.search)
+}
+
+jazyky()

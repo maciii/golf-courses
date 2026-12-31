@@ -1,0 +1,157 @@
+/**
+ * Data pro web: načtení zdrojů a všechno, co se z nich dopočítá.
+ *
+ * Nic odsud se nezapisuje zpátky do katalogu. Region dopočtený z polohy ani
+ * slevové karty proto aplikace v `course/<id>.json` neuvidí.
+ */
+import { readdirSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { najdiRegion } from './regiony.mjs'
+
+const read = (path) => JSON.parse(readFileSync(path, 'utf8'))
+
+export const LANGS = {
+  cs: 'Čeština', sk: 'Slovenčina', en: 'English', de: 'Deutsch', es: 'Español', fr: 'Français', pl: 'Polski',
+  it: 'Italiano', pt: 'Português', sv: 'Svenska', fi: 'Suomi', no: 'Norsk', da: 'Dansk',
+}
+/** Kód jazyka pro Intl. Norština je bokmål, portugalština evropská. */
+export const LOCALES = { en: 'en-GB', no: 'nb-NO', pt: 'pt-PT', cs: 'cs-CZ' }
+
+export const slug = (text) =>
+  text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/ł/g, 'l').replace(/ø/g, 'o').replace(/ı/g, 'i').replace(/ß/g, 'ss')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+const sum = (numbers) => numbers.reduce((a, b) => a + b, 0)
+
+function km(a, b) {
+  const rad = Math.PI / 180
+  const x = (b.lon - a.lon) * rad * Math.cos(((a.lat + b.lat) / 2) * rad)
+  return Math.hypot(x, (b.lat - a.lat) * rad) * 6371
+}
+
+export function nacti(root) {
+  const web = join(root, 'web')
+  const regions = read(join(web, 'geo', 'regiony.json'))
+  const exceptions = read(join(web, 'regiony-vyjimky.json'))
+  const cards = read(join(web, 'karty.json'))
+  const config = read(join(web, 'config.json'))
+  const texts = Object.fromEntries(
+    Object.keys(LANGS).map((lang) => [lang, read(join(web, 'i18n', `${lang}.json`))]),
+  )
+
+  const courses = readdirSync(join(root, 'courses'))
+    .filter((name) => name.endsWith('.json'))
+    .map((name) => read(join(root, 'courses', name)))
+    .map((course) => {
+      const located = course.lat !== undefined && course.lon !== undefined
+      return {
+        ...course,
+        located,
+        region:
+          course.region ??
+          exceptions[course.id] ??
+          (located && course.country ? najdiRegion(regions, course.country, course.lon, course.lat) : ''),
+        par: sum(course.pars),
+        verified: course.updatedAt?.slice(0, 10) ?? '',
+        cards: cards.filter((card) => card.courses[course.id]),
+      }
+    })
+    .sort((a, b) => a.name.localeCompare(b.name, 'cs'))
+
+  const known = new Set(courses.map((course) => course.id))
+  for (const card of cards) {
+    for (const id of Object.keys(card.courses)) {
+      if (!known.has(id)) console.warn(`karty.json: ${card.id} odkazuje na neznámé hřiště ${id}`)
+    }
+  }
+  checkTexts(texts)
+
+  const located = courses.filter((course) => course.located)
+  for (const course of courses) {
+    course.nearby = course.located
+      ? located
+          .filter((other) => other !== course)
+          .map((other) => ({ course: other, km: km(course, other) }))
+          .filter((other) => other.km <= 100)
+          .sort((a, b) => a.km - b.km)
+          .slice(0, 4)
+      : []
+  }
+
+  const countries = new Map()
+  for (const course of courses) {
+    const code = course.country ?? ''
+    if (!countries.has(code)) countries.set(code, { code, courses: [], regions: new Map() })
+    const country = countries.get(code)
+    country.courses.push(course)
+    if (course.region) {
+      if (!country.regions.has(course.region)) country.regions.set(course.region, [])
+      country.regions.get(course.region).push(course)
+    }
+  }
+  const list = [...countries.values()].sort(
+    (a, b) => !a.code - !b.code || b.courses.length - a.courses.length,
+  )
+  return { courses, countries: list, regions, cards, config, texts }
+}
+
+/** Chybějící překlad má spadnout při sestavení, ne až na obrazovce. */
+function checkTexts(texts) {
+  const keys = Object.keys(texts.cs)
+  for (const [lang, dictionary] of Object.entries(texts)) {
+    const missing = keys.filter((key) => !dictionary[key])
+    if (missing.length > 0) throw new Error(`i18n/${lang}.json: chybí ${missing.join(', ')}`)
+  }
+}
+
+/** Texty a formáty jednoho jazyka. Stejná pravidla používá `web/src/spolecne.js`. */
+export function jazyk(lang, dictionary) {
+  const locale = LOCALES[lang] ?? lang
+  const plurals = new Intl.PluralRules(locale)
+  const names = new Intl.DisplayNames([locale], { type: 'region' })
+  const t = (key, values = {}) => {
+    if (!(key in dictionary)) throw new Error(`Neznámý text ${key}`)
+    return dictionary[key].replace(/\{(\w)\}/g, (_, name) => values[name])
+  }
+  const count = (key, n) => {
+    const forms = dictionary[key].split('~')
+    const rule = plurals.select(n)
+    return `${n} ${rule === 'one' ? forms[0] : rule === 'few' && forms.length > 2 ? forms[1] : forms.at(-1)}`
+  }
+  const number = (value, digits = 0) =>
+    value.toLocaleString(locale, { minimumFractionDigits: digits, maximumFractionDigits: digits })
+  const date = (iso) =>
+    new Date(`${iso}T00:00:00Z`).toLocaleDateString(locale, {
+      timeZone: 'UTC', day: 'numeric', month: lang === 'en' ? 'short' : 'numeric', year: 'numeric',
+    })
+  const price = ({ value, currency }) =>
+    value.toLocaleString(locale, { style: 'currency', currency, maximumFractionDigits: 0 })
+  const country = (code) => (code ? names.of(code) : t('no_country'))
+  const place = (course) => [course.region, country(course.country)].filter(Boolean).join(', ')
+  const weekday = (day) =>
+    new Date(Date.UTC(2024, 0, day)).toLocaleDateString(locale, { weekday: 'short', timeZone: 'UTC' })
+  const cardName = (card) => (card.nameKey ? t(card.nameKey) : card.name)
+
+  /** „40 %, po–pá, start do 12:00“ */
+  const cardDays = ({ percent, days, holes, startBefore }) => {
+    if (percent === undefined && !days && !holes && !startBefore) return ''
+    const run = days?.length > 2 && days.at(-1) - days[0] === days.length - 1
+    return [
+      percent === undefined ? '' : (percent / 100).toLocaleString(locale, { style: 'percent' }),
+      !days ? t('c_daily') : run ? `${weekday(days[0])}–${weekday(days.at(-1))}` : days.map(weekday).join(', '),
+      holes ? `${holes.slice(0, -1).concat('').join(' / ')}${count('holes', holes.at(-1))}` : '',
+      startBefore ? t('c_start', { t: startBefore }) : '',
+    ].filter(Boolean).join(', ')
+  }
+  const cardTerms = (card) =>
+    t({ package: 'c_pack', discount: 'c_disc', twoForOne: 'c_two' }[card.type], card.price ? { p: price(card.price) } : {})
+  const cardValidity = (card, today) => {
+    if (card.validTo) {
+      const over = card.validTo < today
+      return { ok: !over, text: t(over ? 'c_expired' : 'c_valid', { d: date(card.validTo) }) }
+    }
+    return { ok: false, text: t('c_unv', { y: card.season, z: card.season + 1 }) }
+  }
+  return { lang, locale, dictionary, t, count, number, date, country, place, cardName, cardDays, cardTerms, cardValidity }
+}

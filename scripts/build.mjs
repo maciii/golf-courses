@@ -5,6 +5,7 @@
  *   courses/<id>.json   ->   dist/index.json
  *                            dist/course/<id>.json
  *                            dist/meta.json
+ *                            dist/index.html a další stránky webu (web.mjs)
  *
  * Zdrojem pravdy jsou soubory v `courses/`, které se upravují ručně. `dist/`
  * je odvozený a při každém buildu se přepisuje - nikdy se needituje.
@@ -17,6 +18,7 @@
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { sestavWeb } from './web.mjs'
 
 // fileURLToPath, ne .pathname - na Windows by z toho vypadlo "/D:/...".
 const root = fileURLToPath(new URL('..', import.meta.url))
@@ -85,3 +87,6 @@ writeFileSync(join(distDir, '_headers'), 'https://*\n  Access-Control-Allow-Orig
 const bytes = JSON.stringify(index).length
 console.log(`hřišť:     ${index.length}`)
 console.log(`rejstřík:  ${(bytes / 1024).toFixed(1)} kB`)
+
+// Web až nakonec: data pro aplikaci jsou v tu chvíli hotová a na webu nezávisí.
+sestavWeb(root, distDir)
