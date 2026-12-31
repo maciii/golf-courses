@@ -48,32 +48,88 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.4,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5924
+      "distance": 5924,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.9,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5464
+      "distance": 5464,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.8,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 5037
+      "distance": 5037,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 4520
+      "distance": 4520,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 121
+        }
+      }
     },
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 62.6,
+      "slopeRating": 109,
       "par": 72,
-      "distance": 4231
+      "distance": 4231,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "orange",
@@ -83,8 +139,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdebondues.com/models/golfcourse/assets/9//91f99e678fb46_score-trent-jones.png; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdebondues.com/models/golfcourse/assets/9//91f99e678fb46_score-trent-jones.png; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-bondues (Trent Jones; etalonnage 2015, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 50.710762,
   "lon": 3.077007,
   "region": "Hauts-de-France",
@@ -96,7 +152,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

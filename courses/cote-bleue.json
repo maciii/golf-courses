@@ -30,31 +30,50 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 31,
-      "distance": 1459
+      "courseRating": 59.2,
+      "slopeRating": 96,
+      "par": 62,
+      "distance": 2918,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 96
+        },
+        "women": {
+          "courseRating": 60.2,
+          "slopeRating": 95
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 31,
-      "distance": 1285
+      "courseRating": 58.8,
+      "slopeRating": 92,
+      "par": 62,
+      "distance": 2570,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 58.1,
+          "slopeRating": 93
+        },
+        "women": {
+          "courseRating": 58.8,
+          "slopeRating": 92
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfcotebleue.fr/images/r2/02053450987736215..jpg; chybi: CR karta neuvadi, tiskne jen SR 96 a 93 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfcotebleue.fr/images/r2/02053450987736215..jpg; chybi: CR karta neuvadi, tiskne jen SR 96 a 93 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-cote-bleue (Cote Bleue; etalonnage 2013, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.34043,
   "lon": 5.11125,
   "region": "Provence-Alpes-Côte-d'Azur",
   "contact": {
     "web": "https://www.golfcotebleue.fr",
     "phone": "+33 4 42 45 39 02"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "CR karta neuvadi, tiskne jen SR 96 a 93"
-    }
   }
 }

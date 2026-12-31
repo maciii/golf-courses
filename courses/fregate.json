@@ -48,37 +48,93 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 74,
+      "slopeRating": 146,
       "par": 71,
-      "distance": 6084
+      "distance": 6084,
+      "ratings": {
+        "men": {
+          "courseRating": 74,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.9,
+      "slopeRating": 140,
       "par": 71,
-      "distance": 5702
+      "distance": 5702,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 78,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5290
+      "distance": 5290,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.4,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 4840
+      "distance": 4840,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 4485
+      "distance": 4485,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.lefregateprovence-golfclub.com/models/golfcourse/assets/8//8db53f25fa6f5_carte-fregate.jpg; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lefregateprovence-golfclub.com/models/golfcourse/assets/8//8db53f25fa6f5_carte-fregate.jpg; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/le-fregate-provence-golf-cc (Frégate; etalonnage 2024, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.15146,
   "lon": 5.72785,
   "region": "Provence-Alpes-Côte-d'Azur",
@@ -86,11 +142,5 @@
     "web": "https://www.lefregateprovence-golfclub.com",
     "phone": "+33 4 94 29 38 00",
     "email": "golf@lefregateprovence.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

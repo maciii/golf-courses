@@ -103,22 +103,346 @@
     {
       "id": "la-valutte",
       "name": "La Valutte",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 33.6,
+          "slopeRating": 112,
+          "par": 34,
+          "distance": 2560,
+          "ratings": {
+            "men": {
+              "courseRating": 33.6,
+              "slopeRating": 112
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 33.6,
+          "slopeRating": 112,
+          "par": 34,
+          "distance": 2560,
+          "ratings": {
+            "men": {
+              "courseRating": 33.6,
+              "slopeRating": 112
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 33.2,
+          "slopeRating": 112,
+          "par": 34,
+          "distance": 2492,
+          "ratings": {
+            "men": {
+              "courseRating": 33.2,
+              "slopeRating": 112
+            },
+            "women": {
+              "courseRating": 35.7,
+              "slopeRating": 126
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 31.9,
+          "slopeRating": 104,
+          "par": 34,
+          "distance": 2263,
+          "ratings": {
+            "men": {
+              "courseRating": 31.9,
+              "slopeRating": 104
+            },
+            "women": {
+              "courseRating": 34.2,
+              "slopeRating": 116
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 33.7,
+          "slopeRating": 114,
+          "par": 34,
+          "distance": 2152,
+          "ratings": {
+            "men": {
+              "courseRating": 31.5,
+              "slopeRating": 104
+            },
+            "women": {
+              "courseRating": 33.7,
+              "slopeRating": 114
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 30.6,
+          "slopeRating": 110,
+          "par": 34,
+          "distance": 1937,
+          "ratings": {
+            "men": {
+              "courseRating": 30.6,
+              "slopeRating": 110
+            },
+            "women": {
+              "courseRating": 32.7,
+              "slopeRating": 118
+            }
+          }
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 34,
+          "distance": 1272
+        }
+      ]
     },
     {
       "id": "val-de-marque",
       "name": "Val de Marque",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.5,
+          "slopeRating": 138,
+          "par": 37,
+          "distance": 3214,
+          "ratings": {
+            "men": {
+              "courseRating": 37.5,
+              "slopeRating": 138
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.5,
+          "slopeRating": 138,
+          "par": 37,
+          "distance": 3065,
+          "ratings": {
+            "men": {
+              "courseRating": 36.5,
+              "slopeRating": 138
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.5,
+          "slopeRating": 138,
+          "par": 37,
+          "distance": 2863,
+          "ratings": {
+            "men": {
+              "courseRating": 35.5,
+              "slopeRating": 138
+            },
+            "women": {
+              "courseRating": 38.4,
+              "slopeRating": 146
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.9,
+          "slopeRating": 124,
+          "par": 37,
+          "distance": 2727,
+          "ratings": {
+            "men": {
+              "courseRating": 34.9,
+              "slopeRating": 124
+            },
+            "women": {
+              "courseRating": 37.7,
+              "slopeRating": 130
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.2,
+          "slopeRating": 136,
+          "par": 37,
+          "distance": 2362,
+          "ratings": {
+            "men": {
+              "courseRating": 32.8,
+              "slopeRating": 132
+            },
+            "women": {
+              "courseRating": 35.2,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 31,
+          "slopeRating": 120,
+          "par": 37,
+          "distance": 2005,
+          "ratings": {
+            "men": {
+              "courseRating": 31,
+              "slopeRating": 120
+            },
+            "women": {
+              "courseRating": 33.1,
+              "slopeRating": 126
+            }
+          }
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 37,
+          "distance": 1319
+        }
+      ]
     },
     {
       "id": "rupilly",
       "name": "Rupilly",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.5,
+          "slopeRating": 142,
+          "par": 37,
+          "distance": 3252,
+          "ratings": {
+            "men": {
+              "courseRating": 37.5,
+              "slopeRating": 142
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.5,
+          "slopeRating": 138,
+          "par": 37,
+          "distance": 3072,
+          "ratings": {
+            "men": {
+              "courseRating": 36.5,
+              "slopeRating": 138
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.8,
+          "slopeRating": 136,
+          "par": 37,
+          "distance": 2922,
+          "ratings": {
+            "men": {
+              "courseRating": 35.8,
+              "slopeRating": 136
+            },
+            "women": {
+              "courseRating": 38.7,
+              "slopeRating": 144
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.5,
+          "slopeRating": 122,
+          "par": 37,
+          "distance": 2695,
+          "ratings": {
+            "men": {
+              "courseRating": 34.5,
+              "slopeRating": 122
+            },
+            "women": {
+              "courseRating": 37.3,
+              "slopeRating": 130
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.6,
+          "slopeRating": 140,
+          "par": 37,
+          "distance": 2558,
+          "ratings": {
+            "men": {
+              "courseRating": 34.1,
+              "slopeRating": 134
+            },
+            "women": {
+              "courseRating": 36.6,
+              "slopeRating": 140
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 31,
+          "slopeRating": 120,
+          "par": 37,
+          "distance": 2044,
+          "ratings": {
+            "men": {
+              "courseRating": 31,
+              "slopeRating": 120
+            },
+            "women": {
+              "courseRating": 33.1,
+              "slopeRating": 124
+            }
+          }
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 37,
+          "distance": 1328
+        }
+      ]
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.merigniesgolf.com/wp-content/uploads/2024/03/Cartes-de-scores-3-parcours-avec-slopes-SSS-Merignies-Golf-1.pdf; karta 2024; stroke index devitek prepocten na poradi 1-9 (karta ma cisla 1-18 pro osmnactky); normy klub uvadi jen pro osmnactky, ne pro devitky: muzi cerna/bila/zluta/modra/cervena - La Valutte + Val de Marque 71.1/127 70.1/125 68.7/122 66.8/116 64.3/113, La Valutte + Rupilly 71.1/130 70.1/125 69/122 66.4/116 65.6/114, Val de Marque + Rupilly 75/145 73/138 71.3/132 69.4/128 66.9/123; zeny modra/cervena - 71.9/126 68.9/120, 71.5/125 70.3/122, 75/135 71.7/128 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.merigniesgolf.com/wp-content/uploads/2024/03/Cartes-de-scores-3-parcours-avec-slopes-SSS-Merignies-Golf-1.pdf; karta 2024; stroke index devitek prepocten na poradi 1-9 (karta ma cisla 1-18 pro osmnactky); normy klub uvadi jen pro osmnactky, ne pro devitky: muzi cerna/bila/zluta/modra/cervena - La Valutte + Val de Marque 71.1/127 70.1/125 68.7/122 66.8/116 64.3/113, La Valutte + Rupilly 71.1/130 70.1/125 69/122 66.4/116 65.6/114, Val de Marque + Rupilly 75/145 73/138 71.3/132 69.4/128 66.9/123; zeny modra/cervena - 71.9/126 68.9/120, 71.5/125 70.3/122, 75/135 71.7/128 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy devitek z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/merignies-golf-country-club (Marque et Rupilly, Valutte et Marque, Valutte et Rupilly; etalonnage 2015, SR devitky je dvojnasobek pulky z karty, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 50.51053,
   "lon": 3.13689,
   "region": "Hauts-de-France",

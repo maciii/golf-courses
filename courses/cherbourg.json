@@ -39,6 +39,10 @@
         "men": {
           "courseRating": 71.6,
           "slopeRating": 145
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 138
         }
       }
     },
@@ -54,6 +58,10 @@
         "men": {
           "courseRating": 71.1,
           "slopeRating": 142
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 137
         }
       }
     },
@@ -75,10 +83,16 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68,
+      "slopeRating": 132,
       "par": 72,
       "distance": 5026,
       "holeCount": 18,
       "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 132
+        },
         "women": {
           "courseRating": 72.9,
           "slopeRating": 129
@@ -94,6 +108,10 @@
       "distance": 4784,
       "holeCount": 18,
       "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 129
+        },
         "women": {
           "courseRating": 72.3,
           "slopeRating": 124
@@ -103,8 +121,21 @@
     {
       "id": "purple",
       "name": "Purple",
-      "par": 36,
-      "distance": 2112
+      "courseRating": 63.7,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4224,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 121
+        }
+      }
     },
     {
       "id": "orange",
@@ -114,8 +145,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdecherbourg.fr/wp-content/uploads/2026/07/carte-score.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); normy a delka za 18 jamek (dve stejna kola); chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdecherbourg.fr/wp-content/uploads/2026/07/carte-score.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); normy a delka za 18 jamek (dve stejna kola); chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-cherbourg (Cherbourg; etalonnage 2007, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.60692,
   "lon": -1.56439,
   "region": "Normandie",
@@ -127,7 +158,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

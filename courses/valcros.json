@@ -49,45 +49,83 @@
       "id": "white",
       "name": "White",
       "courseRating": 69.7,
+      "slopeRating": 134,
       "par": 70,
-      "distance": 5283
+      "distance": 5283,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 67.9,
+      "slopeRating": 127,
       "par": 70,
-      "distance": 4934
+      "distance": 4934,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.4,
+      "slopeRating": 124,
       "par": 70,
-      "distance": 4655
+      "distance": 4655,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "courseRating": 69.4,
+      "slopeRating": 125,
       "par": 70,
-      "distance": 4343
+      "distance": 4343,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdevalcros.com/models/golfcourse/assets/0//0068120d10766_carte-de-score.jpg; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); damske CR z modrych odpalist je 71.3; chybi: karta uvadi jen CR, SR ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdevalcros.com/models/golfcourse/assets/0//0068120d10766_carte-de-score.jpg; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); damske CR z modrych odpalist je 71.3; chybi: karta uvadi jen CR, SR ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-valcros (Valcros; etalonnage 2022, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.17981,
   "lon": 6.28037,
   "region": "Provence-Alpes-Côte-d'Azur",
   "contact": {
     "web": "https://golfdevalcros.com",
     "phone": "+33 4 94 66 81 02"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "karta uvadi jen CR, SR ne"
-    }
   }
 }

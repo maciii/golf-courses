@@ -48,31 +48,79 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.4,
+      "slopeRating": 131,
       "par": 70,
-      "distance": 5701
+      "distance": 5701,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.3,
+      "slopeRating": 131,
       "par": 70,
-      "distance": 5302
+      "distance": 5302,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.4,
+      "slopeRating": 127,
       "par": 70,
-      "distance": 4887
+      "distance": 4887,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.7,
+      "slopeRating": 122,
       "par": 70,
-      "distance": 4519
+      "distance": 4519,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://chantaco.com/models/golfcourse/assets/d//dafa4f61a91a6_carte-de-score.jpg; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://chantaco.com/models/golfcourse/assets/d//dafa4f61a91a6_carte-de-score.jpg; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-chantaco (Chantaco; etalonnage 2020, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.37827,
   "lon": -1.63399,
   "region": "Nouvelle-Aquitaine",
@@ -80,11 +128,5 @@
     "web": "https://www.chantaco.com",
     "phone": "+33 5 59 26 14 22",
     "email": "contact@chantaco.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

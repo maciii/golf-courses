@@ -30,31 +30,83 @@
     {
       "id": "white",
       "name": "White",
-      "par": 31,
-      "distance": 2028
+      "courseRating": 62.3,
+      "slopeRating": 116,
+      "par": 62,
+      "distance": 4056,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 119
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 31,
-      "distance": 1973
+      "courseRating": 61.8,
+      "slopeRating": 115,
+      "par": 62,
+      "distance": 3946,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 31,
-      "distance": 1827
+      "courseRating": 60.9,
+      "slopeRating": 113,
+      "par": 62,
+      "distance": 3654,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.9,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 64,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 31,
-      "distance": 1775
+      "courseRating": 63.5,
+      "slopeRating": 111,
+      "par": 62,
+      "distance": 3550,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 63.5,
+          "slopeRating": 111
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://le-golf-cap-malo.com/wp-content/uploads/2021/05/carte-score-golf-cap-malo-2021.pdf; delka je soucet jamek, karta tiskne Yellow 1972 m; chybi: CR a SR karta uvadi bez odpaliste (muzi 62,3/116, zeny 64/114), proto nejsou zapsane (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://le-golf-cap-malo.com/wp-content/uploads/2021/05/carte-score-golf-cap-malo-2021.pdf; delka je soucet jamek, karta tiskne Yellow 1972 m; chybi: CR a SR karta uvadi bez odpaliste (muzi 62,3/116, zeny 64/114), proto nejsou zapsane (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/cap-malo-le-golf (Cap Malo; etalonnage 2009, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.19679,
   "lon": -1.72013,
   "region": "Bretagne",
@@ -66,12 +118,5 @@
   "history": {
     "architect": "Yves Bureau",
     "source": "https://www.le-golf-cap-malo.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "CR a SR karta uvadi bez odpaliste (muzi 62,3/116, zeny 64/114), proto nejsou zapsane"
-    }
   }
 }

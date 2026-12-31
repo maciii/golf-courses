@@ -48,43 +48,111 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 75.6,
+      "slopeRating": 152,
       "par": 73,
-      "distance": 6200
+      "distance": 6200,
+      "ratings": {
+        "men": {
+          "courseRating": 75.6,
+          "slopeRating": 152
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.8,
+      "slopeRating": 146,
       "par": 73,
-      "distance": 5864
+      "distance": 5864,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 146
+        },
+        "women": {
+          "courseRating": 80,
+          "slopeRating": 152
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72.5,
+      "slopeRating": 143,
       "par": 73,
-      "distance": 5571
+      "distance": 5571,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 143
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 149
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 139,
       "par": 73,
-      "distance": 5142
+      "distance": 5142,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 132,
       "par": 73,
-      "distance": 4431
+      "distance": 4431,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 65,
+      "slopeRating": 121,
       "par": 73,
-      "distance": 4179
+      "distance": 4179,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.seignosse-golf.com/wp-content/uploads/sites/10/2023/01/golf-de-seignosse-carte-de-score-2022.pdf; karta 2022; oranzova odpaliste s jinymi pary nejsou zapsana; chybi: normy karta tiskne jen s desetinnym SR (napr. 75,59/151,9), proto nejsou zapsane (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.seignosse-golf.com/wp-content/uploads/sites/10/2023/01/golf-de-seignosse-carte-de-score-2022.pdf; karta 2022; oranzova odpaliste s jinymi pary nejsou zapsana; chybi: normy karta tiskne jen s desetinnym SR (napr. 75,59/151,9), proto nejsou zapsane (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-seignosse (Seignosse; etalonnage 2021, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.69174,
   "lon": -1.41379,
   "region": "Nouvelle-Aquitaine",
@@ -97,12 +165,5 @@
     "founded": 1989,
     "architect": "Robert von Hagge",
     "source": "karta klubu"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "normy karta tiskne jen s desetinnym SR (napr. 75,59/151,9), proto nejsou zapsane"
-    }
   }
 }

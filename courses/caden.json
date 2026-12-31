@@ -36,8 +36,21 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 35,
-      "distance": 2697
+      "courseRating": 69.3,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5394,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "blue",
@@ -48,13 +61,26 @@
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2285
+      "courseRating": 69.9,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 4570,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdecaden.com/wp-content/uploads/2025/04/TROU-1-GOLF-DE-CADEN.pdf; planky jamek; bila a zluta, modra a cervena hraji ze stejnych mist; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdecaden.com/wp-content/uploads/2025/04/TROU-1-GOLF-DE-CADEN.pdf; planky jamek; bila a zluta, modra a cervena hraji ze stejnych mist; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-caden (Caden; etalonnage 2013, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.65778,
   "lon": -2.25504,
   "region": "Bretagne",
@@ -66,7 +92,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

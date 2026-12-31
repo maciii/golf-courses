@@ -48,13 +48,25 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 62.6,
+      "slopeRating": 113,
       "par": 64,
-      "distance": 4071
+      "distance": 4071,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 65.9,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-toulouse-seilh/; chybi: delky jednotlivych jamek klub neuvadi, jen celkove, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-toulouse-seilh/; chybi: delky jednotlivych jamek klub neuvadi, jen celkove, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/ugolf-toulouse-seilh (Jaune; etalonnage 2007, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.682857,
   "lon": 1.353878,
   "region": "Occitanie",
@@ -62,11 +74,5 @@
     "web": "https://jouer.golf/golf/ugolf-toulouse-seilh/",
     "phone": "+33 5 62 13 14 14",
     "email": "contact.seilh@ugolf.eu"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

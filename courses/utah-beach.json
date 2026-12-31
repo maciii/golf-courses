@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5808
+      "distance": 5808,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5642
+      "distance": 5642,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5057
+      "distance": 5057,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.5,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4762
+      "distance": 4762,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-utahbeach.fr/wp-content/uploads/2013/09/Carte-score.pdf; karta 2013 (tehdy Golf de la Presqu'ile du Cotentin); CR a SR z karty nepouzity, uvadi necele hodnoty SR (napr. 129,27) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golf-utahbeach.fr/wp-content/uploads/2013/09/Carte-score.pdf; karta 2013 (tehdy Golf de la Presqu'ile du Cotentin); CR a SR z karty nepouzity, uvadi necele hodnoty SR (napr. 129,27) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-d-utah-beach (Fontenay sur Mer; etalonnage 2009, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.50324,
   "lon": -1.28207,
   "region": "Normandie",
