@@ -51,7 +51,13 @@
       "courseRating": 71.6,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5821
+      "distance": 5821,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,13 +65,25 @@
       "courseRating": 69.2,
       "slopeRating": 128,
       "par": 72,
-      "distance": 5448
+      "distance": 5448,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5172
+      "distance": 5172,
+      "ratings": {
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
@@ -73,12 +91,18 @@
       "courseRating": 71,
       "slopeRating": 126,
       "par": 72,
-      "distance": 4839
+      "distance": 4839,
+      "ratings": {
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-millstatt.at/holes1/; normy panske, cervena damske; karta 2021; modra bez normy, klub uvadi jen damskou (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golf-millstatt.at/holes1/; normy podle pohlavi v ratings; karta 2021 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 46.8193641,
   "lon": 13.5499254,
   "region": "Kärnten",

@@ -51,13 +51,25 @@
       "courseRating": 71.6,
       "slopeRating": 139,
       "par": 72,
-      "distance": 5545
+      "distance": 5545,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5046
+      "distance": 5046,
+      "ratings": {
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "red",
@@ -65,12 +77,18 @@
       "courseRating": 72.1,
       "slopeRating": 135,
       "par": 72,
-      "distance": 4520
+      "distance": 4520,
+      "ratings": {
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 135
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfclub-goldegg.com/wp-content/uploads/2025/07/Scorecard-Goldegg-Golfclub_4_print-2.pdf; normy panske, cervena damske; karta 2025; modra bez normy, uvedena hodnota odpovida damske (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfclub-goldegg.com/wp-content/uploads/2025/07/Scorecard-Goldegg-Golfclub_4_print-2.pdf; normy podle pohlavi v ratings; karta 2025 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.3093822,
   "lon": 13.0903608,
   "region": "Salzburg",

@@ -51,7 +51,13 @@
       "courseRating": 68.7,
       "slopeRating": 124,
       "par": 70,
-      "distance": 5426
+      "distance": 5426,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "blue",
@@ -59,7 +65,17 @@
       "courseRating": 67.4,
       "slopeRating": 118,
       "par": 70,
-      "distance": 5199
+      "distance": 5199,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
@@ -67,12 +83,22 @@
       "courseRating": 68.3,
       "slopeRating": 114,
       "par": 70,
-      "distance": 4458
+      "distance": 4458,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gcbockfliess.at/anlage/golfplatz/; normy panske, cervena damske (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gcbockfliess.at/anlage/golfplatz/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 48.3285102,
   "lon": 16.5781411,
   "region": "Niederösterreich",

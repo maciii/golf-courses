@@ -51,7 +51,13 @@
       "courseRating": 74.3,
       "slopeRating": 132,
       "par": 73,
-      "distance": 6404
+      "distance": 6404,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,13 @@
       "courseRating": 72.9,
       "slopeRating": 132,
       "par": 73,
-      "distance": 6178
+      "distance": 6178,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,34 +79,80 @@
       "courseRating": 71.4,
       "slopeRating": 128,
       "par": 73,
-      "distance": 5926
+      "distance": 5926,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "black",
       "name": "Black",
       "par": 73,
-      "distance": 5731
+      "distance": 5731,
+      "ratings": {
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.6,
-      "slopeRating": 122,
+      "courseRating": 74.4,
+      "slopeRating": 133,
       "par": 73,
-      "distance": 5418
+      "distance": 5418,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "courseRating": 67.4,
-      "slopeRating": 119,
+      "courseRating": 72.9,
+      "slopeRating": 128,
       "par": 73,
-      "distance": 5195
+      "distance": 5195,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu 2016; normy panske (Herren), cerne odpaliste ma na karte jen damskou normu; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "attribution": "Scorekarta klubu: https://www.colonygolf.com/images/webgrafik/pdf/Scorekarte_Ost_2016.pdf; karta 2016, normy z tabulky klubu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.0585103,
   "lon": 16.4451954,
-  "region": "Niederösterreich"
+  "region": "Niederösterreich",
+  "contact": {
+    "web": "https://www.colonygolf.com/",
+    "phone": "+43 2235 870550",
+    "email": "club@colonygolf.com"
+  },
+  "history": {
+    "architect": "Rossknecht / Erhardt",
+    "source": "https://www.colonygolf.com/de/golf/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

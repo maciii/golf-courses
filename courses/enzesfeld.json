@@ -31,7 +31,13 @@
       "courseRating": 72.7,
       "slopeRating": 130,
       "par": 72,
-      "distance": 6061
+      "distance": 6061,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,17 @@
       "courseRating": 71.6,
       "slopeRating": 126,
       "par": 72,
-      "distance": 5858
+      "distance": 5858,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "blue",
@@ -47,15 +63,35 @@
       "courseRating": 69,
       "slopeRating": 122,
       "par": 72,
-      "distance": 5370
+      "distance": 5370,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.4,
-      "slopeRating": 121,
+      "courseRating": 73.5,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5268
+      "distance": 5268,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,9 +114,15 @@
     12,
     18
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Normy z tabulky klubu: https://www.gcenzesfeld.at/platz/course-handicap-tabelle/; pary, stroke index a delky z CGF, scorekarta na webu klubu neni (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.9221518,
   "lon": 16.1408398,
-  "region": "Niederösterreich"
+  "region": "Niederösterreich",
+  "contact": {
+    "web": "https://www.gcenzesfeld.at/",
+    "phone": "+43 2256 81272",
+    "email": "golfclub@gcenzesfeld.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

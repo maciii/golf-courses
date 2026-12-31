@@ -51,7 +51,13 @@
       "courseRating": 72.7,
       "slopeRating": 129,
       "par": 72,
-      "distance": 6095
+      "distance": 6095,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 71.4,
       "slopeRating": 128,
       "par": 72,
-      "distance": 5864
+      "distance": 5864,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,7 +83,17 @@
       "courseRating": 68.7,
       "slopeRating": 119,
       "par": 72,
-      "distance": 5400
+      "distance": 5400,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
@@ -75,12 +101,22 @@
       "courseRating": 72.2,
       "slopeRating": 125,
       "par": 72,
-      "distance": 5064
+      "distance": 5064,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-donau.at/anlage/championship-course/; normy panske, cervena damske (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclub-donau.at/anlage/championship-course/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 48.3320656,
   "lon": 14.0719113,
   "region": "Oberösterreich",

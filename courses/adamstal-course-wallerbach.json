@@ -17,60 +17,120 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "par": 70,
+      "distance": 4608,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
       "id": "white",
       "name": "White",
-      "courseRating": 34.2,
-      "slopeRating": 132,
-      "par": 35,
-      "distance": 2669
+      "courseRating": 69.5,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5338,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 33.6,
+      "courseRating": 67.7,
       "slopeRating": 126,
-      "par": 35,
-      "distance": 2476
+      "par": 70,
+      "distance": 4952,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 32.9,
-      "slopeRating": 117,
-      "par": 35,
-      "distance": 2311
+      "courseRating": 66.5,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 4700,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 34.9,
-      "slopeRating": 119,
-      "par": 35,
-      "distance": 2183
+      "courseRating": 69.8,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4366,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 117
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "courseRating": 33.6,
+      "courseRating": 67.5,
       "slopeRating": 114,
-      "par": 35,
-      "distance": 2019
+      "par": 70,
+      "distance": 4038,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "strokeIndex": [
-    7,
+    13,
+    17,
     9,
-    5,
-    2,
-    4,
     3,
-    8,
+    7,
+    5,
+    15,
     1,
-    6
+    11
   ],
   "lat": 47.962366,
   "lon": 15.799233,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard",
-  "region": "Niederösterreich"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.adamstal.at/wp-content/uploads/2020/04/Birdie_Book_Wallerbach-Course.pdf; normy a delky plati pro dve kola, drive polovicni hodnoty (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "region": "Niederösterreich",
+  "contact": {
+    "web": "https://www.adamstal.at/",
+    "phone": "+43 2764 3500",
+    "email": "info@adamstal.at"
+  },
+  "history": {
+    "founded": 1994,
+    "architect": "Jeff Howes",
+    "notes": "1994 devět jamek, 1998 rozšíření na osmnáct, 2006 dokončeno 27 jamek.",
+    "source": "https://www.adamstal.at/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

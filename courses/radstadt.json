@@ -31,7 +31,13 @@
       "courseRating": 71.2,
       "slopeRating": 129,
       "par": 72,
-      "distance": 5962
+      "distance": 5962,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,23 +45,53 @@
       "courseRating": 70.6,
       "slopeRating": 127,
       "par": 72,
-      "distance": 5868
+      "distance": 5868,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "courseRating": 67.6,
-      "slopeRating": 115,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5277
+      "distance": 5277,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 67,
-      "slopeRating": 115,
+      "courseRating": 72,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5092
+      "distance": 5092,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,14 +109,20 @@
     17,
     13,
     9,
-    5,
     7,
+    5,
     3,
     11
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://radstadtgolf.at/scorecard (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.3733651,
   "lon": 13.4754456,
-  "region": "Salzburg"
+  "region": "Salzburg",
+  "contact": {
+    "web": "https://radstadtgolf.at/",
+    "phone": "+43 6452 5111",
+    "email": "info@radstadtgolf.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

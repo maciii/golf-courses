@@ -31,64 +31,106 @@
       "courseRating": 72.6,
       "slopeRating": 128,
       "par": 71,
-      "distance": 5106
+      "distance": 5147
     },
     {
       "id": "white",
       "name": "White",
       "courseRating": 71.3,
-      "slopeRating": 124,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5868
+      "distance": 5863,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 69.2,
-      "slopeRating": 127,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5516
+      "distance": 5530,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 67.9,
-      "slopeRating": 124,
+      "courseRating": 66.9,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 5281
+      "distance": 5285,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.3,
-      "slopeRating": 123,
+      "courseRating": 70,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 4780
+      "distance": 4793,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "strokeIndex": [
-    8,
-    16,
-    10,
-    18,
-    4,
-    14,
-    6,
-    12,
-    2,
-    5,
-    17,
-    7,
     13,
+    17,
+    15,
+    11,
     3,
     9,
-    11,
-    15,
-    1
+    5,
+    7,
+    1,
+    10,
+    18,
+    6,
+    14,
+    4,
+    8,
+    12,
+    16,
+    2
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.schladming-golf.at/wp-content/uploads/2023/05/Birdiebook.pdf; normy z tabulky klubu 2023; norma cerne neni v tabulce, ponechan starsi udaj bez pohlavi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.4087131,
   "lon": 13.743866,
-  "region": "Steiermark"
+  "region": "Steiermark",
+  "contact": {
+    "web": "https://www.schladming-golf.at/",
+    "phone": "+43 3686 2630",
+    "email": "gccschladming@golf.at"
+  },
+  "history": {
+    "architect": "Bernhard Langer",
+    "source": "https://www.schladming-golf.at/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

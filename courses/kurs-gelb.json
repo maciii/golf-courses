@@ -1,6 +1,6 @@
 {
   "id": "kurs-gelb",
-  "name": "Kurs Gelb",
+  "name": "Loipersdorf - Gelb/Rot",
   "club": "Thermengolf Loipersdorf",
   "country": "AT",
   "holeCount": 18,
@@ -26,12 +26,68 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.6,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6253,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 71,
-      "slopeRating": 126,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5982
+      "distance": 5976,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.8,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5546,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5197,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -56,7 +112,19 @@
   ],
   "lat": 47.005569,
   "lon": 16.140651,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard",
-  "region": "Steiermark"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.thermengolf.at/anlage/kurs-gelb-rot/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "region": "Steiermark",
+  "contact": {
+    "web": "https://www.thermengolf.at/",
+    "phone": "+43 3382 8533",
+    "email": "office@thermengolf.at"
+  },
+  "history": {
+    "founded": 1988,
+    "architect": "Herwig Zisser",
+    "notes": "Klub uvádí založení 1988/1989, přestavba 1999/2000: Hans Georg Erhardt.",
+    "source": "https://www.thermengolf.at/anlage/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

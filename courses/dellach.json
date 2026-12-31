@@ -51,7 +51,13 @@
       "courseRating": 70.3,
       "slopeRating": 134,
       "par": 71,
-      "distance": 5604
+      "distance": 5604,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "blue",
@@ -59,7 +65,13 @@
       "courseRating": 68.5,
       "slopeRating": 132,
       "par": 71,
-      "distance": 5299
+      "distance": 5299,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
@@ -67,7 +79,13 @@
       "courseRating": 72.3,
       "slopeRating": 130,
       "par": 71,
-      "distance": 5017
+      "distance": 5017,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "orange",
@@ -75,12 +93,18 @@
       "courseRating": 70.6,
       "slopeRating": 127,
       "par": 71,
-      "distance": 4750
+      "distance": 4750,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://kgcdellach.at/docs/HCP-Liste_1-18_Druck-2.pdf; normy panske, cervena a oranzova damske (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kgcdellach.at/docs/HCP-Liste_1-18_Druck-2.pdf; normy podle pohlavi v ratings (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 46.6190616,
   "lon": 14.1100439,
   "region": "Kärnten",

@@ -28,34 +28,66 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.9,
-      "slopeRating": 123,
+      "courseRating": 73.1,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6089
+      "distance": 6089,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.7,
-      "slopeRating": 121,
+      "courseRating": 71.2,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5854
+      "distance": 5854,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.1,
-      "slopeRating": 127,
+      "courseRating": 68.9,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5421
+      "distance": 5421,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.4,
-      "slopeRating": 124,
+      "courseRating": 73,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5151
+      "distance": 5151,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,9 +110,15 @@
     2,
     4
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://gcschoenfeld.at/scorecard (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.2731351,
   "lon": 16.7884954,
-  "region": "Niederösterreich"
+  "region": "Niederösterreich",
+  "contact": {
+    "web": "https://gcschoenfeld.at/",
+    "phone": "+43 2213 20630",
+    "email": "office@gcschoenfeld.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

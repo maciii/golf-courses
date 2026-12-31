@@ -31,7 +31,13 @@
       "courseRating": 72.8,
       "slopeRating": 135,
       "par": 71,
-      "distance": 6092
+      "distance": 6092,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,15 +45,35 @@
       "courseRating": 70.9,
       "slopeRating": 135,
       "par": 71,
-      "distance": 5663
+      "distance": 5663,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.8,
-      "slopeRating": 134,
+      "courseRating": 68.8,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5340
+      "distance": 5340,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +81,17 @@
       "courseRating": 72.4,
       "slopeRating": 131,
       "par": 71,
-      "distance": 4912
+      "distance": 4912,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "orange",
@@ -63,7 +99,17 @@
       "courseRating": 69.4,
       "slopeRating": 122,
       "par": 71,
-      "distance": 4505
+      "distance": 4505,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -86,9 +132,20 @@
     10,
     6
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.eichenheim.com/wp-content/uploads/2019/04/Eichenheim-Birdiebook_v3.pdf; birdiebook 2019 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.4281567,
   "lon": 12.4159126,
-  "region": "Tirol"
+  "region": "Tirol",
+  "contact": {
+    "web": "https://www.eichenheim.com/",
+    "phone": "+43 5356 66615560",
+    "email": "info@eichenheim.com"
+  },
+  "history": {
+    "founded": 2000,
+    "architect": "Kyle Phillips",
+    "source": "https://www.eichenheim.com/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

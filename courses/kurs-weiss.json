@@ -1,6 +1,6 @@
 {
   "id": "kurs-weiss",
-  "name": "Kurs Weiss",
+  "name": "Loipersdorf - Weiß/Gelb",
   "club": "Thermengolf Loipersdorf",
   "country": "AT",
   "holeCount": 18,
@@ -14,24 +14,80 @@
     3,
     4,
     4,
+    4,
+    4,
+    4,
+    3,
     5,
     4,
     3,
     4,
-    5,
-    4,
-    3,
-    4,
-    4
+    5
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.8,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6282,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.8,
-      "slopeRating": 126,
+      "courseRating": 71.1,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 6116
+      "distance": 5980,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5556,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5149,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -44,19 +100,31 @@
     13,
     7,
     9,
-    6,
     4,
+    10,
+    6,
+    14,
     16,
     2,
-    12,
-    18,
-    14,
     8,
-    10
+    18,
+    12
   ],
   "lat": 47.005569,
   "lon": 16.140651,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard",
-  "region": "Steiermark"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.thermengolf.at/anlage/kurs-weiss-gelb/; drive slozeno z jinych devitek podle Golfshotu, opraveno podle klubu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "region": "Steiermark",
+  "contact": {
+    "web": "https://www.thermengolf.at/",
+    "phone": "+43 3382 8533",
+    "email": "office@thermengolf.at"
+  },
+  "history": {
+    "founded": 1988,
+    "architect": "Herwig Zisser",
+    "notes": "Klub uvádí založení 1988/1989, přestavba 1999/2000: Hans Georg Erhardt.",
+    "source": "https://www.thermengolf.at/anlage/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

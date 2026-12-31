@@ -34,7 +34,17 @@
       "slopeRating": 105,
       "par": 66,
       "distance": 4310,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 104
+        }
+      }
     },
     {
       "id": "red",
@@ -43,12 +53,22 @@
       "slopeRating": 102,
       "par": 66,
       "distance": 3850,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 93
+        },
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 102
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.grazergolf.at/anlage/kurs-steinfeld/; normy panske, cervena damske (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.grazergolf.at/anlage/kurs-steinfeld/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.0552933,
   "lon": 15.3579539,
   "region": "Steiermark",

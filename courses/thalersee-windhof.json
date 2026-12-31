@@ -51,7 +51,17 @@
       "courseRating": 69.9,
       "slopeRating": 125,
       "par": 72,
-      "distance": 5466
+      "distance": 5466,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
@@ -59,7 +69,17 @@
       "courseRating": 67.3,
       "slopeRating": 121,
       "par": 72,
-      "distance": 4973
+      "distance": 4973,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
@@ -67,12 +87,22 @@
       "courseRating": 71.4,
       "slopeRating": 124,
       "par": 72,
-      "distance": 4774
+      "distance": 4774,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.grazergolf.at/anlage/kurs-windhof/; normy panske, cervena damske (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.grazergolf.at/anlage/kurs-windhof/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.067587,
   "lon": 15.3622588,
   "region": "Steiermark",

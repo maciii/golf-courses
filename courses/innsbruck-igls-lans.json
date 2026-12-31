@@ -51,7 +51,17 @@
       "courseRating": 64.9,
       "slopeRating": 115,
       "par": 66,
-      "distance": 4565
+      "distance": 4565,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
@@ -59,12 +69,22 @@
       "courseRating": 66.9,
       "slopeRating": 115,
       "par": 66,
-      "distance": 4094
+      "distance": 4094,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 115
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-innsbruck-igls.at/wp-content/uploads/scorekarte_2026_lans_1-1.pdf; normy panske, cervena damske; karta 2026; 9 jamek hranych dvakrat, jamky 3/12 a 6/15 maji jiny par a delku, proto zapsano jako 18 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclub-innsbruck-igls.at/wp-content/uploads/scorekarte_2026_lans_1-1.pdf; normy podle pohlavi v ratings; karta 2026; 9 jamek hranych dvakrat, jamky 3/12 a 6/15 maji jiny par a delku, proto zapsano jako 18 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.2448755,
   "lon": 11.4287879,
   "region": "Tirol",

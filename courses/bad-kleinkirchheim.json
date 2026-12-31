@@ -51,7 +51,13 @@
       "courseRating": 72.1,
       "slopeRating": 126,
       "par": 72,
-      "distance": 6006
+      "distance": 6006,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,13 +65,25 @@
       "courseRating": 70.5,
       "slopeRating": 126,
       "par": 72,
-      "distance": 5700
+      "distance": 5700,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5212
+      "distance": 5212,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "red",
@@ -73,12 +91,18 @@
       "courseRating": 71.8,
       "slopeRating": 122,
       "par": 72,
-      "distance": 4997
+      "distance": 4997,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.seeundberg.at/user_upload_BKK/user_upload/Dokumente/Prospekte/Scorecard_Golf_BKK.pdf; normy panske, cervena damske; karta 2022; modra bez normy, klub uvadi jen damskou (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.seeundberg.at/user_upload_BKK/user_upload/Dokumente/Prospekte/Scorecard_Golf_BKK.pdf; normy podle pohlavi v ratings; karta 2022 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 46.8145788,
   "lon": 13.8250566,
   "region": "Kärnten",

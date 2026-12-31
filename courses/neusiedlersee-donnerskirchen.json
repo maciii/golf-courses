@@ -51,7 +51,13 @@
       "courseRating": 72.9,
       "slopeRating": 130,
       "par": 72,
-      "distance": 6163
+      "distance": 6163,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,13 +65,25 @@
       "courseRating": 71.8,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5957
+      "distance": 5957,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5479
+      "distance": 5479,
+      "ratings": {
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "red",
@@ -73,12 +91,18 @@
       "courseRating": 73.9,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5285
+      "distance": 5285,
+      "ratings": {
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gcdonnerskirchen.at/anlage/golfplatz/; normy panske, cervena damske; modra bez normy, klub uvadi jen damskou (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gcdonnerskirchen.at/anlage/golfplatz/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.8809268,
   "lon": 16.6648855,
   "region": "Burgenland",

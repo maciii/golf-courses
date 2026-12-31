@@ -51,7 +51,17 @@
       "courseRating": 66.3,
       "slopeRating": 124,
       "par": 69,
-      "distance": 4765
+      "distance": 4765,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "red",
@@ -59,12 +69,22 @@
       "courseRating": 68,
       "slopeRating": 118,
       "par": 69,
-      "distance": 4237
+      "distance": 4237,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.roemergolf.at/anlage/panorama-kurs/; normy panske, cervena damske (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.roemergolf.at/anlage/panorama-kurs/; normy podle pohlavi v ratings (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.8584697,
   "lon": 13.1923948,
   "region": "Salzburg",

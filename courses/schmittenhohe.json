@@ -28,67 +28,115 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.5,
+      "courseRating": 73.2,
       "slopeRating": 126,
       "par": 72,
-      "distance": 6262
+      "distance": 6262,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 71.5,
+      "courseRating": 72,
       "slopeRating": 123,
       "par": 72,
-      "distance": 5980
+      "distance": 5980,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 69.7,
-      "slopeRating": 121,
+      "courseRating": 70.1,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5638
+      "distance": 5638,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 73.9,
-      "slopeRating": 124,
+      "courseRating": 73.7,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5378
+      "distance": 5253,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "courseRating": 71.3,
+      "courseRating": 71.7,
       "slopeRating": 117,
       "par": 72,
-      "distance": 4951
+      "distance": 4951,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 117
+        }
+      }
     }
   ],
   "strokeIndex": [
-    10,
-    8,
-    18,
-    2,
-    12,
-    16,
-    6,
-    14,
-    4,
-    3,
-    17,
+    7,
     5,
-    11,
-    15,
-    9,
-    13,
+    17,
     1,
-    7
+    9,
+    11,
+    13,
+    15,
+    3,
+    4,
+    14,
+    10,
+    16,
+    18,
+    12,
+    8,
+    2,
+    6
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.golf-zellamsee.at/pdf/Birdiebook_GC_Zell_Schmitten_105x148mm_Homepage.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.287859,
   "lon": 12.7742678,
-  "region": "Salzburg"
+  "region": "Salzburg",
+  "contact": {
+    "web": "https://www.golf-zellamsee.at/",
+    "phone": "+43 6542 561610",
+    "email": "welcome@golf-zellamsee.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }
