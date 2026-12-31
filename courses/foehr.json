@@ -1,0 +1,128 @@
+{
+  "id": "foehr",
+  "name": "Föhr",
+  "club": "Golf Club Föhr",
+  "country": "DE",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "rot",
+      "name": "Rot",
+      "holeCount": 9,
+      "startHole": 1,
+      "tees": [
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 3044
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2475
+        }
+      ]
+    },
+    {
+      "id": "blau",
+      "name": "Blau",
+      "holeCount": 9,
+      "startHole": 10,
+      "tees": [
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 3003
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2508
+        }
+      ]
+    },
+    {
+      "id": "gelb",
+      "name": "Gelb",
+      "holeCount": 9,
+      "startHole": 19,
+      "tees": [
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2949
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2490
+        }
+      ]
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.golfclubfoehr.de/wp-content/uploads/2026/04/gcf_platz_rot_01.jpg; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary z planku jednotlivych jamek (birdiebook) na webu klubu; 27 jamek ve trech devitkach, soucty jamek se od delek na webu (3022, 3019 a 2954 m) mirne lisi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 54.68799,
+  "lon": 8.51955,
+  "region": "Schleswig-Holstein",
+  "contact": {
+    "web": "https://www.golfclubfoehr.de",
+    "email": "info@golfclubfoehr.de"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "not-published"
+    }
+  }
+}
