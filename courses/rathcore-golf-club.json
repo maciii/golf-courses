@@ -70,30 +70,66 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.1,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5994
+      "distance": 5994,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 71.2,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5777
+      "distance": 5777,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.6,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5494
+      "distance": 5494,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.8,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4866
+      "distance": 4866,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.rathcoregolfclub.ie/images/scorecard2020.jpg; delky prevedeny z yardu; karta 2020 uvadi jen SSS, ne Course Rating (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://www.rathcoregolfclub.ie/images/scorecard2020.jpg; delky prevedeny z yardu; normy: tabulky klubu platne od ledna 2025, https://www.rathcoregolfclub.ie/images/banners/whs/whs-white2025a.jpg (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 53.4482925,
   "lon": -6.8343491,
@@ -101,11 +137,5 @@
   "contact": {
     "web": "https://www.rathcoregolfclub.ie",
     "phone": "+353469541883"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

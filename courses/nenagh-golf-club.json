@@ -90,30 +90,66 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 72.4,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 6068
+      "distance": 6068,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.7,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5877
+      "distance": 5877,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 70.0,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5570
+      "distance": 5570,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 73.2,
+      "slopeRating": 132,
       "par": 73,
-      "distance": 5110
+      "distance": 5110,
+      "ratings": {
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 132,
+          "par": 73
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://nenaghgolfclub.ie/scorecard/; jednotku stranka neuvadi, delky odpovidaji metrum (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://nenaghgolfclub.ie/scorecard/; jednotku stranka neuvadi, delky odpovidaji metrum; normy: tabulky klubu platne od 2. 9. 2024, https://nenaghgolfclub.ie/handicap-charts (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 52.9044306,
   "lon": -8.1283346,
@@ -122,11 +158,5 @@
     "web": "https://nenaghgolfclub.ie",
     "phone": "+3536731476",
     "email": "nenaghgolfclub@gmail.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

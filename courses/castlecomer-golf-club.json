@@ -90,30 +90,66 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 73.5,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 6180
+      "distance": 6180,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.1,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5920
+      "distance": 5920,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 70.6,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5632
+      "distance": 5632,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.8,
+      "slopeRating": 125,
       "par": 74,
-      "distance": 5017
+      "distance": 5017,
+      "ratings": {
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 125,
+          "par": 74
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://castlecomergolf.ie/wp-content/uploads/2020/06/Score-card-Castlecomer.pdf; karta uvadi jen SSS, ne Course Rating (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://castlecomergolf.ie/wp-content/uploads/2020/06/Score-card-Castlecomer.pdf; normy: tabulky klubu platne od 1. 4. 2026, https://castlecomergolf.ie/wp-content/uploads/2026/04/WHS_2026_04_01-WHITE.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 52.8005939,
   "lon": -7.2031159,
@@ -122,11 +158,5 @@
     "web": "https://www.castlecomergolf.ie",
     "phone": "+353564441139",
     "email": "info@castlecomergolf.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

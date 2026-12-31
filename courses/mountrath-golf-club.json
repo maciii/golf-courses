@@ -90,24 +90,51 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 5735
+      "distance": 5735,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 69.0,
+      "slopeRating": 123,
       "par": 71,
-      "distance": 5473
+      "distance": 5473,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 124,
       "par": 73,
-      "distance": 4838
+      "distance": 4838,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 124,
+          "par": 73
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.mountrathgolfclub.ie/wp-content/uploads/sites/3767/2014/12/Scorecard-Inside-2019.jpg; karta 2019 uvadi jen SSS, ne Course Rating (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://www.mountrathgolfclub.ie/wp-content/uploads/sites/3767/2014/12/Scorecard-Inside-2019.jpg; normy: tabulky klubu platne od 3. 5. 2024, https://www.mountrathgolfclub.ie/wp-content/uploads/sites/3767/2024/05/Mountrath-Golf-Club-Gents-White-Tees.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 52.9779951,
   "lon": -7.4839751,
@@ -116,11 +143,5 @@
     "web": "http://www.mountrathgolfclub.ie",
     "phone": "+353578732558",
     "email": "mountrathgc@gmail.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
