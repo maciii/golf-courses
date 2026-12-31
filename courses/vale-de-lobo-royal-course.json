@@ -1,7 +1,7 @@
 {
   "id": "vale-de-lobo-royal-course",
-  "name": "Vale de Lobo - Royal Course",
-  "club": "Vale de Lobo",
+  "name": "Vale do Lobo - Royal Course",
+  "club": "Vale do Lobo",
   "holeCount": 18,
   "pars": [
     5,
@@ -27,34 +27,66 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.9,
-      "slopeRating": 133,
       "par": 72,
-      "distance": 6059
+      "distance": 6059,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 133
+        }
+      },
+      "courseRating": 72.7,
+      "slopeRating": 133
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 71.3,
-      "slopeRating": 129,
       "par": 72,
-      "distance": 5677
+      "distance": 5677,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 140
+        }
+      },
+      "courseRating": 70.7,
+      "slopeRating": 129
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 77.6,
-      "slopeRating": 140,
-      "par": 73,
-      "distance": 5677
+      "par": 72,
+      "distance": 5677,
+      "ratings": {
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 140
+        }
+      },
+      "courseRating": 76.4,
+      "slopeRating": 140
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.6,
-      "slopeRating": 129,
-      "par": 73,
-      "distance": 4909
+      "par": 72,
+      "distance": 4909,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 129
+        }
+      },
+      "courseRating": 71.6,
+      "slopeRating": 129
     }
   ],
   "strokeIndex": [
@@ -78,5 +110,14 @@
     12
   ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "Ceska golfova federace current scorecard; doplneno: normy z tabulky klubu platne do 2028 https://www.valedolobo.com/wp-content/uploads/2024/04/2024_Golf_Handicaps_RGC.pdf; modra odpaliste jsou zluta pro zeny (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "country": "PT",
+  "lat": 37.05335,
+  "lon": -8.05576,
+  "region": "Algarve",
+  "contact": {
+    "web": "https://www.valedolobo.com/en/golf/",
+    "phone": "+351 289 353 465"
+  },
+  "updatedAt": "2026-12-31T00:00:00.000Z"
 }
