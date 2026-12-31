@@ -1,0 +1,108 @@
+{
+  "id": "hallamshire-golf-club",
+  "name": "Hallamshire Golf Club",
+  "club": "Hallamshire Golf Club",
+  "country": "GB",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    1,
+    7,
+    17,
+    11,
+    15,
+    5,
+    13,
+    4,
+    8,
+    18,
+    6,
+    12,
+    10,
+    2,
+    16,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.1,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5998,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 131,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5816
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.3,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5482,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 124,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 5251
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.hallamshiregolfclub.co.uk/course/course-overview/; pohlavi u norem porovnano s England Golf: https://www.englandgolf.org/club-detail?clubId=100748; par muzu na jamkach 14 je podle karty klubu, England Golf ho uvadi jinak; stroke index muzu je podle karty klubu, England Golf ho uvadi jinak; pary se na karte lisi i podle barvy odpaliste, u odpalist plati jejich vlastni celkovy par; chybi: CR a SR odpalist White, Red (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 53.375163,
+  "lon": -1.552067,
+  "region": "South Yorkshire",
+  "contact": {
+    "web": "https://www.hallamshiregolfclub.co.uk",
+    "phone": "+44 114 230 2153"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "odpaliste White, Red"
+    }
+  }
+}
