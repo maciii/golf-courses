@@ -1,0 +1,151 @@
+{
+  "id": "bollnas-golfklubb",
+  "name": "Bollnäs Golfklubb",
+  "club": "Bollnäs Golfklubb",
+  "country": "SE",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    15,
+    13,
+    11,
+    1,
+    17,
+    3,
+    9,
+    14,
+    4,
+    12,
+    18,
+    10,
+    2,
+    16,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.3,
+      "slopeRating": 135,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5757,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5197,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.7,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4463,
+      "ratings": {
+        "men": {
+          "courseRating": 63.9,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 113
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 66.4,
+      "slopeRating": 106,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 106
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://bollnasgk.com/wp-content/uploads/2026/07/GK-T.pdf; normy: https://bollnasgk.com/slope/ (hodnoceni 2018-06-26); bilou a oranzovou karta nema, delky jamek 1 az 17 jsou z planu Caddee na webu klubu; ten ma jamku 18 docasne jako par 3 (97 m), jeji delka z bile a oranzove proto chybi a celkova delka je prazdna (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 61.2579732,
+  "lon": 16.5369102,
+  "region": "Gävleborg",
+  "contact": {
+    "web": "https://bollnasgk.com",
+    "phone": "+46 278 65 05 40",
+    "email": "info@bollnasgk.com"
+  },
+  "history": {
+    "founded": 1963,
+    "source": "https://bollnasgk.com/"
+  },
+  "gaps": {
+    "distance": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "bílá a oranžová: chybí běžná délka jamky 18"
+    }
+  }
+}
