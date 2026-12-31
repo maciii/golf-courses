@@ -26,12 +26,86 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.1,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6262,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 71.7,
       "slopeRating": 124,
       "par": 72,
-      "distance": 5993
+      "distance": 5994,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5650,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 5625,
+      "ratings": {
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5289,
+      "ratings": {
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 71.9,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5030,
+      "ratings": {
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -56,13 +130,35 @@
   ],
   "lat": 48.998923,
   "lon": 15.048764,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard; web klubu blokuje automaticke cteni (overeno 2026-12-31)",
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2024: https://www.golfresort.at/wp-content/uploads/2024/09/scorecard-waldviertel-2024.pdf (overeno v prohlizeci 2026-12-31); klub uvadi bilou, zlutou a modrou jen pro muze, cernou, cervenou a oranzovou jen pro zeny; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "region": "Niederösterreich",
   "contact": {
     "web": "https://www.golfresort.at/",
     "phone": "+43 2865 84410",
     "email": "golf@golfresort.at"
   },
-  "updatedAt": "2026-12-31T20:00:00.000Z"
+  "updatedAt": "2026-12-31T19:26:27.000Z",
+  "women": {
+    "strokeIndex": [
+      9,
+      3,
+      5,
+      13,
+      11,
+      7,
+      1,
+      17,
+      15,
+      14,
+      10,
+      2,
+      18,
+      4,
+      6,
+      12,
+      8,
+      16
+    ]
+  }
 }
