@@ -71,7 +71,7 @@ writeFileSync(
       builtAt: new Date().toISOString(),
       courses: index.length,
       license: 'ODbL-1.0',
-      source: 'https://github.com/maciii/golfgames-courses',
+      source: 'https://github.com/maciii/golf-courses',
     },
     null,
     2,

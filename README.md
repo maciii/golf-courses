@@ -8,7 +8,7 @@ Je to **samostatný projekt**, protože data mají jiný životní cyklus než
 aplikace. Hřiště se mění po měsících (typicky přenormováním), aplikace po
 dnech. Katalog se proto aktualizuje bez nasazování aplikace a naopak.
 
-**Publikovaný katalog:** https://maciii.github.io/golfgames-courses/
+**Publikovaný katalog:** https://courses.fairsome.golf/
 
 ## Obsah
 
