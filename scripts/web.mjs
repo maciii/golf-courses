@@ -20,7 +20,8 @@ import { createHash } from 'node:crypto'
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { jazyk, LANGS, nacti } from './web/data.mjs'
-import { stranky } from './web/stranky.mjs'
+import { obrazekPolohy } from './web/poloha.mjs'
+import { nastaveniJazyka, stranky } from './web/stranky.mjs'
 
 /** Statický hosting neumí odpovědět 301, vyhledávače berou okamžité obnovení stejně. */
 const odkazJinam = (href, canonical) =>
@@ -68,6 +69,17 @@ export function sestavWeb(root, distDir) {
   const hash = createHash('sha256')
   for (const name of [...scripts, 'app.css', 'katalog.json', 'geo/regiony.json', 'geo/zeme.json']) {
     hash.update(readFileSync(join(assets, name)))
+  }
+  mkdirSync(join(assets, 'jazyk'))
+  for (const lang of Object.keys(LANGS)) {
+    const text = nastaveniJazyka({ ...data, l: jazyk(lang, data.texts[lang]) })
+    hash.update(text)
+    writeFileSync(join(assets, 'jazyk', `${lang}.js`), text)
+  }
+  mkdirSync(join(assets, 'poloha'))
+  for (const course of data.courses) {
+    const picture = obrazekPolohy(data, course)
+    if (picture) writeFileSync(join(assets, 'poloha', `${course.id}.svg`), picture)
   }
   const version = hash.digest('hex').slice(0, 8)
   // Moduly se importují navzájem, takže otisk patří i do jejich importů.
