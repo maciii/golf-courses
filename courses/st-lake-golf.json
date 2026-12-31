@@ -1,0 +1,85 @@
+{
+  "id": "st-lake-golf",
+  "name": "St. Lake Golf",
+  "club": "St. Lake Golf Club",
+  "country": "FI",
+  "region": "Pohjois-Pohjanmaa",
+  "lat": 63.6394,
+  "lon": 26.042,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    15,
+    5,
+    9,
+    17,
+    7,
+    3,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2772
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.7,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5196,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 4732,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.lakegolf.fi",
+    "phone": "+358 41 317 4558",
+    "email": "st@lakegolf.fi"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.lakegolf.fi/www/ (planky jamek); normy: tamtez; jamka 9 ma na webu HCP 14/15 a jamka 3 15/16; cislo 15 je tam dvakrat, u jamky 9 ulozeno 13 jako jedine volne liche (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybí u odpališť White"
+    }
+  },
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
