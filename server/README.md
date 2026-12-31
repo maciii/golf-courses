@@ -27,14 +27,15 @@ zůstává v gitu: server do něj nepíše, schválený návrh jen předá jako 
 3. Ve složce `server/`:
 
    ```bash
-   npx wrangler d1 create fairsome-courses        # vypsané database_id patří do wrangler.toml
+   npx wrangler login
+   npx wrangler d1 create fairsome-courses --jurisdiction=eu   # vypsané database_id patří do wrangler.toml
    npx wrangler d1 execute DB --remote --file schema.sql
+   npx wrangler deploy
    npx wrangler secret put ADMIN_EMAILS
    npx wrangler secret put GITHUB_TOKEN
-   npx wrangler deploy
    ```
 
-   Nasazení patří do účtu Cloudflare, který spravuje doménu `fairsome.golf`: samo
+   Uložení dat v EU jde zvolit jen při založení databáze. Nasazení patří do účtu Cloudflare, který spravuje doménu `fairsome.golf`: samo
    založí adresu `courses-api.fairsome.golf`. Záznamu `courses` se to nedotkne.
 
 4. Do `web/config.json` doplnit `ucet`. Nastavení Firebase pro web není tajné:
