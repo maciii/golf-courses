@@ -1,7 +1,7 @@
 {
   "id": "skalica",
   "name": "Skalica",
-  "club": "Valtický Golfový Klub",
+  "club": "Golf Club Skalica",
   "country": "SK",
   "holeCount": 18,
   "pars": [
@@ -28,42 +28,84 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 74.2,
-      "slopeRating": 132,
+      "courseRating": 77.1,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 6565
+      "distance": 6565,
+      "ratings": {
+        "men": {
+          "courseRating": 77.1,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.1,
-      "slopeRating": 127,
+      "courseRating": 74.6,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6178
+      "distance": 6178,
+      "ratings": {
+        "men": {
+          "courseRating": 74.6,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69.4,
-      "slopeRating": 125,
+      "courseRating": 72.1,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5720
+      "distance": 5720,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.9,
-      "slopeRating": 130,
+      "courseRating": 75.9,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5321
+      "distance": 5321,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.5,
-      "slopeRating": 122,
+      "courseRating": 73.2,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 4920
+      "distance": 4920,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -88,6 +130,18 @@
   ],
   "lat": 48.825419,
   "lon": 17.214447,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://golfskalica.sk/wp-content/uploads/2026/06/Birdie-card-nahlad.pdf (birdie card 2026; overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Trnavský kraj",
+  "contact": {
+    "web": "https://golfskalica.sk",
+    "phone": "+421 910 925 121",
+    "email": "recepcia@golfskalica.sk"
+  },
+  "history": {
+    "founded": 2009,
+    "architect": "Hans-Georg Erhardt",
+    "source": "https://golfskalica.sk"
+  }
 }
