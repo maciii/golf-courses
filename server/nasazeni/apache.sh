@@ -65,7 +65,8 @@ cat >> "$CONF" <<KONEC
   AddOutputFilterByType DEFLATE text/html text/css text/javascript application/json image/svg+xml application/xml text/plain
   RequestHeader edit "If-None-Match" '^"(.*)-gzip"$' '"\$1-gzip", "\$1"'
   Header always set Access-Control-Allow-Origin "*"
-  Header set Cache-Control "max-age=600"
+  # no-transform: Cloudflare nesmi stranky prepisovat (napr. e-maily klubu).
+  Header set Cache-Control "max-age=600, no-transform"
   Header always set X-Content-Type-Options "nosniff"
   $NOINDEX
   ErrorLog \${APACHE_LOG_DIR}/fairsome-courses-error.log
