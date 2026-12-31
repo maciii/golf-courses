@@ -4,6 +4,9 @@ Platí pro každého agenta bez ohledu na to, od koho je. Popisuje postup a prav
 Úplný popis formátu je v [README.md](README.md), oddíl „Přidání nebo oprava hřiště“;
 přečti si ho před prvním zápisem.
 
+Agentům, kteří doplňují hřiště, říkáme **Vyzobávači**: každý vyzobává údaje
+z webů klubů jedné země. Jsi-li jedním z nich, je tenhle návod pro tebe.
+
 „Správce“ je vlastník repozitáře. Rozhoduje o výjimkách a o zveřejnění.
 
 ## Co nesmíš
@@ -142,12 +145,59 @@ Do popisu dej:
 - co klub neuvádí a zůstalo prázdné,
 - rozpory ve zdrojích a jak jsi je vyřešil,
 - kluby, které jsi vynechal, s důvodem,
-- výsledek kontrol.
+- výsledek kontrol,
+- oddíl „Poznatky pro Vyzobávače“, viz níže.
 
 Commit popiš zdrojem dat, například `Portugalsko: 8 hřišť ze scorekaret klubů`.
 Kontrola na GitHubu běží ve společné frontě, zrušený běh proto nemusí znamenat
 chybu v datech. **Neslučuj.** Nemáš-li přístup k zápisu, předej správci soubory
 `courses/<id>.json` a stejný popis.
+
+## Sbírej poznatky pro ostatní Vyzobávače
+
+Během práce si průběžně zapisuj, co by dalšímu ušetřilo čas:
+
+- kde se v dané zemi dá najít úplný seznam klubů a jejich webů,
+- jak se tam jmenuje scorekarta a tabulka norem a kde na webu bývají,
+- jednotky délek, zvyklosti barev odpališť, místní zvláštnosti norem a stroke indexů,
+- opakované chyby na kartách a jak se poznají,
+- nástroje a postupy, které fungovaly, a slepé uličky.
+
+Piš jen to, co jsi sám ověřil, stručně a s příkladem hřiště. Odděl, co platí obecně,
+co pro zemi a co pro jediný klub. Do `AGENTS.md` nezasahuj, aby se agenti
+nepřetahovali o jeden soubor: poznatky dej do pull requestu, nebo tam, kam ti
+určil správce. Odtud se obecné a zemské poznatky přebírají sem.
+
+## Poznatky po zemích
+
+**Obecně**
+- Tabulka norem bývá novější než scorekarta. Norma vytištěná na kartě se od ní může lišit.
+- Součty na kartě občas nesedí kvůli chybě tisku. Pomůže sečíst jamky každé devítky zvlášť.
+- Nominatim (OpenStreetMap) snese nejvýš jeden dotaz za sekundu.
+- Wikimedia Commons při hromadných dotazech rychle odmítá. Fotky hledej po jednom hřišti.
+
+**Rakousko (AT)**
+- Normy hledej jako „Vorgabentabelle“ nebo „Course Handicap Tabelle“, často v PDF
+  mezi soubory ke stažení. Klíčová slova v odkazech: score, platz, anlage, birdie, vorgabe.
+- U modrých odpališť bývá na kartě jen dámská norma, tabulka obvykle uvádí obě.
+- Devítky mívají normu na 18 jamek (`courses/achau.json`).
+
+**Irsko a Británie (IE, GB)**
+- Délky na kartě bývají v yardech. Ženy mívají jiný par i stroke index
+  (`courses/strandhill-golf-club.json`).
+
+**Dánsko (DK)**
+- Falster má normy pro muže i ženy v tabulce na webu a délky v dokumentu „baneguide“
+  (`courses/falster-golfklub.json`). Ověřeno zatím jen na tomto klubu.
+
+**Švédsko (SE)**
+- Karta je „scorekort“, popis jamek a často i délky „banguide“.
+- Odpaliště bývají číslovaná (49, 54 …), tabulka norem je někdy vede podle barev.
+  Důvod přiřazení napiš do `attribution`; když se přiřadit nedají, normu vynech.
+
+**Španělsko (ES)**
+- Součet na kartě často nesedí se součtem jamek (Alhaurín, Villanueva, Taradell).
+  Do `distance` patří součet jamek, rozdíl do `attribution`.
 
 ## Oprava stávajícího hřiště
 
