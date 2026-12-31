@@ -3,23 +3,32 @@
     "id": "tirol",
     "name": "Golf Tirol Card",
     "type": "package",
-    "url": "https://www.kitzbueheler-alpen.com/de/bri/so/golf/golf-tirol-card.html",
+    "url": "https://www.tirol.at/aktivitaeten/sport/golfen/golf-tirol-card",
     "price": {
-      "value": 485,
+      "value": 505,
       "currency": "EUR"
     },
-    "season": 2026,
+    "season": 2027,
     "checked": "2026-12-31",
     "courses": {
       "achensee": {},
       "eichenheim": {},
+      "igls-olympia": {},
       "innsbruck-igls-lans": {},
       "innsbruck-igls-rinn": {},
+      "kitzbuhel": {},
       "kitzbuhel-schwarzsee-reith": {},
       "kossen": {},
       "mieminger-plateau-championcourse": {},
       "mieminger-plateau-parkcourse": {},
+      "reit-im-winkl": {},
+      "seefeld-reith": {},
+      "seefeld-wildmoos": {},
+      "walchsee-moarhof": {},
       "westendorf-kitzbuheler-alpen": {},
+      "wilder-kaiser-ellmau-tirol": {},
+      "wilder-kaiser-kaiser-ellmau": {},
+      "wilder-kaiser-tirol": {},
       "zillertal-uderns": {}
     }
   },
@@ -123,19 +132,266 @@
     }
   },
   {
+    "id": "alpe-adria",
+    "name": "Alpe-Adria-Golf Card",
+    "type": "package",
+    "url": "https://www.kaernten.at/golf/alpe-adria-golf-card/",
+    "price": {
+      "value": 375,
+      "currency": "EUR"
+    },
+    "guestCard": false,
+    "season": 2027,
+    "checked": "2026-12-31",
+    "courses": {
+      "bad-kleinkirchheim": {},
+      "cubo-golf-ljubljana": {},
+      "dellach": {},
+      "golf-club-grado": {},
+      "klagenfurt-seltenheim-championship-course": {},
+      "klopeinersee": {},
+      "millstatter-see": {},
+      "moosburg-portschach": {},
+      "nassfeld": {},
+      "royal-bled-kings-course": {
+        "surcharge": {
+          "value": 160,
+          "max": 230,
+          "currency": "EUR"
+        }
+      },
+      "schloss-finkenstein": {},
+      "senza-confini-tarvisio": {},
+      "st-veit-langsee": {},
+      "velden-kostenberg": {}
+    }
+  },
+  {
     "id": "vip",
     "name": "VIP Golf Card",
     "type": "discount",
-    "url": "https://www.extra.golf/extragolf-gruppe/vip-golf-card-2026/vip-partner-oesterreich",
-    "season": 2026,
+    "url": "https://www.extra.golf/extragolf-gruppe/vip-golf-card-2027/vip-partner-oesterreich",
+    "season": 2027,
     "checked": "2026-12-31",
     "courses": {
+      "albarella": {
+        "percent": 20
+      },
+      "am-attersee": [
+        {
+          "percent": 40,
+          "days": [
+            1
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "ambrosiano": {
+        "percent": 20
+      },
+      "amstetten-ferschnitz": {
+        "percent": 20
+      },
+      "bernolakovo-park": {
+        "percent": 40,
+        "days": [
+          2
+        ]
+      },
+      "black-river-bernolakovo": {
+        "percent": 40,
+        "days": [
+          2
+        ]
+      },
+      "brianza": [
+        {
+          "percent": 20,
+          "days": [
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "fee": {
+            "value": 60,
+            "currency": "EUR"
+          },
+          "days": [
+            6,
+            7
+          ]
+        }
+      ],
+      "ca-della-nave": {
+        "percent": 20
+      },
+      "celadna-new-course": {
+        "percent": 20
+      },
+      "celadna-old-course": {
+        "percent": 20
+      },
+      "dilly-windischgarsten": [
+        {
+          "percent": 40,
+          "days": [
+            3
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
       "enzesfeld": {
         "percent": 30,
         "days": [
           1,
           5
         ]
+      },
+      "folgaria": {
+        "percent": 20
+      },
+      "frassanelle": [
+        {
+          "percent": 20,
+          "days": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fee": {
+            "value": 65,
+            "currency": "EUR"
+          },
+          "days": [
+            3
+          ]
+        }
+      ],
+      "golf-club-grado": {
+        "percent": 20
+      },
+      "golf-club-kynzvart": {
+        "percent": 20
+      },
+      "golf-club-trieste": {
+        "percent": 20
+      },
+      "golf-eldorado-bucklige-welt": {
+        "percent": 40,
+        "days": [
+          4
+        ]
+      },
+      "golf-grad-mokrice": {
+        "percent": 20
+      },
+      "golf-grad-otocec": {
+        "percent": 20
+      },
+      "golf-livada": [
+        {
+          "percent": 40,
+          "days": [
+            2,
+            3
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "golf-trnovo-ljubljana": {
+        "percent": 30,
+        "days": [
+          1,
+          4
+        ]
+      },
+      "grebenzen-mariahof": {
+        "percent": 20
+      },
+      "gut-richardhof": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "hainburg": {
+        "percent": 30
+      },
+      "hluboka": {
+        "percent": 20
+      },
+      "kloch-18-loch": {
+        "percent": 40,
+        "days": [
+          1,
+          5
+        ]
+      },
+      "korenec": {
+        "percent": 20
+      },
+      "kosice-alpinka": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
+      "laab-im-walde-challenge": {
+        "percent": 40,
+        "days": [
+          1,
+          4
+        ]
+      },
+      "laab-im-walde-compact": {
+        "percent": 40,
+        "days": [
+          1,
+          4
+        ]
+      },
+      "le-fonti": {
+        "percent": 20
       },
       "lengenfeld-donauland": {
         "percent": 20
@@ -150,6 +406,28 @@
           7
         ]
       },
+      "malacky-eurovalley-golf-park": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
+      "malevil": {
+        "percent": 20
+      },
+      "marco-polo-vienna": {
+        "percent": 40,
+        "days": [
+          2,
+          3
+        ]
+      },
+      "maria-theresia": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
       "mittersill": {
         "percent": 40,
         "days": [
@@ -160,11 +438,20 @@
           5
         ]
       },
+      "mnich": {
+        "percent": 20
+      },
+      "murau-kreischberg": {
+        "percent": 20
+      },
       "nassfeld": {
         "percent": 40,
         "days": [
           7
         ]
+      },
+      "nova-bystrice": {
+        "percent": 20
       },
       "ottenstein": {
         "percent": 30,
@@ -178,6 +465,110 @@
       "pichlarn": {
         "percent": 20
       },
+      "poggio-dei-medici": {
+        "percent": 20
+      },
+      "pordenone": {
+        "percent": 20
+      },
+      "regau": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
+      "rimini-verucchio": [
+        {
+          "percent": 40,
+          "days": [
+            1
+          ]
+        },
+        {
+          "percent": 30,
+          "days": [
+            3,
+            5
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            2,
+            4,
+            6
+          ]
+        }
+      ],
+      "royal-golf-la-bagnaia": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "salzburg-klessheim": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "salzkammergut-ischl": {
+        "percent": 20
+      },
+      "schloss-ernegg": {
+        "percent": 20
+      },
+      "schloss-frauenthal": {
+        "percent": 40,
+        "days": [
+          2
+        ]
+      },
+      "schonfeld": [
+        {
+          "fee": {
+            "value": 50,
+            "currency": "EUR"
+          },
+          "days": [
+            2,
+            4
+          ]
+        },
+        {
+          "fee": {
+            "value": 65,
+            "currency": "EUR"
+          },
+          "days": [
+            6,
+            7
+          ],
+          "startAfter": "12:00"
+        }
+      ],
+      "senza-confini-tarvisio": {
+        "percent": 40
+      },
+      "skalica": {
+        "percent": 40,
+        "days": [
+          4
+        ]
+      },
+      "sonnberg": {
+        "percent": 40,
+        "days": [
+          2,
+          4
+        ]
+      },
       "stegersbach-panoramakurs": {
         "percent": 40,
         "days": [
@@ -190,12 +581,79 @@
           5
         ]
       },
+      "stiftland": {
+        "percent": 40,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "tiroler-zugspitzgolf": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "traunsee-almtal": {
+        "percent": 40,
+        "days": [
+          1,
+          3
+        ]
+      },
+      "venezia": {
+        "percent": 20
+      },
+      "versilia": {
+        "percent": 20
+      },
+      "villa-condulmer": {
+        "percent": 20
+      },
+      "walchsee-moarhof": {
+        "percent": 20
+      },
       "weitra": {
         "percent": 40,
         "days": [
           3
         ]
-      }
+      },
+      "ypsilon-golf-liberec": {
+        "percent": 40
+      },
+      "zala-springs": [
+        {
+          "percent": 40,
+          "days": [
+            1
+          ]
+        },
+        {
+          "percent": 30,
+          "days": [
+            2,
+            3
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            4,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    "price": {
+      "value": 50,
+      "currency": "EUR"
     }
   },
   {

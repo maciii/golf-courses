@@ -171,16 +171,20 @@ export function jazyk(lang, dictionary) {
     new Date(Date.UTC(2024, 0, day)).toLocaleDateString(locale, { weekday: 'short', timeZone: 'UTC' })
   const cardName = (card) => (card.nameKey ? t(card.nameKey) : card.name)
 
-  /** „40 %, po–pá, start do 12:00, +10 €“ */
-  const cardDays = ({ percent, days, holes, startBefore, surcharge }) => {
-    if (percent === undefined && !days && !holes && !startBefore && !surcharge) return ''
+  /** „40 %, po–pá, start do 12:00, +10 €“; podmínky lišící se podle dne jsou pole a oddělí je středník. */
+  const cardDays = (terms) => {
+    if (Array.isArray(terms)) return terms.map(cardDays).join('; ')
+    if (Object.keys(terms).length === 0) return ''
+    const { percent, fee, days, holes, startBefore, startAfter, surcharge } = terms
     const run = days?.length > 2 && days.at(-1) - days[0] === days.length - 1
     return [
       percent === undefined ? '' : (percent / 100).toLocaleString(locale, { style: 'percent' }),
+      fee ? price(fee) : '',
       !days ? t('c_daily') : run ? `${weekday(days[0])}–${weekday(days.at(-1))}` : days.map(weekday).join(', '),
       holes ? `${holes.slice(0, -1).concat('').join(' / ')}${count('holes', holes.at(-1))}` : '',
       startBefore ? t('c_start', { t: startBefore }) : '',
-      surcharge ? `+${price(surcharge)}` : '',
+      startAfter ? `${startAfter}+` : '',
+      surcharge ? `+${surcharge.max ? `${number(surcharge.value)}–${price({ ...surcharge, value: surcharge.max })}` : price(surcharge)}` : '',
     ].filter(Boolean).join(', ')
   }
   const cardTerms = (card) =>
