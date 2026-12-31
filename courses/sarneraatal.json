@@ -12,29 +12,37 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tee-1",
+      "name": "Tee 1",
+      "par": 18,
+      "distance": 657
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.golf-ow.ch; web čtečku odmítá, nepřečten; šest jamek; pary jamek z OpenStreetMap contributors (ODbL), pary neověřené; chybí: stroke index, délky, odpaliště, Course Rating a Slope Rating (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Web klubu: https://golf-ow.ch/golfplatz-2/; šest jamek, délky na střed greenu; čtvrtá jamka má i délku 185 m; chybí: stroke index, Course Rating a Slope Rating (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 46.89556,
   "lon": 8.27678,
   "region": "Obwalden",
   "contact": {
-    "web": "https://www.golf-ow.ch",
+    "web": "https://golf-ow.ch",
     "phone": "+41 41 660 36 00"
+  },
+  "history": {
+    "founded": 2009,
+    "architect": "Jon Wigget",
+    "source": "https://golf-ow.ch/golfplatz-2/"
   },
   "gaps": {
     "strokeIndex": {
       "checked": "2026-12-31",
-      "reason": "unreachable"
+      "reason": "not-published"
     },
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
+      "reason": "not-published"
     }
   }
 }
