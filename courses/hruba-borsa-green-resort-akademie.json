@@ -28,16 +28,38 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 52.3,
+      "courseRating": 53,
+      "slopeRating": 82,
       "par": 56,
-      "distance": 1942
+      "distance": 1942,
+      "ratings": {
+        "men": {
+          "courseRating": 53,
+          "slopeRating": 82
+        },
+        "women": {
+          "courseRating": 56.2,
+          "slopeRating": 86
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 52.5,
+      "courseRating": 54.6,
+      "slopeRating": 74,
       "par": 56,
-      "distance": 1558
+      "distance": 1558,
+      "ratings": {
+        "men": {
+          "courseRating": 51.6,
+          "slopeRating": 79
+        },
+        "women": {
+          "courseRating": 54.6,
+          "slopeRating": 74
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -62,6 +84,17 @@
   ],
   "lat": 48.173211,
   "lon": 17.499925,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://golfborsa.sk (normy 2025; overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Bratislavský kraj",
+  "contact": {
+    "web": "https://golfborsa.sk",
+    "phone": "+421 902 602 737",
+    "email": "recepcia@golfborsa.sk"
+  },
+  "history": {
+    "founded": 2013,
+    "source": "https://golfborsa.sk"
+  }
 }

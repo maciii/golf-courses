@@ -21,6 +21,7 @@ let cards = {}
 let regions = null
 let view
 let shown = []
+let searching = false
 
 const place = (course) => [course.r, country(course.c)].filter(Boolean).join(', ')
 const month = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(settings.locale, { timeZone: 'UTC', month: 'numeric', year: 'numeric' })
@@ -30,7 +31,6 @@ const deal = (course) => (course.d ? el('span', { className: 'tag' }, course.d.m
 
 const HOLES = { 9: (n) => n <= 9, 18: (n) => n > 9 && n <= 18, 27: (n) => n > 18 }
 const label = {
-  holes: () => (state.holes === '27' ? t('or_more', { n: 27 }) : count('holes', +state.holes)),
   card: () => cards[state.card],
   stars: () => t('better', { n: decimal(+state.stars) }),
   age: () => t(state.age === 'ok' ? 'age_ok' : 'age_none'),
@@ -75,6 +75,8 @@ function seznam() {
     return el('li', {}, row)
   }))
   if (focused) list.querySelector(`[data-id="${CSS.escape(focused)}"]`)?.focus({ preventScroll: true })
+  const lost = shown.filter((course) => !course.p).length
+  byId('bezpolohy').textContent = lost ? t('without_gps', { n: lost }) : ''
   const end = byId('konec')
   if (shown.length === 0) end.replaceChildren(el('strong', {}, t('empty_h')), el('span', {}, t('empty_p')))
   else if (shown.length > state.limit) {
@@ -107,6 +109,12 @@ function moznosti() {
   byId('region').disabled = !state.country || own.length === 0
 }
 
+/** Seznam se ukáže, až když člověk něco hledá, nebo si o něj řekne. */
+function rozbal(open) {
+  byId('vysledky').hidden = !open
+  byId('prepnout').textContent = open ? t('list_hide') : t('show', { x: count('courses', shown.length) })
+}
+
 function filtry() {
   const active = Object.keys(label).filter((key) => state[key])
   for (const chip of document.querySelectorAll('[data-filter]')) {
@@ -119,7 +127,10 @@ function filtry() {
     chip.addEventListener('click', () => zmen({ [key]: '' }))
     return chip
   }), ...(active.length > 0 ? [reset()] : []))
-  const filtered = active.length > 0 || state.q || state.country
+  const filtered = Boolean(active.length > 0 || state.holes || state.q || state.country)
+  // Sbalený seznam se při dalším zpřesnění sám znovu neotevře.
+  rozbal(filtered === searching ? !byId('vysledky').hidden : filtered)
+  searching = filtered
   byId('nadpis').textContent = filtered
     ? [count('courses', shown.length), state.region || (state.country ? country(state.country) : '')].filter(Boolean).join(', ')
     : t('h1_map', { n: courses.length })
@@ -176,12 +187,17 @@ function spendliky() {
   }
 }
 
+/** Kolik mapy zdola zakrývá na mobilu panel nebo karta hřiště. */
+function zakryto() {
+  if (!narrow.matches) return 0
+  const card = byId('karta')
+  return card.hidden ? byId('panel').offsetHeight : card.offsetHeight + 24
+}
 /** Místo, které na mapě zabírá karta hřiště a ovládání. */
 function okraje() {
-  const open = !byId('karta').hidden
-  return narrow.matches
-    ? { paddingTopLeft: [30, 70], paddingBottomRight: [60, open ? 240 : 40] }
-    : { paddingTopLeft: [open ? 420 : 50, 50], paddingBottomRight: [80, 70] }
+  if (narrow.matches) return { paddingTopLeft: [30, 30], paddingBottomRight: [60, zakryto() + 20] }
+  const card = !byId('karta').hidden && innerWidth > 1000
+  return { paddingTopLeft: [card ? 420 : 80, 50], paddingBottomRight: [byId('panel').offsetWidth + 50, 50] }
 }
 
 async function hranice() {
@@ -236,7 +252,9 @@ function popisky(shapes) {
 
 function prizpusob() {
   const located = shown.filter((course) => course.p)
-  if (!state.country && !state.q && !state.card) return view.map.setView(narrow.matches ? [48.9, 15] : [48.7, 12.5], narrow.matches ? 5 : 5.5)
+  if (!state.country && !state.q && !state.card) {
+    return narrow.matches ? view.map.fitBounds([[46.3, 9], [54.6, 20]], okraje()) : view.map.setView([48.7, 17], 5.5)
+  }
   if (located.length > 0) view.map.fitBounds(L.latLngBounds(located.map((course) => course.p)), { ...okraje(), maxZoom: 12 })
 }
 
@@ -255,13 +273,12 @@ function otevri(course, move = false) {
       el('a', { className: 'btn', href: page(`course/${course.id}/`) }, t('open_detail'))),
     close].filter(Boolean))
   card.hidden = false
-  document.querySelector('.finder').dataset.view = 'map'
-  prepinac()
+  // Na mobilu karta panel vystřídá, fokus jde s ní.
+  if (move && narrow.matches) close.focus({ preventScroll: true })
   praporek(course)
   if (move && course.p) {
-    view.map.invalidateSize()
     const zoom = Math.max(view.map.getZoom(), 9)
-    const shift = narrow.matches ? [0, 90] : [-190, 0]
+    const shift = [0, zakryto() / 2]
     view.map.setView(view.map.unproject(view.map.project(course.p, zoom).add(shift), zoom), zoom)
   }
   oznac()
@@ -273,8 +290,10 @@ function fotka(course) {
   return image
 }
 function zavri() {
+  const row = byId('karta').contains(document.activeElement) && document.querySelector(`#seznam [data-id="${CSS.escape(state.course)}"]`)
   state.course = ''
   byId('karta').hidden = true
+  if (row) row.focus({ preventScroll: true })
   praporek(null)
   oznac()
   adresa()
@@ -299,10 +318,6 @@ function zmen(change, fit = false) {
   adresa()
 }
 
-function prepinac() {
-  byId('prepnout').textContent = t(document.querySelector('.finder').dataset.view === 'map' ? 'list_btn' : 'map_btn')
-}
-
 function ovladani() {
   let timer
   byId('hledat').value = state.q
@@ -324,20 +339,30 @@ function ovladani() {
   const open = (on) => {
     panel.hidden = !on
     byId('filtry').setAttribute('aria-expanded', String(on))
-    byId('vysledky').inert = on
     if (on) panel.querySelector('[data-close]').focus()
     else byId('filtry').focus()
   }
   byId('filtry').addEventListener('click', () => open(true))
   for (const button of panel.querySelectorAll('[data-close]')) button.addEventListener('click', () => open(false))
+  byId('ukaz').addEventListener('click', () => rozbal(true))
   panel.querySelector('[data-reset]').addEventListener('click', () => zmen({ holes: '', card: '', age: '', stars: '' }))
   panel.addEventListener('keydown', (event) => { if (event.key === 'Escape') open(false) })
-  byId('prepnout').addEventListener('click', () => {
-    const finder = document.querySelector('.finder')
-    finder.dataset.view = finder.dataset.view === 'map' ? 'list' : 'map'
-    prepinac()
-    view.map.invalidateSize()
+  byId('prepnout').addEventListener('click', () => rozbal(byId('vysledky').hidden))
+  // Úchyt panelu na mobilu: tah nahoru seznam ukáže, tah dolů schová, klepnutí přepne.
+  const grip = byId('uchyt')
+  let from = null
+  grip.addEventListener('pointerdown', (event) => { from = event.clientY; grip.setPointerCapture(event.pointerId) })
+  grip.addEventListener('pointercancel', () => { from = null })
+  grip.addEventListener('pointerup', (event) => {
+    if (from === null) return
+    const by = event.clientY - from
+    from = null
+    rozbal(Math.abs(by) < 10 ? byId('vysledky').hidden : by < 0)
   })
+  // Text o původu mapy, logo podkladu a nabídka podkladů zůstávají nad panelem.
+  const size = new ResizeObserver(() => document.querySelector('.finder').style.setProperty('--dole', `${zakryto()}px`))
+  size.observe(byId('panel'))
+  size.observe(byId('karta'))
 }
 
 async function start() {
@@ -355,10 +380,7 @@ async function start() {
   if (!['new', ...(enabled ? ['rating'] : [])].includes(state.sort)) state.sort = 'name'
   if (!enabled || !['4', '4.5'].includes(state.stars)) state.stars = ''
 
-  const missing = courses.filter((course) => !course.p).length
-  view = zalozMapu(byId('mapa'), {
-    legend: [[dot(9), count('holes', 9)], [dot(18), count('holes', 18)], [dot(27), t('or_more', { n: 27 })], ...(missing ? [['', t('without_gps', { n: missing })]] : [])],
-  })
+  view = zalozMapu(byId('mapa'), { tools: 'topleft' })
   for (const layer of [layers.regions, layers.pins, layers.names]) layer.addTo(view.map)
   shown = vyber()
   moznosti()
