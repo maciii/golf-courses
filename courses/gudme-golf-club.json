@@ -1,0 +1,83 @@
+{
+  "id": "gudme-golf-club",
+  "name": "Gudme Golf Club",
+  "club": "Gudme Golf Club",
+  "country": "DK",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    11,
+    17,
+    7,
+    9,
+    3,
+    15,
+    1
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 55,
+      "slopeRating": 83,
+      "par": 60,
+      "distance": 2760,
+      "ratings": {
+        "men": {
+          "courseRating": 55,
+          "slopeRating": 83
+        },
+        "women": {
+          "courseRating": 57.8,
+          "slopeRating": 92
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 55,
+      "slopeRating": 86,
+      "par": 60,
+      "distance": 2320,
+      "ratings": {
+        "men": {
+          "courseRating": 52.7,
+          "slopeRating": 78
+        },
+        "women": {
+          "courseRating": 55,
+          "slopeRating": 86
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "source": "manual",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=8f0b842a-6755-4943-8601-37fba90c0310 (overeno 2026-12-31); norma na 18 jamek, tedy dve kola; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 55.1365134,
+  "lon": 10.7132646,
+  "contact": {
+    "web": "https://www.gudmegolfclub.dk",
+    "phone": "+45 22 58 14 30"
+  },
+  "history": {
+    "founded": 2004,
+    "source": "https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=8f0b842a-6755-4943-8601-37fba90c0310"
+  },
+  "region": "Syddanmark"
+}
