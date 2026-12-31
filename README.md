@@ -120,6 +120,20 @@ hlubokou kopii hřiště, takže pozdější změna v katalogu nepřepočítá a
 
 Chyby build zastaví, podezření se jen vypíšou.
 
+### Zrušení hřiště
+
+Jednou vydané `id` používají odkazy, aplikace i účty na webu. Když se hřiště ruší
+nebo slučuje, patří staré `id` do `presmerovani.json` v kořeni repozitáře:
+
+```json
+{ "staré-id": { "id": "platné-id", "sameLayout": true } }
+```
+
+`sameLayout` je `true`, jen když jde o tutéž trať, tedy se stejnými pary i stroke
+indexy. Web ze starých adres přesměruje vždy. Známky, odehraná hřiště a návrhy se
+převedou jen u téže trati, u přestavěného hřiště zůstanou pod starým `id`. Tabulka je zveřejněná na
+`/presmerovani.json`.
+
 ### Tvar souboru
 
 ```jsonc
