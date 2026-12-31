@@ -45,7 +45,7 @@ function rozvrzeni(ctx, page) {
   }
   const asset = (name) => `${page.absolute ? '/' : toRoot}assets/${name}?v=${version}`
   const canonical = (code) => `${config.url}/${code === 'cs' ? '' : `${code}/`}${page.path}`
-  const nav = [['', 'nav_map', 'map'], ['regions/', 'nav_regions', 'regions'], ...(config.ucet ? [['contribute/', 'nav_add', 'add']] : []), ['data/', 'nav_data', 'data']]
+  const nav = [['', 'nav_map', 'map'], ['regions/', 'nav_regions', 'regions'], ['cards/', 'cards', 'cards'], ...(config.ucet ? [['contribute/', 'nav_add', 'add']] : []), ['data/', 'nav_data', 'data']]
   const body = page.body({ href, asset })
   const settings = { root: page.absolute ? '/' : toRoot || './', base: page.absolute ? '/' : toLang || './', version, suffix, ...page.settings }
 
@@ -118,7 +118,7 @@ function mapa(ctx) {
 <div class="filters" id="panel-filtru" role="dialog" aria-label="${esc(t('filters'))}" hidden>
 <div class="head"><h2>${esc(t('filters'))}</h2><button class="icon" type="button" data-close aria-label="${esc(t('close'))}">${CROSS}</button></div>
 <div class="body">
-${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="chips">${[4, 4.5].map((n) => `<button class="chip" type="button" aria-pressed="false" data-filter="stars" data-value="${n}">${esc(t('better', { n: l.number(n, 1) }))}</button>`).join('')}</div></fieldset>\n` : ''}<fieldset><legend>${esc(t('cards'))}</legend><div class="chips">${ctx.cards.map((card) => `<button class="chip" type="button" aria-pressed="false" data-filter="card" data-value="${esc(card.id)}">${esc(l.cardName(card))} <small>${Object.keys(card.courses).length}</small></button>`).join('')}</div><p class="note">${esc(t('cards_soon'))}</p></fieldset>
+${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="chips">${[4, 4.5].map((n) => `<button class="chip" type="button" aria-pressed="false" data-filter="stars" data-value="${n}">${esc(t('better', { n: l.number(n, 1) }))}</button>`).join('')}</div></fieldset>\n` : ''}<fieldset><legend>${esc(t('cards'))}</legend><div class="chips">${ctx.cards.map((card) => `<button class="chip" type="button" aria-pressed="false" data-filter="card" data-value="${esc(card.id)}">${esc(l.cardName(card))} <small>${Object.keys(card.courses).length}</small></button>`).join('')}</div><p class="note"><a href="${href('cards/')}">${esc(t('c_all'))}</a></p></fieldset>
 <fieldset><legend>${esc(t('age'))}</legend><div class="chips">${[['ok', 'age_ok'], ['none', 'age_none']].map(([value, key]) => `<button class="chip" type="button" aria-pressed="false" data-filter="age" data-value="${value}">${esc(t(key))}</button>`).join('')}</div></fieldset>
 </div>
 <div class="foot"><button class="btn plain" type="button" data-reset>${esc(t('clear'))}</button><button class="btn grow" type="button" data-close id="ukaz"></button></div>
@@ -131,9 +131,11 @@ ${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="
 
 const CROSS = '<svg aria-hidden="true" width="18" height="18"><path d="M2 2l14 14M16 2 2 16" stroke="#10241B" stroke-width="2.3"/></svg>'
 
-function karta(l, card, today, extra = '') {
+const cardPath = (card) => `cards/${card.id}/`
+
+function karta(l, card, today, href, extra = '') {
   const valid = l.cardValidity(card, today)
-  return `<div class="deal"><strong>${esc(l.cardName(card))}</strong><span>${extra ? `<b>${esc(extra)}</b><br>` : ''}${esc(l.cardTerms(card))}<br><b class="${valid.ok ? 'ok' : 'warn'}">${esc(valid.text)}</b> ${esc(l.t('verified', { d: l.date(card.checked) }))}</span><a href="${esc(card.url)}" rel="noopener">${esc(new URL(card.url).hostname.replace(/^www\./, ''))}</a></div>`
+  return `<div class="deal"><strong><a href="${href(cardPath(card))}">${esc(l.cardName(card))}</a></strong><span>${extra ? `<b>${esc(extra)}</b><br>` : ''}${esc(l.cardTerms(card))}<br><b class="${valid.ok ? 'ok' : 'warn'}">${esc(valid.text)}</b> ${esc(l.t('verified', { d: l.date(card.checked) }))}</span><a href="${esc(card.url)}" rel="noopener">${esc(new URL(card.url).hostname.replace(/^www\./, ''))}</a></div>`
 }
 
 function tabulka(ctx, courses, href, withRegion) {
@@ -194,7 +196,7 @@ function regiony(ctx) {
 <div class="title"><h1>${esc(t('reg_h1', { c: country(item.code), n: count('courses', item.courses.length) }))}</h1>${chips(href, item)}</div>
 ${list.length > 0 || mapped ? `<div class="regions">${list.length > 0 ? `<nav class="bars" aria-label="${esc(t('nav_regions'))}">${list.map((entry) => (entry.courses.length > 0 ? pruh(href(regionPath(item.code, entry.name)), entry.name, entry.courses.length, max, entry === region) : `<div><span>${esc(entry.name)}</span><span class="bar"></span><strong>0</strong></div>`)).join('')}${unknown.length > 0 ? `<div><span>${esc(t('no_region'))}</span><span class="bar"></span><strong>${unknown.length}</strong></div>` : ''}</nav>` : ''}${mapped ? `<div class="regside"><div class="regmap" id="mapa"></div><p class="keys">${[9, 18].map((n) => `<span>${dot(n)} ${esc(count('holes', n))}</span>`).join('')}<span>${dot(27)} ${esc(t('or_more', { n: 27 }))}</span><span><i class="ring" aria-hidden="true"></i> ${esc(t('played'))}</span></p></div>` : ''}</div>` : ''}
 <section class="stack"><div class="title"><h2 class="big">${esc(region?.name ?? country(item.code))}</h2>${cisla([[courses.length, t('in_cat')], [courses.filter((course) => course.holeCount === 18).length, t('with18')], [`<span id="odehrano">0</span> / ${courses.length}`, t('played_n')]])}${ctx.config.ucet ? `<dl class="figures"><div hidden><dt>${esc(t('avg'))}</dt><dd id="prumer"></dd></div></dl>` : ''}</div>
-${region ? dealy(ctx, courses) : ''}${tabulka(ctx, courses, href, !region && item.regions.size > 0)}</section>
+${region ? dealy(ctx, courses, href) : ''}${tabulka(ctx, courses, href, !region && item.regions.size > 0)}</section>
 </main>`,
       })
     }
@@ -202,10 +204,10 @@ ${region ? dealy(ctx, courses) : ''}${tabulka(ctx, courses, href, !region && ite
   return pages
 }
 
-function dealy({ l, cards, today }, courses) {
+function dealy({ l, cards, today }, courses, href) {
   const used = cards.map((card) => [card, courses.filter((course) => course.cards.includes(card)).length]).filter(([, n]) => n > 0)
   if (used.length === 0) return ''
-  return `<div class="deals"><h3>${esc(l.t('cards_region'))}</h3>${used.map(([card, n]) => karta(l, card, today, l.t('n_of_m', { n, m: courses.length }))).join('')}</div>`
+  return `<div class="deals"><h3>${esc(l.t('cards_region'))}</h3>${used.map(([card, n]) => karta(l, card, today, href, l.t('n_of_m', { n, m: courses.length }))).join('')}</div>`
 }
 
 const COLOURS = { white: '#fff', yellow: '#FFD21F', blue: '#2F6FD0', red: '#D93A2B', black: '#1B1B1B', orange: '#F08A24', green: '#3E8E5A', gold: '#C9A13B', silver: '#B9BEC2' }
@@ -298,7 +300,7 @@ ${parts.map((part, i) => `<div class="part stack" data-part-body="${i}">
 <div class="tees" role="group" aria-label="${esc(t('tees'))}">${part.tees.map((tee, j) => `<button type="button" data-tee="${j}" aria-pressed="${j === 0}"><i style="background:${COLOURS[tee.id.split('-')[0]] ?? '#DCE5DD'}" aria-hidden="true"></i>${esc(tee.name)} <span>${tee.men?.sr ? `${rating(tee.men.cr, 1)} / ${rating(tee.men.sr)}` : esc(t('no_rating'))}</span></button>`).join('')}</div>
 <div data-card="men">${scorekarta(l, part.pars, part.index)}</div>${part.women ? `<div data-card="women">${scorekarta(l, part.women.pars, part.women.index)}</div>` : ''}</div>`).join('')}
 ${course.strokeIndex?.length ? '' : `<p class="note">${esc(t('no_si'))}</p>`}${add('oprava', 'suggest')}</section>
-<section><h2>${esc(t('cards'))}</h2>${course.cards.map((card) => karta(l, card, today, l.cardDays(card.courses[course.id]))).join('') || `<p>${esc(t('no_cards'))}</p>`}${course.cards.length > 0 ? `<p class="note">${esc(t('cards_note'))}</p>` : ''}${add('karta', 'know_card')}</section>
+<section><h2>${esc(t('cards'))}</h2>${course.cards.map((card) => karta(l, card, today, href, l.cardDays(card.courses[course.id]))).join('') || `<p>${esc(t('no_cards'))}</p>`}${course.cards.length > 0 ? `<p class="note">${esc(t('cards_note'))}</p>` : ''}${add('karta', 'know_card')}</section>
 ${ctx.config.ucet ? `<section><h2>${esc(t('rated_h'))}</h2><div class="mark" id="znamka"></div><div class="mine"><strong>${esc(t('been'))}</strong><span id="moje"></span></div></section>` : ''}
 ${history?.founded || history?.notes || history?.architect ? `<section><h2>${esc(t('history'))}</h2>${history.founded ? `<p class="year">${esc(t('founded', { y: history.founded }))}</p>` : ''}${history.architect ? `<p>${esc(t('architect', { x: history.architect }))}</p>` : ''}${history.notes ? `<p${foreign}>${esc(history.notes)}</p>` : ''}${safeUrl(history.source) ? `<a href="${esc(history.source)}" rel="noopener">${esc(t('hist_src'))}</a>` : ''}</section>` : ''}
 <section class="inline"><h2>${esc(t('google_h'))}</h2><a class="btn plain" href="${esc(google)}" rel="noopener">${esc(t('open_google'))}</a></section>
@@ -316,6 +318,43 @@ ${course.nearby.length > 0 ? `<section><h2>${esc(t('nearby'))}</h2><ul class="ne
 </aside></div></main>`
     },
   }
+}
+
+/** Přehled slevových karet a stránka každé z nich. */
+function karty(ctx) {
+  const { l, cards, courses, countries, today } = ctx
+  const { t } = l
+  const used = cards
+    .map((card) => ({ card, list: courses.filter((course) => course.cards.includes(card)) }))
+    .sort((a, b) => b.list.length - a.list.length)
+  const index = {
+    path: 'cards/', kind: 'text-page', nav: 'cards', script: 'spolecne.js',
+    title: `${t('cards')} | FairSome Golf Courses`, description: used.map(({ card }) => l.cardName(card)).join(', '),
+    body: ({ href }) => `<main class="wrap"><h1>${esc(t('cards'))}</h1><div class="stack">${used.map(({ card, list }) => karta(l, card, today, href, l.count('courses', list.length))).join('')}</div><p class="note">${esc(t('cards_note'))}</p></main>`,
+  }
+
+  return [index, ...used.map(({ card, list }) => {
+    const name = l.cardName(card)
+    const valid = l.cardValidity(card, today)
+    const places = countries
+      .map((item) => ({ code: item.code, courses: list.filter((course) => (course.country ?? '') === item.code) }))
+      .filter((item) => item.courses.length > 0)
+      .sort((a, b) => b.courses.length - a.courses.length)
+    const terms = new Map(list.map((course) => [course, l.cardDays(card.courses[course.id])]))
+    const withTerms = [...terms.values()].some(Boolean)
+    const buy = safeUrl(card.buy?.url)
+    return {
+      path: cardPath(card), kind: 'text-page', nav: 'cards', script: 'spolecne.js',
+      title: `${name} | FairSome Golf Courses`, description: t('c_desc', { x: name }),
+      body: ({ href }) => `<main><div class="hero"><div class="wrap heading tall"><div class="grow"><a class="back" href="${href('cards/')}">${esc(t('c_all'))}</a><h1>${esc(name)}</h1><p class="lead">${esc(l.cardTerms(card))}</p><p>${esc(valid.text)}</p><p class="row wraprow">${buy ? `<a class="btn" href="${esc(buy)}" rel="noopener">${esc(t(card.buy.own ? 'c_buy_own' : 'c_buy'))}</a>` : ''}<a class="btn plain" href="${href('')}?card=${esc(card.id)}">${esc(t('c_map'))}</a></p></div>${cisla([
+        ...(card.price ? [[esc(l.price(card.price)), t('c_price')]] : []),
+        [list.length, t('in_cat')], [places.length, t('c_countries')],
+      ])}</div></div>
+<div class="wrap"><div class="title"><h2 class="big">${esc(t('c_where'))}</h2><a href="${esc(card.url)}" rel="noopener">${esc(t('c_site'))}</a><span class="note">${esc(t('verified', { d: l.date(card.checked) }))}</span></div>
+<p class="note">${esc(t('c_missing'))} ${esc(t('cards_note'))}</p>
+${places.map((item, i) => `<details class="land"${places.length <= 3 || (i === 0 && item.courses.length <= 60) ? ' open' : ''}><summary>${esc(l.country(item.code))} <small>${item.courses.length}</small></summary><div class="scroll"><table class="list"><thead><tr><th scope="col">${esc(t('course'))}</th><th scope="col" class="wide">${esc(t('region'))}</th>${withTerms ? `<th scope="col">${esc(t('c_terms'))}</th>` : ''}</tr></thead><tbody>${item.courses.map((course) => `<tr><td><a href="${href(`course/${course.id}/`)}">${esc(course.name)}</a></td><td class="wide">${esc(course.region || '–')}</td>${withTerms ? `<td>${esc(terms.get(course) || t('c_daily'))}</td>` : ''}</tr>`).join('')}</tbody></table></div></details>`).join('')}</div></main>`,
+    }
+  })]
 }
 
 function popis(ctx) {
@@ -385,7 +424,7 @@ function sprava(ctx) {
 
 export function stranky(ctx) {
   const { l } = ctx
-  const pages = [mapa(ctx), ...regiony(ctx), ...ctx.courses.map((course) => detail(ctx, course)), popis(ctx)]
+  const pages = [mapa(ctx), ...regiony(ctx), ...karty(ctx), ...ctx.courses.map((course) => detail(ctx, course)), popis(ctx)]
   if (ctx.config.ucet) pages.push(prispet(ctx), ...(l.lang === 'cs' ? [sprava(ctx)] : []))
   // Hosting má jednu chybovou stránku pro celý web, stačí tedy anglicky.
   if (l.lang === 'en') {

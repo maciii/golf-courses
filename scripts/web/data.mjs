@@ -167,34 +167,49 @@ export function jazyk(lang, dictionary) {
     value.toLocaleString(locale, { style: 'currency', currency, maximumFractionDigits: 0 })
   const country = (code) => (code ? names.of(code) : t('no_country'))
   const place = (course) => [course.region, country(course.country)].filter(Boolean).join(', ')
+  /** Týdny 27, 28, 29, 41 napíše jako „27–29, 41“. */
+  const weeks = (list) => {
+    const runs = []
+    for (const week of [...list].sort((a, b) => a - b)) {
+      if (runs.at(-1)?.at(-1) === week - 1) runs.at(-1).push(week)
+      else runs.push([week])
+    }
+    return runs.map((run) => (run.length > 1 ? `${run[0]}–${run.at(-1)}` : run[0])).join(', ')
+  }
   const weekday = (day) =>
     new Date(Date.UTC(2024, 0, day)).toLocaleDateString(locale, { weekday: 'short', timeZone: 'UTC' })
   const cardName = (card) => (card.nameKey ? t(card.nameKey) : card.name)
 
-  /** „40 %, po–pá, start do 12:00, +10 €“; podmínky lišící se podle dne jsou pole a oddělí je středník. */
-  const cardDays = (terms) => {
-    if (Array.isArray(terms)) return terms.map(cardDays).join('; ')
-    if (Object.keys(terms).length === 0) return ''
-    const { percent, fee, days, holes, startBefore, startAfter, surcharge } = terms
+  /** „40 %, po–pá, start do 12:00, mimo svátky, +10 €“; prázdné pravidlo znamená bez omezení */
+  const cardRule = (rule) => {
+    const { percent, fee, days, holes, startAfter, startBefore, noHolidays, notWeeks, surcharge } = rule
+    if (Object.keys(rule).length === 0) return ''
     const run = days?.length > 2 && days.at(-1) - days[0] === days.length - 1
     return [
       percent === undefined ? '' : (percent / 100).toLocaleString(locale, { style: 'percent' }),
       fee ? price(fee) : '',
       !days ? t('c_daily') : run ? `${weekday(days[0])}–${weekday(days.at(-1))}` : days.map(weekday).join(', '),
       holes ? `${holes.slice(0, -1).concat('').join(' / ')}${count('holes', holes.at(-1))}` : '',
+      startAfter ? t('c_from', { t: startAfter }) : '',
       startBefore ? t('c_start', { t: startBefore }) : '',
-      startAfter ? `${startAfter}+` : '',
+      noHolidays ? t('c_nohol') : '',
+      notWeeks ? t('c_noweeks', { w: weeks(notWeeks) }) : '',
       surcharge ? `+${surcharge.max ? `${number(surcharge.value)}–${price({ ...surcharge, value: surcharge.max })}` : price(surcharge)}` : '',
     ].filter(Boolean).join(', ')
   }
+  /** Hřiště může mít víc pravidel, třeba úterý celý den a čtvrtek až od 14 hodin. */
+  const cardDays = (rules) => [rules].flat().map(cardRule).filter(Boolean).join('; ')
   const cardTerms = (card) =>
-    t({ package: card.guestCard === false ? 'c_pack_open' : 'c_pack', discount: 'c_disc', twoForOne: 'c_two' }[card.type], card.price ? { p: price(card.price) } : {})
+    t({ package: card.guestCard === false ? 'c_pack_open' : 'c_pack', discount: 'c_disc', twoForOne: 'c_two', half: 'c_half', member: 'c_member' }[card.type], { p: card.price ? price(card.price) : '', n: card.vouchers })
   const cardValidity = (card, today) => {
     if (card.validTo) {
       const over = card.validTo < today
       return { ok: !over, text: t(over ? 'c_expired' : 'c_valid', { d: date(card.validTo) }) }
     }
+    if (card.months) return { ok: true, text: t('c_months', { n: card.months }) }
+    if (card.undated) return { ok: false, text: t('c_undated') }
+    if (card.season > Number(today.slice(0, 4))) return { ok: true, text: t('c_season', { y: card.season }) }
     return { ok: false, text: t('c_unv', { y: card.season, z: card.season + 1 }) }
   }
-  return { lang, locale, dictionary, t, count, number, date, country, place, cardName, cardDays, cardTerms, cardValidity }
+  return { lang, locale, dictionary, t, count, number, date, country, place, cardName, cardDays, cardTerms, cardValidity, price }
 }
