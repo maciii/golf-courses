@@ -29,6 +29,9 @@ jobs:
       - name: Kontrola dat
         run: node scripts/validate.mjs
 
+      - name: Testy serverové části
+        run: node --test server/test/*.test.mjs
+
       - name: Build katalogu
         run: node scripts/build.mjs
 

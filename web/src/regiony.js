@@ -1,5 +1,6 @@
 /** Stránka země a regionu: mapa s regiony a zaškrtávání odehraných hřišť. */
-import { el, load, page, played, settings, store, t } from './spolecne.js'
+import { decimal, load, page, played, settings, star, t, togglePlayed } from './spolecne.js'
+import { enabled, onAccount, ratings } from './ucet.js'
 import { L, onPick, outline, pin, zalozMapu } from './mapa-zaklad.js'
 
 const { country, region, links } = settings
@@ -17,14 +18,26 @@ function prekresli() {
 }
 for (const flag of flags) {
   flag.addEventListener('click', () => {
-    const mine = played()
-    if (mine[flag.dataset.played]) delete mine[flag.dataset.played]
-    else mine[flag.dataset.played] = 1
-    store.set('played', mine)
+    togglePlayed(flag.dataset.played)
     prekresli()
   })
 }
 prekresli()
+addEventListener('fsgc-played', prekresli)
+
+if (enabled) {
+  const hint = document.getElementById('odehrano-text')
+  onAccount((me) => { hint.textContent = t(me ? 'played_acc' : 'played_note') })
+  ratings().then((marks) => {
+    const cells = [...document.querySelectorAll('[data-rating]')]
+    const rated = cells.filter((cell) => marks[cell.dataset.rating])
+    for (const cell of rated) cell.replaceChildren(star(), ` ${decimal(marks[cell.dataset.rating].average)}`)
+    if (rated.length === 0) return
+    const sum = rated.reduce((total, cell) => total + marks[cell.dataset.rating].average, 0)
+    document.getElementById('prumer').textContent = decimal(sum / rated.length)
+    document.getElementById('prumer').parentElement.hidden = false
+  })
+}
 
 async function mapa() {
   const [{ courses }, regions] = await Promise.all([load('katalog.json'), load('geo/regiony.json')])
