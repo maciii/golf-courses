@@ -28,6 +28,33 @@ function fileType(bytes) {
 export function createApi({ db, verify, catalogue, publisher, isAdmin, origins, site, now = () => new Date(), log = console.error }) {
   const stamp = () => now().toISOString()
 
+  /**
+   * Katalog občas spojí dvě hřiště v jedno. Co lidé uložili pod zrušeným ID,
+   * se přepíše na platné, ale jen když jde o tutéž trať. Kdo má známku u obou,
+   * tomu zůstane ta u platného.
+   */
+  let settled = -Infinity
+  async function settle() {
+    if (now() - settled < 300e3) return
+    settled = +now()
+    try {
+      const moved = Object.entries(await catalogue.moved())
+      const used = new Set((await db.all('SELECT course_id FROM ratings UNION SELECT course_id FROM played UNION SELECT course_id FROM proposals')).map((row) => row.course_id))
+      for (const [old, { id }] of moved.filter(([old, { sameLayout }]) => sameLayout && used.has(old))) {
+        await db.batch([
+          ['INSERT INTO ratings (user_id, course_id, stars, waiting, updated_at) SELECT user_id, ?, stars, waiting, updated_at FROM ratings WHERE course_id = ? ON CONFLICT (user_id, course_id) DO NOTHING', id, old],
+          ['INSERT INTO played (user_id, course_id, created_at) SELECT user_id, ?, created_at FROM played WHERE course_id = ? ON CONFLICT (user_id, course_id) DO NOTHING', id, old],
+          ['DELETE FROM ratings WHERE course_id = ?', old],
+          ['DELETE FROM played WHERE course_id = ?', old],
+          ['UPDATE proposals SET course_id = ? WHERE course_id = ?', id, old],
+        ])
+      }
+    } catch (error) {
+      // Bez převodu zůstanou data pod starým ID do příště, účet kvůli tomu spadnout nesmí.
+      log(error)
+    }
+  }
+
   async function account(request) {
     const token = request.headers.get('authorization')?.match(/^Bearer (\S+)$/)?.[1]
     const identity = token && (await verify(token))
@@ -344,6 +371,7 @@ export function createApi({ db, verify, catalogue, publisher, isAdmin, origins, 
       })
     if (!route) return reply({ error: 'route' }, 404)
     try {
+      await settle()
       const result = await route[2](request, path.match(route[1])[1])
       if (!(result instanceof Response)) return reply(result)
       for (const [name, value] of Object.entries(cors)) result.headers.set(name, value)

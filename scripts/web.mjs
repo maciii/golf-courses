@@ -10,6 +10,7 @@
  *   /regions/at/tirol/     země a regiony
  *   /course/achensee/      detail hřiště, hned vedle course/achensee.json
  *   /data/                 popis dat a licence
+ *   /presmerovani.json     zrušená ID hřišť a jejich platné náhrady
  *
  * WEB_UCET=dev zapne účet se zkušebním přihlášením, používá ho místní náhled.
  * WEB_INDEX=1 píše odkazy včetně `index.html`, pro prohlížení bez serveru,
@@ -20,6 +21,10 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync
 import { dirname, join } from 'node:path'
 import { jazyk, LANGS, nacti } from './web/data.mjs'
 import { stranky } from './web/stranky.mjs'
+
+/** Statický hosting neumí odpovědět 301, vyhledávače berou okamžité obnovení stejně. */
+const odkazJinam = (href, canonical) =>
+  `<!doctype html><meta charset="utf-8"><title>FairSome Golf Courses</title><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0;url=${href}"><a href="${href}">${canonical}</a>\n`
 
 export function sestavWeb(root, distDir) {
   const data = nacti(root)
@@ -71,6 +76,9 @@ export function sestavWeb(root, distDir) {
     writeFileSync(path, readFileSync(path, 'utf8').replace(/(from '\.\/[\w-]+\.js)'/g, `$1?v=${version}'`))
   }
 
+  // Pevné rozhraní: čte ho server při převodu známek a aplikace u uložených hřišť.
+  writeFileSync(join(distDir, 'presmerovani.json'), JSON.stringify(data.moved))
+
   const suffix = process.env.WEB_INDEX ? 'index.html' : ''
   const today = new Date().toISOString().slice(0, 10)
   const urls = []
@@ -84,6 +92,11 @@ export function sestavWeb(root, distDir) {
       writeFileSync(file, page.html)
       if (!page.file && !page.hidden) urls.push(path)
       pages++
+    }
+    for (const [old, { id: to }] of Object.entries(data.moved)) {
+      const dir = join(distDir, lang === 'cs' ? '' : lang, 'course', old)
+      mkdirSync(dir, { recursive: true })
+      writeFileSync(join(dir, 'index.html'), odkazJinam(`../${to}/${suffix}`, `${data.config.url}/${lang === 'cs' ? '' : `${lang}/`}course/${to}/`))
     }
   }
 

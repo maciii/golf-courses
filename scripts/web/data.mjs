@@ -4,7 +4,7 @@
  * Nic odsud se nezapisuje zpátky do katalogu. Region dopočtený z polohy ani
  * slevové karty proto aplikace v `course/<id>.json` neuvidí.
  */
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { najdiRegion } from './regiony.mjs'
 
@@ -30,6 +30,30 @@ function km(a, b) {
   return Math.hypot(x, (b.lat - a.lat) * rad) * 6371
 }
 
+/**
+ * Zrušená ID hřišť z `presmerovani.json` v kořeni: `{ "staré": { "id": "platné", "sameLayout": true } }`.
+ * `sameLayout` říká, že jde o tutéž trať (stejné pary i stroke indexy).
+ * Řetěz (A na B, později B na C) se zkrátí rovnou na konec.
+ */
+export function presmerovani(root, ids) {
+  const path = join(root, 'presmerovani.json')
+  const source = existsSync(path) ? read(path) : {}
+  return Object.fromEntries(Object.keys(source).map((old) => {
+    if (ids.has(old)) throw new Error(`presmerovani.json: hřiště ${old} v katalogu pořád je`)
+    let to = old
+    let sameLayout = true
+    for (let i = 0; Object.hasOwn(source, to); i++) {
+      if (i > 100) throw new Error(`presmerovani.json: ${old} se točí v kruhu`)
+      const next = source[to]
+      if (typeof next?.id !== 'string' || typeof next.sameLayout !== 'boolean') throw new Error(`presmerovani.json: ${to} potřebuje id a sameLayout`)
+      sameLayout &&= next.sameLayout
+      to = next.id
+    }
+    if (!ids.has(to)) throw new Error(`presmerovani.json: ${old} vede na neznámé hřiště ${to}`)
+    return [old, { id: to, sameLayout }]
+  }))
+}
+
 export function nacti(root) {
   const web = join(root, 'web')
   const regions = read(join(web, 'geo', 'regiony.json'))
@@ -46,8 +70,16 @@ export function nacti(root) {
     Object.keys(LANGS).map((lang) => [lang, read(join(web, 'i18n', `${lang}.json`))]),
   )
 
-  const courses = readdirSync(join(root, 'courses'))
-    .filter((name) => name.endsWith('.json'))
+  const names = readdirSync(join(root, 'courses')).filter((name) => name.endsWith('.json'))
+  const moved = presmerovani(root, new Set(names.map((name) => name.slice(0, -5))))
+  // Údaj zapsaný u zrušeného ID platí dál, pokud ho platné hřiště nemá vlastní.
+  for (const table of [exceptions, ...cards.map((card) => card.courses)]) {
+    for (const [old, { id: to }] of Object.entries(moved)) {
+      if (Object.hasOwn(table, old)) { table[to] ??= table[old]; delete table[old] }
+    }
+  }
+
+  const courses = names
     .map((name) => read(join(root, 'courses', name)))
     .map((course) => {
       const located = course.lat !== undefined && course.lon !== undefined
@@ -99,7 +131,7 @@ export function nacti(root) {
   const list = [...countries.values()].sort(
     (a, b) => !a.code - !b.code || b.courses.length - a.courses.length,
   )
-  return { courses, countries: list, regions, cards, config, texts }
+  return { courses, moved, countries: list, regions, cards, config, texts }
 }
 
 /** Chybějící překlad má spadnout při sestavení, ne až na obrazovce. */
