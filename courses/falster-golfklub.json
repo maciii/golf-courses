@@ -26,12 +26,104 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6013,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.8,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 72.5,
+      "courseRating": 72.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5851,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5882
+      "distance": 5497,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75.4,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5283,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 69.2,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4257,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -54,8 +146,14 @@
     2,
     16
   ],
-  "lat": 54.83841,
-  "lon": 11.958438,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "lat": 54.8384096,
+  "lon": 11.9584379,
+  "source": "manual",
+  "attribution": "Baneguide klubu 2026 a tabulky norem: https://www.falster-golfklub.dk/banen/banen (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.falster-golfklub.dk",
+    "phone": "+45 30 89 81 43",
+    "email": "info@falster-golfklub.dk"
+  }
 }

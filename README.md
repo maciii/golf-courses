@@ -109,6 +109,44 @@ Souřadnice rakouských hřišť jsou z OpenStreetMap (© OpenStreetMap contribu
 ODbL) a ukazují střed areálu. U fotek je v katalogu jen odkaz, autor a licence;
 patří sem jen snímky, jejichž licence dovoluje další šíření.
 
+### Pánská a dámská norma
+
+Stejné odpaliště má pro muže a pro ženy jinou normu, někdy i jiný par nebo
+stroke index. Obě normy patří do nepovinného `ratings`:
+
+```jsonc
+{
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75.4, // záloha, rovná se jedné z norem v ratings
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5283,
+      "ratings": {
+        "men": { "courseRating": 69.4, "slopeRating": 127, "par": 72 },
+        "women": { "courseRating": 75.4, "slopeRating": 132, "par": 72 },
+      },
+    },
+  ],
+  // Jen když se liší od hlavních pars a strokeIndex, jinak pole vynechat.
+  "women": { "pars": [5, 3, 4], "strokeIndex": [8, 18, 12] },
+}
+```
+
+- **Známé pohlaví se zapisuje vždy**, i když klub uvádí jen jednu normu.
+  Odpaliště bez `ratings` znamená, že nevíme, pro koho jeho norma platí.
+- **`courseRating` a `slopeRating` přímo u odpaliště zůstávají** jako záloha:
+  u bílé, žluté a modré pánská norma, u červené a oranžové dámská. Když klub
+  zná jen normu druhého pohlaví, zůstanou prázdné a norma je jen v `ratings`.
+- Když `ratings` existuje a norma pro dané pohlaví v něm chybí, aplikace ji
+  bere jako neznámou a zálohu nepoužije.
+- `par` a `holeCount` uvnitř normy jsou nepovinné. `tee.holeCount` platí pro obě
+  normy, dovnitř patří jen odlišná hodnota.
+- U devítek platí totéž v `loops[].tees[]`.
+- Prázdná pole se nezapisují. Při doplnění norem se zvyšuje `updatedAt`.
+
 ### Resort: víc hřišť a víc devítek
 
 Areál nemusí být jedno hřiště, a hřiště nemusí mít devět nebo osmnáct jamek.

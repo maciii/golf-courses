@@ -100,6 +100,8 @@ for (const file of files) {
     warnings.push(`${at}: bez stroke indexu, rány se rozdělí podle pořadí jamek`)
   }
 
+  checkWomen(course, at, loops)
+
   const parSum = course.pars.reduce((sum, par) => sum + par, 0)
 
   // Resort normuje devítky, ne všech 27 jamek - norma u hřiště tam chybí
@@ -137,11 +139,106 @@ function isPermutationPerLoop(strokeIndex, loops) {
   return true
 }
 
+/**
+ * Odlišné dámské pary jamek a stroke index.
+ *
+ * Zapisují se jen tam, kde se od hlavních liší. Prázdné pole by aplikace
+ * nerozeznala od chybějícího údaje, proto je chyba.
+ */
+function checkWomen(course, at, loops) {
+  const women = course.women
+  if (women === undefined) return
+
+  const where = `${at}/women`
+  if (women === null || typeof women !== 'object' || Array.isArray(women)) {
+    errors.push(`${where}: není objekt`)
+    return
+  }
+  const keys = Object.keys(women)
+  if (keys.length === 0) errors.push(`${where}: prázdný objekt, údaj vynechat`)
+  for (const key of keys) {
+    if (key !== 'pars' && key !== 'strokeIndex') {
+      errors.push(`${where}: neznámé pole ${key}`)
+    } else if (!Array.isArray(women[key]) || women[key].length !== course.holeCount) {
+      errors.push(`${where}: ${key} nemá délku ${course.holeCount}`)
+    } else if (JSON.stringify(women[key]) === JSON.stringify(course[key])) {
+      warnings.push(`${where}: ${key} je stejné jako hlavní, vynechat`)
+    }
+  }
+
+  if (Array.isArray(women.pars)) {
+    if (women.pars.some((par) => !Number.isInteger(par) || par < 3 || par > 6)) {
+      errors.push(`${where}: par mimo rozsah 3-6`)
+    }
+  }
+  if (Array.isArray(women.strokeIndex) && women.strokeIndex.length === course.holeCount) {
+    const whole =
+      new Set(women.strokeIndex).size === course.holeCount &&
+      women.strokeIndex.every((si) => Number.isInteger(si) && si >= 1 && si <= course.holeCount)
+    if (!whole && !isPermutationPerLoop(women.strokeIndex, loops)) {
+      errors.push(`${where}: strokeIndex není permutace`)
+    }
+  }
+}
+
+/**
+ * Pánská a dámská norma odpaliště.
+ *
+ * Aplikace čte ratings a dvojici přímo u odpaliště bere jen jako zálohu, takže
+ * se nesmí rozejít: když je vyplněná, musí se rovnat jedné z norem.
+ */
+function checkRatings(tee, where, par) {
+  const ratings = tee.ratings
+  if (ratings === undefined) return
+
+  if (ratings === null || typeof ratings !== 'object' || Array.isArray(ratings)) {
+    errors.push(`${where}: ratings není objekt`)
+    return
+  }
+  const entries = Object.entries(ratings)
+  if (entries.length === 0) errors.push(`${where}: prázdné ratings, údaj vynechat`)
+
+  for (const [sex, rating] of entries) {
+    const at = `${where}/${sex}`
+    if (sex !== 'men' && sex !== 'women') {
+      errors.push(`${at}: neznámá norma, povolené je men a women`)
+      continue
+    }
+    const { courseRating: cr, slopeRating: sr, par: ownPar, holeCount } = rating ?? {}
+    if (typeof cr !== 'number' || cr <= 0 || cr > 100) {
+      errors.push(`${at}: CR ${cr} není platné`)
+    } else if (Math.abs(cr - (ownPar ?? par)) > 15) {
+      warnings.push(`${at}: CR ${cr} proti paru ${ownPar ?? par} - ověřit normu`)
+    }
+    if (!Number.isInteger(sr) || sr < 55 || sr > 155) {
+      errors.push(`${at}: SR ${sr} je mimo rozsah 55-155`)
+    }
+    if (ownPar !== undefined && (!Number.isInteger(ownPar) || ownPar <= 0)) {
+      errors.push(`${at}: par není kladné celé číslo`)
+    }
+    if (holeCount !== undefined && (!Number.isInteger(holeCount) || holeCount <= 0)) {
+      errors.push(`${at}: holeCount normy není kladné celé číslo`)
+    }
+  }
+
+  // Prázdná dvojice je v pořádku: klub zná jen normu, která k barvě nepatří.
+  const filled = tee.courseRating !== undefined || tee.slopeRating !== undefined
+  const matches = entries.some(
+    ([, rating]) =>
+      rating?.courseRating === tee.courseRating && rating?.slopeRating === tee.slopeRating,
+  )
+  if (filled && !matches) {
+    errors.push(`${where}: CR a SR odpaliště se nerovná žádné normě v ratings`)
+  }
+}
+
 /** Normy odpališť - stejná pravidla pro hřiště i pro jeho smyčky. */
 function checkTees(tees, at, parSum, holeCount, ratedElsewhere = false) {
   for (const tee of tees ?? []) {
     const where = `${at}/${tee.id ?? tee.name ?? '?'}`
     const par = tee.par ?? parSum
+
+    checkRatings(tee, where, par)
 
     // Devítka s podepsanou osmnáctijamkovou normou je běžná past. Aplikace ji
     // umí použít, ale musí vědět, kolika jamek se norma týká.

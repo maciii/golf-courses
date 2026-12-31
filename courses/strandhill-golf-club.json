@@ -26,12 +26,49 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5657,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
       "id": "green",
       "name": "Green",
-      "courseRating": 68.7,
-      "slopeRating": 119,
+      "courseRating": 68.8,
+      "slopeRating": 125,
       "par": 70,
-      "distance": 5787
+      "distance": 5291,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 125,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4927,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -49,13 +86,61 @@
     7,
     9,
     17,
-    1,
+    3,
     5,
     13,
-    3
+    1
   ],
-  "lat": 54.265625,
-  "lon": -8.606708,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "women": {
+    "pars": [
+      5,
+      3,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      5,
+      3,
+      5
+    ],
+    "strokeIndex": [
+      8,
+      18,
+      12,
+      2,
+      10,
+      4,
+      6,
+      14,
+      16,
+      7,
+      11,
+      1,
+      5,
+      17,
+      3,
+      15,
+      13,
+      9
+    ]
+  },
+  "lat": 54.2656246,
+  "lon": -8.6067085,
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2025: https://strandhillgolfclub.com/wp-content/uploads/2026/01/Strandhill-Golf-Club-Scorecard-2025.webp; delky prevedeny z yardu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "contact": {
+    "web": "https://strandhillgolfclub.com",
+    "phone": "+353 71 916 8188",
+    "email": "bookings@strandhillgolfclub.com"
+  }
 }
