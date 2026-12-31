@@ -25,6 +25,8 @@ z webů klubů jedné země. Jsi-li jedním z nich, je tenhle návod pro tebe.
    **Výjimka:** když klub scorekartu nebo normy nezveřejňuje, smíš použít kartu
    národního golfového svazu té země. Klub má vždy přednost a svaz s adresou uveď
    v `attribution`. Na ostatní databáze se výjimka nevztahuje.
+   Když pary jamek neuvádí klub ani svaz, smíš je vzít z OpenStreetMap (`golf=hole`,
+   značka `par`), a to jen pary, ne stroke index. Podmínky jsou v kroku 3.
 6. **Web, který zakazuje roboty, nestahuj skriptem.** Platí pro zákaz v `robots.txt`
    (pro tvého robota i pro `*`) i pro web, který automatické stahování odmítá.
    Data dohledej v Chromu na počítači správce, viz krok 2. Neobcházej přihlášení,
@@ -64,6 +66,8 @@ jmenuje jinak a jiné jméno neznamená nové hřiště.
   handicaps“, „tabla de slope“, „étalonnage“, „slopetabell“.
 - Úvodní stránka nestačí, otevři i podstránku hřiště. Když karta chybí, bývají par,
   stroke index a délky na plánkách nebo stránkách jednotlivých jamek.
+- Na WordPressu zkus `/wp-json/wp/v2/media?search=score` (také `card`, `slope`, `handicap`
+  a místní slova). Najde i karty, na které web neodkazuje. Ověř rok, bývá tam víc verzí.
 - Spolehlivost: tabulka v HTML, pak PDF, pak obrázek.
 - PDF a obrázky **čti vizuálně**. Vytažený text posouvá řádky a sloupce,
   použij ho jen ke kontrole. Neumíš-li obrázky číst, hřiště přeskoč.
@@ -99,7 +103,10 @@ Nejrychlejší je vyjít z hotového záznamu:
 - **`lat`, `lon`**: střed areálu z OpenStreetMap, ověřený proti adrese klubu.
   Pozor na střed obce místo hřiště.
 - **`pars`, `strokeIndex`**: v pořadí jamek 1 až n. Stroke index devítky 1, 3, 5 … 17
-  nepřepočítávej.
+  nepřepočítávej. Pary z OpenStreetMap porovnej součtem s klubem nebo svazem. Když součet
+  nesedí, pary nezapisuj. Není-li s čím porovnat, připiš do `attribution` „pary neověřené“.
+  Shodný součet nepotvrzuje pořadí jamek, plán klubu má vždy přednost. Zdroj uveď jako
+  `pary OpenStreetMap contributors (ODbL)`.
 - **Odpaliště**: `id` je anglický název barvy (`white`, `yellow`, `blue`, `red`,
   `black`, `orange`), `name` totéž s velkým písmenem. Odpaliště bez barvy podle
   čísla: `tee-56`, „Tee 56“. Řaď od nejdelšího.
@@ -138,7 +145,11 @@ Tohle `npm run validate` nepozná, udělej to sám u každého hřiště:
   čísel z mateřské osmnáctky).
 - Kratší odpaliště nemá delší jamku ani vyšší CR téhož pohlaví. Dámské CR ze
   stejného odpaliště bývá vyšší než pánské. Výjimku ověř na kartě.
-- CR a slope nejsou prohozené.
+- CR a slope nejsou prohozené. Slope devítky kolem 60 až 75 bývá poloviční hodnota.
+- Pary a stroke index se neshodují s jiným hřištěm v katalogu. Shoda obvykle znamená
+  kartu cizího klubu.
+- Normu ze svazu přiřaď k odpališti podle délky (rozdíl do 1,5 %), ne podle barvy.
+- Hřiště blízko hranice porovnej podle polohy i se sousední zemí.
 - Celková délka v metrech se nerovná yardům na kartě.
 
 Pak spusť kontroly. Potřebují jen Node 22, nic se neinstaluje:
