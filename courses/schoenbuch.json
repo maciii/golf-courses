@@ -1,0 +1,107 @@
+{
+  "id": "schoenbuch",
+  "name": "Schönbuch",
+  "club": "Golfclub Schönbuch",
+  "country": "DE",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.8,
+      "slopeRating": 131,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.5,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.4,
+      "slopeRating": 132,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.9,
+      "slopeRating": 128,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Podklad klubu: https://www.clubadmin.de/schoenbuch/Website/08%20Pdf-Files/03%20Course/Clubplatz%2018-Loch/Clubplatz%2018%20Loch%201-18.pdf; normy z teze karty (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 72 odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; jamky 1 a 8 v OSM par nemaji a u jamek 7 (456 m) a 11 (168 m) par nesedi s delkou, pary 4, 5, 5 a 3 jsou dopocteny podle delek a norem klubu (prvni devitka par 37, celkem 72); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 48.61344,
+  "lon": 9.02043,
+  "region": "Baden-Württemberg",
+  "contact": {
+    "web": "https://gc-schoenbuch.de",
+    "phone": "+49 715767966",
+    "email": "info@gc-schoenbuch.de"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "not-published"
+    }
+  }
+}
