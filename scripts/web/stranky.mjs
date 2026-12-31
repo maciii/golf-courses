@@ -83,28 +83,30 @@ function mapa(ctx) {
     title: `${t('nav_map')} | FairSome Golf Courses`,
     description: t('desc_map'),
     settings: {
-      t: pick(l.dictionary, `${MAP_TEXTS} courses h1_map all_countries filters show remove clear all_regions verified open_detail no_gps without_gps list_btn map_btn empty_h empty_p more age_ok age_none no_country par ${ctx.config.ucet ? 'better' : ''} ${ctx.cards.filter((card) => card.nameKey).map((card) => card.nameKey).join(' ')}`),
+      t: pick(l.dictionary, `${MAP_TEXTS} courses h1_map all_countries filters show remove clear all_regions verified open_detail no_gps without_gps list_hide empty_h empty_p more age_ok age_none no_country par ${ctx.config.ucet ? 'better' : ''} ${ctx.cards.filter((card) => card.nameKey).map((card) => card.nameKey).join(' ')}`),
     },
-    body: ({ href }) => `<main class="finder" data-view="map">
-<section class="panel" aria-label="${esc(t('nav_map'))}">
+    body: ({ href }) => `<main class="finder">
+<section class="panel" id="panel" aria-label="${esc(t('nav_map'))}">
+<div class="grip" id="uchyt" aria-hidden="true"></div>
 <div class="search">
 <h1 id="nadpis" aria-live="polite">${esc(t('h1_map', { n: courses.length }))}</h1>
 <div class="row"><label class="grow"><span class="sr">${esc(t('search'))}</span><input id="hledat" type="search" autocomplete="off" placeholder="${esc(t('search_ph'))}"></label>
 <button class="btn plain" id="filtry" type="button" aria-expanded="false" aria-controls="panel-filtru">${esc(t('filters'))}</button></div>
 <div class="row half"><label><span class="sr">${esc(t('country'))}</span><select id="zeme"><option value="">${esc(t('all_countries'))}</option></select></label>
 <label><span class="sr">${esc(t('region'))}</span><select id="region" disabled><option value="">${esc(t('all_regions'))}</option></select></label></div>
+<div class="chips" role="group" aria-label="${esc(t('holes_count'))}">${[['9', l.count('holes', 9), l.count('holes', 9)], ['18', l.count('holes', 18), l.count('holes', 18)], ['27', '27+', t('or_more', { n: 27 })]].map(([value, text, label]) => `<button class="chip" type="button" aria-pressed="false" aria-label="${esc(label)}" data-filter="holes" data-value="${value}">${dot(+value)}${esc(text)}</button>`).join('')}</div>
 <div class="active" id="aktivni"></div>
+<button class="btn plain" id="prepnout" type="button">${esc(t('show', { x: l.count('courses', courses.length) }))}</button>
 </div>
-<div class="results" id="vysledky">
-<div class="sort"><label>${esc(t('sort'))} <select id="razeni"><option value="name">${esc(t('sort_name'))}</option><option value="new">${esc(t('sort_new'))}</option>${ctx.config.ucet ? `<option value="rating">${esc(t('sort_rating'))}</option>` : ''}</select></label></div>
+<noscript><p class="pad">${esc(t('js_off'))} <a href="${href('regions/')}">${esc(t('nav_regions'))}</a></p></noscript>
+<div class="results" id="vysledky" hidden>
+<div class="sort"><span id="bezpolohy"></span><label>${esc(t('sort'))} <select id="razeni"><option value="name">${esc(t('sort_name'))}</option><option value="new">${esc(t('sort_new'))}</option>${ctx.config.ucet ? `<option value="rating">${esc(t('sort_rating'))}</option>` : ''}</select></label></div>
 <ul id="seznam"></ul>
 <div class="pad" id="konec"></div>
-<noscript><p class="pad">${esc(t('js_off'))} <a href="${href('regions/')}">${esc(t('nav_regions'))}</a></p></noscript>
 </div>
 <div class="filters" id="panel-filtru" role="dialog" aria-label="${esc(t('filters'))}" hidden>
 <div class="head"><h2>${esc(t('filters'))}</h2><button class="icon" type="button" data-close aria-label="${esc(t('close'))}">${CROSS}</button></div>
 <div class="body">
-<fieldset><legend>${esc(t('holes_count'))}</legend><div class="chips">${[['9', l.count('holes', 9), 9], ['18', l.count('holes', 18), 18], ['27', t('or_more', { n: 27 }), 27]].map(([value, text, holes]) => `<button class="chip" type="button" aria-pressed="false" data-filter="holes" data-value="${value}">${dot(holes)}${esc(text)}</button>`).join('')}</div></fieldset>
 ${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="chips">${[4, 4.5].map((n) => `<button class="chip" type="button" aria-pressed="false" data-filter="stars" data-value="${n}">${esc(t('better', { n: l.number(n, 1) }))}</button>`).join('')}</div></fieldset>\n` : ''}<fieldset><legend>${esc(t('cards'))}</legend><div class="chips">${ctx.cards.map((card) => `<button class="chip" type="button" aria-pressed="false" data-filter="card" data-value="${esc(card.id)}">${esc(l.cardName(card))} <small>${Object.keys(card.courses).length}</small></button>`).join('')}</div><p class="note">${esc(t('cards_soon'))}</p></fieldset>
 <fieldset><legend>${esc(t('age'))}</legend><div class="chips">${[['ok', 'age_ok'], ['none', 'age_none']].map(([value, key]) => `<button class="chip" type="button" aria-pressed="false" data-filter="age" data-value="${value}">${esc(t(key))}</button>`).join('')}</div></fieldset>
 </div>
@@ -112,7 +114,6 @@ ${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="
 </div>
 </section>
 <section class="mapbox" aria-label="${esc(t('map'))}"><div id="mapa"></div><article class="card" id="karta" hidden></article></section>
-<button class="btn switch" id="prepnout" type="button">${esc(t('list_btn'))}</button>
 </main>`,
   }
 }

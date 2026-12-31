@@ -61,7 +61,7 @@ export const outline = (polygons, unit) => polygons.map((polygon) => polygon.map
 
 const icon = (path) => `<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10241B" stroke-width="2.4" stroke-linejoin="round"><path d="${path}"/></svg>`
 
-export function zalozMapu(node, { onWhole, legend = [] } = {}) {
+export function zalozMapu(node, { onWhole, tools: position = 'topright' } = {}) {
   const map = L.map(node, {
     zoomControl: false, minZoom: 3, maxZoom: 19, zoomSnap: 0.25, zoomDelta: 1, wheelPxPerZoomLevel: 90,
     maxBounds: [[-65, -200], [84, 200]], maxBoundsViscosity: 0.8, preferCanvas: true,
@@ -161,7 +161,7 @@ export function zalozMapu(node, { onWhole, legend = [] } = {}) {
     panel.style.setProperty('--room', `${node.clientHeight - 32}px`)
     layers.setAttribute('aria-expanded', String(open))
   }
-  const tools = L.control({ position: 'topright' })
+  const tools = L.control({ position })
   tools.onAdd = () => {
     const box = el('div', { className: 'tools' },
       button(t('zoom_in'), 'M12 4v16M4 12h16', () => map.zoomIn(1)),
@@ -178,11 +178,6 @@ export function zalozMapu(node, { onWhole, legend = [] } = {}) {
   })
   map.on('click', () => toggle(false))
 
-  if (legend.length > 0) {
-    const control = L.control({ position: 'bottomright' })
-    control.onAdd = () => el('div', { className: 'legend' }, ...legend.map(([node, text]) => el('span', {}, node, text)))
-    control.addTo(map)
-  }
   api.ready = () => setBase(start)
   return api
 }
