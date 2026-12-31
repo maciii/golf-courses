@@ -1,6 +1,6 @@
 {
   "id": "modry",
-  "name": "Modry",
+  "name": "Modry Las",
   "club": "Modry Las Golf Club",
   "country": "PL",
   "holeCount": 18,
@@ -26,12 +26,78 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black Knight",
+      "par": 72,
+      "distance": 6649
+    },
+    {
+      "id": "white",
+      "name": "Tournament (White)",
+      "courseRating": 73.5,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6305,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
       "id": "players",
-      "name": "Players",
+      "name": "Players (Yellow)",
       "courseRating": 71.2,
       "slopeRating": 138,
       "par": 72,
-      "distance": 5816
+      "distance": 5816,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 148
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Club (Blue)",
+      "courseRating": 69.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5426,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Forward (Red)",
+      "courseRating": 72.1,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 4963,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 131
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -54,8 +120,20 @@
     12,
     4
   ],
-  "lat": 53.133105,
-  "lon": 15.488484,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "lat": 53.13315,
+  "lon": 15.48768,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://modrylas.pl/wp-content/uploads/2019/05/modrylas-scorecard2019-min.jpg; karta 2019 vcetne norem; jamka 9 z cernych dopoctena ze souctu, karta tiskne 20; u cervenych jamky davaji 4938 m, uveden je soucet z karty (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Zachodniopomorskie",
+  "contact": {
+    "web": "https://modrylas.pl",
+    "phone": "+48 667 710 410",
+    "email": "golf@modrylas.pl"
+  },
+  "history": {
+    "founded": 2009,
+    "architect": "Gary Player",
+    "source": "https://modrylas.pl/golf/"
+  }
 }

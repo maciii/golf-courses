@@ -51,7 +51,13 @@
       "courseRating": 78.5,
       "slopeRating": 155,
       "par": 72,
-      "distance": 6981
+      "distance": 6981,
+      "ratings": {
+        "men": {
+          "courseRating": 78.5,
+          "slopeRating": 155
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,13 @@
       "courseRating": 73.8,
       "slopeRating": 145,
       "par": 72,
-      "distance": 6194
+      "distance": 6194,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,16 +79,36 @@
       "courseRating": 71.0,
       "slopeRating": 139,
       "par": 72,
-      "distance": 5818
+      "distance": 5818,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5071
+      "distance": 5071,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.postolowo.com/; https://www.postolowo.com/regulaminy/Slope_Rating_2024_Postolowo.pdf; damska norma cervenych neuvedena (overeno 2026-12-30)",
-  "updatedAt": "2026-12-30T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://www.postolowo.com/; https://www.postolowo.com/regulaminy/Slope_Rating_2024_Postolowo.pdf; damska norma cervenych neuvedena (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 54.13615,
+  "lon": 18.45331,
+  "region": "Pomorskie",
+  "contact": {
+    "web": "https://www.postolowo.com",
+    "phone": "+48 600 247 248",
+    "email": "office@postolowo.com"
+  }
 }

@@ -51,7 +51,13 @@
       "courseRating": 72.4,
       "slopeRating": 136,
       "par": 71,
-      "distance": 5959
+      "distance": 5959,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 70.3,
       "slopeRating": 135,
       "par": 71,
-      "distance": 5605
+      "distance": 5605,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,7 +83,17 @@
       "courseRating": 68.6,
       "slopeRating": 125,
       "par": 71,
-      "distance": 5210
+      "distance": 5210,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
@@ -75,10 +101,28 @@
       "courseRating": 71.6,
       "slopeRating": 128,
       "par": 71,
-      "distance": 4733
+      "distance": 4733,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf.sobieniekrolewskie.pl/wp-content/uploads/2025/09/Sobienie_Krolewskie_Scorecard_2025.pdf; https://golf.sobieniekrolewskie.pl/golf/pole-golfowe/tabele-slope-rating-course-rating/; cerveny norma damska (overeno 2026-12-30)",
-  "updatedAt": "2026-12-30T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://golf.sobieniekrolewskie.pl/wp-content/uploads/2025/09/Sobienie_Krolewskie_Scorecard_2025.pdf; https://golf.sobieniekrolewskie.pl/golf/pole-golfowe/tabele-slope-rating-course-rating/; cerveny norma damska (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 51.95018,
+  "lon": 21.34797,
+  "region": "Mazowieckie",
+  "contact": {
+    "web": "https://golf.sobieniekrolewskie.pl",
+    "phone": "+48 25 68 20 660",
+    "email": "hotel@sobieniekrolewskie.pl"
+  }
 }
