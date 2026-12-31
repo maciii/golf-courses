@@ -111,13 +111,6 @@ git log -p courses/karlstejn.json
 Aplikace tenhle problém řeší z druhé strany – kolo si při založení dělá vlastní
 hlubokou kopii hřiště, takže pozdější změna v katalogu nepřepočítá archiv.
 
-## Zrušené hřiště
-
-Jednou vydané ID se nemění ani znovu nepoužívá. Když se záznam zruší (třeba
-duplicita), přibude v `presmerovani.json` převod starého ID na platné.
-Převody se nikdy nemažou a vedou vždy rovnou na platné ID, ne přes další
-zrušené. Validátor hlídá, že cíl existuje a staré ID se nevrátilo.
-
 ## Přidání nebo oprava hřiště
 
 1. Založit nebo upravit `courses/<id>.json`. Název souboru **musí** odpovídat
