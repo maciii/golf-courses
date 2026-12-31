@@ -1,0 +1,75 @@
+{
+  "id": "stuttgart-solitude",
+  "name": "Stuttgart Solitude",
+  "club": "Stuttgarter Golf-Club Solitude",
+  "country": "DE",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.6,
+      "slopeRating": 136,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 136
+        }
+      },
+      "distance": 5869
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 129,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 129
+        }
+      },
+      "distance": 4970
+    }
+  ],
+  "source": "manual",
+  "attribution": "Podklad klubu: https://golfclub-stuttgart.com/golf-spielen/; normy: https://api-v2.golf.de/v1.0/clubs/7736 (overeno 2026-12-31); pary ze stranek jamek na webu klubu; norma z adresare klubu Nemeckeho golfoveho svazu (golf.de), klub ji na webu neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 48.84898,
+  "lon": 8.85913,
+  "region": "Baden-Württemberg",
+  "contact": {
+    "web": "https://www.golfclub-stuttgart.com",
+    "phone": "+49 70449110410",
+    "email": "info@golfclub-stuttgart.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "web ma index 5 u jamek 1 i 9"
+    }
+  }
+}

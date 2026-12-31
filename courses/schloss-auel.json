@@ -1,0 +1,84 @@
+{
+  "id": "schloss-auel",
+  "name": "Schloss Auel",
+  "club": "Golfclub Schloss Auel",
+  "country": "DE",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.3,
+      "slopeRating": 129,
+      "par": 73,
+      "distance": 5751,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 73,
+      "distance": 5422
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73,
+      "distance": 5044
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 73,
+      "distance": 4805
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.gc-schloss-auel.de/wp-content/uploads/2026/03/Birdiebook_GC_Schloss_Auel_download.pdf; normy: https://api-v2.golf.de/v1.0/clubs/4541 (overeno 2026-12-31); norma z adresare klubu Nemeckeho golfoveho svazu (golf.de), klub ji na webu neuvadi; jamka 4 je v birdiebooku par 4/5, zapsan par 5 (celkem 73 jako v norme); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 50.89927,
+  "lon": 7.25583,
+  "region": "Nordrhein-Westfalen",
+  "contact": {
+    "web": "https://www.gc-schloss-auel.de",
+    "phone": "+49 2206909056",
+    "email": "info@gc-schloss-auel.de"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybi u odpalist: modra, cervena, oranzova"
+    },
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "birdiebook ma index 17 u jamek 2 i 9"
+    }
+  }
+}
