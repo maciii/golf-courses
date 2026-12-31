@@ -101,7 +101,7 @@ function jazyky() {
 
   // Hlavní adresa je česká. Kdo přijde poprvé a česky nečte, dostane svůj jazyk;
   // jakmile si jednou vybere, rozhoduje jeho volba.
-  const home = settings.lang === 'cs' && document.body.classList.contains('map-page')
+  const home = settings.lang === 'cs' && Boolean(document.getElementById('zeme'))
   if (!home) return
   const saved = store.get('lang')
   const wanted = saved ?? navigator.languages

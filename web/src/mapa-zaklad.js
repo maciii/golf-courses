@@ -221,6 +221,62 @@ export function clusterIcon(courses) {
   return icon
 }
 
+/** Mřížka pro hledání sousedů: bez ní by se porovnávalo každé hřiště s každým. */
+function mrizka(size) {
+  const cells = new Map()
+  const cell = (at) => [Math.floor(at.x / size), Math.floor(at.y / size)]
+  return {
+    add(item, at) {
+      const key = cell(at).join()
+      if (!cells.has(key)) cells.set(key, new Set())
+      cells.get(key).add(item)
+    },
+    remove: (item, at) => cells.get(cell(at).join())?.delete(item),
+    near(at) {
+      const [x, y] = cell(at)
+      const out = []
+      for (let i = x - 1; i <= x + 1; i++) for (let j = y - 1; j <= y + 1; j++) out.push(...(cells.get(`${i},${j}`) ?? []))
+      return out
+    },
+  }
+}
+
+/** Shluky hřišť při daném přiblížení: blízká spojí a pak i to, co by se po vykreslení překrývalo. */
+export function shluky(map, courses, zoom) {
+  const groups = []
+  const seeds = mrizka(42)
+  for (const course of courses) {
+    if (!course.p) continue
+    const at = map.project(course.p, zoom)
+    const near = zoom < 15 && seeds.near(at).find((group) => Math.abs(group.seed.x - at.x) < 42 && Math.abs(group.seed.y - at.y) < 42)
+    if (near) { near.list.push(course); near.sum = near.sum.add(at); continue }
+    const group = { seed: at, sum: at, list: [course] }
+    groups.push(group)
+    seeds.add(group, at)
+  }
+  for (const group of groups) group.at = group.sum.divideBy(group.list.length)
+  if (zoom >= 15) return groups
+  const alive = new Set(groups)
+  const grid = mrizka(pinSize(Infinity))
+  for (const group of groups) grid.add(group, group.at)
+  const queue = [...groups]
+  while (queue.length > 0) {
+    const group = queue.pop()
+    if (!alive.has(group)) continue
+    const other = grid.near(group.at).find((item) => item !== group && item.at.distanceTo(group.at) < (pinSize(item.list.length) + pinSize(group.list.length)) / 2)
+    if (!other) continue
+    alive.delete(other)
+    grid.remove(other, other.at)
+    grid.remove(group, group.at)
+    group.list.push(...other.list)
+    group.sum = group.sum.add(other.sum)
+    group.at = group.sum.divideBy(group.list.length)
+    grid.add(group, group.at)
+    queue.push(group)
+  }
+  return [...alive]
+}
+
 /** Výběr značky myší, dotykem i klávesou. Leaflet klávesy sám na kliknutí nepřevádí. */
 export function onPick(marker, action) {
   marker.on('click', action)

@@ -1,7 +1,7 @@
 /** Hlavní stránka: hledání, filtry, seznam a mapa se shluky. */
 import { count, current, decimal, dot, el, load, page, settings, star, t } from './spolecne.js'
 import { enabled, ratings } from './ucet.js'
-import { centre, clusterIcon, flagIcon, L, onPick, outline, pin, pinSize, shortName, zalozMapu } from './mapa-zaklad.js'
+import { centre, clusterIcon, flagIcon, L, onPick, outline, pin, shluky, shortName, zalozMapu } from './mapa-zaklad.js'
 
 const byId = (id) => document.getElementById(id)
 const narrow = matchMedia('(max-width: 760px)')
@@ -102,7 +102,7 @@ function moznosti() {
     select.value = value
   }
   fill(byId('zeme'), t('all_countries'),
-    [...tally(courses, 'c')].sort((a, b) => b[1] - a[1]).map(([code, n]) => [code, `${country(code)} (${n})`]), state.country)
+    [...tally(courses, 'c')].map(([code, n]) => [code, `${country(code)} (${n})`]).sort((a, b) => a[1].localeCompare(b[1], settings.locale)), state.country)
   const own = [...tally(courses.filter((course) => course.c === state.country), 'r')]
   fill(byId('region'), t('all_regions'),
     own.sort((a, b) => a[0].localeCompare(b[0], settings.locale)).map(([name, n]) => [name, `${name} (${n})`]), state.region)
@@ -145,32 +145,33 @@ function reset() {
 const layers = { pins: L.layerGroup(), regions: L.layerGroup(), names: L.layerGroup(), flag: null }
 
 /** Shluky se počítají pro celý výběr při daném přiblížení, posun je tedy nemění. */
+let groups = []
 function spendliky() {
+  layers.pins.clearLayers()
+  groups = shluky(view.map, shown, view.map.getZoom())
+  vykresli()
+}
+
+/** Do mapy jdou jen shluky ve výřezu a kousek kolem, tisíce značek by mobil brzdily. */
+function vykresli() {
   const { map } = view
   const zoom = map.getZoom()
-  const groups = []
-  for (const course of shown) {
-    if (!course.p) continue
-    const at = map.project(course.p, zoom)
-    const near = zoom < 15 && groups.find((group) => Math.abs(group.seed.x - at.x) < 42 && Math.abs(group.seed.y - at.y) < 42)
-    if (near) { near.list.push(course); near.sum = near.sum.add(at) } else groups.push({ seed: at, sum: at, list: [course] })
-  }
-  // Spojit i to, co by se po vykreslení překrývalo.
-  const middle = (group) => group.sum.divideBy(group.list.length)
-  for (let i = 0; zoom < 15 && i < groups.length; i++) {
-    for (let j = i + 1; j < groups.length; j++) {
-      const [a, b] = [groups[i], groups[j]]
-      if (middle(a).distanceTo(middle(b)) >= (pinSize(a.list.length) + pinSize(b.list.length)) / 2) continue
-      a.list.push(...b.list); a.sum = a.sum.add(b.sum); groups.splice(j, 1); i = -1
-      break
-    }
-  }
-  layers.pins.clearLayers()
+  const area = map.getBounds().pad(0.25)
   for (const group of groups) {
+    group.place ??= map.unproject(group.at, zoom)
+    const visible = area.contains(group.place)
+    if (group.marker) {
+      // Značku s fokusem posun nesmí odebrat.
+      if (!visible && group.marker.getElement() !== document.activeElement) layers.pins.removeLayer(group.marker)
+      else layers.pins.addLayer(group.marker)
+      continue
+    }
+    if (!visible) continue
     const [first] = group.list
     const one = group.list.length === 1
     const text = one ? `${first.n}, ${count('holes', first.h)}` : count('courses', group.list.length)
-    const marker = L.marker(map.unproject(middle(group), zoom), { icon: one ? pin(first.h) : clusterIcon(group.list), title: text, alt: text, riseOnHover: true })
+    const marker = L.marker(group.place, { icon: one ? pin(first.h) : clusterIcon(group.list), title: text, alt: text, riseOnHover: true })
+    group.marker = marker
     onPick(marker, () => {
       if (one) return otevri(first)
       const bounds = L.latLngBounds(group.list.map((course) => course.p))
@@ -386,6 +387,7 @@ async function start() {
   moznosti()
   prizpusob()
   view.map.on('zoomend', spendliky)
+  view.map.on('moveend', vykresli)
   view.map.on('moveend', hranice)
   view.onBase(hranice)
   ovladani()
