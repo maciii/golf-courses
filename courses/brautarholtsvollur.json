@@ -48,19 +48,52 @@
     {
       "id": "white",
       "name": "White",
-      "distance": 5323
+      "courseRating": 68.8,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5323,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68,
+      "slopeRating": 117,
       "par": 70,
-      "distance": 5052
+      "distance": 5052,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 65,
+      "slopeRating": 110,
       "par": 70,
-      "distance": 4614
+      "distance": 4614,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
@@ -70,8 +103,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Mapy jamek klubu: https://gbr.is/vallarvisir (overeno 2026-12-31); CR a SR klub neuvadi, delky secteny z map jamek; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Mapy jamek klubu: https://gbr.is/vallarvisir (overeno 2026-12-31); delky secteny z map jamek; normy z verejne karty klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=215d6c19-ca8a-47b6-8310-2ecf13c927ee (delky tam 5323, 5087 a 4622 m); norma cervenych patri k delce 4234 m, proto vynechana; stroke index podle map jamek, GolfBox ma jine poradi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 64.23336,
   "lon": -21.89125,
   "region": "Höfuðborgarsvæðið",
@@ -80,10 +113,15 @@
     "phone": "+354 566 6045",
     "email": "gbr@gbr.is"
   },
+  "history": {
+    "architect": "Edwin Roald, Michael Kelly",
+    "source": "https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=215d6c19-ca8a-47b6-8310-2ecf13c927ee"
+  },
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "unclear",
+      "note": "norma červených patří k délce o 3,5 % větší"
     }
   }
 }

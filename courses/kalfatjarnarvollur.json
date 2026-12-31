@@ -15,17 +15,66 @@
     3,
     4
   ],
+  "strokeIndex": [
+    9,
+    5,
+    17,
+    15,
+    1,
+    13,
+    3,
+    7,
+    11
+  ],
   "tees": [
     {
       "id": "standard",
       "name": "Standard",
       "par": 36,
       "distance": 2702
+    },
+    {
+      "id": "tee-54",
+      "name": "Tee 54",
+      "courseRating": 67.8,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5284,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "tee-43",
+      "name": "Tee 43",
+      "courseRating": 63.6,
+      "slopeRating": 95,
+      "par": 72,
+      "distance": 4360,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 95
+        },
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Popis jamek klubu: https://gvsgolf.is/vallarvisir/ (overeno 2026-12-31); klub neuvadi stroke index, normy ani barvu odpaliste; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Popis jamek klubu: https://gvsgolf.is/vallarvisir/ (overeno 2026-12-31); stroke index, Tee 54, Tee 43 a normy z verejne karty klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=60a58428-dcc2-4ef1-bd7c-1fcde4f3bf06; Standard je delka z popisu jamek (7. jamka 326 m misto 266 m), bez normy; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 64.01592,
   "lon": -22.29546,
   "region": "Suðurnes",
@@ -40,13 +89,10 @@
     "source": "https://gvsgolf.is/um-klubbinn-2/"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "popis jamek neuvádí barvu odpaliště, normy mají Tee 54 a Tee 43"
     }
   }
 }

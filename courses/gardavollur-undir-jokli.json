@@ -30,19 +30,45 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 35,
-      "distance": 2465
+      "courseRating": 66.2,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 4930,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2085
+      "courseRating": 66.8,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4170,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 94
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 113
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Tabulka klubu: https://www.golfklst.is/vollurinn/ (overeno 2026-12-31); CR a SR klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Tabulka klubu: https://www.golfklst.is/vollurinn/ (overeno 2026-12-31); normy z verejne karty klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=3f6fd083-9d8c-4a5c-9e9d-083551376458 (delky shodne); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 64.81332,
   "lon": -23.14114,
   "region": "Vesturland",
@@ -56,11 +82,5 @@
     "architect": "Hannes Þorsteinsson",
     "notes": "Hřiště na písčité louce u moře, otevřeno v srpnu 1997, klub vznikl o rok později.",
     "source": "https://www.golfklst.is/saga_vallarins/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -56,19 +56,35 @@
         "men": {
           "courseRating": 68.1,
           "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 132
         }
       }
     },
     {
       "id": "tee-41",
       "name": "Tee 41",
+      "courseRating": 63.1,
+      "slopeRating": 113,
       "par": 70,
-      "distance": 4076
+      "distance": 4076,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 66.1,
+          "slopeRating": 108
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a tabulka norem klubu (normy 2020): https://www.gggolf.is (overeno 2026-12-31); Tee 41 bez normy, tabulka 2020 uvadi cervena odpaliste 49 (M 63,1/113, Z 66,1/108), ktera na karte nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a tabulka norem klubu (normy 2020): https://www.gggolf.is (overeno 2026-12-31); normy podle verejne karty klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=bc3f5804-fa09-4a2e-a252-0fa18112ee90; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 63.83324,
   "lon": -22.50729,
   "region": "Suðurnes",
@@ -80,12 +96,5 @@
   "history": {
     "founded": 1981,
     "source": "https://www.gggolf.is"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "tabulka 2020 uvádí odpaliště 52 a 49, karta 52 a 41"
-    }
   }
 }

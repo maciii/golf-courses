@@ -36,7 +36,21 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 2661
+      "courseRating": 69,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5216,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
@@ -46,12 +60,27 @@
     },
     {
       "id": "red",
-      "name": "Red"
+      "name": "Red",
+      "courseRating": 68.6,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 4110,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Mapy jamek klubu: https://www.ghhgolf.is/silfurnesvollur (overeno 2026-12-31); CR a SR klub neuvadi; na mape jamky 2 neni citelna delka z cervenych, soucet vynechan; mapa uvadi 9. jamku ze zlutych a 3. z cervenych jako par 5; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Mapy jamek klubu: https://www.ghhgolf.is/silfurnesvollur (overeno 2026-12-31); delky a normy zlutych a cervenych z verejne karty klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=f03aaab5-c76e-450a-9469-e0cc1fd69d76; bila a modra podle map jamek, normu nemaji; mapy uvadeji zlute 2661 m; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 64.26667,
   "lon": -15.21148,
   "region": "Suðurland",
@@ -62,12 +91,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "na mapě 2. jamky není čitelná délka z červených"
+      "reason": "not-published",
+      "note": "pro bílá a modrá odpaliště"
     }
   }
 }
