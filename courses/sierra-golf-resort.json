@@ -54,18 +54,42 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.6,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5623
+      "distance": 5623,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4973
+      "distance": 4973,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://wa-uploads.profitroom.com/sierragolfresort/1773590645145_scorecard.pdf; tabulka norem klubu je z roku 2016 a uz neplati; overeno v prohlizeci; CR a SR prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://wa-uploads.profitroom.com/sierragolfresort/1773590645145_scorecard.pdf; tabulka norem klubu je z roku 2016 a uz neplati; u bilych norma svazu delkou nesedi, prazdna; overeno v prohlizeci; CR a SR z tabulky svazu PZG 2025 (eagle.polski.golf) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 54.58451,
   "lon": 18.21465,

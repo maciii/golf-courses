@@ -48,8 +48,16 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73,
+      "slopeRating": 145,
       "par": 72,
-      "distance": 6012
+      "distance": 6012,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "yellow",
@@ -60,12 +68,24 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.6,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 4530
+      "distance": 4530,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://binowopark.pl/pole-18-dolkowe/; plany jamek klubu 2024; CR a SR klub neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://binowopark.pl/pole-18-dolkowe/; plany jamek klubu 2024; u zlutych norma svazu delkou nesedi, prazdna; CR a SR z tabulky svazu PZG 2021 (eagle.polski.golf) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 53.31781,
   "lon": 14.65372,
