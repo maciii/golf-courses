@@ -24,53 +24,123 @@
     4,
     4
   ],
+  "strokeIndex": [
+    3,
+    9,
+    13,
+    7,
+    15,
+    11,
+    1,
+    17,
+    5,
+    10,
+    16,
+    4,
+    2,
+    18,
+    8,
+    14,
+    12,
+    6
+  ],
   "tees": [
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.4,
+      "slopeRating": 137,
       "par": 71,
-      "distance": 5771
+      "distance": 5771,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 135,
       "par": 71,
-      "distance": 5458
+      "distance": 5458,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 130,
       "par": 71,
-      "distance": 5073
+      "distance": 5073,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 4594
+      "distance": 4594,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 66.7,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 4028,
+      "ratings": {
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Plany jamek na Banguider.se: https://banguider.se/kungalv-kode-gk/18-halsbanan; pary, stroke indexy a delky jsou z planu jamek (GreenBird) na Banguider.se; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Popis jamek na webu klubu: https://kkgk.se/golfbanan/; normy: https://kkgk.se/ (hodnoceni 2015-11-23) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 57.9568266,
   "lon": 11.8033746,
   "region": "Västra Götaland",
   "contact": {
-    "web": "http://kkgk.se",
+    "web": "https://kkgk.se",
     "phone": "+46 303 513 00",
     "email": "info@kkgk.se"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu kkgk.se se z cloudu nenačetl"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "plán jamek uvádí index 4 u jamek 12 i 13 a index 2 u žádné"
-    }
+  "history": {
+    "architect": "Lars Andreasson",
+    "source": "https://kkgk.se/"
   }
 }

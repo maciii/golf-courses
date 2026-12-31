@@ -55,8 +55,45 @@
     {
       "id": "ladies",
       "name": "Ladies",
+      "courseRating": 71.0,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 4904
+      "distance": 4904,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.9,
+      "slopeRating": 129,
+      "par": 69,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 129,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.1,
+      "slopeRating": 127,
+      "par": 69,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 127,
+          "par": 69
+        }
+      }
     }
   ],
   "women": {
@@ -104,7 +141,7 @@
   "lat": 55.88424,
   "lon": -3.05929,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://newbattlegolfclub.com/scorecard; Course Rating ani Slope Rating klub na webu neuvadi, jen SSS; barvy odpalist karta neuvadi (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://newbattlegolfclub.com/scorecard; barvy odpalist karta neuvadi (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://newbattlegolfclub.com/wp-content/uploads/CourseHandicap-randa-uspga-men-white.png (2026-12-31); delky odpalist White, Yellow klub neuvadi",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "contact": {
     "web": "https://newbattlegolfclub.com",
@@ -115,11 +152,5 @@
     "architect": "Harry Colt",
     "notes": "Současné hřiště bylo vytyčeno v roce 1933.",
     "source": "https://newbattlegolfclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
