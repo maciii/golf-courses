@@ -24,23 +24,84 @@
     4,
     4
   ],
-  "tees": [],
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+  "strokeIndex": [
+    6,
+    16,
+    2,
+    10,
+    14,
+    4,
+    8,
+    12,
+    18,
+    7,
+    11,
+    5,
+    13,
+    1,
+    17,
+    15,
+    9,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.6,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5819,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 144
+        }
+      }
     },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.7,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5012,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 126
+        }
+      }
     },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 70.2,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4536,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 119
+        }
+      }
     }
-  },
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://hitland.nl; pary jamek z OpenStreetMap contributors (ODbL), golf=hole, 2026-12-31, klub je po jamkách neuvádí, neověřené, celkový par klub neuvádí (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://hitland.nl/files/scorekaart-hitland-apr24.pdf; karta z dubna 2024 včetně norem; sloupec SR na kartě je stroke index (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 51.946007,
   "lon": 4.61208,
