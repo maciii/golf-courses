@@ -1,0 +1,77 @@
+{
+  "id": "gooise-golfclub",
+  "name": "Gooise Golfclub",
+  "club": "Gooise Golfclub",
+  "country": "NL",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    11,
+    3,
+    15,
+    13,
+    7,
+    17,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 50.6,
+      "slopeRating": 78,
+      "par": 54,
+      "distance": 1870,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 50.6,
+          "slopeRating": 78
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 52.4,
+      "slopeRating": 80,
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 52.4,
+          "slopeRating": 80
+        }
+      }
+    }
+  ],
+  "gaps": {
+    "distance": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybí u červených odpališť"
+    }
+  },
+  "source": "manual",
+  "attribution": "Stranky jamek klubu: https://www.gooisegolfclub.nl/golfbaan/hole-1/; normy na 18 jamek z tabulky klubu z 10. 8. 2023, muži žlutá, ženy červená; délka je na webu jen jedna, zapsaná u žlutých (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 52.208631,
+  "lon": 5.1335311,
+  "region": "Noord-Holland",
+  "contact": {
+    "web": "https://www.gooisegolfclub.nl",
+    "email": "secretariaat@gooisegolfclub.nl"
+  }
+}
