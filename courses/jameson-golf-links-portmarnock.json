@@ -21,41 +21,70 @@
     5,
     3,
     4,
-    3,
+    4,
     4
   ],
+  "strokeIndex": [
+    8,
+    12,
+    10,
+    6,
+    4,
+    18,
+    2,
+    14,
+    16,
+    5,
+    15,
+    11,
+    1,
+    9,
+    17,
+    3,
+    13,
+    7
+  ],
   "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6605
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 6169
+    },
     {
       "id": "green",
       "name": "Green",
       "courseRating": 70.8,
       "slopeRating": 126,
-      "par": 71,
-      "distance": 5673
+      "par": 72,
+      "distance": 5760
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5093
     }
   ],
-  "strokeIndex": [
-    8,
-    14,
-    12,
-    6,
-    2,
-    18,
-    4,
-    10,
-    16,
-    9,
-    15,
-    7,
-    1,
-    17,
-    13,
-    5,
-    11,
-    3
-  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2024: https://www.portmarnock.com/wp-content/uploads/2024/05/Scorecard-2024.pdf; norma zelenych 70.8/126 je starsi z Golfshotu, karta normy neuvadi; damske pary a stroke index karta nerozlisuje (overeno v prohlizeci 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 53.427138,
   "lon": -6.126456,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Fingal",
+  "contact": {
+    "web": "https://www.portmarnock.com",
+    "phone": "+353 1 846 0611",
+    "email": "info@portmarnock.com"
+  },
+  "history": {
+    "founded": 1995,
+    "source": "https://www.portmarnock.com/"
+  }
 }
