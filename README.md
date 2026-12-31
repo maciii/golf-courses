@@ -67,7 +67,7 @@ scripts/web.mjs          sestavení webu, volá ho scripts/build.mjs
 scripts/web/             šablony stránek, texty, přiřazení regionů
 web/src/                 skripty a styly pro prohlížeč, bez překladače
 web/i18n/<jazyk>.json    texty; tvary množného čísla odděluje ~
-web/config.json          adresa webu a klíče k mapám
+web/config.json          adresa webu, klíče k mapám zůstávají prázdné
 web/karty.json           slevové karty, jejich podmínky a hřiště
 web/geo/                 zjednodušené obrysy zemí a regionů
 web/regiony-vyjimky.json hřiště u hranice, která by podle obrysu vyšla jinam
@@ -78,8 +78,9 @@ Region se bere z pole `region`. Když chybí, dopočítá se z polohy; do dat se
 nezapisuje. Odehraná hřiště a zvolený jazyk zůstávají jen v prohlížeči.
 
 **Mapové podklady.** Přehledová mapa a OpenStreetMap fungují bez klíče.
-Mapy.com a Google se v nabídce objeví po doplnění `mapyKey` a `googleKey` do
-`web/config.json`. Oba klíče jsou na webu veřejně vidět, musí proto být omezené
+Mapy.com a Google se v nabídce objeví, když sestavení dostane klíče v proměnných
+`MAPY_KEY` a `GOOGLE_MAPS_KEY`. Při publikování je dodají tajné hodnoty
+repozitáře (Settings > Secrets and variables > Actions). Oba klíče jsou na webu veřejně vidět, musí proto být omezené
 na doménu webu a mít nastavený denní limit.
 
 **Počet souborů.** Na jedno hřiště připadá 14 souborů. Cloudflare Pages má ve
