@@ -27,29 +27,99 @@
     "id": "alpin",
     "name": "Golf Alpin Card",
     "type": "package",
-    "url": "https://www.salzburgerland.com/en/golf-alpin-partner-clubs/",
+    "url": "https://card.golf-alpin.at/clubs.asp?lang=EN",
     "price": {
-      "value": 425,
+      "value": 445,
       "currency": "EUR"
     },
-    "season": 2026,
+    "season": 2027,
     "checked": "2026-12-31",
     "courses": {
+      "am-attersee": {},
+      "am-mondsee": {},
       "bad-gastein": {},
+      "dachstein-tauern": {},
+      "dilly-windischgarsten": {},
+      "ennstal": {},
       "eugendorf": {},
       "goldegg": {},
       "gut-altentann": {},
       "gut-brandlhof": {},
       "kitzsteinhorn": {},
       "lungau": {},
+      "millstatter-see": {},
       "mittersill": {},
       "pichlarn": {},
       "radstadt": {},
+      "regau": {},
+      "romergolf-panorama-kurs": {},
+      "salzburg-klessheim": {},
+      "salzkammergut-ischl": {},
       "schmittenhohe": {},
       "st-johann-alpendorf-blue": {},
       "st-johann-alpendorf-blue-orange": {},
       "st-johann-alpendorf-orange": {},
-      "urslautal": {}
+      "urslautal": {},
+      "waldhof": {}
+    }
+  },
+  {
+    "id": "steiermark",
+    "name": "Steiermark GOLF CARD",
+    "type": "package",
+    "url": "https://www.steiermark.com/en/Golferlebnis-Steiermark/Information",
+    "price": {
+      "value": 350,
+      "currency": "EUR"
+    },
+    "guestCard": false,
+    "season": 2026,
+    "checked": "2026-12-31",
+    "courses": {
+      "almenland": {},
+      "bad-gleichenberg": {},
+      "dachstein-tauern": {
+        "surcharge": {
+          "value": 10,
+          "currency": "EUR"
+        }
+      },
+      "ennstal": {},
+      "golfclub-bad-waltersdorf": {},
+      "graz-andritz": {},
+      "grazer-murauen": {},
+      "grebenzen-mariahof": {},
+      "gut-murstatten": {
+        "surcharge": {
+          "value": 10,
+          "currency": "EUR"
+        }
+      },
+      "kloch-18-loch": {},
+      "kurs-gelb": {},
+      "kurs-rot": {},
+      "kurs-weiss": {},
+      "lungau": {},
+      "maria-lankowitz": {},
+      "murau-kreischberg": {},
+      "murhof": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "startBefore": "13:00"
+      },
+      "murtal": {},
+      "pichlarn": {},
+      "radstadt": {},
+      "schloss-frauenthal": {},
+      "st-lorenzen-murztal": {},
+      "stegersbach-panoramakurs": {},
+      "stegersbach-sudburgerlandkurs": {},
+      "thalersee-windhof": {}
     }
   },
   {
