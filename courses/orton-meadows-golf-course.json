@@ -49,19 +49,61 @@
       "id": "white",
       "name": "White",
       "par": 67,
-      "distance": 4904
+      "distance": 4904,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 109,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 116,
+          "par": 73
+        }
+      },
+      "courseRating": 66.0,
+      "slopeRating": 109
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 67,
-      "distance": 4491
+      "par": 66,
+      "distance": 4491,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 106,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 112,
+          "par": 71
+        }
+      },
+      "courseRating": 64.2,
+      "slopeRating": 106
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 69,
-      "distance": 4275
+      "par": 71,
+      "distance": 4275,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 103,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 109,
+          "par": 71
+        }
+      },
+      "courseRating": 67.6,
+      "slopeRating": 109
     }
   ],
   "women": {
@@ -107,19 +149,12 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu (prepis z obrazku): https://nenegolf.com/wp-content/uploads/2023/08/Orton-Meadows-Scorecard.jpg (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu (prepis z obrazku): https://nenegolf.com/wp-content/uploads/2023/08/Orton-Meadows-Scorecard.jpg; normy England Golf, https://www.englandgolf.org/club-detail?clubId=101734, trat Nene Park-Orton Meadows Course, pri delkach 4844, 4472 a 4214 m (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 52.558901,
   "lon": -0.292231,
   "region": "Cambridgeshire",
   "contact": {
     "web": "https://www.nenegolf.com/orton-meadows"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "karta klubu uvadi jen SSS, v rejstriku svazu klub neni"
-    }
   }
 }
