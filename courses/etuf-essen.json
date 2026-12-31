@@ -1,0 +1,74 @@
+{
+  "id": "etuf-essen",
+  "name": "ETUF Essen",
+  "club": "Golfriege ETUF",
+  "country": "DE",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.8,
+      "slopeRating": 116,
+      "par": 66,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.6,
+      "slopeRating": 116,
+      "par": 66,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 108,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Podklad klubu: https://etuf.de/golf/platz/courserating?file=files/data/golf/platz/etuf_golfriege_course_rating_2024_18_loch.pdf&cid=27003; normy: https://etuf.de/golf/platz/courserating?file=files/data/golf/platz/etuf_golfriege_course_rating_2024_9_loch.pdf&cid=27004 (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 33 na devitku odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; norma plati pro 18 jamek (devitka dvakrat); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 51.39836,
+  "lon": 7.00002,
+  "region": "Nordrhein-Westfalen",
+  "contact": {
+    "web": "https://etuf.de",
+    "phone": "+49 201444600",
+    "email": "golf@etuf.de"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "not-published"
+    }
+  }
+}

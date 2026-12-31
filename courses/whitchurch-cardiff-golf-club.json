@@ -48,20 +48,47 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71,
+      "slopeRating": 123,
       "par": 71,
-      "distance": 5731
+      "distance": 5731,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.7,
+      "slopeRating": 117,
       "par": 71,
-      "distance": 5452
+      "distance": 5452,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 124,
       "par": 73,
-      "distance": 4959
+      "distance": 4959,
+      "ratings": {
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 124,
+          "par": 73
+        }
+      }
     }
   ],
   "women": {
@@ -107,8 +134,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.whitchurchcardiffgolfclub.co.uk/the-course/course-overview/; pary a stroke index zen jsou ze sloupce cervenych odpalist (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.whitchurchcardiffgolfclub.co.uk/the-course/course-overview/; normy z tabulek platnych od 3. 9. 2024 (https://www.whitchurchcardiffgolfclub.co.uk/the-course/course-rating-and-slope/); pary a stroke index zen jsou ze sloupce cervenych odpalist (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:27:00.000Z",
   "lat": 51.5262,
   "lon": -3.2243,
   "region": "Cardiff",
@@ -119,11 +146,5 @@
   "history": {
     "founded": 1914,
     "source": "https://www.whitchurchcardiffgolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked"
-    }
   }
 }

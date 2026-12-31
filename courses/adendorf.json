@@ -1,0 +1,110 @@
+{
+  "id": "adendorf",
+  "name": "Adendorf",
+  "club": "Golf Resort Adendorf",
+  "country": "DE",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73,
+      "slopeRating": 135,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 135
+        }
+      },
+      "distance": 6175
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.5,
+      "slopeRating": 133,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 133
+        }
+      },
+      "distance": 5890
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 130,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 136
+        }
+      },
+      "distance": 5490
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.4,
+      "slopeRating": 133,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 133
+        }
+      },
+      "distance": 5037
+    }
+  ],
+  "source": "manual",
+  "attribution": "Podklad klubu: https://www.golf-adendorf.de/golfanlage/personal-scorecard/18-loch-platz.html; normy: https://www.golf-adendorf.de/golfanlage/personal-scorecard/spielvorgabentabelle-18-loch.html (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 72 odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; u jamky 1 je v OSM preklep, par 4 je dopocten do souctu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 53.29412,
+  "lon": 10.45095,
+  "region": "Niedersachsen",
+  "contact": {
+    "web": "https://golf-adendorf.de",
+    "phone": "+49 413122332660",
+    "email": "golf@castanea-resort.de"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "not-published"
+    }
+  }
+}

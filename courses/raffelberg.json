@@ -1,0 +1,74 @@
+{
+  "id": "raffelberg",
+  "name": "Raffelberg",
+  "club": "Golfclub Raffelberg",
+  "country": "DE",
+  "holeCount": 18,
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "courseRating": 59.2,
+      "slopeRating": 104,
+      "par": 61,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 104
+        }
+      },
+      "distance": 3274
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "courseRating": 59,
+      "slopeRating": 103,
+      "par": 61,
+      "ratings": {
+        "women": {
+          "courseRating": 59,
+          "slopeRating": 103
+        }
+      },
+      "distance": 2928
+    }
+  ],
+  "source": "manual",
+  "attribution": "Podklad klubu: https://www.golfclub-raffelberg.de/platz/; normy z teze karty (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 61 odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; klub neuvadi barvy odpalist, jen hodnoty pro muze a zeny; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 51.43642,
+  "lon": 6.83071,
+  "region": "Nordrhein-Westfalen",
+  "contact": {
+    "web": "https://www.golfclub-raffelberg.de",
+    "phone": "+49 2085805690",
+    "email": "hello@golfclub-raffelberg.de"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "not-published"
+    }
+  }
+}
