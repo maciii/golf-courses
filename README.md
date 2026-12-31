@@ -115,7 +115,8 @@ hlubokou kopii hřiště, takže pozdější změna v katalogu nepřepočítá a
 
 Jednou vydané ID se nemění ani znovu nepoužívá. Když se záznam zruší (třeba
 duplicita), přibude v `presmerovani.json` převod starého ID na platné.
-Validátor hlídá, že cíl existuje a staré ID se nevrátilo.
+Převody se nikdy nemažou a vedou vždy rovnou na platné ID, ne přes další
+zrušené. Validátor hlídá, že cíl existuje a staré ID se nevrátilo.
 
 ## Přidání nebo oprava hřiště
 
