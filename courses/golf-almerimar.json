@@ -1,0 +1,243 @@
+{
+  "id": "golf-almerimar",
+  "name": "Golf Almerimar",
+  "club": "Golf Almerimar",
+  "country": "ES",
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    13,
+    9,
+    11,
+    17,
+    15,
+    7,
+    3,
+    2,
+    14,
+    8,
+    4,
+    16,
+    12,
+    10,
+    18,
+    6,
+    12,
+    8,
+    10,
+    2,
+    18,
+    16,
+    14,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    },
+    {
+      "id": "orange",
+      "name": "Orange"
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://golfalmerimar.com/el-campo/; pary, stroke index a delky z planku jednotlivych jamek; u devitky Rojo ma klub dva stroke indexy (napr. 12/11), zapsany je prvni; chybi normy CR/SR, klub je na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 36.70387,
+  "lon": -2.79276,
+  "region": "Andalucía",
+  "contact": {
+    "web": "https://golfalmerimar.com/",
+    "email": "golfalmerimar@almerimar-resort.com"
+  },
+  "loops": [
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        1,
+        13,
+        9,
+        11,
+        17,
+        15,
+        7,
+        3
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3207
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 3117
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2824
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2730
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 36,
+          "distance": 2519
+        }
+      ]
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "holeCount": 9,
+      "strokeIndex": [
+        2,
+        14,
+        8,
+        4,
+        16,
+        12,
+        10,
+        18,
+        6
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2988
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2944
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2708
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2622
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 36,
+          "distance": 2484
+        }
+      ]
+    },
+    {
+      "id": "rojo",
+      "name": "Rojo",
+      "holeCount": 9,
+      "strokeIndex": [
+        12,
+        8,
+        10,
+        2,
+        18,
+        16,
+        14,
+        6,
+        4
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3013
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2969
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2652
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2585
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 36,
+          "distance": 2445
+        }
+      ]
+    }
+  ]
+}
