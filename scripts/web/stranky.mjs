@@ -1,6 +1,7 @@
 /** Šablony stránek. Vrací `{ path, html }`, cesty jsou uvnitř jazyka a končí lomítkem. */
 import { LANGS, slug } from './data.mjs'
 import { obrazekPolohy } from './poloha.mjs'
+import { zhusti } from './zhusti.mjs'
 
 const esc = (value) =>
   String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
@@ -26,7 +27,7 @@ const RATING_TEXTS = 'votes no_votes signin_rate star_of been unrate thanks'
  * v každé z desítek tisíc stránek by zabralo desítky megabajtů.
  */
 export const nastaveniJazyka = ({ l, config, moved }) => `window.FSGC=${json({
-  lang: l.lang, locale: l.locale, moved, mapyKey: config.mapyKey, googleKey: config.googleKey,
+  lang: l.lang, locale: l.locale, langs: LANGS, moved, mapyKey: config.mapyKey, googleKey: config.googleKey,
   ...(config.ucet ? { ucet: config.ucet } : {}),
   t: pick(l.dictionary, `${COURSE_TEXTS}${config.ucet ? ` ${ACCOUNT_TEXTS} ${RATING_TEXTS}` : ''}`),
 })}\n`
@@ -39,17 +40,13 @@ function rozvrzeni(ctx, page) {
   const toLang = '../'.repeat(inner)
   const toRoot = '../'.repeat(inner + (lang === 'cs' ? 0 : 1))
   const href = (path) => (page.absolute ? `/${path}` : `${toLang}${path}` || './') + (path === '' || path.endsWith('/') ? suffix : '')
-  const langHref = (code, path) => {
-    const target = (code === 'cs' ? '' : `${code}/`) + path
-    return (page.absolute ? `/${target}` : `${toRoot}${target}` || './') + suffix
-  }
   const asset = (name) => `${page.absolute ? '/' : toRoot}assets/${name}?v=${version}`
   const canonical = (code) => `${config.url}/${code === 'cs' ? '' : `${code}/`}${page.path}`
   const nav = [['', 'nav_map', 'map'], ['regions/', 'nav_regions', 'regions'], ['cards/', 'cards', 'cards'], ...(config.ucet ? [['contribute/', 'nav_add', 'add']] : []), ['data/', 'nav_data', 'data']]
   const body = page.body({ href, asset })
-  const settings = { root: page.absolute ? '/' : toRoot || './', base: page.absolute ? '/' : toLang || './', version, suffix, ...page.settings }
+  const settings = { root: page.absolute ? '/' : toRoot || './', base: page.absolute ? '/' : toLang || './', version, suffix, ...(page.absolute || page.hidden ? { alone: true } : {}), ...page.settings }
 
-  return `<!doctype html>
+  return zhusti(`<!doctype html>
 <html lang="${lang === 'no' ? 'nb' : lang}">
 <head>
 <meta charset="utf-8">
@@ -72,7 +69,7 @@ ${page.jsonLd ? `<script type="application/ld+json">${json(page.jsonLd)}</script
 <header class="top">
 <a class="brand" href="${href('')}"><img src="${asset('ikony/icon.svg')}" alt="" width="32" height="32">FairSome Golf Courses</a>
 <nav class="menu" aria-label="${esc(t('nav_main'))}">${nav.map(([path, key, id]) => `<a href="${href(path)}"${id === page.nav ? ' aria-current="page"' : ''}>${esc(t(key))}</a>`).join('')}</nav>
-<details class="lang"><summary aria-label="${esc(t('language'))}: ${LANGS[lang]}"><span class="full">${LANGS[lang]}</span><span class="short">${lang.toUpperCase()}</span></summary><div>${Object.entries(LANGS).map(([code, name]) => `<a lang="${code}" href="${langHref(code, page.absolute || page.hidden ? '' : page.path)}"${code === lang ? ' aria-current="true"' : ''}>${name}</a>`).join('')}</div></details>${config.ucet ? '\n<div class="account" id="ucet"></div>' : ''}
+<details class="lang"><summary aria-label="${esc(t('language'))}: ${LANGS[lang]}"><span class="full">${LANGS[lang]}</span><span class="short">${lang.toUpperCase()}</span></summary><div></div></details>${config.ucet ? '\n<div class="account" id="ucet"></div>' : ''}
 </header>
 ${body}
 <script type="application/json" id="nastaveni">${json(settings)}</script>
@@ -80,7 +77,7 @@ ${body}
 ${page.leaflet ? `<script defer src="${asset('leaflet/leaflet.js')}"></script>\n` : ''}<script type="module" src="${asset(page.script === 'spolecne.js' && config.ucet ? 'ucet.js' : page.script)}"></script>
 </body>
 </html>
-`
+`)
 }
 
 const pick = (dictionary, keys) => Object.fromEntries(keys.split(' ').map((key) => [key, dictionary[key]]))
@@ -146,13 +143,12 @@ function karta(l, card, today, href, extra = '') {
 function tabulka(ctx, courses, href, withRegion) {
   const { l } = ctx
   const { t } = l
-  return `<svg hidden><symbol id="praporek" viewBox="0 0 26 28"><path d="M6 2v24" stroke="#10241B" stroke-width="2.5" stroke-linecap="round"/><path class="cloth" d="M7 3 23 8.500 7 14z" stroke="#10241B" stroke-width="1.5" stroke-linejoin="round"/></symbol></svg><div class="scroll"><table class="list"><thead><tr><th scope="col">${esc(t('played'))}</th><th scope="col">${esc(t('course'))}</th><th scope="col">${esc(t('col_holes'))}</th><th scope="col" class="wide">${esc(t('par'))}</th>${withRegion ? `<th scope="col" class="wide">${esc(t('region'))}</th>` : ''}${ctx.config.ucet ? `<th scope="col">${esc(t('rating'))}</th>` : ''}<th scope="col" class="wide">${esc(t('cards'))}</th><th scope="col" class="wide">${esc(t('col_verified'))}</th></tr></thead><tbody>
-${courses.map((course) => {
+  // Praporky odehraných hřišť a známky doplní `regiony.js`, bez skriptu by stejně nefungovaly.
+  return `<div class="scroll"><table class="list"><thead><tr><th scope="col">${esc(t('played'))}</th><th scope="col">${esc(t('course'))}</th><th scope="col">${esc(t('col_holes'))}</th><th scope="col" class="wide">${esc(t('par'))}</th>${withRegion ? `<th scope="col" class="wide">${esc(t('region'))}</th>` : ''}${ctx.config.ucet ? `<th scope="col">${esc(t('rating'))}</th>` : ''}<th scope="col" class="wide">${esc(t('cards'))}</th><th scope="col" class="wide">${esc(t('col_verified'))}</th></tr></thead><tbody>${courses.map((course) => {
   const cards = course.cards.map(l.cardName).join(', ')
   const small = [`${t('par')} ${course.par}`, withRegion ? course.region : '', cards].filter(Boolean).join(', ')
-  return `<tr><td><button class="flag" type="button" data-played="${esc(course.id)}" aria-pressed="false" aria-label="${esc(`${t('played')}: ${course.name}`)}"><svg aria-hidden="true" width="26" height="28"><use href="#praporek"/></svg></button></td><td><a href="${href(`course/${course.id}/`)}">${esc(course.name)}</a><small class="narrow">${esc(small)}</small></td><td><span class="nowrap">${dot(course.holeCount)} ${course.holeCount}</span></td><td class="wide">${course.par}</td>${withRegion ? `<td class="wide">${esc(course.region || '–')}</td>` : ''}${ctx.config.ucet ? `<td class="nowrap" data-rating="${esc(course.id)}">–</td>` : ''}<td class="wide">${esc(cards || '–')}</td><td class="wide ${course.verified ? 'ok' : 'old'}">${course.verified ? esc(l.date(course.verified)) : esc(t('unknown'))}</td></tr>`
-}).join('\n')}
-</tbody></table></div><p class="note" id="odehrano-text">${esc(t('played_note'))}</p>`
+  return `<tr><td></td><td><a href="${href(`course/${course.id}/`)}">${esc(course.name)}</a><small class="narrow">${esc(small)}</small></td><td><span class="nowrap">${dot(course.holeCount)} ${course.holeCount}</span></td><td class="wide">${course.par}</td>${withRegion ? `<td class="wide">${esc(course.region || '–')}</td>` : ''}${ctx.config.ucet ? `<td class="nowrap">–</td>` : ''}<td class="wide">${esc(cards || '–')}</td><td class="wide ${course.verified ? 'ok' : 'old'}">${course.verified ? esc(l.date(course.verified)) : esc(t('unknown'))}</td></tr>`
+}).join('')}</tbody></table></div><p class="note" id="odehrano-text">${esc(t('played_note'))}</p>`
 }
 
 function cisla(items) {
@@ -224,7 +220,7 @@ function scorekarta(l, pars, index, first = 1) {
   for (let from = 0; from < pars.length; from += 9) {
     const part = pars.slice(from, from + 9)
     const si = index?.slice(from, from + 9)
-    rows.push(`<div class="scroll"><table class="score"><thead><tr><th scope="col">${esc(t('hole'))}</th>${part.map((_, i) => `<th scope="col">${first + from + i}</th>`).join('')}<th scope="col">${esc(t('total'))}</th></tr></thead><tbody><tr class="pars"><th scope="row">${esc(t('par'))}</th>${part.map((par) => `<td>${par}</td>`).join('')}<td>${part.reduce((a, b) => a + b, 0)}</td></tr>${si?.length ? `<tr><th scope="row">Index</th>${si.map((value) => `<td>${value}</td>`).join('')}<td></td></tr>` : ''}</tbody></table></div>`)
+    rows.push(`<div class="scroll"><table class="score"><thead><tr><th>${esc(t('hole'))}</th>${part.map((_, i) => `<th>${first + from + i}</th>`).join('')}<th>${esc(t('total'))}</th></tr></thead><tbody><tr class="pars"><th scope="row">${esc(t('par'))}</th>${part.map((par) => `<td>${par}</td>`).join('')}<td>${part.reduce((a, b) => a + b, 0)}</td></tr>${si?.length ? `<tr><th scope="row">Index</th>${si.map((value) => `<td>${value}</td>`).join('')}<td></td></tr>` : ''}</tbody></table></div>`)
   }
   return rows.join('')
 }
@@ -232,9 +228,9 @@ function scorekarta(l, pars, index, first = 1) {
 /** Norma odpaliště pro obě pohlaví. Bez `ratings` nevíme, pro koho platí, tak ji ukazujeme oběma. */
 function normy(tee, par) {
   const own = { cr: tee.courseRating, sr: tee.slopeRating, par: tee.par ?? par, h: tee.holeCount }
-  const of = (rating) => (rating ? { cr: rating.courseRating, sr: rating.slopeRating, par: rating.par ?? tee.par ?? par, h: rating.holeCount ?? tee.holeCount } : null)
+  const of = (rating) => (rating ? { cr: rating.courseRating, sr: rating.slopeRating, par: rating.par ?? tee.par ?? par, h: rating.holeCount ?? tee.holeCount } : undefined)
   const both = tee.ratings ? { men: of(tee.ratings.men), women: of(tee.ratings.women) } : { men: own, women: own }
-  return { id: tee.id, name: tee.name, m: tee.distance ?? null, ...both }
+  return { id: tee.id, name: tee.name, m: tee.distance ?? undefined, ...both }
 }
 
 function detail(ctx, course) {
@@ -284,7 +280,7 @@ function detail(ctx, course) {
     },
     settings: {
       ...(course.women?.pars && !loops ? { par: { men: parts[0].par, women: course.women.pars.reduce((a, b) => a + b, 0) } } : {}),
-      parts: parts.map(({ name, tees, women }) => ({ name, tees, women: Boolean(women) })),
+      parts: parts.map(({ name, tees, women }) => ({ name, tees: tees.map(({ id, ...tee }) => tee), women: women ? true : undefined })),
       course: course.id,
     },
     body: ({ href, asset }) => {

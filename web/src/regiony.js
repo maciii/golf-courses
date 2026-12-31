@@ -1,10 +1,20 @@
 /** Stránka země a regionu: mapa s regiony a zaškrtávání odehraných hřišť. */
-import { decimal, load, page, played, settings, star, t, togglePlayed } from './spolecne.js'
+import { decimal, el, load, page, played, settings, star, t, togglePlayed } from './spolecne.js'
 import { enabled, onAccount, ratings } from './ucet.js'
 import { L, onPick, outline, pin, zalozMapu } from './mapa-zaklad.js'
 
 const { country, region, links } = settings
-const flags = [...document.querySelectorAll('[data-played]')]
+/** Tabulka v HTML má jen data, praporky a místa pro známky přidá až skript. */
+const flags = [...document.querySelectorAll('.list tbody tr')].map((row) => {
+  const link = row.querySelector('a')
+  const [, id] = link.getAttribute('href').match(/course\/([^/]+)\//)
+  if (enabled) row.querySelector('td.nowrap').dataset.rating = id
+  const flag = el('button', { type: 'button', className: 'flag', ariaLabel: `${t('played')}: ${link.textContent}` })
+  flag.dataset.played = id
+  flag.innerHTML = '<svg aria-hidden="true" width="26" height="28" viewBox="0 0 26 28"><path d="M6 2v24" stroke="#10241B" stroke-width="2.5" stroke-linecap="round"/><path class="cloth" d="M7 3 23 8.500 7 14z" stroke="#10241B" stroke-width="1.5" stroke-linejoin="round"/></svg>'
+  row.cells[0].append(flag)
+  return flag
+})
 let markers = new Map()
 
 function prekresli() {

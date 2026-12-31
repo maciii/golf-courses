@@ -82,7 +82,14 @@ export const decimal = (value, digits = 1) =>
 
 function jazyky() {
   const menu = document.querySelector('.lang')
-  const links = [...menu.querySelectorAll('a')]
+  // Nabídku skládá skript, aby v každé stránce nezabírala skoro kilobajt.
+  const here = settings.alone ? '' : location.pathname.slice(new URL(settings.base, location).pathname.length).replace(/index\.html$/, '')
+  const links = Object.entries(settings.langs).map(([code, name]) => {
+    const link = el('a', { lang: code, href: `${settings.root}${code === 'cs' ? '' : `${code}/`}${here}${settings.suffix}` }, name)
+    if (code === settings.lang) link.setAttribute('aria-current', 'true')
+    return link
+  })
+  menu.querySelector('div').replaceChildren(...links)
   for (const link of links) {
     link.addEventListener('click', () => {
       store.set('lang', link.lang)
