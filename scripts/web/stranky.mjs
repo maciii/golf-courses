@@ -35,7 +35,7 @@ function rozvrzeni(ctx, page) {
   const body = page.body({ href, asset })
   const settings = {
     lang, locale: l.locale, root: page.absolute ? '/' : toRoot || './', base: page.absolute ? '/' : toLang || './',
-    version, suffix, mapyKey: config.mapyKey, googleKey: config.googleKey, ...page.settings,
+    version, suffix, ...(Object.keys(ctx.moved).length > 0 ? { moved: ctx.moved } : {}), mapyKey: config.mapyKey, googleKey: config.googleKey, ...page.settings,
     ...(config.ucet ? { ucet: config.ucet, t: { ...pick(l.dictionary, 'signin signout signin_err mine_h e_server e_many'), ...page.settings?.t } } : {}),
   }
 

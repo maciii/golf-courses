@@ -1,5 +1,5 @@
 /** Hlavní stránka: hledání, filtry, seznam a mapa se shluky. */
-import { count, decimal, dot, el, load, page, settings, star, t } from './spolecne.js'
+import { count, current, decimal, dot, el, load, page, settings, star, t } from './spolecne.js'
 import { enabled, ratings } from './ucet.js'
 import { centre, clusterIcon, flagIcon, L, onPick, outline, pin, pinSize, shortName, zalozMapu } from './mapa-zaklad.js'
 
@@ -14,7 +14,7 @@ const query = new URLSearchParams(location.search)
 const state = {
   q: query.get('q') ?? '', country: query.get('country') ?? '', region: query.get('region') ?? '',
   holes: query.get('holes') ?? '', card: query.get('card') ?? '', age: query.get('age') ?? '', stars: query.get('stars') ?? '',
-  sort: query.get('sort') ?? 'name', course: query.get('course') ?? '', limit: PAGE,
+  sort: query.get('sort') ?? 'name', course: current(query.get('course') ?? ''), limit: PAGE,
 }
 let courses = []
 let cards = {}

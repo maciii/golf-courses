@@ -14,6 +14,8 @@ export function siteCatalogue({ url, fetch = globalThis.fetch, now = Date.now })
   const site = () => load('assets/katalog.json')
   return {
     courses: async () => (await load('index.json')).map(({ id, name }) => ({ id, name })),
+    /** Zrušená ID hřišť a jejich platné náhrady. */
+    moved: () => load('presmerovani.json'),
     course: (id) => load(`course/${id}.json`),
     cards: async () => {
       const { cards, courses } = await site()

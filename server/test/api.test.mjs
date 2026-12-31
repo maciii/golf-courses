@@ -13,10 +13,12 @@ const strandhill = JSON.parse(read('courses/strandhill-golf-club.json'))
 const kaskada = JSON.parse(read('courses/brno-kaskada.json'))
 const SITE = 'https://web.test'
 
-let call, db, proposed, publisher
+let call, clock, db, moved, proposed, publisher
 beforeEach(() => {
   db = openSqlite(':memory:')
   proposed = []
+  moved = {}
+  clock = Date.parse('2027-01-05T10:00:00Z')
   publisher = {
     read: async (path) => read(path),
     propose: async (change) => { proposed.push(change); return `https://github.test/pull/${proposed.length}` },
@@ -24,8 +26,8 @@ beforeEach(() => {
   const courses = [austerlitz, strandhill, kaskada]
   const api = createApi({
     db, verify: devAuth(), publisher: { read: (path) => publisher.read(path), propose: (change) => publisher.propose(change) },
-    catalogue: { courses: async () => courses, course: async (id) => courses.find((course) => course.id === id), cards: async () => [{ id: 'alpin', name: 'Golf Alpin Card', courses: [] }] },
-    isAdmin: ({ id }) => id === 'dev:spravce', origins: [SITE], site: SITE, now: () => new Date('2027-01-05T10:00:00Z'), log: () => {},
+    catalogue: { courses: async () => courses, moved: async () => moved, course: async (id) => courses.find((course) => course.id === id), cards: async () => [{ id: 'alpin', name: 'Golf Alpin Card', courses: [] }] },
+    isAdmin: ({ id }) => id === 'dev:spravce', origins: [SITE], site: SITE, now: () => new Date(clock), log: () => {},
   })
   call = async (who, method, path, body) => {
     const response = await api(new Request(`https://api.test/api${path}`, {
@@ -199,7 +201,7 @@ test('hromadné ověření je jeden pull request', async () => {
 })
 
 test('cizí web odpověď účtu nepřečte', async () => {
-  const api = createApi({ db, verify: devAuth(), catalogue: {}, isAdmin: () => false, origins: [SITE], site: SITE })
+  const api = createApi({ db, verify: devAuth(), catalogue: { moved: async () => ({}) }, isAdmin: () => false, origins: [SITE], site: SITE })
   const from = async (path) => (await api(new Request(`https://api.test/api${path}`, { headers: { origin: 'https://zly.test', authorization: 'Bearer dev:hrac' } }))).headers.get('access-control-allow-origin')
   assert.equal(await from('/me'), null)
   assert.equal(await from('/ratings'), '*')
@@ -252,4 +254,25 @@ test('GitHub: větev z hlavní, soubory a pull request, nic přímo do main', as
   assert.equal(calls.find(([, path]) => path === 'git/blobs')[2].content, Buffer.from('ž').toString('base64'))
   assert.equal(calls.find(([, path]) => path === 'git/refs')[2].ref, 'refs/heads/navrh/1')
   assert.ok(calls.every(([method]) => method === 'GET' || method === 'POST'))
+})
+
+test('zrušené ID hřiště se převede na platné', async () => {
+  for (const [who, course, stars] of [['hrac', 'austerlitz', 2], ['hrac', 'brno-kaskada', 5], ['spravce', 'austerlitz', 3]]) {
+    await call(who, 'PUT', `/courses/${course}/rating`, { stars })
+  }
+  await call('hrac', 'POST', '/played', { ids: ['austerlitz', 'brno-kaskada'] })
+  await call('hrac', 'POST', '/proposals', fix(yellow))
+
+  moved = { austerlitz: 'brno-kaskada' }
+  clock += 301e3
+  const { body } = await call('hrac', 'GET', '/me')
+  assert.deepEqual(body.ratings, { 'brno-kaskada': { stars: 5, waiting: true } })
+  assert.deepEqual(body.played, ['brno-kaskada'])
+  assert.equal(body.proposals[0].course, 'brno-kaskada')
+  assert.deepEqual((await call('spravce', 'GET', '/me')).body.ratings, { 'brno-kaskada': { stars: 3, waiting: true } })
+})
+
+test('bez převodní tabulky server běží dál', async () => {
+  moved = null
+  assert.equal((await call('hrac', 'GET', '/me')).status, 200)
 })

@@ -54,7 +54,9 @@ export const store = {
   },
 }
 
-export const played = () => store.get('played', {})
+/** Zrušené ID hřiště nahradí platným. */
+export const current = (id) => settings.moved?.[id] ?? id
+export const played = () => Object.fromEntries(Object.keys(store.get('played', {})).map((id) => [current(id), 1]))
 /** Účet, pokud je přihlášený, si změnu převezme přes událost. */
 export function togglePlayed(id) {
   const mine = played()
