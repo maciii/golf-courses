@@ -1,0 +1,151 @@
+{
+  "id": "pontardawe-golf-club",
+  "name": "Pontardawe Golf Club",
+  "club": "Pontardawe Golf Club",
+  "country": "GB",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    15,
+    13,
+    1,
+    17,
+    9,
+    5,
+    6,
+    14,
+    4,
+    2,
+    8,
+    18,
+    16,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 117,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 117,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.7,
+      "slopeRating": 115,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 115,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.4,
+      "slopeRating": 125,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      9,
+      15,
+      3,
+      11,
+      17,
+      7,
+      5,
+      1,
+      13,
+      18,
+      10,
+      2,
+      4,
+      12,
+      8,
+      16,
+      14,
+      6
+    ]
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.pontardawegolfclub.co.uk/course-planner/; precteno prohlizecem z webu klubu; pohlavi norem klub neuvadi, cervena maji pri kratsi delce vyssi course rating nez bila, jde proto o damskou normu a u bilych a zlutych o panskou; pary a stroke index zen jsou ze sloupce cervenych odpalist; delky nejsou zapsane, soucet prectenych jamek (6003 yardu) neodpovida delce uvadene klubem (pres 6100) (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 51.7316,
+  "lon": -3.8515,
+  "region": "Neath Port Talbot",
+  "contact": {
+    "web": "https://www.pontardawegolfclub.co.uk",
+    "phone": "+44 1792 863118",
+    "email": "info@pontardawegolfclub.co.uk"
+  },
+  "gaps": {
+    "distance": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "součet jamek neodpovídá délce hřiště, kterou uvádí klub"
+    }
+  }
+}
