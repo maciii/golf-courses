@@ -27,34 +27,66 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.5,
-      "slopeRating": 138,
+      "courseRating": 73.1,
+      "slopeRating": 136,
       "par": 73,
-      "distance": 6254
+      "distance": 6254,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.8,
-      "slopeRating": 134,
+      "courseRating": 71.4,
+      "slopeRating": 133,
       "par": 73,
-      "distance": 5913
+      "distance": 5913,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 75.7,
-      "slopeRating": 135,
+      "courseRating": 70.4,
+      "slopeRating": 131,
       "par": 73,
-      "distance": 5718
+      "distance": 5718,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.2,
+      "courseRating": 72.5,
       "slopeRating": 127,
       "par": 73,
-      "distance": 5086
+      "distance": 5086,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,7 +110,7 @@
     10
   ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; doplneno: pary a stroke index podle scorekarty klubu 2026 https://www.vilamouragolf.com/wp-content/uploads/2026/06/Old-Course_ScoreCards_148x105mm_digital.pdf, normy zustavaji z puvodniho zdroje (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Ceska golfova federace current scorecard; doplneno: pary a stroke index podle scorekarty klubu 2026 https://www.vilamouragolf.com/wp-content/uploads/2026/06/Old-Course_ScoreCards_148x105mm_digital.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
   "country": "PT",
   "lat": 37.09945,
   "lon": -8.11659,
@@ -93,5 +125,5 @@
     "architect": "Frank Pennink",
     "source": "https://www.vilamouragolf.com/en/golf-courses/old-course/"
   },
-  "updatedAt": "2026-12-31T00:00:00.000Z"
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

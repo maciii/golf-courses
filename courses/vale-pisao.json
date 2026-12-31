@@ -29,15 +29,133 @@
   "tees": [
     {
       "id": "tee-1",
-      "name": "Tee 1",
+      "name": "Black",
+      "courseRating": 74.4,
+      "slopeRating": 140,
       "par": 74,
       "distance": 6532,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 140
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.6,
+      "slopeRating": 137,
+      "par": 74,
+      "distance": 6252,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 137
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.2,
+      "slopeRating": 131,
+      "par": 74,
+      "distance": 5678,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 137
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.2,
+      "slopeRating": 125,
+      "par": 74,
+      "distance": 5158,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 129
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 123,
+      "par": 74,
+      "distance": 4684,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 123
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 61.8,
+      "slopeRating": 115,
+      "par": 74,
+      "distance": 3742,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 112
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 60,
+      "slopeRating": 111,
+      "par": 74,
+      "distance": 3152,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 61.6,
+          "slopeRating": 109
+        }
+      },
       "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfevalepisao.pt/?page_id=192; devet jamek hranych dvakrat; klub uvadi jen celkovou delku 6532 m na 18 jamek, delky podle odpalist a normy ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfevalepisao.pt/?page_id=192; devet jamek hranych dvakrat; klub uvadi jen celkovou delku 6532 m na 18 jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; odpaliste, delky a normy podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 41.27747,
   "lon": -8.50457,
   "region": "Norte",

@@ -3,23 +3,32 @@
     "id": "tirol",
     "name": "Golf Tirol Card",
     "type": "package",
-    "url": "https://www.kitzbueheler-alpen.com/de/bri/so/golf/golf-tirol-card.html",
+    "url": "https://www.tirol.at/aktivitaeten/sport/golfen/golf-tirol-card",
     "price": {
-      "value": 485,
+      "value": 505,
       "currency": "EUR"
     },
-    "season": 2026,
+    "season": 2027,
     "checked": "2026-12-31",
     "courses": {
       "achensee": {},
       "eichenheim": {},
+      "igls-olympia": {},
       "innsbruck-igls-lans": {},
       "innsbruck-igls-rinn": {},
+      "kitzbuhel": {},
       "kitzbuhel-schwarzsee-reith": {},
       "kossen": {},
       "mieminger-plateau-championcourse": {},
       "mieminger-plateau-parkcourse": {},
+      "reit-im-winkl": {},
+      "seefeld-reith": {},
+      "seefeld-wildmoos": {},
+      "walchsee-moarhof": {},
       "westendorf-kitzbuheler-alpen": {},
+      "wilder-kaiser-ellmau-tirol": {},
+      "wilder-kaiser-kaiser-ellmau": {},
+      "wilder-kaiser-tirol": {},
       "zillertal-uderns": {}
     }
   },
@@ -38,6 +47,8 @@
       "am-attersee": {},
       "am-mondsee": {},
       "bad-gastein": {},
+      "berchtesgadener-land": {},
+      "chieming": {},
       "dachstein-tauern": {},
       "dilly-windischgarsten": {},
       "ennstal": {},
@@ -53,6 +64,7 @@
       "radstadt": {},
       "regau": {},
       "romergolf-panorama-kurs": {},
+      "ruhpolding": {},
       "salzburg-klessheim": {},
       "salzkammergut-ischl": {},
       "schmittenhohe": {},
@@ -123,19 +135,279 @@
     }
   },
   {
+    "id": "alpe-adria",
+    "name": "Alpe-Adria-Golf Card",
+    "type": "package",
+    "url": "https://www.kaernten.at/golf/alpe-adria-golf-card/",
+    "price": {
+      "value": 375,
+      "currency": "EUR"
+    },
+    "guestCard": false,
+    "season": 2027,
+    "checked": "2026-12-31",
+    "courses": {
+      "bad-kleinkirchheim": {},
+      "cubo-golf-ljubljana": {},
+      "dellach": {},
+      "golf-club-grado": {},
+      "klagenfurt-seltenheim-championship-course": {},
+      "klopeinersee": {},
+      "millstatter-see": {},
+      "moosburg-portschach": {},
+      "nassfeld": {},
+      "royal-bled-kings-course": {
+        "surcharge": {
+          "value": 160,
+          "max": 230,
+          "currency": "EUR"
+        }
+      },
+      "schloss-finkenstein": {},
+      "senza-confini-tarvisio": {},
+      "st-veit-langsee": {},
+      "velden-kostenberg": {}
+    }
+  },
+  {
     "id": "vip",
     "name": "VIP Golf Card",
     "type": "discount",
-    "url": "https://www.extra.golf/extragolf-gruppe/vip-golf-card-2026/vip-partner-oesterreich",
-    "season": 2026,
+    "url": "https://www.extra.golf/extragolf-gruppe/vip-golf-card-2027/vip-partner-oesterreich",
+    "season": 2027,
     "checked": "2026-12-31",
     "courses": {
+      "albarella": {
+        "percent": 20
+      },
+      "am-attersee": [
+        {
+          "percent": 40,
+          "days": [
+            1
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "ambrosiano": {
+        "percent": 20
+      },
+      "amstetten-ferschnitz": {
+        "percent": 20
+      },
+      "bella-vista-bad-birnbach": {
+        "percent": 30,
+        "days": [
+          2,
+          4
+        ]
+      },
+      "berchtesgadener-land": {
+        "percent": 20
+      },
+      "bernolakovo-park": {
+        "percent": 40,
+        "days": [
+          2
+        ]
+      },
+      "black-river-bernolakovo": {
+        "percent": 40,
+        "days": [
+          2
+        ]
+      },
+      "brianza": [
+        {
+          "percent": 20,
+          "days": [
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "fee": {
+            "value": 60,
+            "currency": "EUR"
+          },
+          "days": [
+            6,
+            7
+          ]
+        }
+      ],
+      "ca-amata": {
+        "percent": 30
+      },
+      "ca-della-nave": {
+        "percent": 20
+      },
+      "celadna-new-course": {
+        "percent": 20
+      },
+      "celadna-old-course": {
+        "percent": 20
+      },
+      "dilly-windischgarsten": [
+        {
+          "percent": 40,
+          "days": [
+            3
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
       "enzesfeld": {
         "percent": 30,
         "days": [
           1,
           5
         ]
+      },
+      "folgaria": {
+        "percent": 20
+      },
+      "frassanelle": [
+        {
+          "percent": 20,
+          "days": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "fee": {
+            "value": 65,
+            "currency": "EUR"
+          },
+          "days": [
+            3
+          ]
+        }
+      ],
+      "golf-club-grado": {
+        "percent": 20
+      },
+      "golf-club-kynzvart": {
+        "percent": 20
+      },
+      "golf-club-trieste": {
+        "percent": 20
+      },
+      "golf-eldorado-bucklige-welt": {
+        "percent": 40,
+        "days": [
+          4
+        ]
+      },
+      "golf-grad-mokrice": {
+        "percent": 20
+      },
+      "golf-grad-otocec": {
+        "percent": 20
+      },
+      "golf-livada": [
+        {
+          "percent": 40,
+          "days": [
+            2,
+            3
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "golf-trnovo-ljubljana": {
+        "percent": 30,
+        "days": [
+          1,
+          4
+        ]
+      },
+      "grebenzen-mariahof": {
+        "percent": 20
+      },
+      "gut-richardhof": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "hainburg": {
+        "percent": 30
+      },
+      "hluboka": {
+        "percent": 20
+      },
+      "kloch-18-loch": {
+        "percent": 40,
+        "days": [
+          1,
+          5
+        ]
+      },
+      "korenec": {
+        "percent": 20
+      },
+      "kosice-alpinka": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
+      "laab-im-walde-challenge": {
+        "percent": 40,
+        "days": [
+          1,
+          4
+        ]
+      },
+      "laab-im-walde-compact": {
+        "percent": 40,
+        "days": [
+          1,
+          4
+        ]
+      },
+      "le-fonti": {
+        "percent": 20
       },
       "lengenfeld-donauland": {
         "percent": 20
@@ -150,6 +422,28 @@
           7
         ]
       },
+      "malacky-eurovalley-golf-park": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
+      "malevil": {
+        "percent": 20
+      },
+      "marco-polo-vienna": {
+        "percent": 40,
+        "days": [
+          2,
+          3
+        ]
+      },
+      "maria-theresia": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
       "mittersill": {
         "percent": 40,
         "days": [
@@ -160,11 +454,20 @@
           5
         ]
       },
+      "mnich": {
+        "percent": 20
+      },
+      "murau-kreischberg": {
+        "percent": 20
+      },
       "nassfeld": {
         "percent": 40,
         "days": [
           7
         ]
+      },
+      "nova-bystrice": {
+        "percent": 20
       },
       "ottenstein": {
         "percent": 30,
@@ -178,6 +481,117 @@
       "pichlarn": {
         "percent": 20
       },
+      "poggio-dei-medici": {
+        "percent": 20
+      },
+      "pordenone": {
+        "percent": 20
+      },
+      "regau": {
+        "percent": 40,
+        "days": [
+          1
+        ]
+      },
+      "rimini-verucchio": [
+        {
+          "percent": 40,
+          "days": [
+            1
+          ]
+        },
+        {
+          "percent": 30,
+          "days": [
+            3,
+            5
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            2,
+            4,
+            6
+          ]
+        }
+      ],
+      "royal-golf-la-bagnaia": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "ruhpolding": {
+        "percent": 30,
+        "days": [
+          1,
+          2
+        ]
+      },
+      "salzburg-klessheim": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "salzkammergut-ischl": {
+        "percent": 20
+      },
+      "schloss-ernegg": {
+        "percent": 20
+      },
+      "schloss-frauenthal": {
+        "percent": 40,
+        "days": [
+          2
+        ]
+      },
+      "schonfeld": [
+        {
+          "fee": {
+            "value": 50,
+            "currency": "EUR"
+          },
+          "days": [
+            2,
+            4
+          ]
+        },
+        {
+          "fee": {
+            "value": 65,
+            "currency": "EUR"
+          },
+          "days": [
+            6,
+            7
+          ],
+          "startAfter": "12:00"
+        }
+      ],
+      "senza-confini-tarvisio": {
+        "percent": 40
+      },
+      "skalica": {
+        "percent": 40,
+        "days": [
+          4
+        ]
+      },
+      "sonnberg": {
+        "percent": 40,
+        "days": [
+          2,
+          4
+        ]
+      },
       "stegersbach-panoramakurs": {
         "percent": 40,
         "days": [
@@ -190,12 +604,79 @@
           5
         ]
       },
+      "stiftland": {
+        "percent": 40,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "tiroler-zugspitzgolf": {
+        "percent": 20,
+        "days": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "traunsee-almtal": {
+        "percent": 40,
+        "days": [
+          1,
+          3
+        ]
+      },
+      "venezia": {
+        "percent": 20
+      },
+      "versilia": {
+        "percent": 20
+      },
+      "villa-condulmer": {
+        "percent": 20
+      },
+      "walchsee-moarhof": {
+        "percent": 20
+      },
       "weitra": {
         "percent": 40,
         "days": [
           3
         ]
-      }
+      },
+      "ypsilon-golf-liberec": {
+        "percent": 40
+      },
+      "zala-springs": [
+        {
+          "percent": 40,
+          "days": [
+            1
+          ]
+        },
+        {
+          "percent": 30,
+          "days": [
+            2,
+            3
+          ]
+        },
+        {
+          "percent": 20,
+          "days": [
+            4,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    "price": {
+      "value": 50,
+      "currency": "EUR"
     }
   },
   {
@@ -390,6 +871,7 @@
       "alboran-golf": {},
       "albret": {},
       "aldeamayor": {},
+      "aldeia-dos-capuchos": {},
       "aldwark-manor-golf-club": {},
       "alford-golf-club": {},
       "alfredov": {},
@@ -530,6 +1012,16 @@
         ],
         "noHolidays": true
       },
+      "asiago": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "noHolidays": true
+      },
       "asolo": {},
       "asundsholm-golf-country-club": {
         "days": [
@@ -558,6 +1050,7 @@
         ]
       },
       "athlone-golf-club": {},
+      "auch-embats": {},
       "auf-der-gsteig": {
         "days": [
           1,
@@ -879,6 +1372,7 @@
           31
         ]
       },
+      "bom-sucesso": {},
       "bonalba": {},
       "boras-golfklubb-sodra-banan": {},
       "bornholms-golf-klub": {},
@@ -977,6 +1471,7 @@
       },
       "budock-vean-golf-course": {},
       "busum-dithmarschen": {},
+      "ca-amata": {},
       "ca-della-nave": {
         "days": [
           1,
@@ -1002,6 +1497,7 @@
           30
         ]
       },
+      "campo-real": {},
       "camuzzago": {},
       "carden-park-cheshire-course": {
         "days": [
@@ -1103,6 +1599,7 @@
       "cottingham-parks-course": {},
       "crecy-vignoly": {},
       "crete-golf-club": {},
+      "croara": {},
       "curau": {},
       "cuxhaven-hohe-klint": {},
       "dagsholm-golfklubb": {},
@@ -1319,6 +1816,7 @@
         ],
         "noHolidays": true
       },
+      "estela": {},
       "europos-centro-golfo-klubas": {},
       "falkopings-golfklubb-9-halsbanan": {
         "days": [
@@ -1467,6 +1965,14 @@
         "noHolidays": true
       },
       "furth-im-wald": {},
+      "galzignano": {
+        "notWeeks": [
+          21,
+          22,
+          40,
+          41
+        ]
+      },
       "garlenda": {
         "days": [
           1,
@@ -1539,6 +2045,14 @@
       },
       "golf-livada": {},
       "golf-lugo": {},
+      "golf-nazionale": {
+        "notWeeks": [
+          19,
+          20,
+          46,
+          47
+        ]
+      },
       "golf-pollenca": {},
       "golf-resort-lazne-bohdanec": {},
       "golf-virrat": {
@@ -1564,9 +2078,15 @@
         ]
       },
       "golfpark-bregenzerwald": {},
+      "gouverneur-montaplan": {},
       "gracehill-golf-club": {},
       "gradi-golf-club": {},
       "grand-avignon": {},
+      "grande-romanie": {
+        "notWeeks": [
+          34
+        ]
+      },
       "granobygdens-golfklubb": {},
       "graves-et-sauternais": {},
       "great-yarmouth-and-caister-golf-club": {},
@@ -1920,6 +2440,22 @@
       "invergordon-golf-club": {},
       "inverness-golf-club": {},
       "inverurie-golf-club": {},
+      "is-arenas": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "noHolidays": true,
+        "notWeeks": [
+          32,
+          33,
+          34,
+          35
+        ]
+      },
       "is-molas": {},
       "isla-canela-links": {},
       "isla-canela-old-course": {},
@@ -2169,6 +2705,7 @@
           30
         ]
       },
+      "la-bresse": {},
       "la-estancia": {},
       "la-galera": {},
       "la-marterie": {},
@@ -2289,6 +2826,7 @@
         ]
       },
       "linsberg": {},
+      "lisbon-sports-club": {},
       "ljungbyheds-golfklubb": {},
       "llavaneras": {
         "days": [
@@ -2499,6 +3037,7 @@
       },
       "meribel": {},
       "merignies": {},
+      "metz-cherisey": {},
       "middleton-hall-golf-club": {},
       "midt-troms-golfklubb": {},
       "midtfyns-golfklub": {},
@@ -2522,7 +3061,9 @@
       "mond-valley-golf-club": {},
       "mondariz": {},
       "mont-de-marsan": {},
+      "montado": {},
       "montafon": {},
+      "montebelo-bucaco": {},
       "montebelo-estrela": {},
       "montecatini": {
         "days": [
@@ -2838,6 +3379,23 @@
         "noHolidays": true
       },
       "outrup-golfklub": {},
+      "palheiro": {},
+      "palmares": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "noHolidays": true,
+        "notWeeks": [
+          10,
+          11,
+          41,
+          42
+        ]
+      },
       "palomarejos": {
         "days": [
           1,
@@ -2881,6 +3439,23 @@
         ],
         "noHolidays": true
       },
+      "perugia": {},
+      "pestana-alto-golf": {
+        "notWeeks": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "pestana-beloura": {
+        "notWeeks": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
       "pestana-ferragudo": {
         "days": [
           1,
@@ -2890,6 +3465,30 @@
           5
         ],
         "noHolidays": true,
+        "notWeeks": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "pestana-silves": {
+        "notWeeks": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "pestana-vale-da-pinta": {
+        "notWeeks": [
+          41,
+          42,
+          43,
+          44
+        ]
+      },
+      "pestana-vila-sol": {
         "notWeeks": [
           41,
           42,
@@ -2918,6 +3517,7 @@
         ]
       },
       "pietarsaaren-golf": {},
+      "pine-cliffs": {},
       "pinheiros-altos": {
         "notWeeks": [
           18,
@@ -2989,11 +3589,13 @@
           38
         ]
       },
+      "porto-santo": {},
       "portpatrick-golf-club-dinvin-course": {},
       "portpatrick-golf-club-dunskey-course": {},
       "potters-five-lakes-lakes-course": {},
       "pozoblanco": {},
       "praha-motol": {},
+      "preisch": {},
       "prestonfield-golf-club": {
         "days": [
           1,
@@ -3020,6 +3622,7 @@
         ],
         "noHolidays": true
       },
+      "quinta-da-marinha": {},
       "randers-fjord-golfklub": {
         "notWeeks": [
           33
@@ -3210,6 +3813,14 @@
         "noHolidays": true
       },
       "saeby-golfklub": {},
+      "saint-samson": {
+        "notWeeks": [
+          29,
+          30,
+          31,
+          32
+        ]
+      },
       "sainte-agathe": {},
       "sainte-maxime": {},
       "sala-golfklubb": {
@@ -3248,6 +3859,16 @@
       "sandnes-golfklubb": {},
       "santa-clara-golf-marbella": {},
       "santo-da-serra": {},
+      "santo-estevao": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "noHolidays": true
+      },
       "sart": {},
       "saxa-golfklubb": {},
       "scarborough-south-cliff-golf-club": {
@@ -3671,6 +4292,7 @@
       "traunsee-almtal": {},
       "trehoje-golfklub-ost": {},
       "trelleborg-golfklub-slagelse": {},
+      "troia": {},
       "trosa-golfklubb": {
         "days": [
           1,
@@ -3735,6 +4357,7 @@
       },
       "val-de-cher": {},
       "val-de-lindre": {},
+      "val-de-rois": {},
       "val-secret": {},
       "vale-pisao": {},
       "vall": {},
@@ -3798,6 +4421,7 @@
         ],
         "noHolidays": true
       },
+      "vidago-palace": {},
       "vihti-golf": {},
       "villa-condulmer": {},
       "villa-paradiso": {

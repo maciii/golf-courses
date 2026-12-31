@@ -180,20 +180,21 @@ export function jazyk(lang, dictionary) {
     new Date(Date.UTC(2024, 0, day)).toLocaleDateString(locale, { weekday: 'short', timeZone: 'UTC' })
   const cardName = (card) => (card.nameKey ? t(card.nameKey) : card.name)
 
-  /** „40 %, po–pá, start do 12:00, mimo svátky, +10 €“ */
+  /** „40 %, po–pá, start do 12:00, mimo svátky, +10 €“; prázdné pravidlo znamená bez omezení */
   const cardRule = (rule) => {
-    const { percent, days, holes, startAfter, startBefore, noHolidays, notWeeks, surcharge } = rule
+    const { percent, fee, days, holes, startAfter, startBefore, noHolidays, notWeeks, surcharge } = rule
     if (Object.keys(rule).length === 0) return ''
     const run = days?.length > 2 && days.at(-1) - days[0] === days.length - 1
     return [
       percent === undefined ? '' : (percent / 100).toLocaleString(locale, { style: 'percent' }),
+      fee ? price(fee) : '',
       !days ? t('c_daily') : run ? `${weekday(days[0])}–${weekday(days.at(-1))}` : days.map(weekday).join(', '),
       holes ? `${holes.slice(0, -1).concat('').join(' / ')}${count('holes', holes.at(-1))}` : '',
       startAfter ? t('c_from', { t: startAfter }) : '',
       startBefore ? t('c_start', { t: startBefore }) : '',
       noHolidays ? t('c_nohol') : '',
       notWeeks ? t('c_noweeks', { w: weeks(notWeeks) }) : '',
-      surcharge ? `+${price(surcharge)}` : '',
+      surcharge ? `+${surcharge.max ? `${number(surcharge.value)}–${price({ ...surcharge, value: surcharge.max })}` : price(surcharge)}` : '',
     ].filter(Boolean).join(', ')
   }
   /** Hřiště může mít víc pravidel, třeba úterý celý den a čtvrtek až od 14 hodin. */
