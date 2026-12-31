@@ -36,6 +36,7 @@ courses/<id>.json     zdroj pravdy, upravuje se ručně
 dist/index.json          rejstřík pro hledání (~41 kB)
 dist/course/<id>.json    scorekarta jednoho hřiště
 dist/meta.json           datum sestavení, počty, licence
+dist/chybi.json          co kterému hřišti chybí, viz níže
 dist/**/index.html       veřejný web, viz níže
 ```
 
@@ -96,7 +97,8 @@ na doménu webu a mít nastavený denní limit.
 volném tarifu limit 20 000 souborů, vyčerpal by se zhruba při 1 300 hřištích.
 
 **Zdroje a licence.** Obrysy zemí a regionů: Natural Earth (volné dílo), české
-kraje ČÚZK (CC BY 4.0). Leaflet: BSD 2-Clause. Písma Sofia Sans: OFL 1.1.
+kraje ČÚZK (CC BY 4.0), hrabství Severního Irska OSNI (obsahuje informace veřejného
+sektoru pod Open Government Licence v3.0). Leaflet: BSD 2-Clause. Písma Sofia Sans: OFL 1.1.
 
 ## Historie normování
 
@@ -211,6 +213,33 @@ stroke index. Obě normy patří do nepovinného `ratings`:
   normy, dovnitř patří jen odlišná hodnota.
 - U devítek platí totéž v `loops[].tees[]`.
 - Prázdná pole se nezapisují. Při doplnění norem se zvyšuje `updatedAt`.
+
+### Co hřišti chybí
+
+Zveřejňují se i neúplná hřiště. Co jim chybí, spočítá z dat `scripts/chybi.mjs`,
+nikam se to nezapisuje. Přehled je na <https://courses.fairsome.golf/chybi/>, pro
+roboty v `chybi.json` a v příkazové řádce `npm run chybi` nebo `npm run chybi -- PT`.
+
+Když se údaj hledal a nenašel, patří do záznamu nepovinné pole `gaps`, aby se
+nehledal znovu hned příští týden:
+
+```jsonc
+"gaps": {
+  "ratings": { "checked": "2026-12-31", "reason": "not-published" },
+  "strokeIndex": { "checked": "2026-12-31", "reason": "unclear", "note": "karta uvádí 7 dvakrát" },
+}
+```
+
+- **Druhy:** `strokeIndex`, `ratings` (CR a SR), `ratingsSex` (pro koho norma platí),
+  `source` (údaje z Golfshotu, které klub nepotvrdil), `distance`, `location`,
+  `country`, `region`, `contact`, `photos`.
+- **`reason`:** `not-published` klub údaj neuvádí, `unreachable` web je nedostupný,
+  `robots-blocked` web zakazuje roboty a údaj se musí ověřit ručně, `unclear` zdroje si odporují nebo se nedají přečíst.
+- **`checked`** je den posledního hledání, `note` nepovinná krátká poznámka. Obojí je
+  veřejné, podrobnosti o webech klubů patří do pracovních poznámek.
+- Po doplnění údaje se jeho zápis smaže, `npm run validate` na to upozorní.
+- Změna samotného `gaps` nezvyšuje `updatedAt`. Do `course/<id>.json` pro aplikaci
+  se pole nedostane.
 
 ### Resort: víc hřišť a víc devítek
 
