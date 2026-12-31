@@ -24,11 +24,161 @@
     4,
     4
   ],
-  "strokeIndex": [],
-  "tees": [],
+  "strokeIndex": [
+    5,
+    13,
+    17,
+    3,
+    11,
+    15,
+    7,
+    1,
+    9,
+    2,
+    6,
+    12,
+    16,
+    18,
+    4,
+    14,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 7203,
+      "ratings": {
+        "men": {
+          "courseRating": 79.3,
+          "slopeRating": 148,
+          "par": 72
+        }
+      },
+      "courseRating": 79.3,
+      "slopeRating": 148
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6612,
+      "ratings": {
+        "men": {
+          "courseRating": 76.3,
+          "slopeRating": 143,
+          "par": 72
+        }
+      },
+      "courseRating": 76.3,
+      "slopeRating": 143
+    },
+    {
+      "id": "blue-cream",
+      "name": "Blue/Cream",
+      "par": 72,
+      "distance": 6435,
+      "ratings": {
+        "men": {
+          "courseRating": 75.3,
+          "slopeRating": 140,
+          "par": 72
+        }
+      },
+      "courseRating": 75.3,
+      "slopeRating": 140
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "par": 72,
+      "distance": 6259,
+      "ratings": {
+        "men": {
+          "courseRating": 74.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      },
+      "courseRating": 74.2,
+      "slopeRating": 138
+    },
+    {
+      "id": "cream-orange",
+      "name": "Cream/Orange",
+      "par": 72,
+      "distance": 6056,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 138,
+          "par": 72
+        }
+      },
+      "courseRating": 73.0,
+      "slopeRating": 138
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 72,
+      "distance": 5902,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 139,
+          "par": 72
+        }
+      },
+      "courseRating": 72.0,
+      "slopeRating": 139
+    },
+    {
+      "id": "orange-maroon",
+      "name": "Orange/Maroon",
+      "par": 72,
+      "distance": 5567,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 133,
+          "par": 72
+        }
+      },
+      "courseRating": 70.0,
+      "slopeRating": 134
+    },
+    {
+      "id": "maroon",
+      "name": "Maroon",
+      "par": 72,
+      "distance": 5307,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "courseRating": 68.6,
+      "slopeRating": 129
+    }
+  ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.rockliffe.co.uk/golf/course-and-facilities/tour-the-course/; chybi: odpaliste s CR a SR a stroke index, klub je na webu neuvadi; podle webu ma kazda jamka pet odpalist, delky uvadi jen pro jedno bez nazvu, soucet 7879 yardu (7205 m) (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.rockliffe.co.uk/golf/course-and-facilities/tour-the-course/; podle webu ma kazda jamka pet odpalist, delky uvadi jen pro jedno bez nazvu, soucet 7879 yardu (7205 m) (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno z England Golf, https://www.englandgolf.org/club-detail?clubId=102059, trat Rockliffe: stroke index, odpaliste s normami, pary a SI zen (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:30:00.000Z",
   "lat": 54.47362,
   "lon": -1.53571,
   "region": "County Durham",
@@ -36,5 +186,27 @@
     "web": "https://www.rockliffe.co.uk/golf/",
     "phone": "+44 1325 729980",
     "email": "golf@rockliffe.co.uk"
+  },
+  "women": {
+    "strokeIndex": [
+      3,
+      17,
+      5,
+      15,
+      13,
+      9,
+      1,
+      11,
+      7,
+      4,
+      6,
+      18,
+      10,
+      14,
+      16,
+      12,
+      2,
+      8
+    ]
   }
 }

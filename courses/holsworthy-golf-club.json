@@ -49,19 +49,56 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5518
+      "distance": 5518,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 124,
+          "par": 70
+        }
+      },
+      "courseRating": 69.2,
+      "slopeRating": 124
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5355
+      "distance": 5355,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 126,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 127,
+          "par": 75
+        }
+      },
+      "courseRating": 68.3,
+      "slopeRating": 126
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5005
+      "distance": 5005,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 119,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 123,
+          "par": 72
+        }
+      },
+      "courseRating": 72.4,
+      "slopeRating": 123
     }
   ],
   "women": {
@@ -107,8 +144,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://holsworthygolfclub.co.uk/course; chybi: CR a SR vsech odpalist, klub je na webu neuvadi (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://holsworthygolfclub.co.uk/course; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31 (overeno 2026-12-31); doplneno z England Golf, https://www.englandgolf.org/club-detail?clubId=100863, trat Holsworthy: norma White, norma Yellow, norma Red (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:30:00.000Z",
   "lat": 50.81297,
   "lon": -4.39268,
   "region": "Devon",
