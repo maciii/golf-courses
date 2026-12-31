@@ -131,6 +131,11 @@ ${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="
 
 const CROSS = '<svg aria-hidden="true" width="18" height="18"><path d="M2 2l14 14M16 2 2 16" stroke="#10241B" stroke-width="2.3"/></svg>'
 
+function vyhoda(l, perk, today) {
+  const valid = l.perkValidity(perk, today)
+  return `<div class="deal perk"><strong>${l.perkRules(perk).map(esc).join('<br>')}</strong><span>${esc(l.perkFor(perk))}<br><b class="${valid.ok ? 'ok' : 'warn'}">${esc(valid.text)}</b> ${esc(l.t('verified', { d: l.date(perk.checked) }))}</span><a href="${esc(perk.url)}" rel="noopener">${esc(new URL(perk.url).hostname.replace(/^www\./, ''))}</a></div>`
+}
+
 const cardPath = (card) => `cards/${card.id}/`
 
 function karta(l, card, today, href, extra = '') {
@@ -301,6 +306,7 @@ ${parts.map((part, i) => `<div class="part stack" data-part-body="${i}">
 <div data-card="men">${scorekarta(l, part.pars, part.index)}</div>${part.women ? `<div data-card="women">${scorekarta(l, part.women.pars, part.women.index)}</div>` : ''}</div>`).join('')}
 ${course.strokeIndex?.length ? '' : `<p class="note">${esc(t('no_si'))}</p>`}${add('oprava', 'suggest')}</section>
 <section><h2>${esc(t('cards'))}</h2>${course.cards.map((card) => karta(l, card, today, href, l.cardDays(card.courses[course.id]))).join('') || `<p>${esc(t('no_cards'))}</p>`}${course.cards.length > 0 ? `<p class="note">${esc(t('cards_note'))}</p>` : ''}${add('karta', 'know_card')}</section>
+${course.perks.length > 0 ? `<section><h2>${esc(t('v_h'))}</h2>${course.perks.map((perk) => vyhoda(l, perk, today)).join('')}<p class="note">${esc(t('v_note'))}</p></section>` : ''}
 ${ctx.config.ucet ? `<section><h2>${esc(t('rated_h'))}</h2><div class="mark" id="znamka"></div><div class="mine"><strong>${esc(t('been'))}</strong><span id="moje"></span></div></section>` : ''}
 ${history?.founded || history?.notes || history?.architect ? `<section><h2>${esc(t('history'))}</h2>${history.founded ? `<p class="year">${esc(t('founded', { y: history.founded }))}</p>` : ''}${history.architect ? `<p>${esc(t('architect', { x: history.architect }))}</p>` : ''}${history.notes ? `<p${foreign}>${esc(history.notes)}</p>` : ''}${safeUrl(history.source) ? `<a href="${esc(history.source)}" rel="noopener">${esc(t('hist_src'))}</a>` : ''}</section>` : ''}
 <section class="inline"><h2>${esc(t('google_h'))}</h2><a class="btn plain" href="${esc(google)}" rel="noopener">${esc(t('open_google'))}</a></section>
