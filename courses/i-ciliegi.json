@@ -8,28 +8,101 @@
     4,
     4,
     4,
-    4,
+    3,
     5,
     4,
     5,
     3,
     4
   ],
+  "strokeIndex": [
+    5,
+    7,
+    17,
+    13,
+    11,
+    3,
+    15,
+    9,
+    1
+  ],
   "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.0,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 5982,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 138
+        }
+      },
+      "holeCount": 18
+    },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 2991
+      "distance": 5982,
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5236,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 124
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.2,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5270,
+      "ratings": {
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 129
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 2637
+      "distance": 5274,
+      "holeCount": 18
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 69.8,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4576,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 122
+        }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://iciliegigolfclub.it/campo-da-golf/ (overeno 2026-12-31); chybi stroke index: udaje na webu klubu se opakuji a 17 a 18 chybi; delky men a women bez barvy, zluta a cervena podle italske zvyklosti; 4. jamka ma na webu par 4 pri 184 m; normy klub na webu neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://iciliegigolfclub.it/campo-da-golf/ (overeno 2026-12-31); chybi stroke index: udaje na webu klubu se opakuji a 17 a 18 chybi; delky men a women bez barvy, zluta a cervena podle italske zvyklosti; 4. jamka ma na webu par 4 pri 184 m; normy klub na webu neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno ze systemu GesGolf https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=209 (varianta KING, 2026-12-31); 4. jamka opravena na par 3 podle GesGolfu, plan jamky na webu klubu mel par 4",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 45.00195,
   "lon": 7.75575,
   "region": "Piemonte",
