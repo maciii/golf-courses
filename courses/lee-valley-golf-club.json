@@ -90,30 +90,66 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 73.2,
+      "slopeRating": 143,
       "par": 72,
-      "distance": 6169
+      "distance": 6169,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
     },
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 71.8,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 5868
+      "distance": 5868,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5561
+      "distance": 5561,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 73.0,
+      "slopeRating": 130,
       "par": 73,
-      "distance": 5021
+      "distance": 5021,
+      "ratings": {
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.leevalleygolfclub.com/course/holebyhole; delky prevedeny z yardu; na webu jsou jen odpaliste s delkami, CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://www.leevalleygolfclub.com/course/holebyhole; delky prevedeny z yardu; normy: kalkulacka klubu, https://www.leevalleygolfclub.com/course/handicapcalculator (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 51.8862875,
   "lon": -8.7026794,
@@ -121,11 +157,5 @@
   "contact": {
     "web": "http://www.leevalleygolfclub.com",
     "phone": "+353217331721"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

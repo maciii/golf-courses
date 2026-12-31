@@ -48,24 +48,51 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5944
+      "distance": 5944,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.2,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5462
+      "distance": 5462,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4726
+      "distance": 4726,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.williamstowngolfclub.ie/course/; z popisu jamek; damske pary a indexy, CR a SR klub neuvadi; text webu uvadi 6700 yardu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://www.williamstowngolfclub.ie/course/; z popisu jamek; damske pary a indexy klub neuvadi; text webu uvadi 6700 yardu; normy: tabulky klubu z listopadu 2024, https://www.williamstowngolfclub.ie/wp-content/uploads/2024/11/Course-Charts.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 52.2339235,
   "lon": -7.0884627,
@@ -73,11 +100,5 @@
   "contact": {
     "web": "https://www.williamstowngolfclub.ie",
     "phone": "+35351849610"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
