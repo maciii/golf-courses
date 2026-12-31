@@ -3,6 +3,7 @@
   "name": "Aphrodite Hills",
   "club": "Aphrodite Hills",
   "country": "CY",
+  "region": "Paphos",
   "holeCount": 18,
   "pars": [
     4,
@@ -28,64 +29,149 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73.4,
-      "slopeRating": 131,
+      "courseRating": 73.9,
+      "slopeRating": 142,
       "par": 71,
-      "distance": 6289
+      "distance": 6289,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 142,
+          "par": 71
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.4,
-      "slopeRating": 126,
-      "par": 70,
-      "distance": 5757
+      "courseRating": 70.7,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 5763,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 68.7,
-      "slopeRating": 121,
-      "par": 70,
-      "distance": 5369
+      "courseRating": 68.4,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 5406,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 134,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 141,
+          "par": 71
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70.7,
-      "slopeRating": 119,
-      "par": 70,
-      "distance": 4931
+      "courseRating": 66.0,
+      "slopeRating": 129,
+      "par": 69,
+      "distance": 4948,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 129,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.7,
-      "slopeRating": 118,
-      "par": 70,
-      "distance": 4548
+      "courseRating": 68.6,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 4575,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 124,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
     }
   ],
   "strokeIndex": [
-    9,
-    13,
-    1,
-    7,
-    17,
-    3,
-    15,
-    5,
-    11,
-    12,
+    4,
+    10,
+    8,
     2,
     14,
     6,
-    16,
-    8,
-    4,
     18,
-    10
+    16,
+    12,
+    11,
+    1,
+    15,
+    5,
+    13,
+    9,
+    7,
+    17,
+    3
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "women": {
+    "strokeIndex": [
+      8,
+      10,
+      4,
+      6,
+      16,
+      2,
+      18,
+      12,
+      14,
+      7,
+      3,
+      15,
+      1,
+      11,
+      13,
+      9,
+      17,
+      5
+    ]
+  },
+  "lat": 34.6877637,
+  "lon": 32.614543,
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2026: https://www.aphroditehills.com/wp-content/uploads/2026/06/Scorecard-2026.pdf; normy z tabulky z 10. 12. 2026: https://www.aphroditehills.com/wp-content/uploads/2026/12/AHGC-HcpTables-2026.pdf, jsou novejsi nez na karte (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.aphroditehills.com/golf/",
+    "phone": "+357 26 828200",
+    "email": "reservations@aphroditehills.com"
+  },
+  "history": {
+    "founded": 2002,
+    "architect": "Cabell B. Robinson",
+    "source": "https://www.aphroditehills.com/golf/golf-course/"
+  }
 }
