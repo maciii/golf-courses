@@ -70,15 +70,25 @@
         "men": {
           "courseRating": 69,
           "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 130
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.5,
+      "slopeRating": 113,
       "par": 71,
       "distance": 5098,
       "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 113
+        },
         "women": {
           "courseRating": 71.4,
           "slopeRating": 123
@@ -93,6 +103,10 @@
       "par": 71,
       "distance": 4717,
       "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 109
+        },
         "women": {
           "courseRating": 69.2,
           "slopeRating": 118
@@ -102,8 +116,20 @@
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 61.2,
+      "slopeRating": 106,
       "par": 71,
-      "distance": 4130
+      "distance": 4130,
+      "ratings": {
+        "men": {
+          "courseRating": 61.2,
+          "slopeRating": 106
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 115
+        }
+      }
     },
     {
       "id": "orange",
@@ -113,8 +139,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-caenlamer.fr/wp-content/uploads/2022/06/18T-GOLF-CAEN-LA-MER.pdf; delka je soucet jamek, karta tiskne White 5986 m, Yellow 5623 m, Blue 5123 m, Red 4742 m; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golf-caenlamer.fr/wp-content/uploads/2022/06/18T-GOLF-CAEN-LA-MER.pdf; delka je soucet jamek, karta tiskne White 5986 m, Yellow 5623 m, Blue 5123 m, Red 4742 m; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-caen-la-mer (Plaine-Vallon; etalonnage 2008, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.22519,
   "lon": -0.34509,
   "region": "Normandie",
@@ -131,7 +157,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

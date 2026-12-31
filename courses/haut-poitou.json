@@ -70,15 +70,25 @@
         "men": {
           "courseRating": 72.8,
           "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 79.9,
+          "slopeRating": 144
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.5,
+      "slopeRating": 129,
       "par": 73,
       "distance": 5320,
       "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 129
+        },
         "women": {
           "courseRating": 75.9,
           "slopeRating": 136
@@ -93,6 +103,10 @@
       "par": 73,
       "distance": 4960,
       "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 125
+        },
         "women": {
           "courseRating": 73.1,
           "slopeRating": 130
@@ -102,13 +116,25 @@
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 65.2,
+      "slopeRating": 122,
       "par": 73,
-      "distance": 4500
+      "distance": 4500,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfduhautpoitou.fr/wp-content/uploads/2025/09/Carte-de-scores-18-trous-Golf-du-Haut-Poitou-2025.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); delka je soucet jamek, karta tiskne Purple 4502 m; chybi: CR a SR chybi pro Purple (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfduhautpoitou.fr/wp-content/uploads/2025/09/Carte-de-scores-18-trous-Golf-du-Haut-Poitou-2025.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); delka je soucet jamek, karta tiskne Purple 4502 m; chybi: CR a SR chybi pro Purple (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-du-haut-poitou (Haut-Poitou; etalonnage 2011, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 46.72825,
   "lon": 0.47701,
   "region": "Nouvelle-Aquitaine",
@@ -116,11 +142,5 @@
     "web": "https://www.golfduhautpoitou.fr",
     "phone": "+33 5 49 62 53 62",
     "email": "contact@golfduhautpoitou.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

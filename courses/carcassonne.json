@@ -48,32 +48,92 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.6,
+      "slopeRating": 135,
       "par": 71,
-      "distance": 5758
+      "distance": 5758,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.3,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 5484
+      "distance": 5484,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.1,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 4995
+      "distance": 4995,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.9,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 4885
+      "distance": 4885,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 63.5,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 4152
+      "distance": 4152,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "orange",
@@ -83,8 +143,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-de-carcassonne.com/wp-content/uploads/2022/02/TROU-1-GOLF-CARCASSONNE-PARCOURS.png; planky jamek z roku 2022, delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golf-de-carcassonne.com/wp-content/uploads/2022/02/TROU-1-GOLF-CARCASSONNE-PARCOURS.png; planky jamek z roku 2022, delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-de-carcassonne (Les Pins; etalonnage 2025, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.18722,
   "lon": 2.33509,
   "region": "Occitanie",
@@ -96,7 +156,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

@@ -56,6 +56,10 @@
         "men": {
           "courseRating": 70.3,
           "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 131
         }
       }
     },
@@ -70,15 +74,25 @@
         "men": {
           "courseRating": 69.4,
           "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 127
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.6,
+      "slopeRating": 112,
       "par": 71,
       "distance": 4886,
       "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 112
+        },
         "women": {
           "courseRating": 71.3,
           "slopeRating": 120
@@ -93,6 +107,10 @@
       "par": 71,
       "distance": 4598,
       "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 109
+        },
         "women": {
           "courseRating": 70.3,
           "slopeRating": 117
@@ -102,8 +120,20 @@
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 62.7,
+      "slopeRating": 106,
       "par": 71,
-      "distance": 4160
+      "distance": 4160,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 106
+        },
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "orange",
@@ -113,8 +143,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/PAU-VERSO.jpg; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/PAU-VERSO.jpg; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-pau-artiguelouve (Les 3 Lacs; etalonnage 2017, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.322726,
   "lon": -0.461608,
   "region": "Nouvelle-Aquitaine",
@@ -126,7 +156,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

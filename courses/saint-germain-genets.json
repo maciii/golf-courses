@@ -39,6 +39,10 @@
         "men": {
           "courseRating": 62.2,
           "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 114
         }
       }
     },
@@ -51,6 +55,10 @@
       "distance": 3702,
       "holeCount": 18,
       "ratings": {
+        "men": {
+          "courseRating": 62.2,
+          "slopeRating": 114
+        },
         "women": {
           "courseRating": 65.4,
           "slopeRating": 114
@@ -65,8 +73,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfstg.org/models/golfcourse/assets/b//bee69aa93bb66_carte-de-score-genets.jpg; normy a delky odpalist s normou za 18 jamek (dve stejna kola); norma oranzovych 54/100 je bez pohlavi, nezapsana; chybi: CR a SR chybi pro Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfstg.org/models/golfcourse/assets/b//bee69aa93bb66_carte-de-score-genets.jpg; normy a delky odpalist s normou za 18 jamek (dve stejna kola); norma oranzovych 54/100 je bez pohlavi, nezapsana; chybi: CR a SR chybi pro Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-saint-germain (Les Genêts; etalonnage 2000, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.917596,
   "lon": 2.05487,
   "region": "Île-de-France",
@@ -78,7 +86,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

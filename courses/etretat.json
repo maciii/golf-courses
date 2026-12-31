@@ -56,6 +56,10 @@
         "men": {
           "courseRating": 71.3,
           "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 136
         }
       }
     },
@@ -70,15 +74,25 @@
         "men": {
           "courseRating": 69.5,
           "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 131
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.3,
+      "slopeRating": 117,
       "par": 71,
       "distance": 5029,
       "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 117
+        },
         "women": {
           "courseRating": 72.8,
           "slopeRating": 126
@@ -93,6 +107,10 @@
       "par": 71,
       "distance": 4649,
       "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 113
+        },
         "women": {
           "courseRating": 70,
           "slopeRating": 121
@@ -113,8 +131,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfetretat.com/wp-content/uploads/2024/07/Carte-score-ETRETAT-BLEU_2024_vdef_20240503.pdf; normy z tabulky klubu 2024 (https://golfetretat.com/wp-content/uploads/2024/07/TABLEAU-HANDICAP-2024.pdf), ktera uvadi delky o 40 az 70 m kratsi nez karta; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfetretat.com/wp-content/uploads/2024/07/Carte-score-ETRETAT-BLEU_2024_vdef_20240503.pdf; normy z tabulky klubu 2024 (https://golfetretat.com/wp-content/uploads/2024/07/TABLEAU-HANDICAP-2024.pdf), ktera uvadi delky o 40 az 70 m kratsi nez karta; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-d-etretat (Etretat; etalonnage 2017, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.7016,
   "lon": 0.19153,
   "region": "Normandie",
@@ -130,7 +148,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

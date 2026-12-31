@@ -24,6 +24,26 @@
     4,
     5
   ],
+  "strokeIndex": [
+    16,
+    7,
+    13,
+    8,
+    4,
+    1,
+    11,
+    10,
+    17,
+    2,
+    18,
+    5,
+    12,
+    15,
+    6,
+    14,
+    3,
+    9
+  ],
   "tees": [
     {
       "id": "white",
@@ -50,15 +70,25 @@
         "men": {
           "courseRating": 71.9,
           "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 77,
+          "slopeRating": 140
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.4,
+      "slopeRating": 132,
       "par": 73,
       "distance": 5254,
       "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 132
+        },
         "women": {
           "courseRating": 75.1,
           "slopeRating": 134
@@ -73,6 +103,10 @@
       "par": 73,
       "distance": 5023,
       "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 129
+        },
         "women": {
           "courseRating": 73.7,
           "slopeRating": 132
@@ -82,8 +116,20 @@
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 64.5,
+      "slopeRating": 126,
       "par": 73,
-      "distance": 4387
+      "distance": 4387,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "orange",
@@ -93,8 +139,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2023/08/CARTE-DE-SCORE-18T-2023.jpg; pro smisena fialova a oranzova odpaliste karta uvadi 64.5/126 a 54/100 bez pohlavi; chybi: stroke index karta tiskne nepouzitelne hodnoty (10 dvakrat, 15 chybi), CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2023/08/CARTE-DE-SCORE-18T-2023.jpg; pro smisena fialova a oranzova odpaliste karta uvadi 64.5/126 a 54/100 bez pohlavi; chybi: stroke index karta tiskne nepouzitelne hodnoty (10 dvakrat, 15 chybi), CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-saint-laurent (Saint Laurent; etalonnage 2023, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.65784,
   "lon": -3.107851,
   "region": "Bretagne",
@@ -104,13 +150,10 @@
     "email": "st.laurent@bluegreen.fr"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unclear"
-    },
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

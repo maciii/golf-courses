@@ -48,37 +48,89 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.2,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 6132
+      "distance": 6132,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.5,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5971
+      "distance": 5971,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.5,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5581
+      "distance": 5581,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.1,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5090
+      "distance": 5090,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4761
+      "distance": 4761,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdegranville.com/models/golfcourse/assets/f//f5eb3f46eb856_carte-18-trous.jpg; karta znaci odpaliste Rep I az V, barvy podle zahlavi; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdegranville.com/models/golfcourse/assets/f//f5eb3f46eb856_carte-18-trous.jpg; karta znaci odpaliste Rep I az V, barvy podle zahlavi; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-granville-baie-st-michel (Links; etalonnage 2012, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.87092,
   "lon": -1.56662,
   "region": "Normandie",
@@ -86,11 +138,5 @@
     "web": "https://golfdegranville.com",
     "phone": "+33 2 33 50 23 06",
     "email": "contact@golfdegranville.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

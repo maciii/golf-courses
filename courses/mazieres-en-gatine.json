@@ -70,15 +70,25 @@
         "men": {
           "courseRating": 70.9,
           "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 143
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.8,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5237,
       "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 124
+        },
         "women": {
           "courseRating": 73.6,
           "slopeRating": 134
@@ -93,6 +103,10 @@
       "par": 72,
       "distance": 4935,
       "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 121
+        },
         "women": {
           "courseRating": 71.7,
           "slopeRating": 134
@@ -107,8 +121,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/MAZIERES-VERSO.jpg; delka je soucet jamek, karta tiskne Purple 4266 m; chybi: CR a SR chybi pro Purple (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/MAZIERES-VERSO.jpg; delka je soucet jamek, karta tiskne Purple 4266 m; chybi: CR a SR chybi pro Purple (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-mazieres-en-gatine (Le Petit Chêne; etalonnage 2013, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 46.507354,
   "lon": -0.3394,
   "region": "Nouvelle-Aquitaine",
@@ -120,7 +134,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

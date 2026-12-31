@@ -48,42 +48,80 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.8,
+      "slopeRating": 148,
       "par": 72,
-      "distance": 6039
+      "distance": 6039,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 148
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.4,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 5533
+      "distance": 5533,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 5208
+      "distance": 5208,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.9,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 4901
+      "distance": 4901,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 135
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfnimescampagne.com/18-trous/; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfnimescampagne.com/18-trous/; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-de-campagne (Campagne; etalonnage 2023, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.76438,
   "lon": 4.38447,
   "region": "Occitanie",
   "contact": {
     "web": "http://golfnimescampagne.com",
     "phone": "+33 4 66 70 17 37"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -48,8 +48,20 @@
     {
       "id": "compact",
       "name": "Compact",
+      "courseRating": 48,
+      "slopeRating": 80,
       "par": 54,
-      "distance": 1600
+      "distance": 1600,
+      "ratings": {
+        "men": {
+          "courseRating": 48,
+          "slopeRating": 80
+        },
+        "women": {
+          "courseRating": 49.7,
+          "slopeRating": 80
+        }
+      }
     },
     {
       "id": "pitch-putt",
@@ -59,8 +71,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.bourgenayclub.com/golf/parcours; overeno v prohlizeci; CR a SR karta neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bourgenayclub.com/golf/parcours; overeno v prohlizeci; CR a SR karta neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/bourgenay-golf-club (Pitch&Putt, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 46.44651,
   "lon": -1.68125,
   "region": "Pays de la Loire",

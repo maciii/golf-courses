@@ -24,35 +24,99 @@
     4,
     3
   ],
+  "strokeIndex": [
+    16,
+    10,
+    6,
+    12,
+    4,
+    8,
+    2,
+    18,
+    14,
+    5,
+    1,
+    13,
+    9,
+    3,
+    15,
+    7,
+    17,
+    11
+  ],
   "tees": [
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.6,
+      "slopeRating": 145,
       "par": 71,
-      "distance": 5781
+      "distance": 5781,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.9,
+      "slopeRating": 144,
       "par": 71,
-      "distance": 5473
+      "distance": 5473,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 144
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 152
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 140,
       "par": 71,
-      "distance": 5065
+      "distance": 5065,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 147
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 4666
+      "distance": 4666,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfderoquebrune.com/fr/; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfderoquebrune.com/fr/; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-roquebrune (Roquebrune; etalonnage 2016, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.4188,
   "lon": 6.67382,
   "region": "Provence-Alpes-Côte-d'Azur",
@@ -63,15 +127,5 @@
   "history": {
     "architect": "Michel Gayon",
     "source": "https://golfderoquebrune.com/fr/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

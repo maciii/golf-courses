@@ -44,10 +44,143 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.2,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6499,
+      "ratings": {
+        "men": {
+          "courseRating": 75.2,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5933,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5404,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66.2,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4840,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.3,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4335,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 60,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 3690,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 72,
+      "distance": 2202
+    },
+    {
+      "id": "autre-messieurs",
+      "name": "Autre Messieurs",
+      "courseRating": 73.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6169,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "autre-dames",
+      "name": "Autre Dames",
+      "par": 72,
+      "distance": 5107,
+      "ratings": {
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 135
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-golf-international-de-roissy/; klub uvadi celkovou delku 6499 m bez barvy odpaliste; chybi: odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-golf-international-de-roissy/; klub uvadi celkovou delku 6499 m bez barvy odpaliste; chybi: odpaliste a delky klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (odpaliste) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-international-de-roissy (Le Wings; etalonnage 2020, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.002629,
   "lon": 2.498182,
   "region": "Île-de-France",
@@ -59,11 +192,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }
