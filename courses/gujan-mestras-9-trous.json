@@ -5,56 +5,63 @@
   "country": "FR",
   "holeCount": 9,
   "pars": [
+    4,
     3,
+    4,
     4,
     5,
+    3,
     4,
     4,
-    3,
-    3,
-    3,
-    3
+    4
   ],
   "strokeIndex": [
-    15,
-    5,
+    9,
+    8,
     1,
     3,
-    11,
-    17,
+    4,
+    5,
     7,
-    13,
-    9
+    2,
+    6
   ],
   "tees": [
     {
       "id": "white",
       "name": "White",
-      "par": 32,
-      "distance": 1878
+      "courseRating": 68.1,
+      "par": 70,
+      "distance": 5270,
+      "holeCount": 18
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 32,
-      "distance": 1735
+      "courseRating": 66.1,
+      "par": 70,
+      "distance": 4840,
+      "holeCount": 18
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 32,
-      "distance": 1553
+      "par": 70,
+      "distance": 4370,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 32,
-      "distance": 1441
+      "courseRating": 65.5,
+      "par": 70,
+      "distance": 3970,
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/GUJAN-MESTRAS-9T-VERSO.jpg; chybi: CR karta neuvadi, tiskne jen SR 114, 104, 109 a 102 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/GUJAN-MESTRAS-9T-VERSO.jpg; normy odpovidaji 18 jamkam, damske CR z modrych odpalist je 68.2; chybi: karta uvadi jen CR, SR ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 44.60637,
   "lon": -1.09102,
   "region": "Nouvelle-Aquitaine",
@@ -67,7 +74,7 @@
     "ratings": {
       "checked": "2026-12-31",
       "reason": "unclear",
-      "note": "CR karta neuvadi, tiskne jen SR 114, 104, 109 a 102"
+      "note": "karta uvadi jen CR, SR ne"
     }
   }
 }
