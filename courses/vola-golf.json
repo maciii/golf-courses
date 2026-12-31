@@ -1,0 +1,96 @@
+{
+  "id": "vola-golf",
+  "name": "Vola-Golf",
+  "club": "Vola-Golf",
+  "country": "FI",
+  "region": "Etelä-Savo",
+  "lat": 61.4363,
+  "lon": 26.5838,
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 52.0,
+      "slopeRating": 72,
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 52.0,
+          "slopeRating": 72
+        },
+        "women": {
+          "courseRating": 53.8,
+          "slopeRating": 75
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 50.6,
+      "slopeRating": 70,
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 50.6,
+          "slopeRating": 70
+        },
+        "women": {
+          "courseRating": 52.4,
+          "slopeRating": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 51.6,
+      "slopeRating": 69,
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 49.4,
+          "slopeRating": 63
+        },
+        "women": {
+          "courseRating": 51.6,
+          "slopeRating": 69
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://vola.fi",
+    "phone": "+358 40 524 6505",
+    "email": "info@vola.fi"
+  },
+  "source": "manual",
+  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org, klub uvádí jen, že jde o devět jamek par 3; normy: tabulky svazu pro 18 jamek, https://vola.fi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2026-12-31",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybí u odpališť Black, White, Orange"
+    }
+  },
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
