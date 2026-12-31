@@ -1,0 +1,366 @@
+{
+  "id": "kurk-golf",
+  "name": "Kurk Golf",
+  "club": "Kurk Golf",
+  "country": "FI",
+  "region": "Uusimaa",
+  "lat": 60.181,
+  "lon": 24.3882,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    12,
+    8,
+    2,
+    16,
+    6,
+    18,
+    10,
+    4,
+    3,
+    13,
+    5,
+    15,
+    17,
+    11,
+    7,
+    9,
+    1,
+    3,
+    11,
+    15,
+    7,
+    13,
+    9,
+    17,
+    5,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "valley",
+      "name": "Valley",
+      "holeCount": 9,
+      "strokeIndex": [
+        14,
+        12,
+        8,
+        2,
+        16,
+        6,
+        18,
+        10,
+        4
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 73.4,
+          "slopeRating": 132,
+          "par": 72,
+          "distance": 6170,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 73.4,
+              "slopeRating": 132
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 71.8,
+          "slopeRating": 128,
+          "par": 72,
+          "distance": 5754,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 71.8,
+              "slopeRating": 128
+            },
+            "women": {
+              "courseRating": 78.6,
+              "slopeRating": 135
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 69.6,
+          "slopeRating": 125,
+          "par": 72,
+          "distance": 5364,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 69.6,
+              "slopeRating": 125
+            },
+            "women": {
+              "courseRating": 76.2,
+              "slopeRating": 129
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 73.2,
+          "slopeRating": 123,
+          "par": 72,
+          "distance": 4916,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 67.2,
+              "slopeRating": 121
+            },
+            "women": {
+              "courseRating": 73.2,
+              "slopeRating": 123
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "holeCount": 9,
+      "strokeIndex": [
+        3,
+        13,
+        5,
+        15,
+        17,
+        11,
+        7,
+        9,
+        1
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 71.0,
+          "slopeRating": 133,
+          "par": 72,
+          "distance": 5582,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 71.0,
+              "slopeRating": 133
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 69.6,
+          "slopeRating": 131,
+          "par": 72,
+          "distance": 5308,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 69.6,
+              "slopeRating": 131
+            },
+            "women": {
+              "courseRating": 75.0,
+              "slopeRating": 140
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 67.6,
+          "slopeRating": 126,
+          "par": 72,
+          "distance": 4880,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 67.6,
+              "slopeRating": 126
+            },
+            "women": {
+              "courseRating": 72.6,
+              "slopeRating": 133
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 70.6,
+          "slopeRating": 130,
+          "par": 72,
+          "distance": 4572,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 66.0,
+              "slopeRating": 124
+            },
+            "women": {
+              "courseRating": 70.6,
+              "slopeRating": 130
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hill",
+      "name": "Hill",
+      "holeCount": 9,
+      "strokeIndex": [
+        3,
+        11,
+        15,
+        7,
+        13,
+        9,
+        17,
+        5,
+        1
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 70.6,
+          "slopeRating": 124,
+          "par": 72,
+          "distance": 5648,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 70.6,
+              "slopeRating": 124
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 69.6,
+          "slopeRating": 122,
+          "par": 72,
+          "distance": 5434,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 69.6,
+              "slopeRating": 122
+            },
+            "women": {
+              "courseRating": 75.4,
+              "slopeRating": 131
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 66.0,
+          "slopeRating": 115,
+          "par": 72,
+          "distance": 4736,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 66.0,
+              "slopeRating": 115
+            },
+            "women": {
+              "courseRating": 71.2,
+              "slopeRating": 121
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 69.6,
+          "slopeRating": 120,
+          "par": 72,
+          "distance": 4474,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 65.0,
+              "slopeRating": 112
+            },
+            "women": {
+              "courseRating": 69.6,
+              "slopeRating": 120
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://kurkgolf.fi",
+    "phone": "+358 9 819 0480",
+    "email": "viestinta@kurkgolf.fi"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://kurkgolf.fi/vaylaesittelyt/, plánky jamek; normy: tabulky svazu pro jednotlivé devítky hrané dvakrát, https://kurkgolf.fi; u 12. jamky (3. jamka okruhu Lake) je na plánku index 6, ten má ale 6. jamka Valley, chybějící číslo je 5 a je použité (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
