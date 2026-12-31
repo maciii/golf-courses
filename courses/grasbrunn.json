@@ -3,7 +3,7 @@
   "name": "Grasbrunn",
   "club": "Golf Club Grasbrunn",
   "country": "DE",
-  "holeCount": 9,
+  "holeCount": 18,
   "pars": [
     4,
     3,
@@ -13,29 +13,80 @@
     5,
     4,
     3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
     4
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    13,
+    1,
+    11,
+    3,
+    5,
+    15,
+    17,
+    16,
+    4,
+    8,
+    6,
+    14,
+    10,
+    2,
+    18,
+    12
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "par": 34
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.8,
+      "slopeRating": 110,
+      "par": 69,
+      "distance": 5060,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.4,
+      "slopeRating": 101,
+      "par": 69,
+      "distance": 4413,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 101,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 111
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24683850 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu s údaji jsme nenašli; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfanlage-harthausen.de/fileadmin/user_upload/INHALTE_NATIONAL/PDF/Scorekarten/Scorekarte_GAH.pdf; normy: https://golfanlage-harthausen.de/fileadmin/user_upload/GOLFANLAGE_HARTHAUSEN/PDF/Course-Handicaps/1-18_Herren-Damen_8957_1_1_5.pdf (overeno 2026-12-31); karta uvadi odpaliste panu a dam bez barev, barvy podle tabulky norem; karta tiskne starsi normy 66,7/116 a 67,6/117; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:51:00.000Z",
   "lat": 48.0554,
   "lon": 11.76403,
-  "region": "Bayern",
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unclear"
-    }
-  }
+  "region": "Bayern"
 }

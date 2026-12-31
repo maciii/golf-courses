@@ -24,25 +24,87 @@
     5,
     4
   ],
+  "strokeIndex": [
+    3,
+    11,
+    5,
+    13,
+    17,
+    1,
+    9,
+    15,
+    7,
+    12,
+    14,
+    6,
+    10,
+    8,
+    16,
+    18,
+    4,
+    2
+  ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "courseRating": 71.7,
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.2,
       "slopeRating": 129,
       "par": 72,
-      "distance": 5986,
+      "distance": 5948,
       "ratings": {
         "men": {
-          "courseRating": 71.7,
+          "courseRating": 72.2,
           "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.9,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5545,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.7,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5304,
+      "ratings": {
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 71.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4823,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 123
         }
       }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/2260820 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/3357 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.deinste.golf/fileadmin/content_golfclub/Grafiken/Birdiebook_neu.pdf; normy: https://www.deinste.golf/golf-club/golfanlage/golfbahnen/personal-scorecard (overeno 2026-12-31); pary a stroke indexy z birdiebooku klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:51:00.000Z",
   "lat": 53.53815,
   "lon": 9.43189,
   "region": "Niedersachsen",
@@ -50,11 +112,5 @@
     "web": "https://www.deinstermuehle.de",
     "phone": "+494149277707",
     "email": "golfclub@deinste.golf"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

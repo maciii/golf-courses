@@ -24,6 +24,26 @@
     4,
     4
   ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    1,
+    11,
+    5,
+    7,
+    17,
+    13,
+    2,
+    4,
+    18,
+    10,
+    8,
+    6,
+    14,
+    12,
+    16
+  ],
   "tees": [
     {
       "id": "yellow",
@@ -40,13 +60,32 @@
       }
     },
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5546,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.3,
-      "slopeRating": 126,
+      "courseRating": 66.9,
+      "slopeRating": 114,
       "par": 72,
       "distance": 5109,
       "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 114,
+          "par": 69
+        },
         "women": {
           "courseRating": 72.3,
           "slopeRating": 126
@@ -55,8 +94,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24565761 (overeno 2026-12-31); rozlozeni 3x par 3, 12x par 4 a 3x par 5 odpovida udaji provozovatele, ktery uvadi i delku 5944 m (muzi) a 5109 m (zeny); stroke index a ostatni odpaliste chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4593 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Scorekarta klubu: https://koelngolf.de/bridiebook/; normy: https://koelngolf.de/wp-content/uploads/2023/06/Course-Handicaps-AB-18-Loch-KoelnGolf-AB-18-Loch-06-2023-3-pdf.jpg (overeno 2026-12-31); pary a stroke indexy z birdiebooku klubu; celkove delky a zenska norma z adresare klubu Nemeckeho golfoveho svazu https://api-v2.golf.de/v1.0/clubs/4593; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:52:00.000Z",
   "lat": 51.05245,
   "lon": 6.84179,
   "region": "Nordrhein-Westfalen",
@@ -64,11 +103,5 @@
     "web": "https://www.koelnersportstaetten.de/sportstaetten/oeffentliche-golfanlage-roggendorf/",
     "phone": "+49221784018",
     "email": "info@koelngolf.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

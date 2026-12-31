@@ -24,17 +24,66 @@
     3,
     4
   ],
+  "strokeIndex": [
+    9,
+    3,
+    1,
+    15,
+    13,
+    7,
+    5,
+    17,
+    11,
+    6,
+    4,
+    12,
+    8,
+    16,
+    2,
+    18,
+    14,
+    10
+  ],
   "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.5,
+      "slopeRating": 129,
+      "par": 73,
+      "distance": 6249,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 129
+        }
+      }
+    },
     {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 70.3,
       "slopeRating": 126,
       "par": 73,
+      "distance": 5832,
       "ratings": {
         "men": {
           "courseRating": 70.3,
           "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.6,
+      "slopeRating": 125,
+      "par": 73,
+      "distance": 5495,
+      "ratings": {
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 125
         }
       }
     },
@@ -44,6 +93,7 @@
       "courseRating": 71.9,
       "slopeRating": 124,
       "par": 73,
+      "distance": 5114,
       "ratings": {
         "women": {
           "courseRating": 71.9,
@@ -53,8 +103,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/255480678 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu má neplatný certifikát; norma z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4583 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfpark-rittergut-birkhof.de/wp-content/uploads/2026/05/RB_GP_Scorekarte_RB_Vorderseite.pdf; normy: https://golfpark-rittergut-birkhof.de/wp-content/uploads/2026/05/RB_GP_Spielvorgaben_RB_18-Loch_Herren_2024.pdf a https://golfpark-rittergut-birkhof.de/wp-content/uploads/2026/05/RB_GP_Spielvorgaben_RB_18-Loch_Damen_2024.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:51:00.000Z",
   "lat": 51.17679,
   "lon": 6.61287,
   "region": "Nordrhein-Westfalen",
@@ -62,11 +112,5 @@
     "web": "http://www.gc-rittergutbirkhof.de/",
     "phone": "+492131510660",
     "email": "golfpark@birkhof.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
   }
 }

@@ -15,27 +15,55 @@
     3,
     3
   ],
+  "strokeIndex": [
+    7,
+    5,
+    9,
+    11,
+    17,
+    15,
+    13,
+    3,
+    1
+  ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "par": 30
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 29.8,
+      "slopeRating": 100,
+      "par": 30,
+      "distance": 1779,
+      "ratings": {
+        "men": {
+          "courseRating": 29.8,
+          "slopeRating": 100
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 28.5,
+      "slopeRating": 93,
+      "par": 30,
+      "distance": 1492,
+      "ratings": {
+        "men": {
+          "courseRating": 28.5,
+          "slopeRating": 93
+        },
+        "women": {
+          "courseRating": 29.6,
+          "slopeRating": 99
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/16339429 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu se nepodařilo otevřít; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-oberealp.de/golfanlage/9-loch-platz.html; normy: https://www.golf-oberealp.de/fileadmin/content/Dokumente/Dokumente_2026/9LP__9Loch_.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:51:00.000Z",
   "lat": 47.76698,
   "lon": 8.36831,
-  "region": "Baden-Württemberg",
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
-  }
+  "region": "Baden-Württemberg"
 }
