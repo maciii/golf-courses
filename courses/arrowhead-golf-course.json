@@ -26,52 +26,54 @@
   ],
   "tees": [
     {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 73.7,
-      "slopeRating": 140,
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 73.1,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 6207
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 72,
-      "slopeRating": 139,
-      "par": 72,
-      "distance": 5964
-    },
-    {
-      "id": "yellow",
-      "name": "Yellow",
-      "courseRating": 70.3,
-      "slopeRating": 135,
-      "par": 72,
-      "distance": 5647
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 73.8,
-      "slopeRating": 137,
-      "par": 72,
-      "distance": 5213
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 70,
-      "slopeRating": 123,
-      "par": 72,
-      "distance": 4623
+      "distance": 6247
     },
     {
       "id": "tournament",
       "name": "Tournament",
-      "courseRating": 71.9,
-      "slopeRating": 127,
+      "courseRating": 71.1,
+      "slopeRating": 128,
       "par": 72,
       "distance": 5901
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 69.1,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5496
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 65.9,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4794,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 67.1,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4210
     }
   ],
   "strokeIndex": [
@@ -94,6 +96,13 @@
     2,
     14
   ],
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "lat": 26.263688,
+  "lon": -81.708929,
+  "contact": {
+    "web": "https://www.arrowheadgolfnaples.com/",
+    "phone": "+1 239 596 1000"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu (2015): https://www.arrowheadgolfnaples.com/images/stories/scorecard-in.jpg; delky prevedene z yardu; dosavadni normy patrily jinemu hristi; poloha OpenStreetMap contributors (ODbL) (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }

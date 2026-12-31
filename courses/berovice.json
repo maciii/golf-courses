@@ -31,7 +31,13 @@
       "courseRating": 75.6,
       "slopeRating": 144,
       "par": 72,
-      "distance": 6579
+      "distance": 6579,
+      "ratings": {
+        "men": {
+          "courseRating": 75.6,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "gold",
@@ -39,7 +45,13 @@
       "courseRating": 73.6,
       "slopeRating": 140,
       "par": 72,
-      "distance": 6217
+      "distance": 6217,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "silver",
@@ -47,7 +59,17 @@
       "courseRating": 71.4,
       "slopeRating": 137,
       "par": 72,
-      "distance": 5836
+      "distance": 5836,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 78.1,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "orange",
@@ -55,7 +77,17 @@
       "courseRating": 73.2,
       "slopeRating": 138,
       "par": 72,
-      "distance": 5175
+      "distance": 5175,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "green",
@@ -63,7 +95,33 @@
       "courseRating": 75.7,
       "slopeRating": 142,
       "par": 72,
-      "distance": 5507
+      "distance": 5507,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "courseRating": 67.5,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4432
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 58.6,
+      "slopeRating": 98,
+      "par": 72,
+      "distance": 2846
     }
   ],
   "strokeIndex": [
@@ -88,6 +146,11 @@
   ],
   "lat": 50.269167,
   "lon": 14.126944,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "contact": {
+    "web": "https://www.gcbr.cz/",
+    "phone": "+420 312 591 112"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2025: https://www.gcbr.cz/golfovy-areal/mistrovske-hriste-18j/; detska odpaliste Bronze a Purple z CGF (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }

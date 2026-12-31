@@ -14,7 +14,7 @@
     4,
     3,
     4,
-    4,
+    3,
     5,
     3,
     5,
@@ -28,16 +28,38 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "slopeRating": 70,
-      "par": 71,
-      "distance": 5601
+      "courseRating": 69.8,
+      "slopeRating": 134,
+      "par": 70,
+      "distance": 5470,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "slopeRating": 71,
-      "par": 71,
-      "distance": 4738
+      "courseRating": 70.7,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 4636,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -60,8 +82,14 @@
     4,
     8
   ],
-  "lat": 39.587417,
-  "lon": 2.59925,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 39.584633,
+  "lon": 2.595808,
+  "contact": {
+    "web": "https://arabellagolfmallorca.com/campos-de-golf/golf-son-vida/",
+    "phone": "+34 971 783 000",
+    "email": "golf.mallorca@arabellagolf.com"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://arabellagolfmallorca.com/wp-content/uploads/2025/07/ScoreCardSonVida-PAR70-71_Junio25.pdf, normy https://arabellagolfmallorca.com/wp-content/uploads/2025/06/BP01-2.BP01-1-SON-VIDA-GOLF-PAR-70-71-COMPLETA.pdf; klub hraje i variantu par 71 s jamkou 2 jako ctyrparem, ta zde neni; poloha OpenStreetMap contributors (ODbL) (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }

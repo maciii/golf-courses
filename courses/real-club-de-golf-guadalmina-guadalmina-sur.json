@@ -1,7 +1,7 @@
 {
   "id": "real-club-de-golf-guadalmina-guadalmina-sur",
   "name": "Real Club de Golf Guadalmina - Guadalmina Sur",
-  "club": "Golf Del Sur",
+  "club": "Real Club de Golf Guadalmina",
   "country": "ES",
   "holeCount": 18,
   "pars": [
@@ -31,7 +31,17 @@
       "courseRating": 67.4,
       "slopeRating": 114,
       "par": 72,
-      "distance": 4376
+      "distance": 4367,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "white",
@@ -39,7 +49,13 @@
       "courseRating": 73.5,
       "slopeRating": 137,
       "par": 72,
-      "distance": 6082
+      "distance": 6082,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "yellow",
@@ -47,7 +63,13 @@
       "courseRating": 72.1,
       "slopeRating": 136,
       "par": 72,
-      "distance": 5820
+      "distance": 5820,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "blue",
@@ -55,7 +77,17 @@
       "courseRating": 75.6,
       "slopeRating": 137,
       "par": 72,
-      "distance": 5431
+      "distance": 5431,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "red",
@@ -63,7 +95,17 @@
       "courseRating": 73.1,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5031
+      "distance": 5031,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "purple",
@@ -71,7 +113,17 @@
       "courseRating": 70.4,
       "slopeRating": 123,
       "par": 72,
-      "distance": 4660
+      "distance": 4661,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -94,8 +146,12 @@
     18,
     8
   ],
-  "lat": 28.037493,
-  "lon": -16.607614,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 36.486961,
+  "lon": -5.006341,
+  "contact": {
+    "web": "https://www.guadalminagolf.com/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta a tabulky klubu: https://www.guadalminagolf.com/south-course/; klub znaci odpaliste cisly 61, 58, 55, 50, 47, 44 (White az Black); poloha OpenStreetMap contributors (ODbL) (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }
