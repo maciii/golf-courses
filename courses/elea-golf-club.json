@@ -3,6 +3,7 @@
   "name": "Eléa Golf Club",
   "club": "Eléa Golf Club",
   "country": "CY",
+  "region": "Paphos",
   "holeCount": 18,
   "pars": [
     4,
@@ -28,26 +29,52 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73.4,
-      "slopeRating": 135,
+      "courseRating": 73.6,
+      "slopeRating": 142,
       "par": 71,
-      "distance": 6205
+      "distance": 6195,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 142,
+          "par": 71
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.1,
-      "slopeRating": 132,
+      "courseRating": 71.3,
+      "slopeRating": 138,
       "par": 71,
-      "distance": 5782
+      "distance": 5773,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 138,
+          "par": 71
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 68.3,
-      "slopeRating": 126,
+      "courseRating": 68.5,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5254
+      "distance": 5243,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 134,
+          "par": 74
+        }
+      }
     },
     {
       "id": "blue",
@@ -60,10 +87,17 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.9,
-      "slopeRating": 126,
-      "par": 71,
-      "distance": 4721
+      "courseRating": 70.6,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 4711,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -86,6 +120,61 @@
     5,
     7
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      14,
+      4,
+      16,
+      2,
+      8,
+      10,
+      18,
+      12,
+      6,
+      13,
+      15,
+      1,
+      9,
+      17,
+      3,
+      7,
+      5,
+      11
+    ]
+  },
+  "lat": 34.7534781,
+  "lon": 32.4822849,
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2026: https://eleaestate.com/resources/uploads/2026/11/NEEDLESTACK_ELEA_SCORECARD.pdf; delky prevedeny z yardu; damsky par podle cervenych (72), ze zlutych je pro zeny par 74; modra na karte 2026 neni, udaje drivejsi z databaze CGF (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "contact": {
+    "web": "https://eleaestate.com/golf-course/",
+    "phone": "+357 26 202001",
+    "email": "info@eleagolfclub.com"
+  },
+  "history": {
+    "founded": 2010,
+    "architect": "Nick Faldo",
+    "source": "https://www.visitcyprus.com/wp-content/uploads/2026/06/Golf-Brochure-2026-Corrections_web_compressed_compressed.pdf"
+  }
 }
