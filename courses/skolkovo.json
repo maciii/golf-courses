@@ -1,0 +1,132 @@
+{
+  "id": "skolkovo",
+  "name": "Skolkovo",
+  "club": "Skolkovo Golf Club",
+  "country": "RU",
+  "region": "Moskva",
+  "lat": 55.69258,
+  "lon": 37.3707,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    4,
+    14,
+    2,
+    6,
+    12,
+    16,
+    8,
+    9,
+    17,
+    13,
+    3,
+    7,
+    1,
+    11,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.5,
+      "slopeRating": 146,
+      "par": 72,
+      "distance": 6460,
+      "ratings": {
+        "men": {
+          "courseRating": 75.5,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 144,
+      "par": 72,
+      "distance": 5991,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 144
+        },
+        "women": {
+          "courseRating": 79.5,
+          "slopeRating": 150
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.6,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 5599,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 4652,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Delky: stranky jamek klubu https://skolkovogolf.com; pary, stroke indexy a normy: karta svazu AGR (https://rusgolf.ru/ru/golf-clubs-list), stav 4/2019 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "contact": {
+    "web": "https://skolkovogolf.com",
+    "phone": "+7 495 777 98 99",
+    "email": "info@skolkovogolf.com"
+  },
+  "history": {
+    "architect": "Jack Nicklaus",
+    "source": "https://skolkovogolf.com"
+  }
+}
