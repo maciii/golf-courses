@@ -31,7 +31,13 @@
       "courseRating": 69.6,
       "slopeRating": 122,
       "par": 71,
-      "distance": 5391
+      "distance": 5391,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,17 @@
       "courseRating": 67.3,
       "slopeRating": 120,
       "par": 71,
-      "distance": 5021
+      "distance": 5021,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
@@ -47,7 +63,13 @@
       "courseRating": 69.9,
       "slopeRating": 117,
       "par": 71,
-      "distance": 4431
+      "distance": 4431,
+      "ratings": {
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 117
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,6 +95,7 @@
   "lat": 36.860954,
   "lon": 30.967596,
   "source": "manual",
-  "attribution": "Scorekarta a slope tabulka klubu (owltourism.com/EN/scorecards-slope-ratings-belek); cerveny norma damska",
-  "updatedAt": "2026-08-09T00:00:00.000Z"
+  "attribution": "Scorekarta a slope tabulka klubu (https://owltourism.com/EN/scorecards-slope-ratings-belek); cerveny norma damska; tabulka svazu z 10/2025 uvadi jine normy (bila 68,3/122, zluta 66,7/114 a damy 71,8/126, cervena 68,4/113), ponechana karta; pohlavi norem podle tabulek overeno 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Antalya"
 }

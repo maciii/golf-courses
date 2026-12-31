@@ -31,7 +31,13 @@
       "courseRating": 74.3,
       "slopeRating": 146,
       "par": 72,
-      "distance": 6477
+      "distance": 6477,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "gold",
@@ -39,7 +45,13 @@
       "courseRating": 71.6,
       "slopeRating": 138,
       "par": 72,
-      "distance": 5958
+      "distance": 5958,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "blue",
@@ -47,7 +59,17 @@
       "courseRating": 69,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5575
+      "distance": 5575,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +77,13 @@
       "courseRating": 71.1,
       "slopeRating": 132,
       "par": 72,
-      "distance": 5003
+      "distance": 5003,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 132
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -81,6 +109,7 @@
   "lat": 36.866069,
   "lon": 30.994649,
   "source": "manual",
-  "attribution": "Scorekarta a slope tabulka klubu (owltourism.com/EN/scorecards-slope-ratings-belek); slope tabulka jmenuje zlate odpaliste Yellow, scorekarta Gold; modra norma panska, cervena damska",
-  "updatedAt": "2026-08-09T00:00:00.000Z"
+  "attribution": "Scorekarta a slope tabulka klubu (https://owltourism.com/EN/scorecards-slope-ratings-belek); slope tabulka jmenuje zlate odpaliste Yellow, scorekarta Gold; modra norma panska, cervena damska; pohlavi norem podle tabulek overeno 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Antalya"
 }
