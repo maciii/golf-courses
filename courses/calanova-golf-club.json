@@ -26,12 +26,68 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.1,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5866,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.4,
-      "slopeRating": 125,
+      "courseRating": 71.5,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5774
+      "distance": 5773,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5372,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.6,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 4941,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -54,8 +110,15 @@
     16,
     14
   ],
+  "source": "manual",
+  "attribution": "Scorekarta a normy klubu (calanovagolf.es/assets/Scorecard_Calanova.pdf, slope.pdf z 5. 12. 2015), shodne s RFEG https://rfegolf.es/club/calanova-golf-club (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 36.513768,
   "lon": -4.707132,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Andalucía",
+  "contact": {
+    "web": "https://calanovagolf.es/",
+    "phone": "+34 951 17 01 94",
+    "email": "reservas@calanovagolfclub.com"
+  }
 }

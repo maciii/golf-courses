@@ -26,12 +26,50 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 141,
+      "par": 71,
+      "distance": 5714,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 68.7,
-      "slopeRating": 129,
+      "courseRating": 69.5,
+      "slopeRating": 139,
       "par": 71,
-      "distance": 5458
+      "distance": 5456,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 4828,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 132
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -54,8 +92,14 @@
     17,
     3
   ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu vp_flamingos_scorecard_visual_.pdf a normy klubu z 18. 6. 2019 (villapadierna.es), shodne s RFEG https://rfegolf.es/club/villa-padierna-golf-club (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 36.473743,
   "lon": -5.052822,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Andalucía",
+  "contact": {
+    "web": "https://www.villapadierna.es/en/golf-club/",
+    "phone": "+34 952 88 91 57"
+  }
 }

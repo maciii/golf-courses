@@ -26,12 +26,94 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.9,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 5520,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 68.7,
       "slopeRating": 134,
       "par": 71,
-      "distance": 5320
+      "distance": 5248,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.4,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5002,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 4724,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 68.1,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 4242,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -54,8 +136,15 @@
     12,
     14
   ],
+  "source": "manual",
+  "attribution": "Normy podle tabulky klubu SLOPE-LOS-ARQUEROS-PDF-1.jpg (losarquerosgolf.com), shodne s RFEG; pary, delky a stroke index https://rfegolf.es/club/los-arqueros-golf-country-club (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 36.512917,
   "lon": -5.012521,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Andalucía",
+  "contact": {
+    "web": "https://www.losarquerosgolf.com/",
+    "phone": "+34 952 78 46 00",
+    "email": "reservas@losarquerosgolf.com"
+  }
 }

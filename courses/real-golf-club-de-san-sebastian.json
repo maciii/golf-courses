@@ -26,39 +26,103 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 5974,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "par": 71
+      "courseRating": 70.1,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 5790,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.1,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5176,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 4883,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 131
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfsansebastian.com/el-campo/; pary z popisu jamek; stroke index vynechan, web uvadi 13 dvakrat a 3 chybi; chybi delky, dalsi odpaliste a normy, tabulka norem na webu se nepodarila stahnout (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "lat": 43.3404,
-  "lon": -1.8289,
-  "region": "País Vasco",
-  "contact": {
-    "web": "https://golfsansebastian.com/",
-    "phone": "+34 943 61 68 45",
-    "email": "info@golfsansebastian.com"
-  },
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/real-golf-club-de-san-sebastian; karta na webu klubu nenalezena (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "history": {
     "founded": 1910,
     "source": "https://golfsansebastian.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "web uvadi 13 dvakrat, 3 chybi"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
+  "strokeIndex": [
+    8,
+    11,
+    5,
+    15,
+    4,
+    17,
+    1,
+    16,
+    10,
+    18,
+    2,
+    12,
+    3,
+    9,
+    14,
+    13,
+    7,
+    6
+  ],
+  "region": "País Vasco",
+  "lat": 43.3404,
+  "lon": -1.8289,
+  "contact": {
+    "web": "https://golfsansebastian.com/",
+    "phone": "+34 943 61 68 45",
+    "email": "info@golfsansebastian.com"
   }
 }

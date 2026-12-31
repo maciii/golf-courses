@@ -28,34 +28,66 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70,
-      "slopeRating": 133,
+      "courseRating": 70.1,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 5538
+      "distance": 5538,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69,
-      "slopeRating": 131,
+      "courseRating": 69.1,
+      "slopeRating": 132,
       "par": 71,
-      "distance": 5335
+      "distance": 5335,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "courseRating": 72.5,
-      "slopeRating": 130,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 5024
+      "distance": 5024,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.3,
+      "courseRating": 70.7,
       "slopeRating": 127,
       "par": 71,
-      "distance": 4742
+      "distance": 4742,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,10 +110,14 @@
     8,
     6
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/vall-d-or-golf-club; karta na webu klubu nenalezena (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Islas Baleares",
   "lat": 39.4327779,
   "lon": 3.2192222,
-  "region": "Islas Baleares"
+  "contact": {
+    "web": "https://www.valldorgolf.com/",
+    "phone": "+34 971 83 70 01"
+  }
 }

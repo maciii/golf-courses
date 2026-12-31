@@ -48,43 +48,85 @@
     {
       "id": "tee-1",
       "name": "Tee 1",
+      "courseRating": 72.1,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 5790
+      "distance": 5790,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "tee-2",
       "name": "Tee 2",
+      "courseRating": 70.6,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5516
+      "distance": 5516,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "tee-3",
       "name": "Tee 3",
+      "courseRating": 68.2,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 5016
+      "distance": 5016,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "tee-4",
       "name": "Tee 4",
+      "courseRating": 71.5,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 4777
+      "distance": 4777,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.balneariomondariz.es/golf/nuestro-campo; normy CR/SR klub na webu neuvadi, barvy odpalist neuvedeny (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.balneariomondariz.es/golf/nuestro-campo; normy podle RFEG https://rfegolf.es/club/campo-de-golf-balneario-de-mondariz (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Galicia",
   "lat": 42.22396,
   "lon": -8.49398,
-  "region": "Galicia",
   "contact": {
-    "web": "https://www.balneariomondariz.es/",
     "phone": "+34 986 65 61 56",
-    "email": "reservas@balneariodemondariz.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+    "email": "reservas@balneariodemondariz.com",
+    "web": "https://www.balneariomondariz.es/"
   }
 }

@@ -26,12 +26,58 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6207
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.9,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5986,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 70,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5654,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 5258
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
       "slopeRating": 124,
       "par": 72,
-      "distance": 5654
+      "distance": 4860,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -54,8 +100,44 @@
     12,
     2
   ],
+  "source": "manual",
+  "attribution": "Scorekarta a normy klubu (https://santanagolf.com/, 1.4-Scorecard-tarjeta-de-recorrido-page-001-1.jpg a Handicap-scale-scaled-1-768x1741-1.jpg) (overeno 2026-12-31)",
+  "women": {
+    "strokeIndex": [
+      16,
+      11,
+      7,
+      3,
+      9,
+      18,
+      5,
+      1,
+      14,
+      6,
+      8,
+      13,
+      10,
+      15,
+      4,
+      17,
+      12,
+      2
+    ]
+  },
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 36.543402,
   "lon": -4.693359,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Andalucía",
+  "contact": {
+    "web": "https://santanagolf.com/",
+    "phone": "+34 951 06 25 60",
+    "email": "greenfees@santanagolf.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "Klub nemá normy pro modrá a zelená odpaliště a u ostatních jen pro jedno pohlaví."
+    }
+  }
 }

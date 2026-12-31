@@ -26,36 +26,118 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.3,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6492,
+      "ratings": {
+        "men": {
+          "courseRating": 75.3,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
       "id": "white",
       "name": "White",
       "courseRating": 73.7,
-      "slopeRating": 140,
+      "slopeRating": 142,
       "par": 72,
-      "distance": 6304
+      "distance": 6210,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 71.4,
-      "slopeRating": 139,
+      "courseRating": 72.0,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 5874
+      "distance": 5856,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.6,
-      "slopeRating": 138,
+      "courseRating": 74.7,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 5425
+      "distance": 5379,
+      "ratings": {
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.2,
-      "slopeRating": 131,
+      "courseRating": 72.6,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 4998
+      "distance": 5020,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 70.0,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 4598,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "courseRating": 67.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4184,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -69,19 +151,24 @@
     15,
     9,
     4,
-    14,
+    18,
     2,
-    16,
+    14,
     10,
     6,
     12,
-    18,
+    16,
     8
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG https://rfegolf.es/club/real-club-de-golf-sotogrande; tabulka klubu SlopeCampoLargo.pdf je az na desetiny shodna (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Andalucía",
   "lat": 36.2801119,
   "lon": -5.2919392,
-  "region": "Andalucía"
+  "contact": {
+    "web": "https://golfsotogrande.com/",
+    "phone": "+34 956 78 50 14",
+    "email": "info@golfsotogrande.com"
+  }
 }

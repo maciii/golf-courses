@@ -26,36 +26,94 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 141,
+      "par": 71,
+      "distance": 5941,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 141
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 155
+        }
+      }
+    },
+    {
       "id": "white",
       "name": "White",
-      "courseRating": 72.9,
-      "slopeRating": 131,
+      "courseRating": 71,
+      "slopeRating": 136,
       "par": 71,
-      "distance": 5946
+      "distance": 5738,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 150
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.6,
-      "slopeRating": 129,
+      "courseRating": 68.4,
+      "slopeRating": 132,
       "par": 71,
-      "distance": 5347
+      "distance": 5274,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.6,
-      "slopeRating": 128,
+      "courseRating": 71.4,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 4928
+      "distance": 4882,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.6,
-      "slopeRating": 126,
+      "courseRating": 68.7,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 4491
+      "distance": 4475,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,11 +131,18 @@
     10,
     2,
     6,
-    16,
     14,
+    16,
     8,
     12
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/meloneras-golf; web klubu nedostupny (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "lat": 27.74959,
+  "lon": -15.61715,
+  "region": "Canarias",
+  "contact": {
+    "phone": "+34 928 14 53 09"
+  }
 }
