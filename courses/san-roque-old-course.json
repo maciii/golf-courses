@@ -5,20 +5,20 @@
   "country": "ES",
   "holeCount": 18,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    5,
     5,
     4,
     4,
     4,
     3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
     4,
     3,
     5,
@@ -28,18 +28,30 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 74.8,
-      "slopeRating": 138,
+      "courseRating": 74.1,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6494
+      "distance": 6311,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 73,
-      "slopeRating": 135,
+      "courseRating": 72.6,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6134
+      "distance": 6026,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
@@ -47,41 +59,88 @@
       "courseRating": 75.6,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5558
+      "distance": 5562,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 73.2,
-      "slopeRating": 130,
+      "courseRating": 71.3,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5174
+      "distance": 4874,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "strokeIndex": [
+    13,
+    1,
     5,
+    11,
     7,
     15,
-    13,
-    9,
-    1,
-    11,
-    3,
     17,
+    9,
+    3,
+    6,
     8,
-    2,
-    4,
-    10,
     18,
-    12,
-    16,
     14,
-    6
+    16,
+    2,
+    12,
+    10,
+    4
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "source": "manual",
+  "attribution": "Scorekarta klubu SCORECARD-OLD.pdf (sanroqueclub.com, 2023), shodna s RFEG https://rfegolf.es/club/san-roque-club; po prestavbe jine poradi jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "women": {
+    "strokeIndex": [
+      3,
+      9,
+      13,
+      11,
+      15,
+      7,
+      17,
+      1,
+      5,
+      6,
+      12,
+      18,
+      10,
+      2,
+      14,
+      16,
+      8,
+      4
+    ]
+  },
+  "region": "Andalucía",
   "lat": 36.2662361,
   "lon": -5.3372299,
-  "region": "Andalucía"
+  "contact": {
+    "web": "https://sanroqueclub.com/the-old-course/",
+    "phone": "+34 956 61 30 30",
+    "email": "info@sanroqueclub.com"
+  }
 }

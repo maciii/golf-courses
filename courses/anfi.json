@@ -26,58 +26,142 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6265,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 79.8,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
       "id": "white",
       "name": "White",
-      "courseRating": 73.1,
-      "slopeRating": 138,
+      "courseRating": 71.2,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 6325
+      "distance": 5798,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.5,
-      "slopeRating": 136,
+      "courseRating": 69,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5843
+      "distance": 5381,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.4,
-      "slopeRating": 135,
+      "courseRating": 72.4,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5450
+      "distance": 5033,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.6,
-      "slopeRating": 129,
+      "courseRating": 70,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5043
+      "distance": 4625,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 68.7,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4404,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "strokeIndex": [
     17,
-    5,
-    9,
-    13,
-    7,
     3,
-    1,
-    11,
     15,
-    2,
+    9,
+    5,
+    7,
+    1,
+    13,
+    11,
     4,
     12,
-    8,
-    16,
+    2,
     14,
-    10,
+    16,
+    18,
+    8,
     6,
-    18
+    10
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta klubu SCORECARD_ATG-2025.pdf a normy klubu SLOPE-CABALLEROLADIES-2025.pdf (anfi.com), shodne s RFEG https://rfegolf.es/club/anfi-tauro-golf; klub posunul barvy odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "lat": 27.80314,
+  "lon": -15.71966,
+  "region": "Canarias",
+  "contact": {
+    "web": "https://anfi.com/en/18-hole-course/",
+    "phone": "+34 928 15 29 90"
+  }
 }

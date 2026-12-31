@@ -70,14 +70,38 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.3,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 5872
+      "distance": 5872,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5092
+      "distance": 5092,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "orange",
@@ -87,19 +111,21 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://lagalera.net/nuestro-campo/; karta v obrazku tarjeta-recorrido-completa.jpeg; devet jamek hranych dvakrat z jinych odpalist, stroke index klubu 1 az 18; damsky stroke index z radku cervenych; oranzova odpaliste maji par 63; chybi normy CR/SR, klub je na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lagalera.net/nuestro-campo/; karta v obrazku tarjeta-recorrido-completa.jpeg; devet jamek hranych dvakrat z jinych odpalist, stroke index klubu 1 az 18; damsky stroke index z radku cervenych; oranzova odpaliste maji par 63; normy podle RFEG https://rfegolf.es/club/club-de-campo-la-galera (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Castilla y León",
   "lat": 41.68013,
   "lon": -4.75074,
-  "region": "Castilla y León",
   "contact": {
-    "web": "https://lagalera.net/",
-    "phone": "+34 983 33 19 77"
+    "phone": "+34 983 33 19 77",
+    "email": "administracion@lagalera.net",
+    "web": "https://lagalera.net/"
   },
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "unclear",
+      "note": "Bez normy zůstávají odpaliště, kde se délka klubu a svazu liší o víc než 1,5 %: orange."
     }
   }
 }

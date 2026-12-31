@@ -28,42 +28,80 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 75.7,
-      "slopeRating": 138,
+      "courseRating": 75.1,
+      "slopeRating": 143,
       "par": 72,
-      "distance": 6621
+      "distance": 6621,
+      "ratings": {
+        "men": {
+          "courseRating": 75.1,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 73.5,
-      "slopeRating": 133,
+      "courseRating": 72.8,
+      "slopeRating": 144,
       "par": 72,
-      "distance": 6257
+      "distance": 6257,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 72.2,
-      "slopeRating": 130,
+      "courseRating": 72.0,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 5983
+      "distance": 5983,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 75.6,
-      "slopeRating": 134,
+      "courseRating": 75.2,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 5475
+      "distance": 5475,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72,
-      "slopeRating": 127,
+      "courseRating": 71.8,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 4961
+      "distance": 4961,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -86,10 +124,15 @@
     8,
     2
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-son-gual; karta na webu klubu nenalezena (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Islas Baleares",
   "lat": 39.566137,
   "lon": 2.7995035,
-  "region": "Islas Baleares"
+  "contact": {
+    "web": "https://www.son-gual.com/",
+    "phone": "+34 971 78 58 88",
+    "email": "info@son-gual.com"
+  }
 }

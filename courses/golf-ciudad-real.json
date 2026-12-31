@@ -48,43 +48,85 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67.5,
+      "slopeRating": 113,
       "par": 71,
-      "distance": 5333
+      "distance": 5333,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 66.1,
+      "slopeRating": 112,
       "par": 71,
-      "distance": 5020
+      "distance": 5020,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 63.8,
+      "slopeRating": 104,
       "par": 71,
-      "distance": 4538
+      "distance": 4538,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 104
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 119
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 66.3,
+      "slopeRating": 112,
       "par": 71,
-      "distance": 4271
+      "distance": 4271,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 97
+        },
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 112
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfciudadreal.com/tarjeta-de-recorrido/; devet jamek, na druhe kolo jine odpaliste pate jamky; normy CR/SR na karte nejsou (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfciudadreal.com/tarjeta-de-recorrido/; devet jamek, na druhe kolo jine odpaliste pate jamky; normy podle RFEG https://rfegolf.es/club/golf-ciudad-real (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Castilla-La Mancha",
   "lat": 39.04402,
   "lon": -3.9023,
-  "region": "Castilla-La Mancha",
   "contact": {
-    "web": "https://golfciudadreal.com/",
     "phone": "+34 674 90 78 92",
-    "email": "reservas@golfciudadreal.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+    "email": "reservas@golfciudadreal.com",
+    "web": "https://golfciudadreal.com/"
   }
 }

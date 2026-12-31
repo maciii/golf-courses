@@ -48,47 +48,77 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 61.8,
+      "slopeRating": 109,
       "par": 62,
-      "distance": 3674
+      "distance": 3674,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 109
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 60.3,
+      "slopeRating": 105,
       "par": 62,
-      "distance": 3288
+      "distance": 3288,
+      "ratings": {
+        "men": {
+          "courseRating": 60.3,
+          "slopeRating": 105
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 60.9,
+      "slopeRating": 104,
       "par": 62,
-      "distance": 2860
+      "distance": 2860,
+      "ratings": {
+        "women": {
+          "courseRating": 60.9,
+          "slopeRating": 104
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 58.1,
+      "slopeRating": 89,
       "par": 62,
-      "distance": 2552
+      "distance": 2552,
+      "ratings": {
+        "men": {
+          "courseRating": 56.3,
+          "slopeRating": 64
+        },
+        "women": {
+          "courseRating": 58.1,
+          "slopeRating": 89
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://meliavillaitanagolf.com/en/; soucty cervenych a modrych na karte jsou chybne, delka je soucet jamek; normy CR/SR na karte nejsou (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "lat": 38.5535,
-  "lon": -0.158,
-  "region": "Comunitat Valenciana",
-  "contact": {
-    "web": "https://meliavillaitanagolf.com/",
-    "phone": "+34 966 81 30 13",
-    "email": "caddymaster@melia.com"
-  },
+  "attribution": "Scorekarta klubu: https://meliavillaitanagolf.com/en/; soucty cervenych a modrych na karte jsou chybne, delka je soucet jamek; normy podle RFEG https://rfegolf.es/club/melia-villaitana-golf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "history": {
     "architect": "Jack Nicklaus",
     "source": "https://meliavillaitanagolf.com/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "region": "Comunitat Valenciana",
+  "lat": 38.5535,
+  "lon": -0.158,
+  "contact": {
+    "phone": "+34 966 81 30 13",
+    "web": "https://meliavillaitanagolf.com/",
+    "email": "caddymaster@melia.com"
   }
 }

@@ -9,7 +9,7 @@
     5,
     4,
     4,
-    4,
+    5,
     3,
     4,
     4,
@@ -30,32 +30,72 @@
       "name": "White",
       "courseRating": 75.2,
       "slopeRating": 135,
-      "par": 71,
-      "distance": 6450
+      "par": 72,
+      "distance": 6450,
+      "ratings": {
+        "men": {
+          "courseRating": 75.2,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 81.3,
+          "slopeRating": 151
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 73.1,
       "slopeRating": 134,
-      "par": 71,
-      "distance": 6080
+      "par": 72,
+      "distance": 6080,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 148
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "courseRating": 76.1,
       "slopeRating": 141,
-      "par": 71,
-      "distance": 5620
+      "par": 72,
+      "distance": 5620,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "courseRating": 73.7,
       "slopeRating": 134,
-      "par": 71,
-      "distance": 5195
+      "par": 72,
+      "distance": 5195,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,10 +118,15 @@
     8,
     12
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "source": "manual",
+  "attribution": "Scorekarta klubu SCORE-CARD-T-GOLF-CALVIA-2026.pdf (t-golf.club), shodna s RFEG https://rfegolf.es/club/t-golf-calvia; jamka 5 je par 5, par hriste 72 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Islas Baleares",
   "lat": 39.4920747,
   "lon": 2.5123731,
-  "region": "Islas Baleares"
+  "contact": {
+    "web": "https://t-golf.club/calvia/golf-course/",
+    "phone": "+34 971 13 01 48",
+    "email": "calvia@t-golf.club"
+  }
 }

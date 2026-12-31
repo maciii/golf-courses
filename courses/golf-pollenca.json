@@ -30,35 +30,55 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 35,
-      "distance": 2583
+      "courseRating": 69.0,
+      "slopeRating": 134,
+      "par": 70,
+      "distance": 5166,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2342
+      "courseRating": 71.4,
+      "slopeRating": 135,
+      "par": 70,
+      "distance": 4684,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 135
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfpollensa.com/es/campo-golf-pollensa/hoyo-1; pary, stroke index prvniho kola (licha cisla) a delky ze stranek jednotlivych jamek; chybi normy CR/SR, klub je na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "lat": 39.85919,
-  "lon": 3.03583,
-  "region": "Islas Baleares",
-  "contact": {
-    "web": "https://golfpollensa.com/",
-    "phone": "+34 683 24 84 69",
-    "email": "rec@golfpollensa.com"
-  },
+  "attribution": "Scorekarta klubu: https://golfpollensa.com/es/campo-golf-pollensa/hoyo-1; pary, stroke index prvniho kola (licha cisla) a delky ze stranek jednotlivych jamek; normy podle RFEG https://rfegolf.es/club/club-de-golf-de-pollensa (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "history": {
     "architect": "José Gancedo",
     "source": "https://golfpollensa.com/es"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "region": "Islas Baleares",
+  "lat": 39.85919,
+  "lon": 3.03583,
+  "contact": {
+    "phone": "+34 683 24 84 69",
+    "web": "https://golfpollensa.com/",
+    "email": "rec@golfpollensa.com"
   }
 }

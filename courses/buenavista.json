@@ -28,34 +28,66 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.4,
-      "slopeRating": 127,
+      "courseRating": 71.9,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 6019
+      "distance": 6001,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.2,
-      "slopeRating": 124,
+      "courseRating": 70.6,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5747
+      "distance": 5747,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "courseRating": 73.6,
-      "slopeRating": 123,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5311
+      "distance": 5311,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.3,
-      "slopeRating": 119,
+      "courseRating": 71.1,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4932
+      "distance": 4932,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,8 +110,15 @@
     4,
     14
   ],
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/buenavista-golf; karta na webu klubu nenalezena (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 28.372521,
   "lon": -16.862887,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "region": "Canarias",
+  "contact": {
+    "web": "https://www.buenavistagolf.es/",
+    "phone": "+34 922 12 90 34",
+    "email": "reservas@buenavistagolf.es"
+  }
 }
