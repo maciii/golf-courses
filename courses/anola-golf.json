@@ -1,0 +1,93 @@
+{
+  "id": "anola-golf",
+  "name": "Anola Golf",
+  "club": "Anola Golf Club",
+  "country": "FI",
+  "region": "Etelä-Savo",
+  "lat": 62.3323,
+  "lon": 27.096,
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    13,
+    11,
+    5,
+    9,
+    15,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.3,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 4720,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.3,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 3972,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 113
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 35,
+      "distance": 876
+    }
+  ],
+  "contact": {
+    "web": "https://anolagolf.fi",
+    "phone": "+358 400 653 586",
+    "email": "caddiemaster@anolagolf.fi"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://anolagolf.fi/fi-fi/kentta/vaylaesittely/50/; normy: tabulky svazu tamtez; cerna odpaliste jsou zkracena; kontakt podle adresare svazu https://golf.fi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybí u odpališť Black"
+    }
+  },
+  "updatedAt": "2026-12-31T00:00:00.000Z"
+}
