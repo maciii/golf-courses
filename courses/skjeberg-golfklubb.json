@@ -67,43 +67,84 @@
     {
       "id": "tee-55",
       "name": "Tee 55",
+      "courseRating": 69.4,
+      "slopeRating": 128,
       "par": 70,
-      "distance": 5139
+      "distance": 5139,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "tee-49",
       "name": "Tee 49",
+      "courseRating": 66.9,
+      "slopeRating": 125,
       "par": 70,
-      "distance": 4677
+      "distance": 4677,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "tee-46",
       "name": "Tee 46",
+      "courseRating": 65.3,
+      "slopeRating": 122,
       "par": 70,
-      "distance": 4364
+      "distance": 4364,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 119
+        }
+      }
     },
     {
       "id": "tee-33",
       "name": "Tee 33",
+      "courseRating": 60.6,
+      "slopeRating": 112,
       "par": 70,
-      "distance": 3153
+      "distance": 3153,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 61.4,
+          "slopeRating": 112
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://skjeberggk.no/banen/scorekort; normy: https://skjeberggk.no/banen/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); chybi normy z odpalist 55, 49, 46 a 33, klub je ma na strance slope tabulek, cekaji na precteni v prohlizeci; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://skjeberggk.no/banen/scorekort; normy: https://skjeberggk.no/banen/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); dalsi normy ze stranky slope tabulek klubu, cteno v prohlizeci 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 59.27285,
   "lon": 11.20045,
   "contact": {
     "web": "https://skjeberggk.no",
     "phone": "+47 69 13 91 00",
     "email": "post@skjeberggk.no"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked",
-      "note": "klub normy ma na strance slope tabulek"
-    }
   }
 }

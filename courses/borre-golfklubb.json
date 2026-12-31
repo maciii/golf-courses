@@ -49,43 +49,80 @@
     {
       "id": "tee-62",
       "name": "Tee 62",
+      "courseRating": 74.1,
+      "slopeRating": 150,
       "par": 73,
-      "distance": 6121
+      "distance": 6121,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 150
+        }
+      }
     },
     {
       "id": "tee-58",
       "name": "Tee 58",
+      "courseRating": 72.6,
+      "slopeRating": 145,
       "par": 73,
-      "distance": 5786
+      "distance": 5786,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 145
+        },
+        "women": {
+          "courseRating": 78,
+          "slopeRating": 151
+        }
+      }
     },
     {
       "id": "tee-54",
       "name": "Tee 54",
+      "courseRating": 70.3,
+      "slopeRating": 145,
       "par": 73,
-      "distance": 5404
+      "distance": 5404,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 145
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "tee-49",
       "name": "Tee 49",
+      "courseRating": 68.2,
+      "slopeRating": 137,
       "par": 73,
-      "distance": 4931
+      "distance": 4931,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 139
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://borregb.no/bane/scorekort (cteno v prohlizeci) (overeno 2026-12-31); chybi normy, klub je ma na strance slope tabulek, cekaji na precteni v prohlizeci; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://borregb.no/bane/scorekort (cteno v prohlizeci) (overeno 2026-12-31); chybejici normy z verejne karty klubu v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=353891c0-dea9-4afb-b35b-e4da63c20b44 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 59.39968,
   "lon": 10.45052,
   "contact": {
     "web": "https://borregb.no",
     "phone": "+47 416 27 000",
     "email": "klubben@borregb.no"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked",
-      "note": "klub normy ma na strance slope tabulek"
-    }
   }
 }
