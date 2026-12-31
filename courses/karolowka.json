@@ -19,20 +19,8 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 27.4,
-      "slopeRating": 89,
       "par": 27,
-      "distance": 1230,
-      "ratings": {
-        "men": {
-          "courseRating": 27.4,
-          "slopeRating": 89
-        },
-        "women": {
-          "courseRating": 28.8,
-          "slopeRating": 81
-        }
-      }
+      "distance": 1230
     },
     {
       "id": "yellow",
@@ -55,43 +43,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 26.2,
-      "slopeRating": 79,
       "par": 27,
-      "distance": 970,
-      "ratings": {
-        "men": {
-          "courseRating": 26.2,
-          "slopeRating": 79
-        },
-        "women": {
-          "courseRating": 27.4,
-          "slopeRating": 82
-        }
-      }
+      "distance": 970
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 27.9,
-      "slopeRating": 85,
       "par": 27,
-      "distance": 1055,
-      "ratings": {
-        "men": {
-          "courseRating": 26.6,
-          "slopeRating": 81
-        },
-        "women": {
-          "courseRating": 27.9,
-          "slopeRating": 85
-        }
-      }
+      "distance": 1055
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bogansport.pl/pole-golfowe-kielce/; CR a SR z tabulky svazu PZG 2025 (eagle.polski.golf), delky v tabulce jsou o 25 az 27 m kratsi, karta zaokrouhluje; hrat smeji jen clenove a jejich hoste (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bogansport.pl/pole-golfowe-kielce/; zluta: CR a SR z tabulky svazu PZG 2025 (eagle.polski.golf) (v tabulce 1177 m); hrat smeji jen clenove a jejich hoste (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:30:00.000Z",
   "lat": 50.8917,
   "lon": 20.4917,
   "region": "Świętokrzyskie",
@@ -104,6 +68,11 @@
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "černá, modrá a červená: délky na kartě klubu nesedí s normou svazu 2025"
     }
   }
 }
