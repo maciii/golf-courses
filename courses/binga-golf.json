@@ -1,0 +1,80 @@
+{
+  "id": "binga-golf",
+  "name": "Binga Golf",
+  "club": "Binga Golf",
+  "country": "SE",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    9,
+    5,
+    17,
+    11,
+    3,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 57.5,
+      "slopeRating": 87,
+      "par": 58,
+      "distance": 3110,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 57.5,
+          "slopeRating": 87
+        },
+        "women": {
+          "courseRating": 59.8,
+          "slopeRating": 93
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 58.9,
+      "slopeRating": 87,
+      "par": 58,
+      "distance": 2892,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 56.6,
+          "slopeRating": 84
+        },
+        "women": {
+          "courseRating": 58.9,
+          "slopeRating": 87
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/binga-golf; normy: https://bingagolf.se/pdf/slope-tabell-m-binga-gk.pdf a https://bingagolf.se/pdf/slope-tabell-w-binga-gk.pdf (hodnoceni 2024-09-24); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 56.6331006,
+  "lon": 16.2244184,
+  "region": "Kalmar",
+  "contact": {
+    "web": "https://bingagolf.se",
+    "phone": "+46 480 47 04 06",
+    "email": "info@bingagolf.se"
+  }
+}

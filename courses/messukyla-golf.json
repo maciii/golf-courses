@@ -33,14 +33,40 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 34,
-      "distance": 2386
+      "courseRating": 66.0,
+      "slopeRating": 127,
+      "par": 68,
+      "distance": 4772,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 34,
-      "distance": 2021
+      "courseRating": 66.7,
+      "slopeRating": 113,
+      "par": 68,
+      "distance": 4042,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 113
+        }
+      }
     }
   ],
   "contact": {
@@ -49,12 +75,6 @@
     "email": "toimisto@pirg.fi"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfkeskusmessukyla.fi/kentat/messukylan-kentta-9r; délky z tabulky, obrázek 2. jamky má omylem hodnoty 9. jamky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  },
-  "updatedAt": "2026-12-31T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://golfkeskusmessukyla.fi/kentat/messukylan-kentta-9r; normy: tabulky svazu 6/2017, https://golfkeskusmessukyla.fi/images/PirG_m_17.pdf a PirG_n_17.pdf; délky z tabulky, obrázek 2. jamky má omylem hodnoty 9. jamky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:48:01.000Z"
 }

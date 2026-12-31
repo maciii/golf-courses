@@ -28,23 +28,30 @@
     {
       "id": "standard",
       "name": "Standard",
-      "par": 73
+      "courseRating": 72.5,
+      "slopeRating": 136,
+      "par": 73,
+      "distance": 6107,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 136
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24708211 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu odmítl automatické čtení; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24708211 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu odmítl automatické čtení; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/2307 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 53.66359,
   "lon": 9.63164,
   "region": "Schleswig-Holstein",
   "contact": {
-    "web": "https://www.gcgh.de/"
+    "web": "https://www.gcgh.de/",
+    "phone": "+494122853500",
+    "email": "info@gcgh.de"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "unreachable"

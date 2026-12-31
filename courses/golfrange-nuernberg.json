@@ -19,23 +19,30 @@
     {
       "id": "standard",
       "name": "Standard",
-      "par": 34
+      "courseRating": 67.9,
+      "slopeRating": 116,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 4860,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24521331 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: na přečtených stránkách klubu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24521331 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/8967 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 49.37937,
   "lon": 10.97829,
   "region": "Bayern",
   "contact": {
-    "web": "https://www.golfrange.de"
+    "web": "https://www.golfrange.de",
+    "phone": "+499119880680"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "not-published"
