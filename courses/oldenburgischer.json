@@ -48,8 +48,16 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72.9,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 6001
+      "distance": 6001,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
@@ -60,8 +68,16 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 74.4,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5220
+      "distance": 5220,
+      "ratings": {
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "green",
@@ -71,8 +87,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.oldenburgischer-golfclub.de/wp-content/uploads/2025/06/oldenburgischer-gc-scorekarte2025.webp; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.oldenburgischer-golfclub.de/wp-content/uploads/2025/06/oldenburgischer-gc-scorekarte2025.webp; normy klub na webu neuvadi (overeno 2026-12-31); norma z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/3324 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 53.27574,
   "lon": 8.1645,
   "region": "Niedersachsen",

@@ -48,8 +48,16 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.0,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 5799
+      "distance": 5799,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
@@ -60,8 +68,16 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 73.6,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5069
+      "distance": 5069,
+      "ratings": {
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
@@ -71,8 +87,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-regensburg.de/uploads/pf1y42xsn8480d5ztrs1rr2cbn65?response-content-disposition=inline%3B+filename%3D%22GCRegensburg_Scorekarte.pdf%22%3B+filename*%3DUTF-8%27%27GCRegensburg_Scorekarte.pdf&response-content-type=application%2Fpdf; normy klub na webu neuvadi (overeno 2026-12-31); z cervenych odpalist hraji muzi par 67 s vlastnimi stroke indexy; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclub-regensburg.de/uploads/pf1y42xsn8480d5ztrs1rr2cbn65?response-content-disposition=inline%3B+filename%3D%22GCRegensburg_Scorekarte.pdf%22%3B+filename*%3DUTF-8%27%27GCRegensburg_Scorekarte.pdf&response-content-type=application%2Fpdf; normy klub na webu neuvadi (overeno 2026-12-31); z cervenych odpalist hraji muzi par 67 s vlastnimi stroke indexy; norma z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/8855 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 49.03802,
   "lon": 12.26205,
   "region": "Bayern",

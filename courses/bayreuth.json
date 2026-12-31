@@ -34,8 +34,16 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5676
+      "distance": 5676,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "blue",
@@ -51,14 +59,15 @@
     }
   ],
   "source": "manual",
-  "attribution": "Podklad klubu: https://golfclub-bayreuth.de/links-course/; normy klub na webu neuvadi (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), soucet 72 odpovida paru uvedenemu klubem; hriste navrhli Thomas Himmel a Joan F. Dudok van Heel; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Podklad klubu: https://golfclub-bayreuth.de/links-course/; normy klub na webu neuvadi (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), soucet 72 odpovida paru uvedenemu klubem; hriste navrhli Thomas Himmel a Joan F. Dudok van Heel; norma z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/8911 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 49.95353,
   "lon": 11.63894,
   "region": "Bayern",
   "contact": {
     "web": "https://golfclub-bayreuth.de",
-    "phone": "+49 921970704"
+    "phone": "+49 921970704",
+    "email": "info@gc-bayreuth.de"
   },
   "gaps": {
     "ratings": {

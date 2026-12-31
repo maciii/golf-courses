@@ -28,23 +28,32 @@
     {
       "id": "standard",
       "name": "Standard",
-      "par": 72
+      "courseRating": 69.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5595,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/1780830 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu s údaji jsme nenašli; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/1780830 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu s údaji jsme nenašli; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4515 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 50.84992,
   "lon": 7.0631,
   "region": "Nordrhein-Westfalen",
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "unclear"
     }
+  },
+  "contact": {
+    "web": "https://www.sankturbanus.golf",
+    "phone": "+4922199886611"
   }
 }
