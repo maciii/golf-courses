@@ -1,7 +1,7 @@
 {
   "id": "real-club-de-golf-guadalmina-guadalmina-norte",
   "name": "Real Club de Golf Guadalmina - Guadalmina Norte",
-  "club": "Golf Del Sur",
+  "club": "Real Club de Golf Guadalmina",
   "country": "ES",
   "holeCount": 18,
   "pars": [
@@ -31,7 +31,13 @@
       "courseRating": 69.4,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5600
+      "distance": 5600,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,13 @@
       "courseRating": 68.7,
       "slopeRating": 129,
       "par": 72,
-      "distance": 5449
+      "distance": 5470,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "blue",
@@ -47,7 +59,17 @@
       "courseRating": 70.7,
       "slopeRating": 126,
       "par": 72,
-      "distance": 4975
+      "distance": 4975,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +77,17 @@
       "courseRating": 69.5,
       "slopeRating": 123,
       "par": 72,
-      "distance": 4790
+      "distance": 4790,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,8 +110,12 @@
     14,
     8
   ],
-  "lat": 28.037493,
-  "lon": -16.607614,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 36.486961,
+  "lon": -5.006341,
+  "contact": {
+    "web": "https://www.guadalminagolf.com/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta a tabulky klubu: https://www.guadalminagolf.com/north-course/; klub znaci odpaliste cisly 56, 55, 50, 48 (White az Red); poloha OpenStreetMap contributors (ODbL) (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }

@@ -31,7 +31,13 @@
       "courseRating": 74.1,
       "slopeRating": 133,
       "par": 72,
-      "distance": 6305
+      "distance": 6305,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,13 @@
       "courseRating": 72.4,
       "slopeRating": 133,
       "par": 72,
-      "distance": 5985
+      "distance": 5985,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
@@ -47,7 +59,17 @@
       "courseRating": 75.6,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5430
+      "distance": 5430,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +77,17 @@
       "courseRating": 73.2,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5098
+      "distance": 5098,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,6 +110,13 @@
     10,
     6
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 39.582778,
+  "lon": 2.607374,
+  "contact": {
+    "web": "https://arabellagolfmallorca.com/campos-de-golf/golf-son-muntaner/",
+    "email": "golf.mallorca@arabellagolf.com"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2026: https://arabellagolfmallorca.com/wp-content/uploads/2026/03/ScoreCard26-GSM-web.pdf, normy https://arabellagolfmallorca.com/wp-content/uploads/2023/02/BP13-1-SON-MUNTANER-H-M.pdf; POZOR: klub 17. 12. 2026 oznamil zmenu poradi jamek, novou kartu zatim nezverejnil, poradi zde je puvodni; poloha OpenStreetMap contributors (ODbL) (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T19:22:06.000Z"
 }
