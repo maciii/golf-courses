@@ -35,7 +35,13 @@ export function nacti(root) {
   const regions = read(join(web, 'geo', 'regiony.json'))
   const exceptions = read(join(web, 'regiony-vyjimky.json'))
   const cards = read(join(web, 'karty.json'))
-  const config = read(join(web, 'config.json'))
+  const file = read(join(web, 'config.json'))
+  // Klíče k mapám dodává při publikování GitHub Actions, v repozitáři nejsou.
+  const config = {
+    ...file,
+    mapyKey: process.env.MAPY_KEY?.trim() || file.mapyKey,
+    googleKey: process.env.GOOGLE_MAPS_KEY?.trim() || file.googleKey,
+  }
   const texts = Object.fromEntries(
     Object.keys(LANGS).map((lang) => [lang, read(join(web, 'i18n', `${lang}.json`))]),
   )
