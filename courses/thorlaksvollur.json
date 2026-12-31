@@ -48,31 +48,71 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5857
+      "distance": 5857,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.2,
+      "slopeRating": 118,
       "par": 72,
-      "distance": 5315
+      "distance": 5315,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 65.9,
+      "slopeRating": 107,
       "par": 72,
-      "distance": 4876
+      "distance": 4876,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 107
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 67.7,
+      "slopeRating": 118,
       "par": 72,
-      "distance": 4320
+      "distance": 4320,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 97
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfthor.is/%C3%BEorl%C3%A1ksv%C3%B6llur/skorkort-og-forgj%C3%B6f (overeno 2026-12-31); CR a SR klub na webu neuvadi, odkazuje na golf.is; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfthor.is/%C3%BEorl%C3%A1ksv%C3%B6llur/skorkort-og-forgj%C3%B6f (overeno 2026-12-31); normy z verejne karty klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=2b36f72e-a77b-4801-8639-4f53f05fc2e5 (delky shodne); stroke index podle karty na webu klubu, GolfBox ma jine poradi; damskou normu z bilych a zlutych klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 63.87572,
   "lon": -21.37151,
   "region": "Suðurland",
@@ -86,12 +126,5 @@
     "architect": "Hannes Þorsteinsson",
     "notes": "Hřiště na písku u moře, stavba začala v roce 1994, osmnáct jamek od roku 2005. Přestavba jamek u pobřeží skončila v roce 2022.",
     "source": "https://www.golfthor.is/um/saga"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub odkazuje na golf.is"
-    }
   }
 }

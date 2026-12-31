@@ -6,49 +6,84 @@
   "holeCount": 9,
   "pars": [
     4,
-    3,
-    4,
     5,
+    4,
+    4,
     3,
     4,
-    4,
+    3,
     4,
     5
   ],
   "strokeIndex": [
-    5,
-    7,
-    1,
-    9,
-    8,
     3,
-    4,
-    6,
-    2
+    7,
+    15,
+    1,
+    11,
+    9,
+    5,
+    13,
+    17
   ],
   "tees": [
     {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 3200
+      "courseRating": 72.4,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6050,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 36,
-      "distance": 3030
+      "courseRating": 70.4,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5694,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 36,
-      "distance": 2575
+      "courseRating": 70.6,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4706,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 103
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://geysirgolf.is/vollurinn/ (overeno 2026-12-31); CR a SR klub neuvadi; uvodni text pise par 37, karta dava 36; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://golfbox.dk/portal/club_info/clubCourse2016.asp?Club_GUID=826b57bc-87bf-41ef-9579-a9c1e46ba09c (overeno 2026-12-31); karta na webu klubu ma jine poradi paru i zaokrouhlene delky, k tem normy nejsou, plati GolfBox; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 64.31067,
   "lon": -20.28591,
   "region": "Suðurland",
@@ -59,12 +94,7 @@
   },
   "history": {
     "founded": 2006,
+    "architect": "Edwin Roald",
     "source": "https://geysirgolf.is/um-haukadalsvoll/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
