@@ -70,6 +70,7 @@ web/src/                 skripty a styly pro prohlížeč, bez překladače
 web/i18n/<jazyk>.json    texty; tvary množného čísla odděluje ~
 web/config.json          adresa webu, klíče k mapám zůstávají prázdné
 web/karty.json           slevové karty, jejich podmínky, odkaz na nákup (buy) a hřiště
+web/vyhody.json          výhody mezi kluby a slevy bez karty: hřiště, pro koho, přínos, platnost, odkaz
 web/geo/                 zjednodušené obrysy zemí a regionů
 web/regiony-vyjimky.json hřiště u hranice, která by podle obrysu vyšla jinam
 web/vendor/              Leaflet a písma, uložené v repozitáři

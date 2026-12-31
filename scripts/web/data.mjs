@@ -59,6 +59,10 @@ export function nacti(root) {
   const regions = read(join(web, 'geo', 'regiony.json'))
   const exceptions = read(join(web, 'regiony-vyjimky.json'))
   const cards = read(join(web, 'karty.json'))
+  const today = new Date().toISOString().slice(0, 10)
+  // Prošlá výhoda z webu zmizí sama při nejbližším sestavení.
+  const perks = read(join(web, 'vyhody.json')).filter((perk) =>
+    (perk.validTo ? perk.validTo >= today : perk.undated || perk.season >= Number(today.slice(0, 4))))
   const file = read(join(web, 'config.json'))
   // Klíče k mapám dodává při publikování GitHub Actions, v repozitáři nejsou.
   const config = {
@@ -79,6 +83,8 @@ export function nacti(root) {
     }
   }
 
+  for (const perk of perks) perk.courses = [...new Set(perk.courses.map((id) => moved[id]?.id ?? id))]
+
   const courses = names
     .map((name) => read(join(root, 'courses', name)))
     .map((course) => {
@@ -93,6 +99,7 @@ export function nacti(root) {
         par: sum(course.pars),
         verified: course.updatedAt?.slice(0, 10) ?? '',
         cards: cards.filter((card) => card.courses[course.id]),
+        perks: perks.filter((perk) => perk.courses.includes(course.id)),
       }
     })
     .sort((a, b) => a.name.localeCompare(b.name, 'cs'))
@@ -101,6 +108,11 @@ export function nacti(root) {
   for (const card of cards) {
     for (const id of Object.keys(card.courses)) {
       if (!known.has(id)) console.warn(`karty.json: ${card.id} odkazuje na neznámé hřiště ${id}`)
+    }
+  }
+  for (const perk of perks) {
+    for (const id of perk.courses) {
+      if (!known.has(id)) console.warn(`vyhody.json: ${perk.url} odkazuje na neznámé hřiště ${id}`)
     }
   }
   checkTexts(texts)
@@ -181,14 +193,14 @@ export function jazyk(lang, dictionary) {
   const cardName = (card) => (card.nameKey ? t(card.nameKey) : card.name)
 
   /** „40 %, po–pá, start do 12:00, mimo svátky, +10 €“; prázdné pravidlo znamená bez omezení */
-  const cardRule = (rule) => {
+  const cardRule = (rule, everyDay = true) => {
     const { percent, fee, days, holes, startAfter, startBefore, noHolidays, notWeeks, surcharge } = rule
     if (Object.keys(rule).length === 0) return ''
     const run = days?.length > 2 && days.at(-1) - days[0] === days.length - 1
     return [
       percent === undefined ? '' : (percent / 100).toLocaleString(locale, { style: 'percent' }),
       fee ? price(fee) : '',
-      !days ? t('c_daily') : run ? `${weekday(days[0])}–${weekday(days.at(-1))}` : days.map(weekday).join(', '),
+      !days ? (everyDay ? t('c_daily') : '') : run ? `${weekday(days[0])}–${weekday(days.at(-1))}` : days.map(weekday).join(', '),
       holes ? `${holes.slice(0, -1).concat('').join(' / ')}${count('holes', holes.at(-1))}` : '',
       startAfter ? t('c_from', { t: startAfter }) : '',
       startBefore ? t('c_start', { t: startBefore }) : '',
@@ -198,7 +210,7 @@ export function jazyk(lang, dictionary) {
     ].filter(Boolean).join(', ')
   }
   /** Hřiště může mít víc pravidel, třeba úterý celý den a čtvrtek až od 14 hodin. */
-  const cardDays = (rules) => [rules].flat().map(cardRule).filter(Boolean).join('; ')
+  const cardDays = (rules) => [rules].flat().map((rule) => cardRule(rule)).filter(Boolean).join('; ')
   const cardTerms = (card) =>
     t({ package: card.guestCard === false ? 'c_pack_open' : 'c_pack', discount: 'c_disc', twoForOne: 'c_two', half: 'c_half', member: 'c_member' }[card.type], { p: card.price ? price(card.price) : '', n: card.vouchers })
   const cardValidity = (card, today) => {
@@ -211,5 +223,33 @@ export function jazyk(lang, dictionary) {
     if (card.season > Number(today.slice(0, 4))) return { ok: true, text: t('c_season', { y: card.season }) }
     return { ok: false, text: t('c_unv', { y: card.season, z: card.season + 1 }) }
   }
-  return { lang, locale, dictionary, t, count, number, date, country, place, cardName, cardDays, cardTerms, cardValidity, price }
+
+  /** Co přináší výhoda bez karty: „sleva 50 %, po–pá, start od 13:00“. Den bez omezení se píše, jen když ho klub uvádí. */
+  const exact = ({ value, currency }) =>
+    value.toLocaleString(locale, { style: 'currency', currency, minimumFractionDigits: Number.isInteger(value) ? 0 : 2 })
+  const dayMonth = (text) =>
+    new Date(`2024-${text}T00:00:00Z`).toLocaleDateString(locale, { timeZone: 'UTC', day: 'numeric', month: 'numeric' })
+  const month = (n) => new Date(Date.UTC(2024, n - 1, 1)).toLocaleDateString(locale, { month: 'long', timeZone: 'UTC' })
+  const perkRule = (rule) => {
+    const { percent, fee, off, min, free, reduced, two, nth, rounds, max, daily = false, period, notMonths, ...rest } = rule
+    return [
+      percent === undefined ? '' : t('v_percent', { p: (percent / 100).toLocaleString(locale, { style: 'percent' }) }),
+      off ? t('v_off', { p: exact(off) }) : '',
+      rounds ? t('v_rounds', { n: rounds, p: exact(fee) }) : fee ? t('v_fee', { p: exact(fee) }) : '',
+      min ? t('v_min', { p: exact(min) }) : '',
+      free ? t('v_free') : '', reduced ? t('v_reduced') : '', two ? t('v_two') : '', nth ? t('v_nth', { n: nth }) : '',
+      daily && Object.keys(rest).length === 0 ? t('c_daily') : cardRule(rest, daily),
+      period ? period.map(dayMonth).join(' – ') : '',
+      notMonths ? t('v_not', { x: notMonths.map(month).join(', ') }) : '',
+      max ? t('v_max', { n: max }) : '',
+    ].filter(Boolean).join(', ')
+  }
+  const perkRules = (perk) => perk.rules.map(perkRule)
+  const perkFor = ({ for: who = {} }) =>
+    who.members ? t('v_members', { x: who.members.join(', ') })
+      : who.card ? t('v_card', { x: who.card })
+        : who.hotel ? t('v_hotel', { x: who.hotel })
+          : who.after ? t('v_after', { x: who.after }) : t('v_all')
+  const perkValidity = (perk, today) => (perk.undated ? { ok: false, text: t('v_undated') } : cardValidity(perk, today))
+  return { lang, locale, dictionary, t, count, number, date, country, place, cardName, cardDays, cardTerms, cardValidity, price, perkRules, perkFor, perkValidity }
 }
