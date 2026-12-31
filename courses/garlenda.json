@@ -46,6 +46,20 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.7,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6050,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 72,
@@ -55,6 +69,35 @@
         "men": {
           "courseRating": 72,
           "slopeRating": 133
+        }
+      },
+      "distance": 5901
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.7,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5401,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.7,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5403,
+      "ratings": {
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 136
         }
       }
     },
@@ -69,12 +112,27 @@
           "courseRating": 73.6,
           "slopeRating": 130
         }
+      },
+      "distance": 5217
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 69.7,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4554,
+      "ratings": {
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
       }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.garlendagolf.it/percorso/ (overeno 2026-12-31); delky jednotlivych jamek klub na webu neuvadi, celkem uvadi 6085 bez urceni odpaliste; normy z textu webu bez barvy, zluta a cervena podle italske zvyklosti; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.garlendagolf.it/percorso/ (overeno 2026-12-31); delky jednotlivych jamek klub na webu neuvadi, celkem uvadi 6085 bez urceni odpaliste; normy z textu webu bez barvy, zluta a cervena podle italske zvyklosti; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno ze systemu GesGolf https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=17 (GARLENDA, 2026-12-31): normy white, green, blue, orange; delky white, yellow, green, blue, red, orange",
+  "updatedAt": "2026-12-31T21:00:00.000Z",
   "lat": 44.0335,
   "lon": 8.11542,
   "region": "Liguria",
