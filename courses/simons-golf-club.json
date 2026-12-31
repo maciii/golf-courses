@@ -1,0 +1,412 @@
+{
+  "id": "simons-golf-club",
+  "name": "Simon's Golf Club",
+  "club": "Simon's Golf Club",
+  "country": "DK",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    4,
+    5,
+    1,
+    9,
+    3,
+    7,
+    2,
+    7,
+    4,
+    6,
+    2,
+    8,
+    1,
+    9,
+    5,
+    3,
+    8,
+    7,
+    3,
+    5,
+    1,
+    4,
+    9,
+    6,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        8,
+        4,
+        5,
+        1,
+        9,
+        3,
+        7,
+        2
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 36.1,
+          "slopeRating": 135,
+          "par": 35,
+          "distance": 3015,
+          "ratings": {
+            "men": {
+              "courseRating": 36.1,
+              "slopeRating": 135
+            },
+            "women": {
+              "courseRating": 39.4,
+              "slopeRating": 143
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.1,
+          "slopeRating": 130,
+          "par": 35,
+          "distance": 2838,
+          "ratings": {
+            "men": {
+              "courseRating": 35.1,
+              "slopeRating": 130
+            },
+            "women": {
+              "courseRating": 38.3,
+              "slopeRating": 138
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 34.7,
+          "slopeRating": 128,
+          "par": 35,
+          "distance": 2749,
+          "ratings": {
+            "men": {
+              "courseRating": 34.7,
+              "slopeRating": 128
+            },
+            "women": {
+              "courseRating": 37.6,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 33.6,
+          "slopeRating": 123,
+          "par": 35,
+          "distance": 2540,
+          "ratings": {
+            "men": {
+              "courseRating": 33.6,
+              "slopeRating": 123
+            },
+            "women": {
+              "courseRating": 36.4,
+              "slopeRating": 130
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 34.9,
+          "slopeRating": 124,
+          "par": 35,
+          "distance": 2320,
+          "ratings": {
+            "men": {
+              "courseRating": 32.5,
+              "slopeRating": 118
+            },
+            "women": {
+              "courseRating": 34.9,
+              "slopeRating": 124
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "strokeIndex": [
+        7,
+        4,
+        6,
+        2,
+        8,
+        1,
+        9,
+        5,
+        3
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 38.5,
+          "slopeRating": 150,
+          "par": 37,
+          "distance": 3442,
+          "ratings": {
+            "men": {
+              "courseRating": 38.5,
+              "slopeRating": 150
+            },
+            "women": {
+              "courseRating": 42.2,
+              "slopeRating": 154
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.2,
+          "slopeRating": 145,
+          "par": 37,
+          "distance": 3197,
+          "ratings": {
+            "men": {
+              "courseRating": 37.2,
+              "slopeRating": 145
+            },
+            "women": {
+              "courseRating": 40.6,
+              "slopeRating": 149
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.4,
+          "slopeRating": 140,
+          "par": 37,
+          "distance": 3037,
+          "ratings": {
+            "men": {
+              "courseRating": 36.4,
+              "slopeRating": 140
+            },
+            "women": {
+              "courseRating": 39.6,
+              "slopeRating": 144
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 35.6,
+          "slopeRating": 136,
+          "par": 37,
+          "distance": 2877,
+          "ratings": {
+            "men": {
+              "courseRating": 35.6,
+              "slopeRating": 136
+            },
+            "women": {
+              "courseRating": 38.6,
+              "slopeRating": 139
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 37.2,
+          "slopeRating": 134,
+          "par": 37,
+          "distance": 2671,
+          "ratings": {
+            "men": {
+              "courseRating": 34.5,
+              "slopeRating": 132
+            },
+            "women": {
+              "courseRating": 37.2,
+              "slopeRating": 134
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "strokeIndex": [
+        8,
+        7,
+        3,
+        5,
+        1,
+        4,
+        9,
+        6,
+        2
+      ],
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.9,
+          "slopeRating": 151,
+          "par": 35,
+          "distance": 3206,
+          "ratings": {
+            "men": {
+              "courseRating": 37.9,
+              "slopeRating": 151
+            },
+            "women": {
+              "courseRating": 41.2,
+              "slopeRating": 155
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2929
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.5,
+          "slopeRating": 142,
+          "par": 35,
+          "distance": 2775,
+          "ratings": {
+            "men": {
+              "courseRating": 35.5,
+              "slopeRating": 142
+            },
+            "women": {
+              "courseRating": 38.5,
+              "slopeRating": 148
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.7,
+          "slopeRating": 136,
+          "par": 35,
+          "distance": 2612,
+          "ratings": {
+            "men": {
+              "courseRating": 34.7,
+              "slopeRating": 136
+            },
+            "women": {
+              "courseRating": 37.3,
+              "slopeRating": 144
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.7,
+          "slopeRating": 137,
+          "par": 35,
+          "distance": 2355,
+          "ratings": {
+            "men": {
+              "courseRating": 33.3,
+              "slopeRating": 130
+            },
+            "women": {
+              "courseRating": 35.7,
+              "slopeRating": 137
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarty klubu (cerven 2025): https://simonsgolf.dk/banen/scorecard/; tabulky norem klubu 2025: https://simonsgolf.dk/banen/konverteringstabeller/sommer-konverteringstabeller/ (overeno 2026-12-31); stroke indexy jsou z karet jednotlivych devitek (1 az 9); norma bilych odpalist devitky C vynechana, karty klubu si odporuji (samotna C 37,9/41,1, ze souctu B+C vychazi 36,4/39,4); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 55.974127,
+  "lon": 12.485696,
+  "contact": {
+    "web": "https://simonsgolf.dk",
+    "phone": "+45 49 19 14 78",
+    "email": "info@simons-golf-as.dk"
+  },
+  "region": "Hovedstaden"
+}
