@@ -26,22 +26,46 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "par": 74
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 73.2,
+      "slopeRating": 133,
+      "par": 74,
+      "distance": 6026,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.4,
+      "slopeRating": 127,
+      "par": 74,
+      "distance": 5079,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/19284801 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu s údaji jsme nenašli; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/19284801 (overeno 2026-12-31); soucet paru odpovida tabulce norem klubu; delky a normy: https://www.golfclub-felderbach.de/golfanlagen/18-loch-felderbach/persoenliche-scorekarte, barvy odpalist klub neuvadi, zapsane podle obvykleho znaceni; stroke index chybi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:51:00.000Z",
   "lat": 51.31612,
   "lon": 7.2246,
   "region": "Nordrhein-Westfalen",
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "unclear"

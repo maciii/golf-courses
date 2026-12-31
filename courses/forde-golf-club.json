@@ -48,19 +48,40 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5877
+      "distance": 5877,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 67.2,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4988
+      "distance": 4988,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 116,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.foerdegolfclub.de/fileadmin/daten/scorecard_Tabellen/Scorecard_2025.pdf; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.foerdegolfclub.de/fileadmin/daten/scorecard_Tabellen/Scorecard_2025.pdf; normy: https://www.foerdegolfclub.de/fileadmin/daten/scorecard_Tabellen/Course_Handicaps_Aushang_18L.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:51:00.000Z",
   "lat": 54.83409,
   "lon": 9.59332,
   "region": "Schleswig-Holstein",
@@ -68,11 +89,5 @@
     "web": "https://www.foerdegolfclub.de",
     "phone": "+49 46312547",
     "email": "info@foerdegolfclub.de"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
