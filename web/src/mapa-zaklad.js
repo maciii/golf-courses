@@ -4,7 +4,7 @@ import { asset, el, kind, load, settings, store, t } from './spolecne.js'
 const L = window.L
 const OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 const MAPY = '<a href="https://api.mapy.com/copyright">&copy; Seznam.cz a.s. a další</a>'
-const NATURAL = 'Natural Earth, <a href="https://geoportal.cuzk.gov.cz/">ČÚZK</a>'
+const NATURAL = 'Natural Earth, <a href="https://geoportal.cuzk.gov.cz/">ČÚZK</a>, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OSNI</a>'
 
 /** Barvy přehledové mapy a barvy regionů nad cizími podklady. */
 const OWN = { water: '#123F33', land: '#3E8E5A', dim: '#2F7550', picked: '#7DBB6C', region: '#CBE58F', line: '#123F33' }
