@@ -111,12 +111,12 @@ main.wrap>.bars>*,.content>.bars>*{grid-template-columns:minmax(0,190px) minmax(
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
 .list{font-size:16px}.list th{padding:8px;text-align:left;border-bottom:2px solid var(--ink)}.list td{padding:2px 8px;border-bottom:1px solid var(--line)}.list td a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:17px}
 .list small{font-size:14px;color:var(--muted);padding-bottom:8px}
-.flag{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}.cloth{fill:#fff}.flag[aria-pressed=true] .cloth{fill:var(--sun)}
+.flag{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}.cloth{fill:var(--cloth,#fff)}.flag[aria-pressed=true]{--cloth:var(--sun)}
 .deals,.deal{background:var(--pale);border-radius:8px;padding:16px 18px}.deals{display:grid;gap:12px}.deals .deal{padding:0}
 .deal{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline}.deal strong{font:var(--head);font-size:23px;flex:0 0 auto;min-width:160px}.deal span{flex:1 1 280px}
 .hero{background:var(--deep);color:#fff}.hero figure{position:relative}.hero img{display:block;width:100%;height:clamp(240px,34vw,460px);object-fit:cover;object-position:50% 58%}
 .hero figcaption{position:absolute;right:0;bottom:0;background:var(--deep);padding:4px 12px;font-size:13px}.hero a:not(.btn){color:#fff}
-.place svg,svg.place{display:block;width:100%;height:clamp(200px,24vw,340px);background:#0E3329}.land,.own{stroke:var(--deep);stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linejoin:round;fill:#2F7550}.own{fill:#CBE58F}
+.hero img.place{height:clamp(200px,24vw,340px);background:#0E3329;object-position:50% 50%}
 .heading{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:flex-end;padding-top:20px;padding-bottom:24px}.heading .grow{flex:1 1 420px}.heading h1{font-size:clamp(38px,5vw,60px);line-height:1;margin-bottom:6px;overflow-wrap:anywhere}
 .heading .figures dd{font-size:38px}.back{display:inline-flex;align-items:center;min-height:44px}.tall{padding-top:48px;padding-bottom:48px}.tall .grow{display:grid;gap:14px}.tall .figures dd{font-size:56px;color:var(--sun)}.lead{max-width:560px;font-size:19px}
 .columns{display:flex;flex-wrap:wrap;gap:40px 48px;align-items:flex-start;padding-top:32px}.content{flex:999 1 600px;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:40px}section.content{gap:10px}.columns aside{flex:1 1 300px;min-width:0;display:grid;gap:28px}

@@ -1,4 +1,4 @@
-/** Obrázek regionu s praporkem pro hřiště, které nemá fotku. */
+/** Obrázek regionu s praporkem pro hřiště, které nemá fotku. Je v něm jen mapa bez textu, proto stačí jeden pro všechny jazyky. */
 const mercator = (lat) => (Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) * 180) / Math.PI
 const cache = new Map()
 
@@ -26,7 +26,7 @@ function tvar(region) {
   return cache.get(region)
 }
 
-export function obrazekPolohy({ regions, l }, course) {
+export function obrazekPolohy({ regions }, course) {
   const all = regions[course.country]
   const own = all?.find((region) => region.n === course.region)
   if (!own || !course.located) return ''
@@ -41,5 +41,5 @@ export function obrazekPolohy({ regions, l }, course) {
     return b[2] > view[0] && b[0] < view[0] + width && b[3] > view[1] && b[1] < view[1] + height
   })
   const scale = height / 340
-  return `<svg class="place" role="img" aria-label="${l.t('map')}: ${l.place(course).replace(/[&<>"]/g, '')}" viewBox="${view.map((n) => n.toFixed(3)).join(' ')}" preserveAspectRatio="xMidYMid slice"><path class="land" d="${near.filter((region) => region !== own).map((region) => tvar(region).path).join('')}"/><path class="own" d="${tvar(own).path}"/><g transform="translate(${x.toFixed(4)} ${y.toFixed(4)}) scale(${scale.toFixed(5)}) translate(-10 -53)"><ellipse cx="10" cy="53" rx="9" ry="4" fill="#0B2A20"/><path d="M10 4v49" stroke="#10241B" stroke-width="3.5"/><path d="M11 4 40 14 11 25z" fill="#FFD21F" stroke="#10241B" stroke-width="1.8" stroke-linejoin="round"/></g></svg>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${view.map((n) => n.toFixed(3)).join(' ')}" preserveAspectRatio="xMidYMid slice"><style>.land,.own{stroke:#123F33;stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linejoin:round;fill:#2F7550}.own{fill:#CBE58F}</style><path class="land" d="${near.filter((region) => region !== own).map((region) => tvar(region).path).join('')}"/><path class="own" d="${tvar(own).path}"/><g transform="translate(${x.toFixed(4)} ${y.toFixed(4)}) scale(${scale.toFixed(5)}) translate(-10 -53)"><ellipse cx="10" cy="53" rx="9" ry="4" fill="#0B2A20"/><path d="M10 4v49" stroke="#10241B" stroke-width="3.5"/><path d="M11 4 40 14 11 25z" fill="#FFD21F" stroke="#10241B" stroke-width="1.8" stroke-linejoin="round"/></g></svg>`
 }
