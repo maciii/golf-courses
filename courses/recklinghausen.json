@@ -28,12 +28,21 @@
     {
       "id": "standard",
       "name": "Standard",
-      "par": 72
+      "courseRating": 71.4,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5801,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/145438846 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu se nepodařilo otevřít; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/145438846 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu se nepodařilo otevřít; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4458 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 51.63745,
   "lon": 7.15079,
   "region": "Nordrhein-Westfalen",
@@ -43,10 +52,6 @@
     "email": "info@golf-re.de"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "unreachable"

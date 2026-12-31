@@ -26,14 +26,37 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "par": 72
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 73.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5947,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.3,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5137,
+      "ratings": {
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/504621926 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: na přečtených stránkách klubu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/504621926 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/3316 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:44:00.000Z",
   "lat": 51.65614,
   "lon": 10.00758,
   "region": "Niedersachsen",
@@ -43,10 +66,6 @@
     "email": "info@gchardenberg.de"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "not-published"
