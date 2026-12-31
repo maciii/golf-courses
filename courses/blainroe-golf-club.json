@@ -90,30 +90,66 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 73.3,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 6140
+      "distance": 6140,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.8,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 6042
+      "distance": 6042,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.9,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5870
+      "distance": 5870,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 75.5,
+      "slopeRating": 130,
       "par": 75,
-      "distance": 5474
+      "distance": 5474,
+      "ratings": {
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 130,
+          "par": 75
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.blainroe.com/course/card_of_course/; zahlavi tabulky klubu ma barvy modra, bila, zluta a damska; zluta odpovida odpalistim, ktera klub v handicapovych tabulkach vede jako Green (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: http://www.blainroe.com/course/card_of_course/; zahlavi tabulky klubu ma barvy modra, bila, zluta a damska; zluta odpovida odpalistim, ktera klub v handicapovych tabulkach vede jako Green; normy: tabulky klubu platne od 1. 4. 2024, zluta podle tabulky Green, https://www.blainroe.com/files/580/WHS/Men_Blue_2024.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 52.9466499,
   "lon": -6.0217484,
@@ -122,11 +158,5 @@
     "web": "https://www.blainroe.com",
     "phone": "+35340468168",
     "email": "info@blainroe.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
