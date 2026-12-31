@@ -51,7 +51,13 @@
       "courseRating": 73.2,
       "slopeRating": 125,
       "par": 72,
-      "distance": 6358
+      "distance": 6358,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 71.8,
       "slopeRating": 125,
       "par": 72,
-      "distance": 6085
+      "distance": 6085,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,7 +83,17 @@
       "courseRating": 69.4,
       "slopeRating": 119,
       "par": 72,
-      "distance": 5642
+      "distance": 5642,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
@@ -75,7 +101,17 @@
       "courseRating": 72.2,
       "slopeRating": 122,
       "par": 72,
-      "distance": 5183
+      "distance": 5183,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "orange",
@@ -85,8 +121,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-finkenstein.at/anlage/golfplatz/; normy panske, cervena damske; oranzova bez normy, delka normy nesedi se scorekartou (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-finkenstein.at/anlage/golfplatz/; normy podle pohlavi v ratings; oranzova bez normy, delka normy nesedi se scorekartou (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 46.5649609,
   "lon": 13.8558917,
   "region": "Kärnten",

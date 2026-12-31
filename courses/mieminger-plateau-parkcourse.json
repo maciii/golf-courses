@@ -34,7 +34,17 @@
       "slopeRating": 94,
       "par": 58,
       "distance": 2818,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 57,
+          "slopeRating": 94
+        },
+        "women": {
+          "courseRating": 58.8,
+          "slopeRating": 97
+        }
+      }
     },
     {
       "id": "red",
@@ -43,12 +53,22 @@
       "slopeRating": 93,
       "par": 58,
       "distance": 2550,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 55.9,
+          "slopeRating": 90
+        },
+        "women": {
+          "courseRating": 57.4,
+          "slopeRating": 93
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfmieming.at/fileadmin/user_upload/golfpark/pdf/GCMP_20240801_Scorecard_9_313x148mm_RZ_SCREEN_01.pdf; normy panske, cervena damske; karta 2024 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfmieming.at/fileadmin/user_upload/golfpark/pdf/GCMP_20240801_Scorecard_9_313x148mm_RZ_SCREEN_01.pdf; normy podle pohlavi v ratings; karta 2024 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.3083099,
   "lon": 10.9914001,
   "region": "Tirol",

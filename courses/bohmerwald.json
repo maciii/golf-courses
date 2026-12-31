@@ -36,34 +36,70 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.8,
-      "slopeRating": 125,
+      "courseRating": 72.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 6158
+      "distance": 6098,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 70.9,
-      "slopeRating": 123,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 6000
+      "distance": 5834,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70.1,
-      "slopeRating": 122,
+      "courseRating": 69.2,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5862
+      "distance": 5504,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 73.4,
-      "slopeRating": 123,
+      "courseRating": 73.9,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5388
+      "distance": 5288,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "orange",
@@ -75,15 +111,15 @@
     }
   ],
   "strokeIndex": [
-    5,
-    13,
-    9,
     3,
+    9,
+    13,
+    7,
     11,
     15,
     1,
     17,
-    7,
+    5,
     2,
     16,
     14,
@@ -94,8 +130,8 @@
     6,
     8
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://boehmerwaldgolf.at/scorecard; cerna a oranzova na dnesni karte nejsou, ponechany stare udaje bez pohlavi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.6800231,
   "lon": 13.8597825,
   "region": "Oberösterreich",
@@ -106,5 +142,11 @@
       "author": "Kazooo",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "contact": {
+    "web": "https://boehmerwaldgolf.at/",
+    "phone": "+43 7288 8200",
+    "email": "office@boehmerwaldgolf.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

@@ -51,7 +51,13 @@
       "courseRating": 73.5,
       "slopeRating": 125,
       "par": 72,
-      "distance": 6379
+      "distance": 6379,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,13 @@
       "courseRating": 71.2,
       "slopeRating": 126,
       "par": 72,
-      "distance": 5971
+      "distance": 5971,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,7 +79,13 @@
       "courseRating": 69.1,
       "slopeRating": 119,
       "par": 72,
-      "distance": 5585
+      "distance": 5585,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 119
+        }
+      }
     },
     {
       "id": "red",
@@ -75,7 +93,13 @@
       "courseRating": 72.2,
       "slopeRating": 124,
       "par": 72,
-      "distance": 5140
+      "distance": 5140,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "orange",
@@ -83,12 +107,18 @@
       "courseRating": 71.1,
       "slopeRating": 122,
       "par": 72,
-      "distance": 4979
+      "distance": 4979,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.nassfeld.golf/wp-content/uploads/2023/03/nassfeld-golf-scorekarte-b.pdf; normy panske, cervena a oranzova damske (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.nassfeld.golf/wp-content/uploads/2023/03/nassfeld-golf-scorekarte-b.pdf; normy podle pohlavi v ratings (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 46.6349412,
   "lon": 13.2154915,
   "region": "Kärnten",

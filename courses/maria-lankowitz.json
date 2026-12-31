@@ -57,7 +57,17 @@
       "courseRating": 71.5,
       "slopeRating": 123,
       "par": 72,
-      "distance": 5878
+      "distance": 5878,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
@@ -65,12 +75,22 @@
       "courseRating": 73,
       "slopeRating": 125,
       "par": 72,
-      "distance": 5141
+      "distance": 5141,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-marialankowitz.at/anlage/golfplatz/; normy panske, cervena damske; bila bez normy, klub ji neuvadi (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-marialankowitz.at/anlage/golfplatz/; normy podle pohlavi v ratings; bila bez normy, klub ji neuvadi (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.0590105,
   "lon": 15.055513,
   "region": "Steiermark",

@@ -28,34 +28,66 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.6,
-      "slopeRating": 125,
+      "courseRating": 71.6,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 5967
+      "distance": 5967,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69.3,
+      "courseRating": 70.3,
       "slopeRating": 124,
       "par": 71,
-      "distance": 5738
+      "distance": 5738,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 72.5,
-      "slopeRating": 128,
+      "name": "Black",
+      "courseRating": 67.6,
+      "slopeRating": 118,
       "par": 71,
-      "distance": 5252
+      "distance": 5252,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.3,
+      "courseRating": 71.4,
       "slopeRating": 122,
       "par": 71,
-      "distance": 4733
+      "distance": 4933,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,8 +110,8 @@
     18,
     4
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.golf-urslautal.at/pdf/Scorecard.pdf; normy z tabulky klubu, na karte jsou jine; odpaliste s ID blue klub vede jako cerne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.4141398,
   "lon": 12.8868869,
   "region": "Salzburg",
@@ -90,5 +122,11 @@
       "author": "Wald1siedel",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "contact": {
+    "web": "https://www.golf-urslautal.at/",
+    "phone": "+43 6584 2000",
+    "email": "info@golf-urslautal.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

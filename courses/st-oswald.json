@@ -28,67 +28,116 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.5,
-      "slopeRating": 134,
+      "courseRating": 72.7,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6075
+      "distance": 6075,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.6,
-      "slopeRating": 133,
+      "courseRating": 71.1,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 5741
+      "distance": 5766,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 69.3,
-      "slopeRating": 128,
+      "courseRating": 69.5,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5442
+      "distance": 5442,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.8,
-      "slopeRating": 125,
+      "courseRating": 72.1,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 4945
+      "distance": 4945,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "courseRating": 70.5,
-      "slopeRating": 121,
+      "courseRating": 70.7,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 4723
+      "distance": 4725,
+      "ratings": {
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "strokeIndex": [
-    3,
-    9,
-    17,
-    13,
-    7,
     1,
-    11,
-    15,
     5,
-    8,
-    2,
-    14,
-    10,
+    13,
+    15,
+    7,
+    3,
+    11,
+    17,
+    9,
     6,
-    18,
     4,
+    10,
     12,
-    16
+    8,
+    14,
+    2,
+    16,
+    18
   ],
   "lat": 48.504722,
   "lon": 14.595833,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard",
-  "region": "Oberösterreich"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.gcstoswald.at/assets/Uploads/Scorecard-2024_Golfclub-St-Oswald-komprimiert_-v2.pdf; karta 2024 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "region": "Oberösterreich",
+  "contact": {
+    "web": "https://www.gcstoswald.at/",
+    "phone": "+43 7945 7938",
+    "email": "office@gcstoswald.at"
+  },
+  "history": {
+    "founded": 1988,
+    "notes": "Klub založen 1988, o stavbě devítky rozhodl v roce 1991.",
+    "source": "https://www.gcstoswald.at/golfplatz/ueber-die-anlage/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

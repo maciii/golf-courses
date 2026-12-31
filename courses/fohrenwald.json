@@ -1,7 +1,7 @@
 {
   "id": "fohrenwald",
   "name": "Föhrenwald",
-  "club": "Föhrenwald",
+  "club": "Golfclub Föhrenwald",
   "country": "AT",
   "holeCount": 18,
   "pars": [
@@ -28,59 +28,87 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.7,
-      "slopeRating": 121,
+      "courseRating": 73.8,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6323
+      "distance": 6266,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.7,
-      "slopeRating": 120,
+      "courseRating": 71.6,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5960
+      "distance": 5902,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 75.5,
-      "slopeRating": 124,
       "par": 72,
-      "distance": 5659
+      "distance": 5602,
+      "ratings": {
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.6,
-      "slopeRating": 119,
+      "courseRating": 72.3,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5099
+      "distance": 5046,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "strokeIndex": [
-    5,
-    9,
-    1,
-    13,
-    3,
     7,
-    15,
+    5,
+    1,
     11,
+    3,
+    15,
+    13,
+    9,
     17,
     16,
-    10,
+    6,
     14,
-    2,
-    18,
-    8,
-    12,
     4,
-    6
+    12,
+    10,
+    18,
+    2,
+    8
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://golfarea36.at/wp-content/uploads/2026/08/2.webp; karta 2026 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.7690786,
   "lon": 16.2279783,
-  "region": "Niederösterreich"
+  "region": "Niederösterreich",
+  "contact": {
+    "web": "https://golfarea36.at/",
+    "phone": "+43 2622 29171",
+    "email": "office@gcf.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

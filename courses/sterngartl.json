@@ -1,7 +1,7 @@
 {
   "id": "sterngartl",
   "name": "SternGartl",
-  "club": "Golfový Klub Hluboká nad Vltavou",
+  "club": "Golfclub SternGartl",
   "country": "AT",
   "holeCount": 18,
   "pars": [
@@ -31,7 +31,13 @@
       "courseRating": 70.3,
       "slopeRating": 128,
       "par": 70,
-      "distance": 5735
+      "distance": 5725,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,15 +45,31 @@
       "courseRating": 68.6,
       "slopeRating": 128,
       "par": 70,
-      "distance": 5405
+      "distance": 5405,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72,
-      "slopeRating": 122,
+      "courseRating": 66.8,
+      "slopeRating": 123,
       "par": 70,
-      "distance": 5066
+      "distance": 5076,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +77,17 @@
       "courseRating": 70.3,
       "slopeRating": 121,
       "par": 70,
-      "distance": 4767
+      "distance": 4767,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,9 +110,15 @@
     16,
     18
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.golf-sterngartl.at/anlage/golfplatz/; delka bile podle souctu jamek, klub uvadi celkem 5735 m (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.4862534,
   "lon": 14.2488602,
-  "region": "Oberösterreich"
+  "region": "Oberösterreich",
+  "contact": {
+    "web": "https://www.golf-sterngartl.at/",
+    "phone": "+43 7212 21333",
+    "email": "office@golf-sterngartl.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

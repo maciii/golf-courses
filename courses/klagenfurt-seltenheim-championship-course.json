@@ -51,7 +51,13 @@
       "courseRating": 73.7,
       "slopeRating": 134,
       "par": 72,
-      "distance": 6319
+      "distance": 6319,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,13 +65,29 @@
       "courseRating": 71.2,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5888
+      "distance": 5888,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "black",
       "name": "Black",
       "par": 72,
-      "distance": 5609
+      "distance": 5609,
+      "ratings": {
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
@@ -73,7 +95,13 @@
       "courseRating": 68.1,
       "slopeRating": 120,
       "par": 72,
-      "distance": 5280
+      "distance": 5280,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "red",
@@ -81,7 +109,17 @@
       "courseRating": 71.4,
       "slopeRating": 130,
       "par": 72,
-      "distance": 4957
+      "distance": 4957,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "orange",
@@ -89,12 +127,22 @@
       "courseRating": 68.2,
       "slopeRating": 124,
       "par": 72,
-      "distance": 4476
+      "distance": 4476,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-seltenheim.at/anlage/championship-course/; normy panske, cervena a oranzova damske; cerna bez normy, klub uvadi jen damskou (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-seltenheim.at/anlage/championship-course/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 46.6544396,
   "lon": 14.2573204,
   "region": "Kärnten",

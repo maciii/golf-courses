@@ -51,7 +51,13 @@
       "courseRating": 73.6,
       "slopeRating": 133,
       "par": 71,
-      "distance": 6049
+      "distance": 6049,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 71.3,
       "slopeRating": 130,
       "par": 71,
-      "distance": 5617
+      "distance": 5617,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,7 +83,17 @@
       "courseRating": 69.2,
       "slopeRating": 125,
       "par": 71,
-      "distance": 5222
+      "distance": 5222,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
@@ -75,7 +101,17 @@
       "courseRating": 71.9,
       "slopeRating": 127,
       "par": 71,
-      "distance": 4618
+      "distance": 4618,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "orange",
@@ -83,12 +119,22 @@
       "courseRating": 68.4,
       "slopeRating": 119,
       "par": 71,
-      "distance": 4268
+      "distance": 4268,
+      "ratings": {
+        "men": {
+          "courseRating": 64,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-innsbruck-igls.at/wp-content/uploads/scorekarte_2026_rinn_2.pdf; normy panske, cervena a oranzova damske; karta 2026 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclub-innsbruck-igls.at/wp-content/uploads/scorekarte_2026_rinn_2.pdf; normy podle pohlavi v ratings; karta 2026 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.2456283,
   "lon": 11.4923826,
   "region": "Tirol",

@@ -1,6 +1,6 @@
 {
   "id": "kremstal-bergergutkurs",
-  "name": "Kremstal - Bergergutkurs",
+  "name": "Kremstal - Bergergut/Panorama (A+B)",
   "club": "Kremstal",
   "country": "AT",
   "holeCount": 18,
@@ -28,34 +28,70 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.4,
-      "slopeRating": 126,
+      "courseRating": 73.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 6166
+      "distance": 6239,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.6,
-      "slopeRating": 125,
+      "courseRating": 71.3,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5872
+      "distance": 5903,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.5,
-      "slopeRating": 128,
+      "courseRating": 69.3,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5528
+      "distance": 5543,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.6,
-      "slopeRating": 125,
+      "courseRating": 72.4,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5044
+      "distance": 5121,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,9 +114,21 @@
     18,
     14
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.golfresort-kremstal.at/uploads/resort/platz/scorekarte-27-loch-2023.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.1086333,
   "lon": 14.1824692,
-  "region": "Oberösterreich"
+  "region": "Oberösterreich",
+  "contact": {
+    "web": "https://www.golfresort-kremstal.at/",
+    "phone": "+43 7228 76440",
+    "email": "info@golfresort-kremstal.at"
+  },
+  "history": {
+    "founded": 1992,
+    "architect": "Peter Mayrhofer",
+    "notes": "Bergergut otevřen 1992, Panorama 1996.",
+    "source": "https://www.golfresort-kremstal.at/platz"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

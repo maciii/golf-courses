@@ -10,7 +10,7 @@
     5,
     4,
     3,
-    4,
+    5,
     4,
     5,
     4,
@@ -27,60 +27,98 @@
   "tees": [
     {
       "id": "black",
-      "name": "Black",
-      "courseRating": 73.1,
+      "name": "Blue",
+      "courseRating": 68.1,
       "slopeRating": 127,
-      "par": 70,
-      "distance": 5125
+      "par": 71,
+      "distance": 5121,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.4,
-      "slopeRating": 128,
-      "par": 70,
-      "distance": 5770
+      "courseRating": 71.3,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5774,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 68.9,
-      "slopeRating": 127,
-      "par": 70,
-      "distance": 5472
+      "courseRating": 69.9,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5405,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.3,
-      "slopeRating": 123,
-      "par": 70,
-      "distance": 4896
+      "courseRating": 71.7,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 4716,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "strokeIndex": [
     7,
     17,
-    11,
+    13,
     5,
     15,
-    1,
-    13,
+    11,
     9,
     3,
-    8,
-    2,
-    4,
-    14,
-    10,
+    1,
     6,
-    16,
+    14,
+    2,
     12,
+    10,
+    8,
+    16,
+    4,
     18
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://golfpichlarn.at/wp-content/uploads/2026/06/Scorkarte_DIN_A5.pdf; karta a normy 2026, par nove 71; odpaliste s ID black klub vede jako modre (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.5049688,
   "lon": 14.1211919,
-  "region": "Steiermark"
+  "region": "Steiermark",
+  "contact": {
+    "web": "https://golfpichlarn.at/",
+    "phone": "+43 3682 24440540",
+    "email": "info@golfpichlarn.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }
