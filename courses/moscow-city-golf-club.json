@@ -1,0 +1,95 @@
+{
+  "id": "moscow-city-golf-club",
+  "name": "Moscow City Golf Club",
+  "club": "Moscow City Golf Club",
+  "country": "RU",
+  "region": "Moskva",
+  "lat": 55.72446,
+  "lon": 37.5199,
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    1,
+    11,
+    5,
+    13,
+    7,
+    15,
+    3
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.7,
+      "slopeRating": 122,
+      "par": 66,
+      "distance": 4574,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 61.4,
+      "slopeRating": 121,
+      "par": 66,
+      "distance": 4234,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.4,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "courseRating": 64.3,
+      "slopeRating": 114,
+      "par": 66,
+      "distance": 3722,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 59.1,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 64.3,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Pary, stroke indexy, delky a normy: karta svazu AGR (https://rusgolf.ru/ru/golf-clubs-list), stav 5/2022; karta klubu neoverena; web klubu ctecku odmitl (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "contact": {
+    "web": "https://mcgc.ru",
+    "phone": "+7 495 223 48 77",
+    "email": "reception@mcgc.ru"
+  }
+}

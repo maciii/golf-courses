@@ -1,0 +1,84 @@
+{
+  "id": "znamensky-golf",
+  "name": "Znamensky",
+  "club": "Golf Club Znamensky",
+  "country": "RU",
+  "region": "Tambovskaya oblast",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    15,
+    17,
+    9,
+    3,
+    1,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5048,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.1,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4340,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Pary, stroke indexy, delky a normy: karta svazu AGR (https://rusgolf.ru/ru/golf-clubs-list), stav 7/2025; klub kartu na webu nema (overeno 2026-12-31); poloha se nedohledala (obec Bolshie Pady)",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "contact": {
+    "phone": "+7 915 870 55 50",
+    "email": "golfznamenka224@mail.ru"
+  },
+  "gaps": {
+    "location": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "v OpenStreetMap hřiště není, obec Bolshie Pady"
+    }
+  }
+}

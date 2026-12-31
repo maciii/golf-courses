@@ -171,19 +171,20 @@ export function jazyk(lang, dictionary) {
     new Date(Date.UTC(2024, 0, day)).toLocaleDateString(locale, { weekday: 'short', timeZone: 'UTC' })
   const cardName = (card) => (card.nameKey ? t(card.nameKey) : card.name)
 
-  /** „40 %, po–pá, start do 12:00“ */
-  const cardDays = ({ percent, days, holes, startBefore }) => {
-    if (percent === undefined && !days && !holes && !startBefore) return ''
+  /** „40 %, po–pá, start do 12:00, +10 €“ */
+  const cardDays = ({ percent, days, holes, startBefore, surcharge }) => {
+    if (percent === undefined && !days && !holes && !startBefore && !surcharge) return ''
     const run = days?.length > 2 && days.at(-1) - days[0] === days.length - 1
     return [
       percent === undefined ? '' : (percent / 100).toLocaleString(locale, { style: 'percent' }),
       !days ? t('c_daily') : run ? `${weekday(days[0])}–${weekday(days.at(-1))}` : days.map(weekday).join(', '),
       holes ? `${holes.slice(0, -1).concat('').join(' / ')}${count('holes', holes.at(-1))}` : '',
       startBefore ? t('c_start', { t: startBefore }) : '',
+      surcharge ? `+${price(surcharge)}` : '',
     ].filter(Boolean).join(', ')
   }
   const cardTerms = (card) =>
-    t({ package: 'c_pack', discount: 'c_disc', twoForOne: 'c_two' }[card.type], card.price ? { p: price(card.price) } : {})
+    t({ package: card.guestCard === false ? 'c_pack_open' : 'c_pack', discount: 'c_disc', twoForOne: 'c_two' }[card.type], card.price ? { p: price(card.price) } : {})
   const cardValidity = (card, today) => {
     if (card.validTo) {
       const over = card.validTo < today
