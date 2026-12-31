@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5806
+      "distance": 5806,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.7,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5491
+      "distance": 5491,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.4,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5402
+      "distance": 5402,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.1,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 4894
+      "distance": 4894,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.noe-golfclub.at/anlage/park-kurs/; bez norem, delky norem nesedi se scorekartou (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.noe-golfclub.at/anlage/park-kurs/; bez norem, delky norem nesedi se scorekartou (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30; normy, ktere klub neuvadi (white, yellow, blue, red), ze svazu OGV: https://www.golf.at/golfclubs/x/340 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 48.233385,
   "lon": 15.5289359,
   "region": "Niederösterreich",

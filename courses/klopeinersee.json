@@ -48,19 +48,43 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72.6,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 6043
+      "distance": 6043,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 79.5,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 75.3,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5413
+      "distance": 5413,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 135
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfklopein.at/golfpark/birdie-book; bez norem, na webu klubu nejsou; cervena podle celkove delky uvedene klubem, soucet jamek je o 2 m vyssi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfklopein.at/golfpark/birdie-book; bez norem, na webu klubu nejsou; cervena podle celkove delky uvedene klubem, soucet jamek je o 2 m vyssi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (yellow, red), ze svazu OGV: https://www.golf.at/golfclubs/x/205 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 46.5886257,
   "lon": 14.5911887,
   "region": "Kärnten",

@@ -31,7 +31,17 @@
       "courseRating": 68.3,
       "slopeRating": 114,
       "par": 69,
-      "distance": 5398
+      "distance": 5398,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 116
+        }
+      }
     },
     {
       "id": "red",
@@ -39,7 +49,17 @@
       "courseRating": 70.5,
       "slopeRating": 118,
       "par": 69,
-      "distance": 4813
+      "distance": 4813,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -63,7 +83,7 @@
     8
   ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30; normy, ktere klub neuvadi (yellow, red), ze svazu OGV: https://www.golf.at/golfclubs/x/103 (overeno 2026-12-31)",
   "lat": 47.1650674,
   "lon": 16.1458854,
   "region": "Burgenland",
@@ -72,5 +92,5 @@
     "phone": "+43 3326 55000",
     "email": "info@golfschaukel.at"
   },
-  "updatedAt": "2026-12-31T20:00:00.000Z"
+  "updatedAt": "2026-12-31T20:48:03.000Z"
 }

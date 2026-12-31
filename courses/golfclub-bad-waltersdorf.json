@@ -46,8 +46,20 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.8,
+      "slopeRating": 111,
       "par": 72,
-      "distance": 5255
+      "distance": 5255,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 117
+        }
+      }
     },
     {
       "id": "red",
@@ -91,7 +103,7 @@
   "lat": 47.154293,
   "lon": 16.014672,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-badwaltersdorf.at/anlage/golfplatz/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "attribution": "Scorekarta klubu: https://www.golf-badwaltersdorf.at/anlage/golfplatz/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30; normy, ktere klub neuvadi (blue), ze svazu OGV: https://www.golf.at/golfclubs/x/620 (overeno 2026-12-31)",
   "region": "Steiermark",
   "contact": {
     "web": "https://www.golf-badwaltersdorf.at/",
@@ -103,5 +115,5 @@
     "architect": "Michael Pinner",
     "source": "https://www.golf-badwaltersdorf.at/anlage/golfplatz/"
   },
-  "updatedAt": "2026-12-31T20:00:00.000Z"
+  "updatedAt": "2026-12-31T20:48:03.000Z"
 }

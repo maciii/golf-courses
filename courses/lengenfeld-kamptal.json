@@ -31,7 +31,13 @@
       "courseRating": 71.9,
       "slopeRating": 132,
       "par": 71,
-      "distance": 6023
+      "distance": 6023,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
@@ -39,7 +45,17 @@
       "courseRating": 70.4,
       "slopeRating": 132,
       "par": 71,
-      "distance": 5763
+      "distance": 5763,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
@@ -47,7 +63,17 @@
       "courseRating": 74.4,
       "slopeRating": 129,
       "par": 71,
-      "distance": 5373
+      "distance": 5373,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "orange",
@@ -55,7 +81,17 @@
       "courseRating": 71.8,
       "slopeRating": 125,
       "par": 71,
-      "distance": 4994
+      "distance": 4994,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -79,7 +115,7 @@
     6
   ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30; web klubu blokuje automaticke cteni (overeno 2026-12-31)",
+  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30; web klubu blokuje automaticke cteni (overeno 2026-12-31); normy, ktere klub neuvadi (yellow, blue, red, orange), ze svazu OGV: https://www.golf.at/golfclubs/x/320 (overeno 2026-12-31)",
   "lat": 48.4729172,
   "lon": 15.6226387,
   "region": "Niederösterreich",
@@ -88,5 +124,5 @@
     "phone": "+43 2719 87100",
     "email": "office@golflengenfeld.at"
   },
-  "updatedAt": "2026-12-31T20:00:00.000Z"
+  "updatedAt": "2026-12-31T20:48:03.000Z"
 }

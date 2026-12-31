@@ -31,7 +31,13 @@
       "courseRating": 77.1,
       "slopeRating": 140,
       "par": 72,
-      "distance": 6738
+      "distance": 6738,
+      "ratings": {
+        "men": {
+          "courseRating": 77.1,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "white",
@@ -39,7 +45,13 @@
       "courseRating": 75,
       "slopeRating": 140,
       "par": 72,
-      "distance": 6364
+      "distance": 6364,
+      "ratings": {
+        "men": {
+          "courseRating": 75,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "yellow",
@@ -63,7 +75,17 @@
       "courseRating": 72.1,
       "slopeRating": 131,
       "par": 72,
-      "distance": 4861
+      "distance": 4861,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 131
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -89,12 +111,12 @@
   "lat": 47.980567,
   "lon": 16.312171,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard",
+  "attribution": "Ceska golfova federace current scorecard; normy, ktere klub neuvadi (black, white, red), ze svazu OGV: https://www.golf.at/golfclubs/x/325 (overeno 2026-12-31); svaz uvadi delku white 6406 m, red 4903 m",
   "region": "Niederösterreich",
   "contact": {
     "web": "https://fontana.at/",
     "phone": "+43 2253 6062203",
     "email": "office@fontana.at"
   },
-  "updatedAt": "2026-12-31T20:00:00.000Z"
+  "updatedAt": "2026-12-31T20:48:03.000Z"
 }

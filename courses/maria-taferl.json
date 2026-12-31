@@ -34,7 +34,17 @@
       "slopeRating": 117,
       "par": 68,
       "distance": 5224,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 117
+        }
+      }
     },
     {
       "id": "red",
@@ -43,12 +53,22 @@
       "slopeRating": 108,
       "par": 68,
       "distance": 4512,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 108
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.mariataferl.golf/platzdaten/; klub u kazde barvy uvadi jednu normu a neurcuje, zda je panska nebo damska (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.mariataferl.golf/platzdaten/; klub u kazde barvy uvadi jednu normu a neurcuje, zda je panska nebo damska (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (yellow, red), ze svazu OGV: https://www.golf.at/golfclubs/x/352 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:48:03.000Z",
   "lat": 48.22993,
   "lon": 15.16259,
   "region": "Niederösterreich",
