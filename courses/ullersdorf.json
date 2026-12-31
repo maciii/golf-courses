@@ -29,18 +29,35 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 73.5,
-      "slopeRating": 135,
+      "courseRating": 72.3,
+      "slopeRating": 131,
       "par": 73,
-      "distance": 6156
+      "distance": 6097,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 75.5,
-      "slopeRating": 134,
+      "courseRating": 74.2,
+      "slopeRating": 131,
       "par": 73,
-      "distance": 5491
+      "distance": 5331,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 131
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -63,8 +80,8 @@
     14,
     12
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; zeme a region overeny 2026-12-31; poloha (areal) OpenStreetMap contributors (ODbL) 2026-12-31; kontakt https://www.golfanlage-ullersdorf.de/",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.golfanlage-ullersdorf.de/wp-content/uploads/2025/02/Screenshot-Scorekarte-18-Loch.jpg; normy: https://www.golfanlage-ullersdorf.de/wp-content/uploads/2025/02/Vorgabentabelle-AB-1-18-1-1.pdf (overeno 2026-12-31); karta sama uvadi starsi normy 73.4/132 a 75.5/133, plati tabulka klubu; pary a stroke indexy se shoduji s drivejsim zapisem podle CGF; tabulka norem uvadi i zelena odpaliste, jejichz delky karta nema; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "lat": 51.073686,
   "lon": 13.896952,
   "contact": {
@@ -72,5 +89,5 @@
     "phone": "+49 3528 48060",
     "email": "info@golfanlage-ullersdorf.de"
   },
-  "updatedAt": "2026-12-31T19:30:00.000Z"
+  "updatedAt": "2026-12-31T22:34:00.000Z"
 }

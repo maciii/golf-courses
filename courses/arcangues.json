@@ -48,37 +48,93 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 75.4,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 6226
+      "distance": 6226,
+      "ratings": {
+        "men": {
+          "courseRating": 75.4,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 5747
+      "distance": 5747,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.3,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5276
+      "distance": 5276,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 4987
+      "distance": 4987,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 4644
+      "distance": 4644,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdarcangues.com/fr/parcours; delky z popisu jamek na webu, karta je ma u nekterych jamek o par metru jine; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdarcangues.com/fr/parcours; delky z popisu jamek na webu, karta je ma u nekterych jamek o par metru jine; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-d-arcangues (Arcangues; etalonnage 2024, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.43633,
   "lon": -1.52253,
   "region": "Nouvelle-Aquitaine",
@@ -86,11 +142,5 @@
     "web": "https://www.golfdarcangues.com",
     "phone": "+33 5 59 43 10 56",
     "email": "accueil@golfdarcangues.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

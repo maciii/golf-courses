@@ -1,0 +1,62 @@
+{
+  "id": "arcosur-golf",
+  "name": "Arcosur Golf",
+  "club": "Arcosur Golf",
+  "country": "ES",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    13,
+    15,
+    9,
+    17,
+    7,
+    11,
+    3
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 54,
+      "distance": 1484,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 50.6,
+          "slopeRating": 60
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Delky a normy z PDF federace na webu klubu (Hoja de Medicion REC B, Slope-ArcosurGolf.pdf); stroke index podle RFEG https://rfegolf.es/club/arcosur-golf; devet jamek hranych dvakrat, delky a normy za 18 jamek; normy se slope pod 55 format neprijima, vynechany: green muzi 49,2/49; ulozeno rozestaveni B, klub ma na stejnych jamkach i A (1280 m, zeny 49,6/56) a C (1350 m, zeny 49,8/57) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 41.62406,
+  "lon": -0.94624,
+  "region": "Aragón",
+  "contact": {
+    "web": "https://arcosuresgolf.com/",
+    "phone": "+34 876 66 20 20",
+    "email": "admin@arcosuresgolf.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "Slope pod 55 formát nepřijímá, vynechané normy jsou v attribution."
+    }
+  }
+}

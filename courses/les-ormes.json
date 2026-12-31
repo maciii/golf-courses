@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.2,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 5915
+      "distance": 5915,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5624
+      "distance": 5624,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.2,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5170
+      "distance": 5170,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 4920
+      "distance": 4920,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.lesormes.com/golf/le-parcours; udaje z popisu jednotlivych jamek, celkova delka je soucet jamek; CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lesormes.com/golf/le-parcours; udaje z popisu jednotlivych jamek, celkova delka je soucet jamek; CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/les-ormes-golf-resort (Le Chateau; etalonnage 2011, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.49101,
   "lon": -1.72185,
   "region": "Bretagne",

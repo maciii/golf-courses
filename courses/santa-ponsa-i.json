@@ -48,49 +48,90 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 74.6,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 6543
+      "distance": 6543,
+      "ratings": {
+        "men": {
+          "courseRating": 74.6,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 81.8,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72.9,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6219
+      "distance": 6219,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 79.7,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5617
+      "distance": 5617,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 74.3,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5250
+      "distance": 5250,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 133
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-santaponsa.com/wp-content/uploads/2023/04/SP1_SCORECARD-B.pdf; karta uvadi jen slope (bila 133, zluta 131, modra 138, cervena 132), course rating chybi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "lat": 39.5128,
-  "lon": 2.4959,
-  "region": "Islas Baleares",
-  "contact": {
-    "web": "https://golf-santaponsa.com/",
-    "phone": "+34 971 690 211",
-    "email": "golf1@golf-santaponsa.com"
-  },
+  "attribution": "Scorekarta klubu: https://golf-santaponsa.com/wp-content/uploads/2023/04/SP1_SCORECARD-B.pdf; karta uvadi jen slope (bila 133, zluta 131, modra 138, cervena 132), course rating chybi; normy podle RFEG https://rfegolf.es/club/golf-santa-ponsa (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "history": {
     "founded": 1977,
     "architect": "Folco Nardi, Pepe Gancedo",
     "source": "https://golf-santaponsa.com/recorrido/golf-santa-ponsa-i/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub uvadi jen slope"
-    }
+  "region": "Islas Baleares",
+  "lat": 39.5128,
+  "lon": 2.4959,
+  "contact": {
+    "phone": "+34 971 690 211",
+    "email": "golf1@golf-santaponsa.com",
+    "web": "https://golf-santaponsa.com/"
   }
 }

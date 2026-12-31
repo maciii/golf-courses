@@ -56,6 +56,10 @@
         "men": {
           "courseRating": 71.7,
           "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 78,
+          "slopeRating": 135
         }
       }
     },
@@ -70,15 +74,25 @@
         "men": {
           "courseRating": 69.7,
           "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 130
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.9,
+      "slopeRating": 117,
       "par": 73,
       "distance": 5151,
       "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 117
+        },
         "women": {
           "courseRating": 73.5,
           "slopeRating": 126
@@ -93,6 +107,10 @@
       "par": 73,
       "distance": 4751,
       "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 113
+        },
         "women": {
           "courseRating": 71.2,
           "slopeRating": 117
@@ -107,8 +125,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.hardelotgolfclub.com; chybi: CR a SR chybi pro Purple (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hardelotgolfclub.com; chybi: CR a SR chybi pro Purple (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-d-hardelot (Les Pins; etalonnage 2025, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 50.6382,
   "lon": 1.60062,
   "region": "Hauts-de-France",
@@ -125,7 +143,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

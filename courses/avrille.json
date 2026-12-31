@@ -62,8 +62,20 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.8,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 5511
+      "distance": 5511,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
@@ -93,8 +105,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2021/03/carte-de-score-18-trous.png; normu zlutych odpalist nejde na karte spolehlive precist (68.3 nebo 68.8, SR 124), proto chybi; chybi: CR a SR chybi pro Yellow (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2021/03/carte-de-score-18-trous.png; normu zlutych odpalist nejde na karte spolehlive precist (68.3 nebo 68.8, SR 124), proto chybi; chybi: CR a SR chybi pro Yellow (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-angers-la-perriere (Avrillé; etalonnage 2010, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.510776,
   "lon": -0.576321,
   "region": "Pays de la Loire",
@@ -102,12 +114,5 @@
     "web": "https://bluegreen.fr/angerslaperriere/",
     "phone": "+33 2 41 69 22 50",
     "email": "avrille@bluegreen.fr"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "zluta odpaliste: CR na karte necitelne"
-    }
   }
 }

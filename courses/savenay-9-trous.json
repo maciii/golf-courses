@@ -15,23 +15,60 @@
     3,
     3
   ],
+  "strokeIndex": [
+    17,
+    11,
+    7,
+    5,
+    1,
+    9,
+    15,
+    3,
+    13
+  ],
   "tees": [
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 30,
-      "distance": 1260
+      "courseRating": 53.2,
+      "slopeRating": 80,
+      "par": 60,
+      "distance": 2520,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 53.2,
+          "slopeRating": 80
+        },
+        "women": {
+          "courseRating": 55.4,
+          "slopeRating": 80
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 30,
-      "distance": 1107
+      "courseRating": 53.5,
+      "slopeRating": 80,
+      "par": 60,
+      "distance": 2214,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.4,
+          "slopeRating": 80
+        },
+        "women": {
+          "courseRating": 53.5,
+          "slopeRating": 80
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/10/SAVENAY-PITCH-VERSO-e1602770493903.jpg; karta uvadi i pitch & putt s deviti tripary a 600 m; delka je soucet jamek, karta tiskne Red 1108 m; chybi: stroke index na karte nejsou, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/10/SAVENAY-PITCH-VERSO-e1602770493903.jpg; karta uvadi i pitch & putt s deviti tripary a 600 m; delka je soucet jamek, karta tiskne Red 1108 m; chybi: stroke index na karte nejsou, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-savenay (Compact Savenay, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.364685,
   "lon": -1.919098,
   "region": "Pays de la Loire",
@@ -39,15 +76,5 @@
     "web": "https://bluegreen.fr/savenay/",
     "phone": "+33 2 40 56 88 05",
     "email": "savenay@bluegreen.fr"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

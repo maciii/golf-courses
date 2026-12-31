@@ -51,7 +51,17 @@
       "courseRating": 71.8,
       "slopeRating": 137,
       "par": 72,
-      "distance": 5957
+      "distance": 5957,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +69,17 @@
       "courseRating": 70.9,
       "slopeRating": 136,
       "par": 72,
-      "distance": 5780
+      "distance": 5780,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "blue",
@@ -79,18 +99,25 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfcampano.es/recorrido/; web u norem neuvadi, pro ktere pohlavi plati (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "lat": 36.3527,
-  "lon": -6.10957,
-  "region": "Andalucía",
-  "contact": {
-    "web": "https://golfcampano.es/",
-    "phone": "+34 956 49 30 81",
-    "email": "reservas@golfcampano.com"
-  },
+  "attribution": "Scorekarta klubu: https://golfcampano.es/recorrido/; web u norem neuvadi, pro ktere pohlavi plati; normy podle RFEG https://rfegolf.es/club/club-de-golf-campano (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "history": {
     "architect": "Robert Trent Jones Sr.",
     "source": "https://golfcampano.es/recorrido/"
+  },
+  "region": "Andalucía",
+  "lat": 36.3527,
+  "lon": -6.10957,
+  "contact": {
+    "phone": "+34 956 49 30 81",
+    "email": "reservas@golfcampano.com",
+    "web": "https://golfcampano.es/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "Bez normy zůstávají odpaliště, kde se délka klubu a svazu liší o víc než 1,5 %: blue, red."
+    }
   }
 }

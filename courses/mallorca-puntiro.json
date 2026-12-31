@@ -28,34 +28,74 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.7,
-      "slopeRating": 128,
+      "courseRating": 72.5,
+      "slopeRating": 135,
       "par": 71,
-      "distance": 6027
+      "distance": 6027,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69.1,
-      "slopeRating": 127,
+      "courseRating": 69.7,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 5546
+      "distance": 5546,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.2,
+      "courseRating": 72.6,
       "slopeRating": 131,
       "par": 71,
-      "distance": 5074
+      "distance": 5074,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.7,
-      "slopeRating": 126,
+      "courseRating": 69.1,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 4530
+      "distance": 4530,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,10 +118,15 @@
     15,
     4
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "source": "manual",
+  "attribution": "Scorekarta klubu SCORE-CARD-PUNTIRO-2025.pdf (t-golf.club), shodna s RFEG https://rfegolf.es/club/t-golf-palma (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Islas Baleares",
   "lat": 39.5860281,
   "lon": 2.7858276,
-  "region": "Islas Baleares"
+  "contact": {
+    "web": "https://t-golf.club/palma/golf-course/",
+    "phone": "+34 971 79 73 30",
+    "email": "palma@t-golf.club"
+  }
 }

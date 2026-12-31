@@ -31,37 +31,82 @@
       "id": "white",
       "name": "White",
       "courseRating": 68.1,
+      "slopeRating": 124,
       "par": 70,
       "distance": 5270,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 66.1,
+      "slopeRating": 116,
       "par": 70,
       "distance": 4840,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 63.8,
+      "slopeRating": 111,
       "par": 70,
       "distance": 4370,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "courseRating": 65.5,
+      "slopeRating": 113,
       "par": 70,
       "distance": 3970,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 107
+        },
+        "women": {
+          "courseRating": 65.5,
+          "slopeRating": 113
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/GUJAN-MESTRAS-9T-VERSO.jpg; normy odpovidaji 18 jamkam, damske CR z modrych odpalist je 68.2; chybi: karta uvadi jen CR, SR ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/07/GUJAN-MESTRAS-9T-VERSO.jpg; normy odpovidaji 18 jamkam, damske CR z modrych odpalist je 68.2; chybi: karta uvadi jen CR, SR ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-gujan-mestras (Les Pins; etalonnage 2006, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 44.60637,
   "lon": -1.09102,
   "region": "Nouvelle-Aquitaine",
@@ -69,12 +114,5 @@
     "web": "https://bluegreen.fr/gujan/",
     "phone": "+33 5 57 52 73 73",
     "email": "gujan@bluegreen.fr"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "karta uvadi jen CR, SR ne"
-    }
   }
 }

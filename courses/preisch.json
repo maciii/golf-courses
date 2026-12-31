@@ -59,22 +59,238 @@
     {
       "id": "france",
       "name": "France",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.1,
+          "slopeRating": 128,
+          "par": 36,
+          "distance": 3235,
+          "ratings": {
+            "men": {
+              "courseRating": 37.1,
+              "slopeRating": 128
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.1,
+          "slopeRating": 126,
+          "par": 36,
+          "distance": 3039,
+          "ratings": {
+            "men": {
+              "courseRating": 36.1,
+              "slopeRating": 126
+            },
+            "women": {
+              "courseRating": 39.2,
+              "slopeRating": 134
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.8,
+          "slopeRating": 118,
+          "par": 36,
+          "distance": 2776,
+          "ratings": {
+            "men": {
+              "courseRating": 34.8,
+              "slopeRating": 118
+            },
+            "women": {
+              "courseRating": 37.6,
+              "slopeRating": 126
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.1,
+          "slopeRating": 122,
+          "par": 36,
+          "distance": 2570,
+          "ratings": {
+            "men": {
+              "courseRating": 33.8,
+              "slopeRating": 116
+            },
+            "women": {
+              "courseRating": 36.1,
+              "slopeRating": 122
+            }
+          }
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 36,
+          "distance": 1140
+        }
+      ]
     },
     {
       "id": "luxembourg",
       "name": "Luxembourg",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 37.1,
+          "slopeRating": 130,
+          "par": 36,
+          "distance": 3221,
+          "ratings": {
+            "men": {
+              "courseRating": 37.1,
+              "slopeRating": 130
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 36.2,
+          "slopeRating": 128,
+          "par": 36,
+          "distance": 3051,
+          "ratings": {
+            "men": {
+              "courseRating": 36.2,
+              "slopeRating": 128
+            },
+            "women": {
+              "courseRating": 39.2,
+              "slopeRating": 142
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.9,
+          "slopeRating": 122,
+          "par": 36,
+          "distance": 2769,
+          "ratings": {
+            "men": {
+              "courseRating": 34.9,
+              "slopeRating": 122
+            },
+            "women": {
+              "courseRating": 37.6,
+              "slopeRating": 132
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36,
+          "slopeRating": 122,
+          "par": 36,
+          "distance": 2528,
+          "ratings": {
+            "men": {
+              "courseRating": 33.6,
+              "slopeRating": 116
+            },
+            "women": {
+              "courseRating": 36,
+              "slopeRating": 122
+            }
+          }
+        }
+      ]
     },
     {
       "id": "allemagne",
       "name": "Allemagne",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.4,
+          "slopeRating": 136,
+          "par": 36,
+          "distance": 2991,
+          "ratings": {
+            "men": {
+              "courseRating": 36.4,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.5,
+          "slopeRating": 124,
+          "par": 36,
+          "distance": 2821,
+          "ratings": {
+            "men": {
+              "courseRating": 35.5,
+              "slopeRating": 124
+            },
+            "women": {
+              "courseRating": 38.4,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 34.3,
+          "slopeRating": 120,
+          "par": 36,
+          "distance": 2584,
+          "ratings": {
+            "men": {
+              "courseRating": 34.3,
+              "slopeRating": 120
+            },
+            "women": {
+              "courseRating": 37,
+              "slopeRating": 132
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.1,
+          "slopeRating": 126,
+          "par": 36,
+          "distance": 2463,
+          "ratings": {
+            "men": {
+              "courseRating": 33.8,
+              "slopeRating": 118
+            },
+            "women": {
+              "courseRating": 36.1,
+              "slopeRating": 126
+            }
+          }
+        }
+      ]
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-de-preisch.com/fr/parcours/parcours-allemagne; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-de-preisch.com/fr/parcours/parcours-allemagne; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy devitek z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-preisch (Allemagne-Luxembourg, France - Luxembourg; etalonnage 2009, SR devitky je dvojnasobek pulky z karty, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.504007,
   "lon": 6.226283,
   "region": "Grand Est",
@@ -85,10 +301,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     }

@@ -48,47 +48,89 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.8,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5703
+      "distance": 5703,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.1,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5332
+      "distance": 5332,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.2,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4795
+      "distance": 4795,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.1,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 4358
+      "distance": 4358,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://azatagolf.com/; karta 2026/10; normy CR/SR neprevzate (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "lat": 36.42447,
-  "lon": -5.20189,
-  "region": "Andalucía",
-  "contact": {
-    "web": "https://azatagolf.com/",
-    "phone": "+34 952 11 83 73",
-    "email": "reservas@azatagolf.com"
-  },
+  "attribution": "Scorekarta klubu: https://azatagolf.com/; karta 2026/10; normy podle RFEG https://rfegolf.es/club/azata-golf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "history": {
     "architect": "Sterling & Martin",
     "source": "https://azatagolf.com/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "region": "Andalucía",
+  "lat": 36.42447,
+  "lon": -5.20189,
+  "contact": {
+    "phone": "+34 952 11 83 73",
+    "email": "reservas@azatagolf.com",
+    "web": "https://azatagolf.com/"
   }
 }

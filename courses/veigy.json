@@ -30,25 +30,64 @@
     {
       "id": "white",
       "name": "White",
-      "par": 28,
-      "distance": 1014
+      "courseRating": 51.4,
+      "slopeRating": 90,
+      "par": 56,
+      "distance": 2028,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.4,
+          "slopeRating": 90
+        },
+        "women": {
+          "courseRating": 52.4,
+          "slopeRating": 90
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 28,
-      "distance": 995
+      "courseRating": 50.2,
+      "slopeRating": 90,
+      "par": 56,
+      "distance": 1990,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 50.2,
+          "slopeRating": 90
+        },
+        "women": {
+          "courseRating": 52.2,
+          "slopeRating": 90
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 28,
-      "distance": 923
+      "courseRating": 51.2,
+      "slopeRating": 90,
+      "par": 56,
+      "distance": 1846,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 49.4,
+          "slopeRating": 90
+        },
+        "women": {
+          "courseRating": 51.2,
+          "slopeRating": 90
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdeveigy.com/_files/ugd/91517d_2e9289f8c41e48c49dbd084742831838.pdf; delka je soucet jamek, karta tiskne White 1020 m; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdeveigy.com/_files/ugd/91517d_2e9289f8c41e48c49dbd084742831838.pdf; delka je soucet jamek, karta tiskne White 1020 m; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/ceg-du-leman (Compact du Léman, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 46.27701,
   "lon": 6.24938,
   "region": "Auvergne-Rhône-Alpes",
@@ -56,11 +95,5 @@
     "web": "https://www.golfdeveigy.com",
     "phone": "+33 4 50 94 99 52",
     "email": "infoceg@orange.fr"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -48,32 +48,92 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 142,
       "par": 71,
-      "distance": 5772
+      "distance": 5772,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 142
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.1,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 5276
+      "distance": 5276,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.6,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4963
+      "distance": 4963,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.7,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 4504
+      "distance": 4504,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 63.6,
+      "slopeRating": 113,
       "par": 71,
-      "distance": 4201
+      "distance": 4201,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "orange",
@@ -83,8 +143,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-bouleaux.fr/fr/parcours/parcours; tabulky jamek na webu, delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-bouleaux.fr/fr/parcours/parcours; tabulky jamek na webu, delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-des-bouleaux (Les Bouleaux; etalonnage 2009, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.77682,
   "lon": 7.22093,
   "region": "Grand Est",
@@ -96,7 +156,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

@@ -56,6 +56,10 @@
         "men": {
           "courseRating": 71.4,
           "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 146
         }
       }
     },
@@ -70,15 +74,25 @@
         "men": {
           "courseRating": 68.7,
           "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 139
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.3,
+      "slopeRating": 123,
       "par": 71,
       "distance": 4786,
       "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 123
+        },
         "women": {
           "courseRating": 71.4,
           "slopeRating": 131
@@ -93,6 +107,10 @@
       "par": 71,
       "distance": 4387,
       "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 119
+        },
         "women": {
           "courseRating": 68.8,
           "slopeRating": 123
@@ -107,8 +125,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfgrandebastide.com/wp-content/uploads/sites/11/2026/06/Carte-de-score-2026.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); oranzova ma na karte normu 54/100 bez pohlavi, neni zapsana; chybi: CR a SR chybi pro Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfgrandebastide.com/wp-content/uploads/sites/11/2026/06/Carte-de-score-2026.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); oranzova ma na karte normu 54/100 bez pohlavi, neni zapsana; chybi: CR a SR chybi pro Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-la-grande-bastide (Grande Bastide; etalonnage 2023, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.66233,
   "lon": 6.98128,
   "region": "Provence-Alpes-Côte-d'Azur",
@@ -121,7 +139,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

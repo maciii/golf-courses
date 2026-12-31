@@ -15,23 +15,69 @@
     4,
     4,
     5,
+    4,
+    5,
     3,
     4,
     4,
     4,
-    4,
-    5,
     3,
     4
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.6,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6210,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 72.1,
+      "courseRating": 72.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5960,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 78.1,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.3,
       "slopeRating": 129,
       "par": 72,
-      "distance": 5960
+      "distance": 5547,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "red",
@@ -39,7 +85,19 @@
       "courseRating": 72.6,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5122
+      "distance": 5122,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "par": 72,
+      "distance": 4390
     }
   ],
   "strokeIndex": [
@@ -53,17 +111,30 @@
     2,
     4,
     5,
+    1,
+    12,
     11,
     9,
     7,
     13,
-    1,
-    12,
     6,
     3
   ],
-  "lat": 36.699944,
-  "lon": 4.530944,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta klubu tarjeta-recorrido-2024.png (guadalhorce.com); normy bilych, zlutych a modrych https://rfegolf.es/club/real-guadalhorce-club-de-golf; u cervenych a ruzovych jsou delky klubu o 3 a 5 % vetsi nez v registru, proto cervena norma zen z drivejsi scorekarty CGF a ruzova bez normy (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "lat": 36.69937,
+  "lon": -4.52879,
+  "region": "Andalucía",
+  "contact": {
+    "web": "https://guadalhorce.com/",
+    "email": "reservas@guadalhorce.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "Růžová odpaliště nemají normu, u červených chybí norma pro muže."
+    }
+  }
 }

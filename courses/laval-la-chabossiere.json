@@ -48,32 +48,88 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.4,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 5957
+      "distance": 5957,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5545
+      "distance": 5545,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.3,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5083
+      "distance": 5083,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 4732
+      "distance": 4732,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 63.3,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 4177
+      "distance": 4177,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "orange",
@@ -83,8 +139,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdelaval.fr/parcours_chabossiere/; delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdelaval.fr/parcours_chabossiere/; delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-du-pays-de-laval (Chabossière; etalonnage 2024, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.11702,
   "lon": -0.76154,
   "region": "Pays de la Loire",
@@ -96,7 +152,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

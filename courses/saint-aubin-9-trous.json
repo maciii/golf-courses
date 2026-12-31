@@ -15,23 +15,60 @@
     4,
     3
   ],
+  "strokeIndex": [
+    15,
+    11,
+    1,
+    7,
+    3,
+    9,
+    17,
+    5,
+    13
+  ],
   "tees": [
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 32,
-      "distance": 1787
+      "courseRating": 60,
+      "slopeRating": 97,
+      "par": 64,
+      "distance": 3574,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 97
+        },
+        "women": {
+          "courseRating": 61.8,
+          "slopeRating": 99
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 32,
-      "distance": 1568
+      "courseRating": 59.4,
+      "slopeRating": 94,
+      "par": 64,
+      "distance": 3136,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 58.6,
+          "slopeRating": 93
+        },
+        "women": {
+          "courseRating": 59.4,
+          "slopeRating": 94
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2025/05/SAINT-AUBIN-9T-VERSO-1.jpg; chybi: stroke index na karte nejsou, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2025/05/SAINT-AUBIN-9T-VERSO-1.jpg; chybi: stroke index na karte nejsou, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-saint-aubin (Les Bouleaux; etalonnage 2016, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.717821,
   "lon": 2.141357,
   "region": "Île-de-France",
@@ -39,15 +76,5 @@
     "web": "https://bluegreen.fr/saint-aubin/",
     "phone": "+33 1 69 41 25 19",
     "email": "st.aubin@bluegreen.fr"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

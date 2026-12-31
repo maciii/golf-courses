@@ -31,14 +31,34 @@
     {
       "id": "white",
       "name": "White",
-      "par": 33,
-      "distance": 2253
+      "courseRating": 65.8,
+      "slopeRating": 123,
+      "par": 66,
+      "distance": 4506,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 123,
+          "par": 66
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2113
+      "courseRating": 68.4,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 4226,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
     },
     {
       "id": "yellow",
@@ -63,17 +83,11 @@
   "lat": 55.06787,
   "lon": -4.14712,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://newgallowaygolfclub.com/golf-course/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; poradi barev podle ikon na webu; stroke index je uveden jen jednou, bez rozliseni pohlavi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://newgallowaygolfclub.com/golf-course/ (overeno 2026-12-31); poradi barev podle ikon na webu; stroke index je uveden jen jednou, bez rozliseni pohlavi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://newgallowaygolfclub.com/wp-content/uploads/2026/10/Course-Handicap-Men-741x1024-1.jpg (2026-12-31); norma, par a delka odpaliste jsou za dve kola",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "contact": {
     "web": "https://newgallowaygolfclub.com",
     "phone": "+44 1644 420737",
     "email": "secretary@newgallowaygolfclub.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

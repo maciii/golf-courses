@@ -30,31 +30,83 @@
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2691
+      "courseRating": 70,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5382,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 35,
-      "distance": 2535
+      "courseRating": 68,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5070,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2393
+      "courseRating": 66.6,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 4786,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2167
+      "courseRating": 68.5,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 4334,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-las-martines/; chybi: delky jednotlivych jamek klub neuvadi, jen celkove, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-las-martines/; chybi: delky jednotlivych jamek klub neuvadi, jen celkove, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/ugolf-las-martines (Martines; etalonnage 1996, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 43.637434,
   "lon": 1.106764,
   "region": "Occitanie",
@@ -62,11 +114,5 @@
     "web": "https://jouer.golf/golf/ugolf-las-martines/",
     "phone": "+33 5 62 07 27 12",
     "email": "contact.lasmartines@ugolf.eu"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

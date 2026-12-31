@@ -50,12 +50,78 @@
       "id": "championship",
       "name": "Championship",
       "par": 71
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 74.5,
+      "slopeRating": 136,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.6,
+      "slopeRating": 133,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 131,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 131,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.1,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 126,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 126,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 134,
+          "par": 71
+        }
+      }
     }
   ],
   "lat": 56.2862,
   "lon": -3.12069,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://ladybankgolf.co.uk/about-us/the-course/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; delky jamek jsou na webu nulove, klub uvadi jen celkem 6821 yardu; treti rada stroke indexu nema uvedeno, komu patri, proto neni zapsana; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://ladybankgolf.co.uk/about-us/the-course/ (overeno 2026-12-31); delky jamek jsou na webu nulove, klub uvadi jen celkem 6821 yardu; treti rada stroke indexu nema uvedeno, komu patri, proto neni zapsana; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://ladybankgolf.co.uk/wp-content/uploads/2025/10/Ladybank-GC-MEN-Course-Slope-Rating.pdf (2026-12-31); delky odpalist Green, White, Blue, Red klub neuvadi",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "contact": {
     "web": "https://ladybankgolf.co.uk",
@@ -68,10 +134,6 @@
     "source": "https://ladybankgolf.co.uk/about-us/the-course/"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "distance": {
       "checked": "2026-12-31",
       "reason": "not-published",

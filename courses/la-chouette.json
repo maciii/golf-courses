@@ -48,31 +48,75 @@
     {
       "id": "rep-1",
       "name": "Repère 1",
+      "courseRating": 74.3,
+      "slopeRating": 143,
       "par": 72,
-      "distance": 6116
+      "distance": 6116,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "rep-2",
       "name": "Repère 2",
+      "courseRating": 71.8,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5671
+      "distance": 5671,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 149
+        }
+      }
     },
     {
       "id": "rep-3",
       "name": "Repère 3",
+      "courseRating": 69.7,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5256
+      "distance": 5256,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "rep-4",
       "name": "Repère 4",
+      "courseRating": 67.8,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 4867
+      "distance": 4867,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdelachouette.com/fr/parcours/parcours; barvy odpalist stranka textem neuvadi, serazeno od nejdelsich; dve nejdelsi rady jsou stejne; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdelachouette.com/fr/parcours/parcours; barvy odpalist stranka textem neuvadi, serazeno od nejdelsich; dve nejdelsi rady jsou stejne; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-du-chateau-de-la-chouette (Château de la Chouette; etalonnage 1998, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 49.02504,
   "lon": 1.88394,
   "region": "Île-de-France",
@@ -80,11 +124,5 @@
     "web": "https://golfdelachouette.com",
     "phone": "+33 1 30 91 23 91",
     "email": "accueil@golfdelachouette.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

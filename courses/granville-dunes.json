@@ -30,31 +30,83 @@
     {
       "id": "white",
       "name": "White",
-      "par": 33,
-      "distance": 2219
+      "courseRating": 64.8,
+      "slopeRating": 108,
+      "par": 66,
+      "distance": 4438,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 33,
-      "distance": 2066
+      "courseRating": 63,
+      "slopeRating": 105,
+      "par": 66,
+      "distance": 4132,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 110
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 33,
-      "distance": 1984
+      "courseRating": 62,
+      "slopeRating": 104,
+      "par": 66,
+      "distance": 3968,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62,
+          "slopeRating": 104
+        },
+        "women": {
+          "courseRating": 65.6,
+          "slopeRating": 108
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 33,
-      "distance": 1883
+      "courseRating": 64.6,
+      "slopeRating": 108,
+      "par": 66,
+      "distance": 3766,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61,
+          "slopeRating": 102
+        },
+        "women": {
+          "courseRating": 64.6,
+          "slopeRating": 108
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdegranville.com/models/golfcourse/assets/c//cfee23d7eb856_carte-9-trous.jpg; chybi: SR na karte (51 az 54) je mimo platny rozsah, normy proto nejsou zapsane (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdegranville.com/models/golfcourse/assets/c//cfee23d7eb856_carte-9-trous.jpg; chybi: SR na karte (51 az 54) je mimo platny rozsah, normy proto nejsou zapsane (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-granville-baie-st-michel (Les Dunes; etalonnage 2015, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.87092,
   "lon": -1.56662,
   "region": "Normandie",
@@ -62,12 +114,5 @@
     "web": "https://golfdegranville.com",
     "phone": "+33 2 33 50 23 06",
     "email": "contact@golfdegranville.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "SR na karte (51 az 54) je mimo platny rozsah, normy proto nejsou zapsane"
-    }
   }
 }

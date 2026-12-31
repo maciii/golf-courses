@@ -30,31 +30,83 @@
     {
       "id": "white",
       "name": "White",
-      "par": 27,
-      "distance": 1388
+      "courseRating": 57.9,
+      "slopeRating": 91,
+      "par": 54,
+      "distance": 2776,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 57.9,
+          "slopeRating": 91
+        },
+        "women": {
+          "courseRating": 57.9,
+          "slopeRating": 91
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 27,
-      "distance": 1208
+      "courseRating": 56.2,
+      "slopeRating": 85,
+      "par": 54,
+      "distance": 2416,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 56.2,
+          "slopeRating": 85
+        },
+        "women": {
+          "courseRating": 56.2,
+          "slopeRating": 85
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 27,
-      "distance": 1047
+      "courseRating": 54.6,
+      "slopeRating": 87,
+      "par": 54,
+      "distance": 2094,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 54.6,
+          "slopeRating": 87
+        },
+        "women": {
+          "courseRating": 54.6,
+          "slopeRating": 87
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 27,
-      "distance": 968
+      "courseRating": 54,
+      "slopeRating": 85,
+      "par": 54,
+      "distance": 1936,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 54,
+          "slopeRating": 85
+        },
+        "women": {
+          "courseRating": 54,
+          "slopeRating": 85
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdecourchevel.com/wp-content/uploads/2021/01/Carte-de-score-Golf-Club-de-Courchevel.pdf; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdecourchevel.com/wp-content/uploads/2021/01/Carte-de-score-Golf-Club-de-Courchevel.pdf; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-de-courchevel (Courchevel; etalonnage 2021, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 45.40633,
   "lon": 6.62896,
   "region": "Auvergne-Rhône-Alpes",
@@ -62,11 +114,5 @@
     "web": "https://www.golfdecourchevel.com",
     "phone": "+33 4 79 08 17 00",
     "email": "info@golfdecourchevel.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -24,42 +24,126 @@
     3,
     4
   ],
+  "strokeIndex": [
+    11,
+    15,
+    5,
+    7,
+    13,
+    17,
+    1,
+    10,
+    3,
+    9,
+    8,
+    4,
+    14,
+    18,
+    12,
+    2,
+    16,
+    6
+  ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.6,
+      "slopeRating": 144,
       "par": 72,
-      "distance": 6339
+      "distance": 6339,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.8,
+      "slopeRating": 144,
       "par": 72,
-      "distance": 6010
+      "distance": 6010,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.1,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5691
+      "distance": 5691,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 147
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.4,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5133
+      "distance": 5133,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.7,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 4791
+      "distance": 4791,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 59.8,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 3725
+      "distance": 3725,
+      "ratings": {
+        "men": {
+          "courseRating": 59.8,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 64,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "orange",
@@ -69,8 +153,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdesvolcans.fr/les-bruyeres-18-trous/; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdesvolcans.fr/les-bruyeres-18-trous/; chybi: stroke index klub na webu neuvadi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-des-volcans (Les Bruyères; etalonnage 2013, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 45.78661,
   "lon": 2.99035,
   "region": "Auvergne-Rhône-Alpes",
@@ -80,13 +164,10 @@
     "email": "accueil@golfdesvolcans.fr"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

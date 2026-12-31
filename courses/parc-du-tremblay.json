@@ -1,0 +1,74 @@
+{
+  "id": "parc-du-tremblay",
+  "name": "Parc du Tremblay",
+  "club": "Golf du Parc du Tremblay",
+  "country": "FR",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    13,
+    17,
+    7,
+    5,
+    11,
+    1
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 49.5,
+      "slopeRating": 80,
+      "par": 54,
+      "distance": 1856,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 49.5,
+          "slopeRating": 80
+        },
+        "women": {
+          "courseRating": 51.3,
+          "slopeRating": 80
+        }
+      }
+    },
+    {
+      "id": "pitch-and-putt",
+      "name": "Pitch And Putt",
+      "par": 27,
+      "distance": 590
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-du-parc-du-tremblay (Parc Compact; etalonnage 1999); chybi: CR a SR pro Pitch And Putt (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 48.82286,
+  "lon": 2.48574,
+  "region": "Île-de-France",
+  "contact": {
+    "web": "http://www.golf-parc-tremblay.com",
+    "phone": "+33 1 48 83 36 00",
+    "email": "golfduparcdutremblay@vert-marine.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "svaz uvadi jen pausalni CR 54"
+    }
+  }
+}

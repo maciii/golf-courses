@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.5,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 6060
+      "distance": 6060,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.7,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5694
+      "distance": 5694,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.1,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5130
+      "distance": 5130,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 4920
+      "distance": 4920,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-prunevelle.com/parcours; udaje z popisu jednotlivych jamek, celkova delka je soucet jamek; na jamce 6 ma cervena uvedeno vic (393 m) nez modra (350 m), mozna prohozeno, ponechano podle klubu; CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-prunevelle.com/parcours; udaje z popisu jednotlivych jamek, celkova delka je soucet jamek; na jamce 6 ma cervena uvedeno vic (393 m) nez modra (350 m), mozna prohozeno, ponechano podle klubu; CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-prunevelle (Prunevelle; etalonnage 2019, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.46219,
   "lon": 6.73911,
   "region": "Bourgogne-Franche-Comté",

@@ -48,43 +48,85 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.2,
+      "slopeRating": 146,
       "par": 72,
-      "distance": 6118
+      "distance": 6118,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 146
+        },
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 147
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.9,
+      "slopeRating": 143,
       "par": 72,
-      "distance": 5880
+      "distance": 5880,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 143
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5363
+      "distance": 5363,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.0,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 4906
+      "distance": 4906,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://herculesgolf.com/el-campo/; pary, stroke index a delky z planku jednotlivych jamek; odpaliste klub znaci cisly 61, 58, 53, 49; chybi normy CR/SR, klub je na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://herculesgolf.com/el-campo/; pary, stroke index a delky z planku jednotlivych jamek; odpaliste klub znaci cisly 61, 58, 53, 49; normy podle RFEG https://rfegolf.es/club/hercules-club-de-golf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "region": "Galicia",
   "lat": 43.26904,
   "lon": -8.52112,
-  "region": "Galicia",
   "contact": {
-    "web": "https://herculesgolf.com/",
     "phone": "+34 981 64 25 45",
-    "email": "info@herculesgolf.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+    "email": "info@herculesgolf.com",
+    "web": "https://herculesgolf.com/"
   }
 }

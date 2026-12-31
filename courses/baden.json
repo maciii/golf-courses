@@ -51,7 +51,13 @@
       "courseRating": 71.9,
       "slopeRating": 135,
       "par": 72,
-      "distance": 6007
+      "distance": 6007,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 70.5,
       "slopeRating": 134,
       "par": 72,
-      "distance": 5757
+      "distance": 5757,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,18 +83,40 @@
       "courseRating": 67.9,
       "slopeRating": 129,
       "par": 72,
-      "distance": 5244
+      "distance": 5244,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5067
+      "distance": 5067,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 132
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/09/BADEN-18T-VERSO.jpg; karta radi modra a cervena odpaliste k damam, vyse CR ale odpovida panske norme; delka je soucet jamek, karta tiskne Blue 5240 m; chybi: CR a SR chybi pro Red (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/09/BADEN-18T-VERSO.jpg; karta radi modra a cervena odpaliste k damam, vyse CR ale odpovida panske norme; delka je soucet jamek, karta tiskne Blue 5240 m; chybi: CR a SR chybi pro Red (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-baden (Baden; etalonnage 2012, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.621707,
   "lon": -2.936219,
   "region": "Bretagne",
@@ -86,15 +124,5 @@
     "web": "https://bluegreen.fr/baden/",
     "phone": "+33 2 97 57 18 96",
     "email": "baden@bluegreen.fr"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratingsSex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

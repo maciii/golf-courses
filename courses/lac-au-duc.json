@@ -54,16 +54,26 @@
         "men": {
           "courseRating": 70.2,
           "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 139
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.4,
+      "slopeRating": 127,
       "par": 72,
       "distance": 4886,
       "holeCount": 18,
       "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 127
+        },
         "women": {
           "courseRating": 71.3,
           "slopeRating": 129
@@ -79,6 +89,10 @@
       "distance": 4748,
       "holeCount": 18,
       "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 126
+        },
         "women": {
           "courseRating": 70.7,
           "slopeRating": 126
@@ -88,8 +102,21 @@
     {
       "id": "purple",
       "name": "Purple",
-      "par": 36,
-      "distance": 2137
+      "courseRating": 63.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4274,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "orange",
@@ -99,8 +126,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/10/LAC-AU-DUC-18-T-VERSO.jpg; devitka, karta ji pro 18 jamek opakuje a normy plati pro 18 jamek; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/10/LAC-AU-DUC-18-T-VERSO.jpg; devitka, karta ji pro 18 jamek opakuje a normy plati pro 18 jamek; chybi: CR a SR chybi pro Purple, Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-lac-au-duc-ploermel (Lac au Duc; etalonnage 2010, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.94882,
   "lon": -2.409615,
   "region": "Bretagne",
@@ -112,7 +139,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     }
   }
 }

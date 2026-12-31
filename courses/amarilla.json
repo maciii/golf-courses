@@ -26,12 +26,58 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5979,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
       "id": "men",
-      "name": "Men",
+      "name": "Yellow",
       "courseRating": 70,
       "slopeRating": 121,
       "par": 71,
-      "distance": 5587
+      "distance": 5588,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 4856,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -54,8 +100,15 @@
     13,
     15
   ],
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/amarilla-golf-club; karta na webu klubu nenalezena (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
   "lat": 28.033832,
   "lon": -16.616109,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "region": "Canarias",
+  "contact": {
+    "web": "https://www.amarillagolf.es/",
+    "phone": "+34 922 73 03 19",
+    "email": "info@amarillagolf.es"
+  }
 }

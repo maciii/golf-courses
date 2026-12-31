@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5973
+      "distance": 5973,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.5,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5737
+      "distance": 5737,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.2,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5075
+      "distance": 5075,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 4889
+      "distance": 4889,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-dijon.fr/parcours-grands-crus-18-trous/; udaje z planku jednotlivych jamek, celkova delka je soucet jamek; text stranky uvadi stroke index zvlast pro kazdou devitku; CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-dijon.fr/parcours-grands-crus-18-trous/; udaje z planku jednotlivych jamek, celkova delka je soucet jamek; text stranky uvadi stroke index zvlast pro kazdou devitku; CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/country-club-dijon-bourgogne (Vert; etalonnage 2008, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.41122,
   "lon": 5.05575,
   "region": "Bourgogne-Franche-Comté",

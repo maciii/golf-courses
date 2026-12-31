@@ -48,31 +48,71 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.1,
+      "slopeRating": 143,
       "par": 72,
-      "distance": 6117
+      "distance": 6117,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.6,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 5825
+      "distance": 5825,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.8,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5125
+      "distance": 5125,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4828
+      "distance": 4828,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-domaine-de-cice-blossac/; chybi: delky jednotlivych jamek klub neuvadi, jen celkove, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://jouer.golf/golf/ugolf-domaine-de-cice-blossac/; chybi: delky jednotlivych jamek klub neuvadi, jen celkove, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/exclusiv-golf-de-cice-blossac (Cice Blossac - Old; etalonnage 2013, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.034841,
   "lon": -1.764672,
   "region": "Bretagne",
@@ -80,11 +120,5 @@
     "web": "https://jouer.golf/golf/ugolf-domaine-de-cice-blossac/",
     "phone": "+33 2 99 52 79 79",
     "email": "contact.cice@ugolf.eu"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

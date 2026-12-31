@@ -24,50 +24,108 @@
     3,
     5
   ],
+  "strokeIndex": [
+    13,
+    15,
+    11,
+    5,
+    9,
+    17,
+    3,
+    1,
+    7,
+    16,
+    12,
+    6,
+    18,
+    10,
+    2,
+    14,
+    8,
+    4
+  ],
   "tees": [
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67.1,
+      "slopeRating": 132,
       "par": 69,
-      "distance": 5011
+      "distance": 5011,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 65.9,
+      "slopeRating": 132,
       "par": 69,
-      "distance": 4791
+      "distance": 4791,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 64,
+      "slopeRating": 134,
       "par": 69,
-      "distance": 4396
+      "distance": 4396,
+      "ratings": {
+        "men": {
+          "courseRating": 64,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 66.8,
+      "slopeRating": 140,
       "par": 69,
-      "distance": 4142
+      "distance": 4142,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 140
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-lacannecy.com/parcours/trou-01/; stranky jamek, delka je soucet jamek; chybi: stroke index klub uvadi hodnotu 4 u jamek 12 a 18 a 6 chybi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-lacannecy.com/parcours/trou-01/; stranky jamek, delka je soucet jamek; chybi: stroke index klub uvadi hodnotu 4 u jamek 12 a 18 a 6 chybi, CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (SI, normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-du-lac-d-annecy (Lac et Tournette; etalonnage 2016, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 45.850212,
   "lon": 6.1977,
   "region": "Auvergne-Rhône-Alpes",
   "contact": {
     "web": "https://www.golf-lacannecy.com",
     "phone": "+33 4 50 60 12 89"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unclear"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -30,41 +30,87 @@
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2735
+      "courseRating": 69.2,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5470,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 35,
-      "distance": 2575
+      "courseRating": 67.5,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 5150,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2315
+      "courseRating": 64.9,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 4630,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 121
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2040
+      "courseRating": 66.3,
+      "slopeRating": 112,
+      "par": 70,
+      "distance": 4080,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.2,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 112
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfruralcorreze.wixsite.com/golfchammet/parcours-9-trous; delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfruralcorreze.wixsite.com/golfchammet/parcours-9-trous; delka je soucet jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-rural-du-chammet (Chammet; etalonnage 2011, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 45.72626,
   "lon": 2.00399,
   "region": "Nouvelle-Aquitaine",
   "contact": {
     "web": "https://golfruralcorreze.wixsite.com/golfchammet"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

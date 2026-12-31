@@ -30,31 +30,83 @@
     {
       "id": "white",
       "name": "White",
-      "par": 32,
-      "distance": 1878
+      "courseRating": 61.6,
+      "slopeRating": 114,
+      "par": 64,
+      "distance": 3756,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 64.6,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 32,
-      "distance": 1735
+      "courseRating": 60.7,
+      "slopeRating": 104,
+      "par": 64,
+      "distance": 3470,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 104
+        },
+        "women": {
+          "courseRating": 62.9,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 32,
-      "distance": 1553
+      "courseRating": 59.5,
+      "slopeRating": 102,
+      "par": 64,
+      "distance": 3106,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 59.5,
+          "slopeRating": 102
+        },
+        "women": {
+          "courseRating": 60.6,
+          "slopeRating": 109
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 32,
-      "distance": 1441
+      "courseRating": 59.4,
+      "slopeRating": 102,
+      "par": 64,
+      "distance": 2882,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 58.8,
+          "slopeRating": 100
+        },
+        "women": {
+          "courseRating": 59.4,
+          "slopeRating": 102
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/10/RUEIL-MALMAISON-9T-VERSO.jpg; devitka, karta ji pro 18 jamek opakuje; chybi: karta uvadi jen SR (bila 114, zluta 104, modra 109, cervena 102), CR ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2020/10/RUEIL-MALMAISON-9T-VERSO.jpg; devitka, karta ji pro 18 jamek opakuje; chybi: karta uvadi jen SR (bila 114, zluta 104, modra 109, cervena 102), CR ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-rueil-malmaison (Rueil Malmaison; etalonnage 2012, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 48.878309,
   "lon": 2.160258,
   "region": "Île-de-France",
@@ -62,12 +114,5 @@
     "web": "https://bluegreen.fr/rueil/",
     "phone": "+33 1 47 49 64 67",
     "email": "rueil@bluegreen.fr"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "karta uvadi jen SR (bila 114, zluta 104, modra 109, cervena 102), CR ne"
-    }
   }
 }

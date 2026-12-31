@@ -57,6 +57,63 @@
       "name": "Ladies",
       "par": 70,
       "distance": 4515
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 124,
+      "par": 69,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 124,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.8,
+      "slopeRating": 120,
+      "par": 69,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 120,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.9,
+      "slopeRating": 117,
+      "par": 67,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 117,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 128,
+          "par": 70
+        }
+      }
     }
   ],
   "women": {
@@ -104,7 +161,7 @@
   "lat": 58.9849,
   "lon": -2.987,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://orkneygolfclub.co.uk/course-details (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvy odpalist stranka neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://orkneygolfclub.co.uk/course-details (overeno 2026-12-31); barvy odpalist stranka neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://orkneygolfclub.co.uk/wp-content/uploads/2026/08/Handicap-Tables_Men.pdf (2026-12-31); delky odpalist White, Yellow, Red klub neuvadi",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "contact": {
     "web": "https://orkneygolfclub.co.uk",
@@ -114,11 +171,5 @@
   "history": {
     "founded": 1889,
     "source": "https://orkneygolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

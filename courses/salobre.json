@@ -28,34 +28,74 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.9,
-      "slopeRating": 133,
+      "courseRating": 71.6,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 5825
+      "distance": 5825,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 68.6,
-      "slopeRating": 129,
+      "courseRating": 69.3,
+      "slopeRating": 130,
       "par": 71,
-      "distance": 5338
+      "distance": 5338,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73,
-      "slopeRating": 132,
+      "courseRating": 73.5,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5081
+      "distance": 5081,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 69.1,
-      "slopeRating": 121,
+      "courseRating": 69.7,
+      "slopeRating": 119,
       "par": 71,
-      "distance": 4502
+      "distance": 4502,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,6 +118,15 @@
     4,
     12
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-el-salobre; karta na webu klubu nenalezena (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "lat": 27.78195,
+  "lon": -15.64501,
+  "region": "Canarias",
+  "contact": {
+    "web": "https://www.salobregolfresort.com/",
+    "phone": "+34 928 94 30 04",
+    "email": "reservation@satocan.com"
+  }
 }

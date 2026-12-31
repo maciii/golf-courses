@@ -48,8 +48,16 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 75.4,
+      "slopeRating": 150,
       "par": 72,
-      "distance": 6409
+      "distance": 6409,
+      "ratings": {
+        "men": {
+          "courseRating": 75.4,
+          "slopeRating": 150
+        }
+      }
     },
     {
       "id": "grey",
@@ -67,8 +75,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.lesbordesgolfclub.com; u cernych a sedych klub tiskne SR 166 a 159, mimo platny rozsah do 155; pohlavi u normy modrych neuvadi; chybi: CR a SR chybi pro Black, Grey (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lesbordesgolfclub.com; u cernych a sedych klub tiskne SR 166 a 159, mimo platny rozsah do 155; pohlavi u normy modrych neuvadi; chybi: CR a SR chybi pro Black, Grey (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/les-bordes-golf-international (Les Bordes - Old Course; etalonnage 2020, overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T21:56:00.000Z",
   "lat": 47.73087,
   "lon": 1.66957,
   "region": "Centre-Val de Loire",
@@ -84,7 +92,8 @@
   "gaps": {
     "ratings": {
       "checked": "2026-12-31",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
     },
     "ratingsSex": {
       "checked": "2026-12-31",
