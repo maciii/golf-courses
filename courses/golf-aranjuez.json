@@ -1,0 +1,80 @@
+{
+  "id": "golf-aranjuez",
+  "name": "Golf Aranjuez",
+  "club": "Club de Golf Aranjuez",
+  "country": "ES",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    12,
+    16,
+    2,
+    8,
+    6,
+    14,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.6,
+      "slopeRating": 127,
+      "par": 68,
+      "distance": 4820,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.6,
+      "slopeRating": 118,
+      "par": 68,
+      "distance": 4148,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-aranjuez; na webu klubu jen cast udaju; devet jamek hranych dvakrat, delky a normy za 18 jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 40.0405742,
+  "lon": -3.5679408,
+  "region": "Madrid",
+  "contact": {
+    "web": "https://www.clubdegolfaranjuez.es/",
+    "phone": "+34 918 91 66 98",
+    "email": "golfdearanjuez@telefonica.net"
+  }
+}
