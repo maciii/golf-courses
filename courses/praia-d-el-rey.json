@@ -26,12 +26,86 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 131,
+      "par": 73,
+      "distance": 6434,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.5,
+      "slopeRating": 128,
+      "par": 73,
+      "distance": 6158,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 70.3,
-      "slopeRating": 124,
+      "slopeRating": 123,
       "par": 73,
-      "distance": 5718
+      "distance": 5716,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.7,
+      "slopeRating": 118,
+      "par": 73,
+      "distance": 5236,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.7,
+      "slopeRating": 119,
+      "par": 73,
+      "distance": 4869,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -56,11 +130,11 @@
   ],
   "lat": 39.389333,
   "lon": -9.282367,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard; doplneno: region a web (overeno 2026-12-31)",
+  "source": "manual",
+  "attribution": "Karta a normy: Federacao Portuguesa de Golfe, https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31); karta na webu klubu nenalezena",
   "region": "Centro",
   "contact": {
     "web": "https://westcliffs.com/en/praia-del-rey-golf-course/"
   },
-  "updatedAt": "2026-12-31T00:00:00.000Z"
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

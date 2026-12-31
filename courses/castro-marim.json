@@ -85,20 +85,54 @@
         {
           "id": "tournament",
           "name": "Tournament",
+          "courseRating": 33.5,
+          "slopeRating": 128,
           "par": 35,
-          "distance": 2508
+          "distance": 2508,
+          "ratings": {
+            "men": {
+              "courseRating": 33.5,
+              "slopeRating": 128
+            }
+          }
         },
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 32.8,
+          "slopeRating": 126,
           "par": 35,
-          "distance": 2368
+          "distance": 2368,
+          "ratings": {
+            "men": {
+              "courseRating": 32.8,
+              "slopeRating": 126
+            },
+            "women": {
+              "courseRating": 34.9,
+              "slopeRating": 131,
+              "par": 36
+            }
+          }
         },
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 34,
+          "slopeRating": 126,
           "par": 36,
-          "distance": 2211
+          "distance": 2211,
+          "ratings": {
+            "men": {
+              "courseRating": 32,
+              "slopeRating": 123,
+              "par": 35
+            },
+            "women": {
+              "courseRating": 34,
+              "slopeRating": 126
+            }
+          }
         }
       ]
     },
@@ -110,20 +144,52 @@
         {
           "id": "tournament",
           "name": "Tournament",
+          "courseRating": 36.3,
+          "slopeRating": 139,
           "par": 36,
-          "distance": 3017
+          "distance": 3017,
+          "ratings": {
+            "men": {
+              "courseRating": 36.3,
+              "slopeRating": 139
+            }
+          }
         },
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 35.7,
+          "slopeRating": 136,
           "par": 36,
-          "distance": 2890
+          "distance": 2890,
+          "ratings": {
+            "men": {
+              "courseRating": 35.7,
+              "slopeRating": 136
+            },
+            "women": {
+              "courseRating": 38.9,
+              "slopeRating": 145
+            }
+          }
         },
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 36.8,
+          "slopeRating": 136,
           "par": 36,
-          "distance": 2538
+          "distance": 2538,
+          "ratings": {
+            "men": {
+              "courseRating": 33.9,
+              "slopeRating": 129
+            },
+            "women": {
+              "courseRating": 36.8,
+              "slopeRating": 136
+            }
+          }
         }
       ]
     },
@@ -135,20 +201,54 @@
         {
           "id": "tournament",
           "name": "Tournament",
+          "courseRating": 35.1,
+          "slopeRating": 127,
           "par": 36,
-          "distance": 2757
+          "distance": 2757,
+          "ratings": {
+            "men": {
+              "courseRating": 35.1,
+              "slopeRating": 127
+            }
+          }
         },
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 34.1,
+          "slopeRating": 125,
           "par": 36,
-          "distance": 2574
+          "distance": 2574,
+          "ratings": {
+            "men": {
+              "courseRating": 34.1,
+              "slopeRating": 125
+            },
+            "women": {
+              "courseRating": 36.7,
+              "slopeRating": 129,
+              "par": 37
+            }
+          }
         },
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 35.5,
+          "slopeRating": 124,
           "par": 37,
-          "distance": 2374
+          "distance": 2374,
+          "ratings": {
+            "men": {
+              "courseRating": 33.1,
+              "slopeRating": 121,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 35.5,
+              "slopeRating": 124
+            }
+          }
         }
       ]
     }
@@ -185,8 +285,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://castromarimresort.com/wp-content/uploads/2019/03/scorecard.pdf; karta 2019, tri devitky, normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://castromarimresort.com/wp-content/uploads/2019/03/scorecard.pdf; karta 2019, tri devitky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy devitek podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 37.2382,
   "lon": -7.46699,
   "region": "Algarve",

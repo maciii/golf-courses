@@ -27,42 +27,84 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 74.1,
-      "slopeRating": 128,
+      "courseRating": 73.6,
+      "slopeRating": 133,
       "par": 71,
-      "distance": 6372
+      "distance": 6372,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.1,
-      "slopeRating": 124,
+      "courseRating": 72,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5967
+      "distance": 5967,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.3,
-      "slopeRating": 120,
+      "courseRating": 70.1,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5605
+      "distance": 5605,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.3,
-      "slopeRating": 124,
+      "courseRating": 68,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 5180
+      "distance": 5180,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 69.1,
-      "slopeRating": 115,
+      "courseRating": 69,
+      "slopeRating": 118,
       "par": 71,
-      "distance": 4488
+      "distance": 4488,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -86,7 +128,7 @@
     2
   ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; doplneno: zeme, region a kontakty (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Ceska golfova federace current scorecard; doplneno: zeme, region a kontakty (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
   "country": "PT",
   "lat": 38.70853,
   "lon": -9.46556,
@@ -96,5 +138,5 @@
     "phone": "+351 21 486 06 00",
     "email": "info@oitavosdunes.pt"
   },
-  "updatedAt": "2026-12-31T00:00:00.000Z"
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

@@ -31,7 +31,13 @@
       "courseRating": 73,
       "slopeRating": 135,
       "par": 72,
-      "distance": 6199
+      "distance": 6199,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,15 +45,31 @@
       "courseRating": 70.9,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5810
+      "distance": 5810,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.2,
-      "slopeRating": 137,
+      "courseRating": 68.7,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5321
+      "distance": 5321,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +77,17 @@
       "courseRating": 71.4,
       "slopeRating": 130,
       "par": 72,
-      "distance": 4901
+      "distance": 4901,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -81,8 +113,8 @@
   "lat": 37.047759,
   "lon": -8.008278,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; zaznam byl drive veden pod tureckym klubem Sueno, hriste lezi v Quinta do Lago v Portugalsku; doplneno: region a web (overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Ceska golfova federace current scorecard; zaznam byl drive veden pod tureckym klubem Sueno, hriste lezi v Quinta do Lago v Portugalsku; doplneno: region a web (overeno 2026-12-31); normy doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "region": "Algarve",
   "contact": {
     "web": "https://www.jjwhotels.com/portugal/algarve/pinheiros-altos-golf-course"

@@ -31,7 +31,19 @@
       "id": "white",
       "name": "White",
       "par": 35,
-      "distance": 2750
+      "distance": 2750,
+      "courseRating": 35,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 35,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 37.9,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
@@ -49,7 +61,19 @@
       "id": "red",
       "name": "Red",
       "par": 35,
-      "distance": 2393
+      "distance": 2393,
+      "courseRating": 35.7,
+      "slopeRating": 120,
+      "ratings": {
+        "men": {
+          "courseRating": 33.2,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 35.7,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "orange",
@@ -59,8 +83,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.cgm.pt/pt/campo/; overeno v prohlizeci; stroke index pro prvni kolo devitky, pro druhe je o 1 vyssi; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cgm.pt/pt/campo/; overeno v prohlizeci; stroke index pro prvni kolo devitky, pro druhe je o 1 vyssi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy bilych a cervenych odpalist (devet jamek) podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 41.0625429,
   "lon": -8.6548042,
   "region": "Norte",
@@ -72,5 +96,12 @@
   "history": {
     "founded": 1932,
     "source": "https://www.cgm.pt/pt/campo/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "délky odpališť na kartě klubu a na kartě svazu se liší"
+    }
   }
 }
