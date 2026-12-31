@@ -30,31 +30,75 @@
     {
       "id": "tee-1",
       "name": "Tee 1",
+      "courseRating": 31.4,
+      "slopeRating": 120,
       "par": 33,
-      "distance": 2119
+      "distance": 2119,
+      "ratings": {
+        "men": {
+          "courseRating": 31.4,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 33.8,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "tee-2",
       "name": "Tee 2",
+      "courseRating": 32.6,
+      "slopeRating": 116,
       "par": 33,
-      "distance": 1938
+      "distance": 1938,
+      "ratings": {
+        "men": {
+          "courseRating": 30.8,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 32.6,
+          "slopeRating": 116
+        }
+      }
     },
     {
       "id": "tee-3",
       "name": "Tee 3",
+      "courseRating": 31.6,
+      "slopeRating": 112,
       "par": 33,
-      "distance": 1775
+      "distance": 1775,
+      "ratings": {
+        "women": {
+          "courseRating": 31.6,
+          "slopeRating": 112
+        }
+      }
     },
     {
       "id": "tee-4",
       "name": "Tee 4",
+      "courseRating": 29.4,
+      "slopeRating": 101,
       "par": 33,
-      "distance": 1390
+      "distance": 1390,
+      "ratings": {
+        "men": {
+          "courseRating": 28.2,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 29.4,
+          "slopeRating": 101
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://ieperopengolf.be/club/golf-course; údaje ze stránek jednotlivých jamek; klub uvádí čtyři délky bez barev, odpaliště jsou proto jen číslovaná od nejdelšího; normy klub na webu nezveřejňuje (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://ieperopengolf.be/club/golf-course; údaje ze stránek jednotlivých jamek; klub uvádí čtyři délky bez barev, odpaliště jsou proto jen číslovaná od nejdelšího; normy klub na webu nezveřejňuje (ověřeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; chybějící normy doplněny ze seznamu belgické federace z 11. 10. 2021: https://golfbelgium.be/wp-content/uploads/2021/10/course-rating-list-for-the-site-20211011.pdf",
+  "updatedAt": "2026-12-31T20:45:00.000Z",
   "lat": 50.86556,
   "lon": 2.89144,
   "region": "West-Vlaanderen",
