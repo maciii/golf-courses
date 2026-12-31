@@ -1,0 +1,334 @@
+{
+  "id": "smorum-golfklub",
+  "name": "Smørum Golfklub",
+  "club": "Smørum Golfklub",
+  "country": "DK",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    3,
+    7,
+    5,
+    2,
+    6,
+    4,
+    1,
+    9,
+    4,
+    9,
+    1,
+    3,
+    5,
+    2,
+    6,
+    7,
+    8,
+    4,
+    2,
+    9,
+    1,
+    7,
+    6,
+    3,
+    8,
+    5
+  ],
+  "tees": [
+    {
+      "id": "tee-58",
+      "name": "Tee 58"
+    },
+    {
+      "id": "tee-55",
+      "name": "Tee 55"
+    },
+    {
+      "id": "tee-53",
+      "name": "Tee 53"
+    },
+    {
+      "id": "tee-48",
+      "name": "Tee 48"
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karty smycek na webu klubu a karta s normami v GolfBoxu: https://www.smorumgolf.dk/golf/baneoversigt/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; norma smycky Ormehoj plati pro dve kola",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 55.7243383,
+  "lon": 12.3101464,
+  "contact": {
+    "web": "https://www.smorumgolf.dk/",
+    "phone": "+45 44 97 37 00",
+    "email": "info@smorumgolf.dk"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "not-published",
+      "note": "chybi jen u smycky Husesø"
+    }
+  },
+  "history": {
+    "founded": 1993,
+    "architect": "Torben Starup Hansen",
+    "source": "https://www.smorumgolf.dk/golf/baneoversigt/"
+  },
+  "loops": [
+    {
+      "id": "huseso",
+      "name": "Husesø",
+      "holeCount": 9,
+      "strokeIndex": [
+        8,
+        3,
+        7,
+        5,
+        2,
+        6,
+        4,
+        1,
+        9
+      ],
+      "tees": [
+        {
+          "id": "tee-58",
+          "name": "Tee 58",
+          "par": 35,
+          "distance": 3005
+        },
+        {
+          "id": "tee-55",
+          "name": "Tee 55",
+          "par": 35,
+          "distance": 2860
+        },
+        {
+          "id": "tee-53",
+          "name": "Tee 53",
+          "par": 35,
+          "distance": 2690
+        },
+        {
+          "id": "tee-48",
+          "name": "Tee 48",
+          "par": 35,
+          "distance": 2478
+        }
+      ]
+    },
+    {
+      "id": "norreskov",
+      "name": "Nørreskov",
+      "holeCount": 9,
+      "strokeIndex": [
+        4,
+        9,
+        1,
+        3,
+        5,
+        2,
+        6,
+        7,
+        8
+      ],
+      "tees": [
+        {
+          "id": "tee-58",
+          "name": "Tee 58",
+          "courseRating": 35.3,
+          "slopeRating": 124,
+          "par": 35,
+          "distance": 2844,
+          "ratings": {
+            "men": {
+              "courseRating": 35.3,
+              "slopeRating": 124
+            },
+            "women": {
+              "courseRating": 38.4,
+              "slopeRating": 127
+            }
+          }
+        },
+        {
+          "id": "tee-55",
+          "name": "Tee 55",
+          "courseRating": 34.2,
+          "slopeRating": 119,
+          "par": 35,
+          "distance": 2650,
+          "ratings": {
+            "men": {
+              "courseRating": 34.2,
+              "slopeRating": 119
+            },
+            "women": {
+              "courseRating": 37.1,
+              "slopeRating": 122
+            }
+          }
+        },
+        {
+          "id": "tee-53",
+          "name": "Tee 53",
+          "courseRating": 34.1,
+          "slopeRating": 121,
+          "par": 35,
+          "distance": 2625,
+          "ratings": {
+            "men": {
+              "courseRating": 34.1,
+              "slopeRating": 121
+            },
+            "women": {
+              "courseRating": 36.9,
+              "slopeRating": 121
+            }
+          }
+        },
+        {
+          "id": "tee-48",
+          "name": "Tee 48",
+          "courseRating": 32.5,
+          "slopeRating": 111,
+          "par": 35,
+          "distance": 2322,
+          "ratings": {
+            "men": {
+              "courseRating": 32.5,
+              "slopeRating": 111
+            },
+            "women": {
+              "courseRating": 34.9,
+              "slopeRating": 114
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ormehoj",
+      "name": "Ormehøj",
+      "holeCount": 9,
+      "strokeIndex": [
+        4,
+        2,
+        9,
+        1,
+        7,
+        6,
+        3,
+        8,
+        5
+      ],
+      "tees": [
+        {
+          "id": "tee-58",
+          "name": "Tee 58",
+          "courseRating": 70.4,
+          "slopeRating": 129,
+          "par": 70,
+          "distance": 5688,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 70.4,
+              "slopeRating": 129
+            },
+            "women": {
+              "courseRating": 76.6,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "tee-55",
+          "name": "Tee 55",
+          "courseRating": 69.4,
+          "slopeRating": 127,
+          "par": 70,
+          "distance": 5504,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 69.4,
+              "slopeRating": 127
+            },
+            "women": {
+              "courseRating": 75.4,
+              "slopeRating": 134
+            }
+          }
+        },
+        {
+          "id": "tee-53",
+          "name": "Tee 53",
+          "courseRating": 67.8,
+          "slopeRating": 123,
+          "par": 70,
+          "distance": 5184,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 67.8,
+              "slopeRating": 123
+            },
+            "women": {
+              "courseRating": 73.2,
+              "slopeRating": 129
+            }
+          }
+        },
+        {
+          "id": "tee-48",
+          "name": "Tee 48",
+          "courseRating": 65.4,
+          "slopeRating": 117,
+          "par": 70,
+          "distance": 4732,
+          "holeCount": 18,
+          "ratings": {
+            "men": {
+              "courseRating": 65.4,
+              "slopeRating": 117
+            },
+            "women": {
+              "courseRating": 70.4,
+              "slopeRating": 123
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "region": "Hovedstaden"
+}
