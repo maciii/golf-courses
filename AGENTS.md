@@ -14,7 +14,7 @@ z webů klubů jedné země. Jsi-li jedním z nich, je tenhle návod pro tebe.
 1. **Neslučuj do `main` a nepushuj do něj.** Sloučení data okamžitě zveřejní
    a čte je aplikace. Odevzdáváš pull request, slučuje se po souhlasu správce.
 2. **Nevymýšlej a neodhaduj hodnoty.** Co klub neuvádí, to v souboru vynech
-   a napiš do `attribution`, že údaj chybí. Neúplný záznam je v pořádku, domyšlený ne.
+   a zapiš do `gaps`, proč a kdy jsi ho nenašel. Neúplný záznam je v pořádku, domyšlený ne.
 3. **Neměň ani znovu nepoužívej vydaná `id`** hřišť, odpališť a devítek.
    Rušení a slučování hřišť nech na správci.
 4. **Neměň formát**, skripty, web ani server. Když se ti údaj nemá kam uložit,
@@ -105,10 +105,14 @@ Nejrychlejší je vyjít z hotového záznamu:
   Piš vlastními slovy.
 - **`photos`**: jen odkaz, autor a licence, a jen u licence dovolující další šíření
   (typicky Wikimedia Commons).
+- **`gaps`**: u každého údaje, který jsi hledal a nenašel, den hledání a důvod, například
+  `"gaps": { "ratings": { "checked": "2026-12-31", "reason": "not-published" } }`.
+  Druhy a důvody jsou v README, oddíl „Co hřišti chybí“. Co chybí a nehledal jsi to,
+  nezapisuj, pozná se to z dat. Doplníš-li údaj, zápis smaž.
 - **`source`**: `"manual"`.
-- **`attribution`**: adresa scorekarty a norem, rok karty, datum ověření, co chybí
+- **`attribution`**: adresa scorekarty a norem, rok karty, datum ověření
   a zdroj polohy. Například:
-  `Scorekarta klubu 2026: https://… (overeno 2026-12-31); normy pro bila odpaliste klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31`
+  `Scorekarta klubu 2026: https://… (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31`
 - **`updatedAt`**: datum ve tvaru `2026-12-31T00:00:00.000Z`. Zvyš ho při každé změně.
 
 ### 4. Zkontroluj data proti kartě
