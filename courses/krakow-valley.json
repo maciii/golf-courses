@@ -1,6 +1,6 @@
 {
   "id": "krakow-valley",
-  "name": "Krakow Valley",
+  "name": "Kraków Valley",
   "club": "Krakow Valley Golf Club",
   "country": "PL",
   "holeCount": 18,
@@ -26,44 +26,90 @@
   ],
   "tees": [
     {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 72.2,
-      "slopeRating": 124,
-      "par": 72,
-      "distance": 4981
-    },
-    {
       "id": "white",
       "name": "White",
-      "courseRating": 75.1,
-      "slopeRating": 138,
+      "courseRating": 75.4,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 6518
+      "distance": 6532,
+      "ratings": {
+        "men": {
+          "courseRating": 75.4,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 73.4,
-      "slopeRating": 135,
+      "courseRating": 73.6,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6244
+      "distance": 6187,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 80.2,
+          "slopeRating": 150
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 76.6,
-      "slopeRating": 136,
+      "courseRating": 77.2,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 5768
+      "distance": 5661,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 74.6,
+      "courseRating": 74.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5202,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.7,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5390
+      "distance": 4976,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -86,8 +132,19 @@
     16,
     14
   ],
-  "lat": 50.186259,
-  "lon": 19.649734,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 50.18618,
+  "lon": 19.65104,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://golf.krakow.pl/pole-golfowe/; delky a normy klubu; stroke index z puvodniho zaznamu, klub ho na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Małopolskie",
+  "contact": {
+    "web": "https://golf.krakow.pl",
+    "phone": "+48 502 509 450",
+    "email": "turniej@golf.krakow.pl"
+  },
+  "history": {
+    "architect": "Ronald Fream",
+    "source": "https://golf.krakow.pl/pole-golfowe/"
+  }
 }

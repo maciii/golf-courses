@@ -31,7 +31,13 @@
       "courseRating": 75.8,
       "slopeRating": 153,
       "par": 72,
-      "distance": 6465
+      "distance": 6465,
+      "ratings": {
+        "men": {
+          "courseRating": 75.8,
+          "slopeRating": 153
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,17 @@
       "courseRating": 73.1,
       "slopeRating": 145,
       "par": 72,
-      "distance": 6009
+      "distance": 6009,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 145
+        },
+        "women": {
+          "courseRating": 80.6,
+          "slopeRating": 155
+        }
+      }
     },
     {
       "id": "blue",
@@ -47,7 +63,17 @@
       "courseRating": 77.2,
       "slopeRating": 152,
       "par": 72,
-      "distance": 5541
+      "distance": 5541,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 152
+        }
+      }
     },
     {
       "id": "red",
@@ -55,7 +81,13 @@
       "courseRating": 74.7,
       "slopeRating": 146,
       "par": 72,
-      "distance": 5254
+      "distance": 5254,
+      "ratings": {
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 146
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,8 +110,13 @@
     15,
     17
   ],
-  "lat": 50.745104,
-  "lon": 19.003097,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 50.7444,
+  "lon": 19.002,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://rosa.golf/wp-content/uploads/2020/11/ROSA_SCORECARD_150x300_DO_WWW.pdf; normy klubu 2023 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Śląskie",
+  "contact": {
+    "web": "https://rosa.golf"
+  }
 }

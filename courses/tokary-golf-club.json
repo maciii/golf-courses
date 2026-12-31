@@ -51,7 +51,13 @@
       "courseRating": 71.6,
       "slopeRating": 132,
       "par": 72,
-      "distance": 5606
+      "distance": 5606,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 70.0,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5287
+      "distance": 5287,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "red",
@@ -67,10 +83,26 @@
       "courseRating": 72.9,
       "slopeRating": 132,
       "par": 72,
-      "distance": 4875
+      "distance": 4875,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 132
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://tokarygolf.pl/score-card,14,pl; https://tokarygolf.pl/files/12/Tabele_HCP_KOBIET_i_MĘŻCZYZN.pdf; cerveny norma damska (overeno 2026-12-30)",
-  "updatedAt": "2026-12-30T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://tokarygolf.pl/score-card,14,pl; https://tokarygolf.pl/files/12/Tabele_HCP_KOBIET_i_MĘŻCZYZN.pdf; cerveny norma damska (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "lat": 54.40382,
+  "lon": 18.32319,
+  "region": "Pomorskie",
+  "contact": {
+    "web": "https://tokarygolf.pl"
+  }
 }

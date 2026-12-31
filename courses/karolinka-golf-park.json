@@ -48,26 +48,64 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.2,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5875
+      "distance": 5875,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 61.2,
-      "slopeRating": 108,
+      "courseRating": 70.1,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5490
+      "distance": 5490,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 134,
+          "par": 73
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.1,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 4895
+      "distance": 4895,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 125
+        }
+      }
     }
   ],
-  "lat": 50.534899,
-  "lon": 18.085803,
+  "lat": 50.5349,
+  "lon": 18.08486,
   "source": "manual",
-  "attribution": "Scorekarta klubu (SI a delky), Golfshot (norma zlutych odpalist)"
+  "attribution": "Scorekarta klubu: https://karolinkagolfpark.pl/wp-content/uploads/2026/06/scorecard-karolinka-golf-park.jpg; karta a normy klubu 2026 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Opolskie",
+  "contact": {
+    "web": "https://karolinkagolfpark.pl",
+    "phone": "+48 537 677 000",
+    "email": "recepcja@karolinkagolfpark.pl"
+  }
 }

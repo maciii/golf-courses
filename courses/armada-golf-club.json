@@ -31,7 +31,13 @@
       "courseRating": 70.8,
       "slopeRating": 140,
       "par": 72,
-      "distance": 5578
+      "distance": 5578,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,17 @@
       "courseRating": 69.6,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5312
+      "distance": 5312,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 152
+        }
+      }
     },
     {
       "id": "red",
@@ -47,7 +63,17 @@
       "courseRating": 71.2,
       "slopeRating": 133,
       "par": 72,
-      "distance": 4592
+      "distance": 4592,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "orange",
@@ -55,7 +81,17 @@
       "courseRating": 60.8,
       "slopeRating": 99,
       "par": 72,
-      "distance": 2890
+      "distance": 2890,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 100
+        },
+        "women": {
+          "courseRating": 60.8,
+          "slopeRating": 99
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,8 +114,15 @@
     14,
     4
   ],
-  "lat": 50.335556,
-  "lon": 18.905,
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "lat": 50.33273,
+  "lon": 18.90334,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://armadagolfclub.pl; karta klubu; devet jamek hranych dvakrat, normy na 18 jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "region": "Śląskie",
+  "contact": {
+    "web": "https://armadagolfclub.pl",
+    "phone": "+48 668 040 226",
+    "email": "biuro@armadagolfclub.pl"
+  }
 }
