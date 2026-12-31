@@ -70,15 +70,25 @@
         "men": {
           "courseRating": 70.5,
           "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 137
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.8,
+      "slopeRating": 127,
       "par": 72,
       "distance": 5179,
       "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 127
+        },
         "women": {
           "courseRating": 73.2,
           "slopeRating": 131
@@ -93,6 +103,10 @@
       "par": 72,
       "distance": 4763,
       "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 121
+        },
         "women": {
           "courseRating": 70.5,
           "slopeRating": 127
@@ -101,8 +115,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gutaltentann.com/anlage/golfplatz/; normy podle pohlavi v ratings; klub pohlavi u norem neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gutaltentann.com/anlage/golfplatz/; normy podle pohlavi v ratings; klub pohlavi u norem neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, ktere klub neuvadi (yellow, blue, red), ze svazu OGV: https://www.golf.at/golfclubs/x/506 (overeno 2026-12-31)",
+  "updatedAt": "2026-12-31T22:03:03.000Z",
   "lat": 47.8911852,
   "lon": 13.1940772,
   "region": "Salzburg",
