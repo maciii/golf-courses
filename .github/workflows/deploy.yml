@@ -11,9 +11,11 @@ permissions:
   pages: write
   id-token: write
 
+# Nasazení z main jdou po jednom a rozběhnuté se neruší. Kontroly větví
+# a pull requestů mají vlastní skupinu, novější commit nahradí starší kontrolu.
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: ${{ github.ref == 'refs/heads/main' && 'pages' || format('kontrola-{0}', github.ref) }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   build:
