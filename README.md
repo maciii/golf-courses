@@ -36,6 +36,7 @@ courses/<id>.json     zdroj pravdy, upravuje se ručně
 dist/index.json          rejstřík pro hledání (~41 kB)
 dist/course/<id>.json    scorekarta jednoho hřiště
 dist/meta.json           datum sestavení, počty, licence
+dist/**/index.html       veřejný web, viz níže
 ```
 
 **Zdrojem pravdy je `courses/`**, `dist/` je odvozený a při každém buildu se
@@ -48,6 +49,44 @@ a jednou stažené hřiště v něm zůstane natrvalo i bez signálu.
 Rejstřík je zatím jeden soubor. Při stovkách hřišť má desítky kilobajtů, takže
 dělení podle polohy by byla složitost bez užitku; až katalog vyroste na tisíce,
 rozdělí se podle geohashe.
+
+## Web
+
+Vedle dat vzniká při stejném buildu i veřejný web: mapa, regiony, detail každého
+hřiště a popis dat, ve 13 jazycích. Jsou to hotové statické stránky bez
+serverové části, takže běží na jakémkoli hostingu i na vlastním serveru.
+Adresy a tvar `index.json`, `course/<id>.json` a `meta.json` se tím nemění.
+
+```bash
+npm run preview            # sestaví a spustí na http://localhost:4173/
+npm run preview -- --lan   # totéž, dostupné i z telefonu ve stejné síti
+```
+
+```
+scripts/web.mjs          sestavení webu, volá ho scripts/build.mjs
+scripts/web/             šablony stránek, texty, přiřazení regionů
+web/src/                 skripty a styly pro prohlížeč, bez překladače
+web/i18n/<jazyk>.json    texty; tvary množného čísla odděluje ~
+web/config.json          adresa webu a klíče k mapám
+web/karty.json           slevové karty, jejich podmínky a hřiště
+web/geo/                 zjednodušené obrysy zemí a regionů
+web/regiony-vyjimky.json hřiště u hranice, která by podle obrysu vyšla jinam
+web/vendor/              Leaflet a písma, uložené v repozitáři
+```
+
+Region se bere z pole `region`. Když chybí, dopočítá se z polohy; do dat se
+nezapisuje. Odehraná hřiště a zvolený jazyk zůstávají jen v prohlížeči.
+
+**Mapové podklady.** Přehledová mapa a OpenStreetMap fungují bez klíče.
+Mapy.com a Google se v nabídce objeví po doplnění `mapyKey` a `googleKey` do
+`web/config.json`. Oba klíče jsou na webu veřejně vidět, musí proto být omezené
+na doménu webu a mít nastavený denní limit.
+
+**Počet souborů.** Na jedno hřiště připadá 14 souborů. Cloudflare Pages má ve
+volném tarifu limit 20 000 souborů, vyčerpal by se zhruba při 1 300 hřištích.
+
+**Zdroje a licence.** Obrysy zemí a regionů: Natural Earth (volné dílo), české
+kraje ČÚZK (CC BY 4.0). Leaflet: BSD 2-Clause. Písma Sofia Sans: OFL 1.1.
 
 ## Historie normování
 
