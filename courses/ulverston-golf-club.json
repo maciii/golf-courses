@@ -26,19 +26,19 @@
   ],
   "strokeIndex": [
     10,
-    14,
-    2,
-    18,
-    8,
-    4,
-    12,
     16,
+    2,
+    8,
+    14,
+    4,
     6,
-    15,
-    11,
-    5,
+    18,
+    12,
     17,
     7,
+    5,
+    15,
+    11,
     1,
     13,
     3,
@@ -51,7 +51,7 @@
       "courseRating": 71.3,
       "slopeRating": 134,
       "par": 71,
-      "distance": 5699,
+      "distance": 5723,
       "ratings": {
         "men": {
           "courseRating": 71.3,
@@ -66,7 +66,7 @@
       "courseRating": 70.2,
       "slopeRating": 132,
       "par": 71,
-      "distance": 5485,
+      "distance": 5487,
       "ratings": {
         "men": {
           "courseRating": 70.2,
@@ -76,7 +76,7 @@
         "women": {
           "courseRating": 76.2,
           "slopeRating": 138,
-          "par": 75
+          "par": 74
         }
       }
     },
@@ -85,8 +85,8 @@
       "name": "Red",
       "courseRating": 74.0,
       "slopeRating": 133,
-      "par": 75,
-      "distance": 5114,
+      "par": 74,
+      "distance": 5174,
       "ratings": {
         "men": {
           "courseRating": 68.2,
@@ -96,29 +96,15 @@
         "women": {
           "courseRating": 74.0,
           "slopeRating": 133,
-          "par": 75
+          "par": 74
         }
       }
     },
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 62.5,
-      "slopeRating": 114,
-      "par": 71,
-      "distance": 3950,
-      "ratings": {
-        "men": {
-          "courseRating": 62.5,
-          "slopeRating": 114,
-          "par": 71
-        },
-        "women": {
-          "courseRating": 65.7,
-          "slopeRating": 116,
-          "par": 75
-        }
-      }
+      "id": "green",
+      "name": "Green",
+      "par": 74,
+      "distance": 5127
     }
   ],
   "women": {
@@ -139,32 +125,32 @@
       3,
       4,
       4,
-      5,
+      4,
       5
     ],
     "strokeIndex": [
-      8,
-      4,
+      12,
       14,
       6,
-      10,
-      18,
-      2,
+      4,
       16,
-      12,
-      15,
+      8,
+      2,
+      18,
+      10,
+      17,
       7,
-      3,
-      11,
-      13,
       1,
+      13,
       9,
       5,
-      17
+      11,
+      3,
+      15
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101776, trat Ulverston; karta s delkami jamek na prectenych strankach webu klubu neni (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu (prepis z obrazku): https://ulverstongolf.co.uk/wp-content/uploads/2024/03/Score-card.jpg; England Golf, https://www.englandgolf.org/club-detail?clubId=101776; White muzi: CR a SR ze svazu pri delce 5699 m; Yellow muzi: CR a SR ze svazu pri delce 5485 m; Yellow zeny: CR a SR ze svazu pri delce 5485 m; Red muzi: CR a SR ze svazu pri delce 5114 m; Red zeny: CR a SR ze svazu pri delce 5114 m (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 54.168441,
   "lon": -3.079184,
@@ -177,5 +163,12 @@
   "history": {
     "founded": 1895,
     "source": "https://www.englandgolf.org/club-detail?clubId=101776"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "bez normy: Green; klub ji u karty neuvadi a karta svazu ma jinou delku odpaliste"
+    }
   }
 }

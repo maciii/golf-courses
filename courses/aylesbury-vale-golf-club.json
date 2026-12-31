@@ -88,22 +88,8 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.4,
-      "slopeRating": 121,
       "par": 73,
-      "distance": 5156,
-      "ratings": {
-        "men": {
-          "courseRating": 66.0,
-          "slopeRating": 103,
-          "par": 72
-        },
-        "women": {
-          "courseRating": 71.4,
-          "slopeRating": 121,
-          "par": 73
-        }
-      }
+      "distance": 5156
     }
   ],
   "women": {
@@ -149,7 +135,7 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu (prepis z obrazku): https://www.avgc.co.uk/wp-content/uploads/sites/5941/2020/08/AVGC-Scorecard.pdf; England Golf, https://www.englandgolf.org/club-detail?clubId=100080; White muzi: CR a SR ze svazu pri delce 6029 m; White zeny: CR a SR ze svazu pri delce 6029 m; Yellow muzi: CR a SR ze svazu pri delce 5920 m; Yellow zeny: CR a SR ze svazu pri delce 5920 m; Red muzi: CR a SR ze svazu pri delce 5059 m; Red zeny: CR a SR ze svazu pri delce 5059 m (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu (prepis z obrazku): https://www.avgc.co.uk/wp-content/uploads/sites/5941/2020/08/AVGC-Scorecard.pdf; England Golf, https://www.englandgolf.org/club-detail?clubId=100080; White muzi: CR a SR ze svazu pri delce 6029 m; White zeny: CR a SR ze svazu pri delce 6029 m; Yellow muzi: CR a SR ze svazu pri delce 5920 m; Yellow zeny: CR a SR ze svazu pri delce 5920 m (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
   "updatedAt": "2026-12-31T00:00:00.000Z",
   "lat": 51.91661,
   "lon": -0.740059,
@@ -162,5 +148,12 @@
   "history": {
     "founded": 1989,
     "source": "https://www.englandgolf.org/club-detail?clubId=100080"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2026-12-31",
+      "reason": "unclear",
+      "note": "bez normy: Red; klub ji u karty neuvadi a karta svazu ma jinou delku odpaliste"
+    }
   }
 }
