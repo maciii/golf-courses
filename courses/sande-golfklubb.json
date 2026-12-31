@@ -67,43 +67,84 @@
     {
       "id": "tee-56",
       "name": "Tee 56",
+      "courseRating": 70.4,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 5588
+      "distance": 5588,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 151
+        }
+      }
     },
     {
       "id": "tee-53",
       "name": "Tee 53",
+      "courseRating": 68.6,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5224
+      "distance": 5224,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 147
+        }
+      }
     },
     {
       "id": "tee-48",
       "name": "Tee 48",
+      "courseRating": 66.8,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 4816
+      "distance": 4816,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "tee-44",
       "name": "Tee 44",
+      "courseRating": 64.8,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4408
+      "distance": 4408,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 133
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://sandegk.no/banen/scorekort; normy: https://sandegk.no/banen/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); chybi normy z odpalist 56, 53, 48 a 44, klub je ma na strance slope tabulek, cekaji na precteni v prohlizeci; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://sandegk.no/banen/scorekort; normy: https://sandegk.no/banen/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); dalsi normy ze stranky slope tabulek klubu, cteno v prohlizeci 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 59.60868,
   "lon": 10.22196,
   "contact": {
     "web": "https://sandegk.no",
     "phone": "+47 977 13 766",
     "email": "post@sandegk.no"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked",
-      "note": "klub normy ma na strance slope tabulek"
-    }
   }
 }

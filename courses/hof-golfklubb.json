@@ -49,30 +49,48 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 65,
+      "slopeRating": 122,
       "par": 66,
-      "distance": 4373
+      "distance": 4373,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 68.5,
+      "slopeRating": 122,
       "par": 66,
-      "distance": 3992
+      "distance": 3992,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: stranky jamek na https://hofgolfklubb.no (hull 1 az 18) (overeno 2026-12-31); klub normy na webu neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: stranky jamek na https://hofgolfklubb.no (hull 1 az 18) (overeno 2026-12-31); chybejici normy z verejne karty klubu v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=db5188be-2fd7-48ec-8f7a-59adba25e6b0 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 59.53704,
   "lon": 10.08523,
   "contact": {
     "web": "https://hofgolfklubb.no",
     "phone": "+47 926 03 843",
     "email": "post@hofgolfklubb.no"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

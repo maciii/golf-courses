@@ -67,37 +67,66 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5065
+      "distance": 5065,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.1,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 4636
+      "distance": 4636,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "brown",
       "name": "Brown",
+      "courseRating": 64,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 3604
+      "distance": 3604,
+      "ratings": {
+        "men": {
+          "courseRating": 64,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 65.2,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://morkgolf.no/banene/scorekort; normy: https://morkgolf.no/banene/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); chybi normy z modrych, cervenych a hnedych, klub je ma na strance slope tabulek, cekaji na precteni v prohlizeci; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://morkgolf.no/banene/scorekort; normy: https://morkgolf.no/banene/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); dalsi normy ze stranky slope tabulek klubu, cteno v prohlizeci 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 59.53097,
   "lon": 10.99975,
   "contact": {
     "web": "https://morkgolf.no",
     "phone": "+47 69 83 33 30",
     "email": "post@morkgolf.no"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked",
-      "note": "klub normy ma na strance slope tabulek"
-    }
   }
 }

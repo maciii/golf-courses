@@ -31,46 +31,87 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 66.8,
+      "slopeRating": 126,
       "par": 68,
       "distance": 4812,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 64.8,
+      "slopeRating": 121,
       "par": 68,
       "distance": 4392,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 65.4,
+      "slopeRating": 118,
       "par": 68,
       "distance": 3686,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 60.2,
+      "slopeRating": 102,
       "par": 68,
       "distance": 2682,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 58.8,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 60.2,
+          "slopeRating": 102
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://gjerdrumgolfklubb.no/banen/scorekort (cteno v prohlizeci) (overeno 2026-12-31); chybi normy, klub je ma na strance slope tabulek, cekaji na precteni v prohlizeci; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://gjerdrumgolfklubb.no/banen/scorekort (cteno v prohlizeci) (overeno 2026-12-31); chybejici normy z verejne karty klubu v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=eb55c85d-fe14-45d5-bfed-8fe9af14e688 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:30:00.000Z",
   "lat": 60.06457,
   "lon": 11.02894,
   "contact": {
     "web": "https://gjerdrumgolfklubb.no",
     "phone": "+47 932 40 830"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked",
-      "note": "klub normy ma na strance slope tabulek"
-    }
   }
 }
