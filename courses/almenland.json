@@ -51,7 +51,13 @@
       "courseRating": 72.8,
       "slopeRating": 124,
       "par": 72,
-      "distance": 6268
+      "distance": 6268,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 69.4,
       "slopeRating": 118,
       "par": 72,
-      "distance": 5639
+      "distance": 5639,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
@@ -67,12 +83,22 @@
       "courseRating": 71.8,
       "slopeRating": 124,
       "par": 72,
-      "distance": 5122
+      "distance": 5122,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.almenlandgolf.at/anlage/golfplatz/; normy panske, cervena damske (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.almenlandgolf.at/anlage/golfplatz/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.2768513,
   "lon": 15.4963808,
   "region": "Steiermark",

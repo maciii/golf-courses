@@ -51,7 +51,13 @@
       "courseRating": 60.5,
       "slopeRating": 100,
       "par": 61,
-      "distance": 3565
+      "distance": 3565,
+      "ratings": {
+        "men": {
+          "courseRating": 60.5,
+          "slopeRating": 100
+        }
+      }
     },
     {
       "id": "red",
@@ -59,12 +65,18 @@
       "courseRating": 62,
       "slopeRating": 99,
       "par": 61,
-      "distance": 3268
+      "distance": 3268,
+      "ratings": {
+        "women": {
+          "courseRating": 62,
+          "slopeRating": 99
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfsanktjohann.at/wp-content/uploads/2026/04/OPG_Scorecard-BLUE-ORANGE-Course_A6_2026-lowres.pdf; normy panske, cervena damske; zluta podle souctu na karte, soucet jamek je o 2 m nizsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfsanktjohann.at/wp-content/uploads/2026/04/OPG_Scorecard-BLUE-ORANGE-Course_A6_2026-lowres.pdf; normy podle pohlavi v ratings; zluta podle souctu na karte, soucet jamek je o 2 m nizsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.3814598,
   "lon": 13.2185961,
   "region": "Salzburg",

@@ -28,34 +28,70 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.1,
-      "slopeRating": 137,
+      "courseRating": 72.4,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 6096
+      "distance": 6096,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.7,
-      "slopeRating": 133,
+      "courseRating": 71,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5864
+      "distance": 5864,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.6,
-      "slopeRating": 133,
+      "courseRating": 68.5,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5386
+      "distance": 5386,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.3,
+      "courseRating": 72.6,
       "slopeRating": 132,
       "par": 72,
-      "distance": 5187
+      "distance": 5187,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 132
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -78,8 +114,8 @@
     6,
     4
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://gclinz.at/wp-content/uploads/2021/04/GOLF21-09588_Scorekarte_2021_ew15_RZ_BILDSCHIRM.pdf; karta a normy 2021 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.1956945,
   "lon": 14.4189845,
   "region": "Oberösterreich",
@@ -90,5 +126,11 @@
       "author": "Isiwal",
       "license": "CC BY-SA 4.0"
     }
-  ]
+  ],
+  "contact": {
+    "web": "https://gclinz.at/",
+    "phone": "+43 7223 82873",
+    "email": "office@gclinz.at"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

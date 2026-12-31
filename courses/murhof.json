@@ -31,7 +31,13 @@
       "courseRating": 73.1,
       "slopeRating": 128,
       "par": 72,
-      "distance": 6304
+      "distance": 6304,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "yellow",
@@ -39,7 +45,17 @@
       "courseRating": 70.9,
       "slopeRating": 125,
       "par": 72,
-      "distance": 5917
+      "distance": 5917,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
@@ -47,7 +63,17 @@
       "courseRating": 73,
       "slopeRating": 126,
       "par": 72,
-      "distance": 5307
+      "distance": 5307,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -70,9 +96,21 @@
     10,
     6
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.murhof.at/anlage/golfplatz/; oranzova 3752 m nema normu, vynechana (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 47.2313435,
   "lon": 15.3282118,
-  "region": "Steiermark"
+  "region": "Steiermark",
+  "contact": {
+    "web": "https://www.murhof.at/",
+    "phone": "+43 3126 3010",
+    "email": "office@murhof.at"
+  },
+  "history": {
+    "founded": 1963,
+    "architect": "Bernhard von Limburger",
+    "notes": "Přestavba 1996 až 2000: Michael Pinner.",
+    "source": "https://www.murhof.at/anlage/golfplatz/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

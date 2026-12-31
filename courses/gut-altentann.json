@@ -51,7 +51,13 @@
       "courseRating": 73,
       "slopeRating": 138,
       "par": 72,
-      "distance": 6110
+      "distance": 6110,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,13 +65,25 @@
       "courseRating": 70.5,
       "slopeRating": 130,
       "par": 72,
-      "distance": 5631
+      "distance": 5631,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5179
+      "distance": 5179,
+      "ratings": {
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
@@ -73,12 +91,18 @@
       "courseRating": 70.5,
       "slopeRating": 127,
       "par": 72,
-      "distance": 4763
+      "distance": 4763,
+      "ratings": {
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gutaltentann.com/anlage/golfplatz/; normy panske, cervena damske; modra bez normy, uvedena hodnota odpovida damske; klub pohlavi u norem neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gutaltentann.com/anlage/golfplatz/; normy podle pohlavi v ratings; klub pohlavi u norem neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.8911852,
   "lon": 13.1940772,
   "region": "Salzburg",

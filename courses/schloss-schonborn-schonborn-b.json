@@ -1,7 +1,7 @@
 {
   "id": "schloss-schonborn-schonborn-b",
-  "name": "Schloss Schönborn - Schönborn B",
-  "club": "Schloss Schönborn",
+  "name": "Schloss Schönborn - Grün (B+C)",
+  "club": "Golfclub Schloss Schönborn",
   "country": "AT",
   "holeCount": 18,
   "pars": [
@@ -20,42 +20,74 @@
     4,
     4,
     3,
+    3,
     4,
-    5,
-    3
+    5
   ],
   "tees": [
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.3,
-      "slopeRating": 132,
+      "courseRating": 72.5,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 6073
+      "distance": 6044,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 71.2,
-      "slopeRating": 130,
+      "courseRating": 71.1,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5876
+      "distance": 5806,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.9,
-      "slopeRating": 130,
+      "courseRating": 69,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5463
+      "distance": 5389,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 67.6,
-      "slopeRating": 121,
+      "courseRating": 73,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5207
+      "distance": 5116,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -72,15 +104,21 @@
     13,
     9,
     3,
-    1,
+    5,
+    17,
     15,
     11,
-    5,
-    17
+    1
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.gcschoenborn.com/golf; karta 2023, normy z tabulek klubu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.4719628,
   "lon": 16.1433414,
-  "region": "Niederösterreich"
+  "region": "Niederösterreich",
+  "contact": {
+    "web": "https://www.gcschoenborn.com/",
+    "phone": "+43 2267 2863",
+    "email": "golfclub@gcschoenborn.com"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

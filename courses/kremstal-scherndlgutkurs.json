@@ -19,34 +19,67 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 34.4,
-      "slopeRating": 122,
-      "par": 35,
-      "distance": 2554
+      "courseRating": 68.1,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5136,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 35.2,
-      "slopeRating": 117,
-      "par": 35,
-      "distance": 2264
+      "courseRating": 71.2,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 4528,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "strokeIndex": [
-    8,
-    4,
+    11,
     7,
-    6,
-    5,
-    2,
-    3,
+    15,
+    17,
     9,
+    3,
+    5,
+    13,
     1
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.golfresort-kremstal.at/uploads/resort/platz/scorekarte-27-loch-2023.pdf; normy a delky plati pro dve kola, drive polovicni hodnoty (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
   "lat": 48.1086333,
   "lon": 14.1824692,
-  "region": "Oberösterreich"
+  "region": "Oberösterreich",
+  "contact": {
+    "web": "https://www.golfresort-kremstal.at/",
+    "phone": "+43 7228 76440",
+    "email": "info@golfresort-kremstal.at"
+  },
+  "history": {
+    "founded": 1991,
+    "architect": "Peter Mayrhofer",
+    "source": "https://www.golfresort-kremstal.at/platz"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }

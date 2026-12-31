@@ -51,7 +51,13 @@
       "courseRating": 76.3,
       "slopeRating": 135,
       "par": 73,
-      "distance": 6518
+      "distance": 6518,
+      "ratings": {
+        "men": {
+          "courseRating": 76.3,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,13 @@
       "courseRating": 74.4,
       "slopeRating": 133,
       "par": 73,
-      "distance": 6119
+      "distance": 6119,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,7 +79,17 @@
       "courseRating": 72.5,
       "slopeRating": 132,
       "par": 73,
-      "distance": 5767
+      "distance": 5767,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "red",
@@ -75,12 +97,22 @@
       "courseRating": 75.3,
       "slopeRating": 134,
       "par": 73,
-      "distance": 5222
+      "distance": 5222,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfmieming.at/fileadmin/user_upload/golfpark/pdf/GCMP_20240802_Scorekarte_18_313x148mm_RZ_SCREEN_01.pdf; normy panske, cervena damske; karta 2024 vcetne norem, web klubu uvadi delsi delky (bila 6599 m); CR modre na karte 72,48, zaokrouhleno (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfmieming.at/fileadmin/user_upload/golfpark/pdf/GCMP_20240802_Scorekarte_18_313x148mm_RZ_SCREEN_01.pdf; normy podle pohlavi v ratings; karta 2024 vcetne norem, web klubu uvadi delsi delky (bila 6599 m); CR modre na karte 72,48, zaokrouhleno (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.3136241,
   "lon": 10.988471,
   "region": "Tirol",

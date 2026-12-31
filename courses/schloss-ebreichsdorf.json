@@ -51,7 +51,13 @@
       "courseRating": 72.3,
       "slopeRating": 131,
       "par": 72,
-      "distance": 6195
+      "distance": 6195,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,7 +65,17 @@
       "courseRating": 71.2,
       "slopeRating": 128,
       "par": 72,
-      "distance": 5960
+      "distance": 5960,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "blue",
@@ -67,7 +83,17 @@
       "courseRating": 68.8,
       "slopeRating": 121,
       "par": 72,
-      "distance": 5515
+      "distance": 5515,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
@@ -75,7 +101,17 @@
       "courseRating": 73.3,
       "slopeRating": 131,
       "par": 72,
-      "distance": 5310
+      "distance": 5310,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "orange",
@@ -83,12 +119,22 @@
       "courseRating": 62.1,
       "slopeRating": 104,
       "par": 72,
-      "distance": 3714
+      "distance": 3714,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 102
+        },
+        "women": {
+          "courseRating": 62.1,
+          "slopeRating": 104
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gcebreichsdorf.at/anlage/golfplatz/; normy panske, cervena a oranzova damske (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gcebreichsdorf.at/anlage/golfplatz/; normy podle pohlavi v ratings (overeno 2026-12-30); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2026-12-31T20:00:00.000Z",
   "lat": 47.9693378,
   "lon": 16.3917574,
   "region": "Niederösterreich",

@@ -1,6 +1,6 @@
 {
   "id": "kurs-rot",
-  "name": "Kurs Rot",
+  "name": "Loipersdorf - Rot/Weiß",
   "club": "Thermengolf Loipersdorf",
   "country": "AT",
   "holeCount": 18,
@@ -14,24 +14,80 @@
     4,
     4,
     5,
-    4,
-    4,
-    4,
-    3,
     5,
     4,
     3,
     4,
-    5
+    5,
+    4,
+    3,
+    4,
+    4
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 6279,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 71,
-      "slopeRating": 126,
+      "courseRating": 71.1,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5982
+      "distance": 5972,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.8,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5530,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.4,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5186,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -44,19 +100,31 @@
     1,
     7,
     3,
-    4,
-    10,
     6,
-    14,
+    4,
     16,
     2,
-    8,
+    12,
     18,
-    12
+    14,
+    8,
+    10
   ],
   "lat": 47.005569,
   "lon": 16.140651,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard",
-  "region": "Steiermark"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.thermengolf.at/anlage/kurs-rot-weiss/; drive slozeno z jinych devitek podle Golfshotu, opraveno podle klubu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "region": "Steiermark",
+  "contact": {
+    "web": "https://www.thermengolf.at/",
+    "phone": "+43 3382 8533",
+    "email": "office@thermengolf.at"
+  },
+  "history": {
+    "founded": 1988,
+    "architect": "Herwig Zisser",
+    "notes": "Klub uvádí založení 1988/1989, přestavba 1999/2000: Hans Georg Erhardt.",
+    "source": "https://www.thermengolf.at/anlage/"
+  },
+  "updatedAt": "2026-12-31T20:00:00.000Z"
 }
