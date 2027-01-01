@@ -7,16 +7,186 @@
   "lat": 36.56425,
   "lon": 128.77578,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    7,
+    3,
+    9,
+    1,
+    13,
+    15,
+    8,
+    16,
+    18,
+    14,
+    12,
+    6,
+    10,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 72,
+      "distance": 6333
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "par": 72,
+      "distance": 6199
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "par": 72,
+      "distance": 5739
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 72,
+      "distance": 5405
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 72,
+      "distance": 4861
+    }
+  ],
+  "loops": [
+    {
+      "id": "out",
+      "name": "Out",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        11,
+        17,
+        7,
+        3,
+        9,
+        1,
+        13,
+        15
+      ],
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "par": 36,
+          "distance": 3200
+        },
+        {
+          "id": "champion",
+          "name": "Champion",
+          "par": 36,
+          "distance": 3141
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "par": 36,
+          "distance": 2908
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "par": 36,
+          "distance": 2735
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "par": 36,
+          "distance": 2451
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "name": "In",
+      "holeCount": 9,
+      "strokeIndex": [
+        8,
+        16,
+        18,
+        14,
+        12,
+        6,
+        10,
+        4,
+        2
+      ],
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "par": 36,
+          "distance": 3133
+        },
+        {
+          "id": "champion",
+          "name": "Champion",
+          "par": 36,
+          "distance": 3058
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "par": 36,
+          "distance": 2831
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "par": 36,
+          "distance": 2670
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "par": 36,
+          "distance": 2410
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://golf.gtc.co.kr/ANDONGLAKE/main/index.asp"
   },
   "source": "manual",
-  "attribution": "existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 안동레이크골프클럽; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a stroke index a delky: web klubu https://golf.gtc.co.kr/ANDONGLAKE/content/course-info.asp (2027-01-01); existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 안동레이크골프클럽; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }

@@ -7,17 +7,167 @@
   "lat": 37.19307,
   "lon": 127.1477,
   "holeCount": 36,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    6,
+    4,
+    2,
+    12,
+    14,
+    8,
+    16,
+    1,
+    13,
+    15,
+    11,
+    9,
+    5,
+    7,
+    3,
+    17,
+    3,
+    4,
+    18,
+    16,
+    17,
+    12,
+    8,
+    15,
+    2,
+    13,
+    6,
+    10,
+    7,
+    14,
+    11,
+    1,
+    5,
+    9
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "strokeIndex": [
+        10,
+        18,
+        6,
+        4,
+        2,
+        12,
+        14,
+        8,
+        16
+      ],
+      "tees": []
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "strokeIndex": [
+        1,
+        13,
+        15,
+        11,
+        9,
+        5,
+        7,
+        3,
+        17
+      ],
+      "tees": []
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "strokeIndex": [
+        3,
+        4,
+        18,
+        16,
+        17,
+        12,
+        8,
+        15,
+        2
+      ],
+      "tees": []
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "strokeIndex": [
+        13,
+        6,
+        10,
+        7,
+        14,
+        11,
+        1,
+        5,
+        9
+      ],
+      "tees": []
+    }
+  ],
   "contact": {
     "web": "https://www.ghcc.kr/",
     "phone": "+82 31-376-4001"
   },
   "source": "manual",
-  "attribution": "existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 기흥컨트리클럽; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a stroke index: web klubu https://www.ghcc.kr/course/course02.asp (2027-01-01); existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 기흥컨트리클럽; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear"
+    },
+    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }

@@ -7,16 +7,58 @@
   "lat": 37.0874,
   "lon": 128.27591,
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "loops": [
+    {
+      "id": "mountain",
+      "name": "Mountain",
+      "holeCount": 9,
+      "tees": []
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "holeCount": 9,
+      "tees": []
+    }
+  ],
   "contact": {
     "web": "http://www.daehocc.co.kr"
   },
   "source": "manual",
-  "attribution": "existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 대호단양cc; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary: web klubu https://www.daehocc.co.kr/pagesite/course/intro.asp (2027-01-01); existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 대호단양cc; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear"
+    },
+    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }
