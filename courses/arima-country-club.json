@@ -31,32 +31,104 @@
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 6161
+      "courseRating": 72.6,
+      "slopeRating": 133,
+      "distance": 6161,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
-      "distance": 5891
+      "courseRating": 71.1,
+      "slopeRating": 129,
+      "distance": 5891,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5703
+      "courseRating": 69.9,
+      "slopeRating": 127,
+      "distance": 5703,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 5273
+      "courseRating": 67.8,
+      "slopeRating": 121,
+      "distance": 5273,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4866
+      "courseRating": 65.7,
+      "slopeRating": 118,
+      "distance": 4866,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "pink",
       "name": "Pink",
-      "distance": 4408
+      "courseRating": 64.3,
+      "slopeRating": 109,
+      "distance": 4408,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 117
+        }
+      }
     }
   ],
   "contact": {
@@ -65,12 +137,8 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.arimacc.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 有馬カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

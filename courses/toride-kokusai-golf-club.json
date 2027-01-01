@@ -7,32 +7,221 @@
   "lat": 35.97777,
   "lon": 140.06809,
   "holeCount": 36,
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 取手国際ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    13,
+    1,
+    7,
+    17,
+    11,
+    5,
+    4,
+    16,
+    10,
+    8,
+    2,
+    14,
+    12,
+    18,
+    6,
+    3,
+    15,
+    9,
+    1,
+    7,
+    13,
+    17,
+    11,
+    5,
+    4,
+    10,
+    16,
+    8,
+    14,
+    2,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "west-out",
+      "name": "West Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3127
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2951
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2850
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2818
+        }
+      ]
+    },
+    {
+      "id": "west-in",
+      "name": "West In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3259
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3104
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2917
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2711
+        }
+      ]
+    },
+    {
+      "id": "east-out",
+      "name": "East Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3106
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2910
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2722
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2664
+        }
+      ]
+    },
+    {
+      "id": "east-in",
+      "name": "East In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3185
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2945
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2821
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2742
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 297-58-2211"
+    "phone": "+81 297-58-2211",
+    "web": "http://www.tkg36.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.tkg36.com/west.html (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 取手国際ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

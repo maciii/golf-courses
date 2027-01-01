@@ -6,38 +6,133 @@
   "region": "Shizuoka",
   "lat": 34.94764,
   "lon": 138.9103,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "matsu",
+      "name": "Matsu",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3055
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2766
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2325
+        }
+      ]
+    },
+    {
+      "id": "fuji",
+      "name": "Fuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2931
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2675
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2345
+        }
+      ]
+    },
+    {
+      "id": "sato",
+      "name": "Sato",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2885
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2718
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2334
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 558-87-0523",
     "web": "https://fuji-amagigolf.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: フジ天城ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://fuji-amagigolf.com/course_information (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: フジ天城ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

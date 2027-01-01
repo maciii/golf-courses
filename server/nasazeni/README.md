@@ -7,6 +7,10 @@ GitHub web sestaví a vydá jako balík, server si ho sám stáhne. GitHub nemá
    vydání (release) `web` jako `web-<commit>.tar.gz` a do `verze.txt` zapíše commit a kontrolní součet.
 2. Na serveru cron uživatele `golfcourses` spouští `stahni.sh`. Skript porovná verzi,
    stáhne balík, ověří součet, povinné soubory a počet hřišť a přepne odkaz `aktualni`.
+   Na disku jsou dvě verze, nezměněné soubory mají společné (hard link). Nové vydání vzniká
+   předěláním té starší, zapisuje se jen to, co se změnilo. Změny pozná podle seznamu `OTISKY`.
+   Ve `verze/` proto nic ručně neupravovat, změna by se projevila v obou verzích.
+   Když by na disku zbylo méně než 2 GB, verze se odmítne a běží dál ta současná.
 3. Apache vydává `/srv/fairsome/aktualni/web` jako obyčejné soubory.
 
 ## Založení
@@ -24,5 +28,5 @@ GitHub web sestaví a vydá jako balík, server si ho sám stáhne. GitHub nemá
 - Zpět na předchozí verzi: `ln -sfn /srv/fairsome/verze/<starší> /srv/fairsome/aktualni`
   a vypnout cron, jinak se za chvíli stáhne nejnovější.
 - Odmítnutá verze je v `/srv/fairsome/vadny`. Smazáním souboru se zkusí znovu.
-- Záloha: dokud má web pod 1 GB, vydává se dál i na GitHub Pages. Návrat je změna DNS
-  záznamu `courses` zpět na `maciii.github.io` bez proxy.
+- Záloha: GitHub drží dva poslední balíky ve vydání `web`. Web z nich jde rozbalit na
+  jakýkoli server. Na GitHub Pages se už nevydává, limit je 1 GB.

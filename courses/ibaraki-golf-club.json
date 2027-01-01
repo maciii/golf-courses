@@ -7,33 +7,187 @@
   "lat": 36.00201,
   "lon": 140.05533,
   "holeCount": 36,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "orange",
+      "name": "Orange"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east-out",
+      "name": "East Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3273
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3018
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2840
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "distance": 2454
+        }
+      ]
+    },
+    {
+      "id": "east-in",
+      "name": "East In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3210
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3003
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2831
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "distance": 2484
+        }
+      ]
+    },
+    {
+      "id": "west-out",
+      "name": "West Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3257
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3038
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2844
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "distance": 2329
+        }
+      ]
+    },
+    {
+      "id": "west-in",
+      "name": "West In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3253
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3039
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2861
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "distance": 2507
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 297-58-1216",
     "web": "http://www.ibarakigc.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 茨城ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://ibarakigc.jp/course/east/e01 (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 茨城ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

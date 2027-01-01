@@ -51,27 +51,87 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6403
+      "courseRating": 73.6,
+      "slopeRating": 136,
+      "distance": 6403,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 80.4,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 6321
+      "courseRating": 73.2,
+      "slopeRating": 135,
+      "distance": 6321,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 79.9,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5885
+      "courseRating": 71.1,
+      "slopeRating": 131,
+      "distance": 5885,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 5470
+      "courseRating": 69.1,
+      "slopeRating": 128,
+      "distance": 5470,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
-      "distance": 4399
+      "courseRating": 64.6,
+      "slopeRating": 118,
+      "distance": 4399,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +140,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.tokyoyomiuri.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東京よみうりカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

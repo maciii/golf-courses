@@ -7,32 +7,84 @@
   "lat": 34.80861,
   "lon": 133.59341,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: パインツリーゴルフクラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    7,
+    17,
+    11,
+    1,
+    15,
+    9,
+    3,
+    18,
+    12,
+    16,
+    6,
+    2,
+    14,
+    4,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6042
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5955
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5619
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5374
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4446
+    }
+  ],
   "contact": {
-    "phone": "+81 866-22-6111"
+    "phone": "+81 866-22-6111",
+    "web": "http://www.cherry-group.jp/course_pinetree/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.cherry-group.jp/course_pinetree/round.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: パインツリーゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

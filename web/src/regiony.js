@@ -74,7 +74,10 @@ async function mapa() {
     return { area, layer: layer.addTo(map) }
   })
   const target = layers.filter(({ area }) => (region ? area.key === region : area.to)).map(({ layer }) => layer)
-  const bounds = target.length > 0 ? L.featureGroup(target).getBounds()
+  const area = target.length > 0 ? L.featureGroup(target).getBounds() : null
+  // Aljaška sahá za 180. poledník, její obrys by oddálil mapu na celý svět. Tam rozhodují hřiště.
+  const around = area && area.getWest() < -170 && area.getEast() > 170
+  const bounds = area && !(around && shown.length > 0) ? area
     : shown.length > 0 ? L.latLngBounds(shown.map((course) => course.p)).pad(0.2) : europe(narrow.matches)
   /** Celý výběr tak, aby ho nezakryl panel ani tlačítka. */
   const cela = () => map.fitBounds(bounds, {

@@ -6,38 +6,133 @@
   "region": "Niigata",
   "lat": 37.72489,
   "lon": 139.09074,
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "gomado",
+      "name": "Gomado",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2920
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2774
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2505
+        }
+      ]
+    },
+    {
+      "id": "ajisai",
+      "name": "Ajisai",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3039
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2931
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2537
+        }
+      ]
+    },
+    {
+      "id": "shinanogawa",
+      "name": "Shinanogawa",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3127
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2926
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2409
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 256-57-3040",
     "web": "http://www.yutagami-cc.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 湯田上カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.yutagami-cc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 湯田上カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

@@ -7,32 +7,134 @@
   "lat": 34.78201,
   "lon": 135.31964,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 西宮カントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 797-71-1212"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    13,
+    11,
+    1,
+    9,
+    3,
+    15,
+    7,
+    6,
+    14,
+    10,
+    16,
+    2,
+    18,
+    4,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 73.9,
+      "slopeRating": 137,
+      "distance": 6130,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 143
+        }
+      }
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 72.6,
+      "slopeRating": 134,
+      "distance": 5885,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 140
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 71.3,
+      "slopeRating": 131,
+      "distance": 5664,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 137
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.1,
+      "slopeRating": 124,
+      "distance": 5221,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "courseRating": 72.6,
+      "slopeRating": 127,
+      "distance": 4887,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 127
+        }
+      }
     }
-  }
+  ],
+  "contact": {
+    "phone": "+81 797-71-1212",
+    "web": "https://www.nishinomiya-cc.or.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.nishinomiya-cc.or.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 西宮カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

@@ -6,37 +6,165 @@
   "region": "Hyogo",
   "lat": 34.78546,
   "lon": 135.33849,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 宝塚ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 797-71-2251"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "holeCount": 36,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
     },
-    "holeCount": {
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "old-out",
+      "name": "Old Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2867
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2788
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2371
+        }
+      ]
+    },
+    {
+      "id": "old-in",
+      "name": "Old In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2804
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2705
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2338
+        }
+      ]
+    },
+    {
+      "id": "new-out",
+      "name": "New Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3035
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2898
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2500
+        }
+      ]
+    },
+    {
+      "id": "new-in",
+      "name": "New In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3117
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2981
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2415
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "phone": "+81 797-71-2251",
+    "web": "https://www.takarazuka-gc.or.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.takarazuka-gc.or.jp/course/old-course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 宝塚ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "note": "Klub uvádí normy jen pro celé osmnáctky, ne pro jednotlivé devítky."
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

@@ -32,7 +32,7 @@ export const nastaveniJazyka = ({ l, config, moved }) => `window.FSGC=${json({
 })}\n`
 
 function rozvrzeni(ctx, page) {
-  const { l, version, suffix, config } = ctx
+  const { l, version, dataVersion, suffix, config } = ctx
   const { t, lang } = l
   // Všechny odkazy jsou relativní, aby web běžel i v podadresáři nebo v náhledu.
   const inner = page.path.split('/').length - 1
@@ -47,7 +47,7 @@ function rozvrzeni(ctx, page) {
   const canonical = (code) => `${config.url}/${code === 'cs' ? '' : `${code}/`}${page.path}`
   const nav = [['', 'nav_map', 'map'], ['cards/', 'cards', 'cards'], ...(config.ucet ? [['contribute/', 'nav_add', 'add']] : []), ['data/', 'nav_data', 'data']]
   const body = page.body({ href, asset })
-  const settings = { root: page.absolute ? '/' : toRoot || './', base: page.absolute ? '/' : toLang || './', version, suffix, ...page.settings }
+  const settings = { root: page.absolute ? '/' : toRoot || './', base: page.absolute ? '/' : toLang || './', version, suffix, ...(page.data ? { data: dataVersion } : {}), ...page.settings }
 
   return `<!doctype html>
 <html lang="${lang === 'no' ? 'nb' : lang}">
@@ -91,7 +91,7 @@ function mapa(ctx) {
   const { t } = l
   const chip = (filter, value, text, label = '') => `<button class="chip" type="button" aria-pressed="false"${label ? ` aria-label="${esc(label)}"` : ''} data-filter="${filter}" data-value="${esc(value)}">${text}</button>`
   return {
-    path: '', kind: 'map-page', nav: 'map', leaflet: true, script: 'mapa.js',
+    path: '', kind: 'map-page', nav: 'map', leaflet: true, script: 'mapa.js', data: true,
     title: `${t('nav_map')} | FairSome Golf Courses`,
     description: t('desc_map'),
     settings: {
@@ -162,7 +162,7 @@ function regiony(ctx) {
   const { l, countries } = ctx
   const { t, country, count } = l
   const page = ({ path, title, heading, sum, crumbs = [], find, list, note = '', more = '', settings = {} }) => ({
-    path, kind: 'map-page', nav: 'map', leaflet: true, script: 'regiony.js',
+    path, kind: 'map-page', nav: 'map', leaflet: true, script: 'regiony.js', data: true,
     title, description: t('desc_reg', { r: heading }),
     settings: { country: '', region: '', ...settings, t: pick(l.dictionary, `${MAP_TEXTS} whole courses played${ctx.config.ucet ? ' played_acc played_note' : ''}`) },
     body: ({ href }) => `<main class="finder browse">
@@ -386,7 +386,7 @@ function prispet(ctx) {
   const kinds = [['oprava', 'k_fix'], ['karta', 'k_card'], ['nove', 'k_new'], ['fotka', 'k_photo']]
   const field = (name, key, attributes = '') => `<label>${esc(t(key))}<input name="${name}" autocomplete="off" ${attributes}></label>`
   return {
-    path: 'contribute/', kind: 'text-page', nav: 'add', script: 'prispet.js',
+    path: 'contribute/', kind: 'text-page', nav: 'add', script: 'prispet.js', data: true,
     title: `${t('nav_add')} | FairSome Golf Courses`, description: `${t('add_h')}. ${t('add_p')}`,
     settings: {
       cards: ctx.cards.map((card) => ({ id: card.id, name: l.cardName(card) })),
@@ -421,7 +421,7 @@ function sprava(ctx) {
     name: ctx.l.cardName(card), count: Object.keys(card.courses).length, ...ctx.l.cardValidity(card, ctx.today),
   }))
   return {
-    path: 'sprava/', kind: 'text-page', script: 'sprava.js', hidden: true,
+    path: 'sprava/', kind: 'text-page', script: 'sprava.js', data: true, hidden: true,
     title: 'Správa katalogu', description: 'Správa katalogu', settings: { cards },
     body: () => `<main><div class="adminbar"><strong>Správa katalogu</strong><div class="chips" role="group" aria-label="Část správy">${[['navrhy', 'Návrhy'], ['znamky', 'Známky'], ['stari', 'Stáří údajů']].map(([id, name]) => `<button class="chip" type="button" data-tab="${id}" aria-pressed="false">${name}</button>`).join('')}</div></div><div id="sprava"><p class="wrap">Načítám…</p></div></main>`,
   }

@@ -6,37 +6,127 @@
   "region": "Shiga",
   "lat": 35.03534,
   "lon": 136.07393,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 近江カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 748-74-0121"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    17,
+    3,
+    5,
+    15,
+    1,
+    9,
+    11,
+    12,
+    4,
+    16,
+    8,
+    14,
+    18,
+    2,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 73.1,
+      "slopeRating": 137,
+      "distance": 6218,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 137
+        }
+      }
     },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 71.4,
+      "slopeRating": 134,
+      "distance": 5867,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 140
+        }
+      }
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 70.3,
+      "slopeRating": 131,
+      "distance": 5664,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 137
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.2,
+      "slopeRating": 124,
+      "distance": 4835,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 124
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "courseRating": 70.8,
+      "slopeRating": 126,
+      "distance": 4835,
+      "ratings": {
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 126
+        }
+      }
     }
-  }
+  ],
+  "contact": {
+    "phone": "+81 748-74-0121",
+    "web": "https://www.omicc.co.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.omicc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 近江カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

@@ -6,38 +6,177 @@
   "region": "Tokyo",
   "lat": 35.71623,
   "lon": 139.2503,
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    5,
+    4,
+    7,
+    1,
+    6,
+    3,
+    9,
+    2,
+    8,
+    5,
+    1,
+    4,
+    7,
+    9,
+    3,
+    6,
+    5,
+    2,
+    8,
+    1,
+    4,
+    7,
+    6,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 2438
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2355
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2289
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2189
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 2725
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2623
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2467
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2360
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 2986
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2851
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2665
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2379
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 42-595-0111",
     "web": "https://www.itukaiti.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東京五日市カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.itukaiti.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; jamka 8 zapadni devitky se hraje i jako par 4; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東京五日市カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

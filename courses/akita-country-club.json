@@ -7,33 +7,157 @@
   "lat": 39.7188,
   "lon": 140.07592,
   "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    8,
+    7,
+    1,
+    4,
+    9,
+    6,
+    3,
+    5,
+    8,
+    2,
+    4,
+    1,
+    7,
+    9,
+    6,
+    3,
+    2,
+    5,
+    8,
+    4,
+    1,
+    7,
+    3,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "taiheizan",
+      "name": "Taiheizan",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2918
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2729
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2365
+        }
+      ]
+    },
+    {
+      "id": "nihonkai",
+      "name": "Nihonkai",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2952
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2723
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2366
+        }
+      ]
+    },
+    {
+      "id": "chokaisan",
+      "name": "Chokaisan",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2787
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2562
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2255
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 18-863-6541",
     "web": "http://www.akita-cc.server-shared.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 秋田カントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: http://www.akita-cc.server-shared.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 秋田カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

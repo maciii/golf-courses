@@ -51,27 +51,87 @@
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 5899
+      "courseRating": 72.0,
+      "slopeRating": 140,
+      "distance": 5899,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
-      "distance": 5562
+      "courseRating": 70.3,
+      "slopeRating": 137,
+      "distance": 5562,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5369
+      "courseRating": 68.9,
+      "slopeRating": 132,
+      "distance": 5369,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 4994
+      "courseRating": 66.8,
+      "slopeRating": 129,
+      "distance": 4994,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4467
+      "courseRating": 64.5,
+      "slopeRating": 123,
+      "distance": 4467,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +140,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.ashiya-cc.or.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 芦屋カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

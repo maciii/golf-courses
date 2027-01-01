@@ -6,37 +6,176 @@
   "region": "Chiba",
   "lat": 35.40466,
   "lon": 140.09948,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ザ ナショナルカントリー倶楽部 千葉; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    4,
+    7,
+    1,
+    6,
+    3,
+    17,
+    2,
+    5,
+    8,
+    4,
+    1,
+    7,
+    3,
+    6,
+    9,
+    8,
+    2,
+    4,
+    9,
+    7,
+    1,
+    5,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2984
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2862
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2690
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2594
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2956
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2809
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2701
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2598
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2882
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2691
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2600
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2448
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 436-95-3111"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://national-cc.jp/chiba/course_east/1h/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ザ ナショナルカントリー倶楽部 千葉; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }
