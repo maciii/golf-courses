@@ -26,23 +26,39 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "courseRating": 73.9,
-      "slopeRating": 133,
-      "par": 74,
-      "distance": 6318,
-      "ratings": {
-        "men": {
-          "courseRating": 73.9,
-          "slopeRating": 133
-        }
-      }
+      "id": "white",
+      "name": "White",
+      "par": 74
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 74
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 74
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 74
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 74
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 74
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/19204706 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/2244 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/19204706 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a normy ostatnich odpalist chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/2244 (overeno 2026-12-31); barvy odpalist podle Hole19: https://www.hole19golf.com/courses/golf-club-buxtehude (overeno 2027-01-01), delky a normy odtud neprevzate; norma svazu 73.9/133 (par 74, 6318 m) nejde jiste priradit k barve, proto neni u odpaliste; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 53.42309,
   "lon": 9.70797,
   "region": "Niedersachsen",
@@ -54,6 +70,10 @@
   "gaps": {
     "strokeIndex": {
       "checked": "2026-12-31",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
       "reason": "not-published"
     }
   }

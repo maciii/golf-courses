@@ -17,8 +17,8 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "yellow",
+      "name": "Yellow",
       "courseRating": 67.9,
       "slopeRating": 116,
       "par": 68,
@@ -30,11 +30,17 @@
           "slopeRating": 116
         }
       }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 68,
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24521331 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/8967 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24521331 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a normy ostatnich odpalist chybi: na přečtených stránkách klubu nejsou; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/8967 (overeno 2026-12-31); barvy odpalist podle Hole19: https://www.hole19golf.com/courses/golfrange-nurnberg (overeno 2027-01-01), delky a normy odtud neprevzate; norma svazu prirazena k odpalisti Yellow podle delky; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 49.37937,
   "lon": 10.97829,
   "region": "Bayern",
@@ -45,6 +51,10 @@
   "gaps": {
     "strokeIndex": {
       "checked": "2026-12-31",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
       "reason": "not-published"
     }
   }

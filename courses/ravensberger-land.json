@@ -26,8 +26,8 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "yellow",
+      "name": "Yellow",
       "courseRating": 70.3,
       "slopeRating": 128,
       "par": 72,
@@ -38,11 +38,21 @@
           "slopeRating": 128
         }
       }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/31266332 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu má neplatný certifikát; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4422 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/31266332 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a normy ostatnich odpalist chybi: web klubu má neplatný certifikát; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4422 (overeno 2026-12-31); barvy odpalist podle Hole19: https://www.hole19golf.com/courses/golfclub-ravensberger-land (overeno 2027-01-01), delky a normy odtud neprevzate; norma svazu prirazena k odpalisti Yellow podle delky; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 52.10755,
   "lon": 8.55283,
   "region": "Nordrhein-Westfalen",
@@ -54,6 +64,10 @@
   "gaps": {
     "strokeIndex": {
       "checked": "2026-12-31",
+      "reason": "unreachable"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
       "reason": "unreachable"
     }
   }
