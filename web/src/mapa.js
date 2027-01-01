@@ -228,13 +228,17 @@ const stranka = (code, region) => page(`regions/${code.toLowerCase()}/${region ?
 /** Zdálky je region moc malý na trefení, ukazuje se a otevírá celá země. */
 const near = () => view.map.getZoom() >= 6
 const wanted = ({ code, region }) => (region && (near() || code === state.country) ? region : '')
+const empty = ({ code }) => !(numbers.get(code) > 0)
 /** Klepnutí otevře stránku země nebo regionu. Při hledání výběr jen zúží, jinak by se ztratil. */
 function vyberPlochu(item) {
   const region = wanted(item)
+  if (empty(item) || (region && item.code === state.country && region === state.region)) return
   if (filtered) zmen({ country: item.code, region }, true)
-  else location.href = stranka(item.code, region)
+  // Region bez hřišť vlastní stránku nemá.
+  else location.href = stranka(item.code, areas.get(`${item.code} ${region}`) > 0 ? region : '')
 }
 function popis(item) {
+  if (empty(item)) return country(item.code)
   const region = wanted(item)
   const n = region ? areas.get(`${item.code} ${region}`) : numbers.get(item.code)
   return `${region || country(item.code)}: ${count('courses', n ?? 0)}`
@@ -243,12 +247,16 @@ function popis(item) {
 function plochy(shapes) {
   const fills = L.canvas({ pane: 'regions', padding: 0.4 })
   const known = new Set(courses.map((course) => course.c))
-  const add = (code, region, rings, unit) => {
-    const item = { code, region, layer: L.polygon(outline(rings, unit), { renderer: fills, pane: 'regions' }) }
+  const area = (code, region, rings, unit, options) => {
+    const item = { code, region, layer: L.polygon(outline(rings, unit), { renderer: fills, pane: 'regions', ...options }) }
     item.layer.on('click', () => vyberPlochu(item))
+    item.layer.on('mouseover', () => view.map.getContainer().classList.toggle('still', empty(item)))
     item.layer.bindTooltip(() => popis(item), { sticky: true })
-    places.push(item)
+    return item
   }
+  const add = (...shape) => places.push(area(...shape))
+  // Název ukáže každá země, i když v ní žádné hřiště není. Viditelné plochy leží nad touhle vrstvou.
+  for (const shape of shapes) layers.world.addLayer(area(shape.c, '', shape.p, 100, { stroke: false, fillOpacity: 0 }).layer)
   for (const shape of shapes) if (known.has(shape.c) && !regions[shape.c]) add(shape.c, '', shape.p, 100)
   for (const [code, list] of Object.entries(regions)) for (const shape of list) add(code, shape.n, shape.p, 1000)
   // Hranice zemí jdou nad regiony, aby se v nich země neztratily.
@@ -268,7 +276,6 @@ function obarvi() {
   for (const { code, region, layer } of places) {
     const n = (region ? areas.get(`${code} ${region}`) : numbers.get(code)) ?? 0
     const picked = Boolean(region) && code === state.country && region === state.region
-    layer.options.interactive = (numbers.get(code) ?? 0) > 0 && !picked
     layer.setStyle({
       color: line, weight: view.borders() ? (close ? 1.1 : 0.5) : 0,
       fillColor: picked ? view.colours.region : n > 0 ? (own ? shade(n / (region ? top : most)) : view.colours.land) : filtered ? view.colours.dim : view.colours.land,
