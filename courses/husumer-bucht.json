@@ -1,0 +1,78 @@
+{
+  "id": "husumer-bucht",
+  "name": "Husumer Bucht",
+  "club": "Golf Club Husumer Bucht e.V.",
+  "country": "DE",
+  "region": "Schleswig-Holstein",
+  "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.9,
+      "slopeRating": 130,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.9,
+      "slopeRating": 133,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 57.2,
+      "slopeRating": 90,
+      "par": 58,
+      "ratings": {
+        "men": {
+          "courseRating": 57.2,
+          "slopeRating": 90
+        },
+        "women": {
+          "courseRating": 59.4,
+          "slopeRating": 94
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/2229; web klubu: https://www.gc-husumer-bucht.de/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "lat": 54.49292,
+  "lon": 9.10206,
+  "contact": {
+    "web": "https://www.gc-husumer-bucht.de/",
+    "phone": "+49 484172238",
+    "email": "info@gc-husumer-bucht.de"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
