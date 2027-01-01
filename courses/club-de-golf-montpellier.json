@@ -3,32 +3,128 @@
   "name": "Club de golf Montpellier",
   "country": "CA",
   "region": "Quebec",
-  "tees": [],
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    1,
+    11,
+    13,
+    15,
+    5,
+    3,
+    7,
+    14,
+    4,
+    2,
+    8,
+    16,
+    6,
+    18,
+    12,
+    10
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5
+    ],
+    "strokeIndex": [
+      5,
+      17,
+      11,
+      15,
+      13,
+      9,
+      1,
+      7,
+      3,
+      8,
+      2,
+      14,
+      4,
+      10,
+      6,
+      12,
+      18,
+      16
+    ]
+  },
+  "tees": [
+    {
+      "id": "bleu",
+      "name": "Bleu",
+      "courseRating": 67.5,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5311
+    },
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "courseRating": 66.0,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 5034
+    },
+    {
+      "id": "rouge",
+      "name": "Rouge",
+      "courseRating": 68.9,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4519,
+      "ratings": {
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 112
+        }
+      }
+    }
+  ],
   "lat": 45.863977,
   "lon": -75.121588,
   "source": "manual",
-  "attribution": "Seznam otevrenych klubu 2026: https://www.info.golf/golf-ouverts-quebec/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:40:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karta klubu: https://golfmontpellierlacsimon.com/ (overeno 2027-01-01); delky prevedeny z yardu; karta neuvadi, pro koho plati normy modrych a bilych odpalist; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "contact": {
+    "web": "https://golfmontpellierlacsimon.com/",
+    "phone": "+1 819 428 4653"
   }
 }
