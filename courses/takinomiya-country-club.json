@@ -6,37 +6,177 @@
   "region": "Ehime",
   "lat": 33.93809,
   "lon": 133.26342,
-  "source": "manual",
-  "attribution": "Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 滝の宮カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    3,
+    1,
+    6,
+    8,
+    5,
+    4,
+    2,
+    6,
+    9,
+    7,
+    1,
+    5,
+    4,
+    8,
+    2,
+    3,
+    9,
+    6,
+    5,
+    3,
+    7,
+    2,
+    4,
+    1,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "akaishi",
+      "name": "Akaishi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2996
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2849
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2592
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2387
+        }
+      ]
+    },
+    {
+      "id": "besshi",
+      "name": "Besshi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2999
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2858
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2631
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2392
+        }
+      ]
+    },
+    {
+      "id": "ishizuchi",
+      "name": "Ishizuchi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3019
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2869
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2620
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2390
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 897-32-7566"
+    "phone": "+81 897-32-7566",
+    "web": "https://www.takinomiya.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.takinomiya.com/courseguide/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 滝の宮カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

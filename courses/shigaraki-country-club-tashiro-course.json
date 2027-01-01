@@ -7,32 +7,78 @@
   "lat": 34.89595,
   "lon": 136.01623,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 信楽カントリー倶楽部 田代コース; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    13,
+    3,
+    15,
+    11,
+    1,
+    5,
+    17,
+    12,
+    16,
+    2,
+    10,
+    18,
+    4,
+    8,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5996
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5507
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 4722
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4217
+    }
+  ],
   "contact": {
     "phone": "+81 748-82-3071"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.shigarakicc.jp/tashiro/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 信楽カントリー倶楽部 田代コース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

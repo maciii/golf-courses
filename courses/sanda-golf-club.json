@@ -7,33 +7,84 @@
   "lat": 34.90428,
   "lon": 135.23503,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    7,
+    15,
+    5,
+    11,
+    3,
+    9,
+    17,
+    6,
+    10,
+    2,
+    12,
+    14,
+    16,
+    4,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5940
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5725
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5528
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 4949
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4792
+    }
+  ],
   "contact": {
     "phone": "+81 79-562-4081",
     "web": "https://sanda-golf.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 三田ゴルフクラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://sanda-golf.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 三田ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

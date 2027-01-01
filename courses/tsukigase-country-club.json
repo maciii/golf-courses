@@ -7,32 +7,84 @@
   "lat": 34.71672,
   "lon": 136.02267,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 月ヶ瀬カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    9,
+    3,
+    11,
+    17,
+    1,
+    15,
+    13,
+    4,
+    16,
+    8,
+    2,
+    14,
+    18,
+    12,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6291
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 6032
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5752
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5165
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4575
+    }
+  ],
   "contact": {
-    "phone": "+81 743-94-0316"
+    "phone": "+81 743-94-0316",
+    "web": "https://banryugolf.com/tsukigase/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://banryugolf.com/tsukigase/course/index.html (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 月ヶ瀬カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

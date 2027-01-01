@@ -7,32 +7,74 @@
   "lat": 33.97179,
   "lon": 133.40036,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: タカガワ新伊予ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    13,
+    1,
+    7,
+    11,
+    17,
+    5,
+    16,
+    12,
+    10,
+    14,
+    2,
+    8,
+    18,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6209
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5853
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4513
+    }
+  ],
   "contact": {
-    "phone": "+81 896-74-6151"
+    "phone": "+81 896-74-6151",
+    "web": "http://shiniyo-gc.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://shiniyo-gc.com/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: タカガワ新伊予ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

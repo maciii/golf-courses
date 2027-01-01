@@ -7,32 +7,157 @@
   "lat": 34.81215,
   "lon": 135.04108,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 三木ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    3,
+    5,
+    9,
+    6,
+    7,
+    1,
+    4,
+    5,
+    7,
+    8,
+    2,
+    1,
+    9,
+    3,
+    4,
+    6,
+    7,
+    5,
+    9,
+    1,
+    8,
+    4,
+    2,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3223
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2886
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2521
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3213
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2878
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2507
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3189
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2797
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2476
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 794-86-2121"
+    "phone": "+81 794-86-2121",
+    "web": "http://www.miki-golfclub.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://miki-golfclub.co.jp/course?holeNo%5b%5d=s1 (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 三木ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

@@ -6,38 +6,158 @@
   "region": "Kanagawa",
   "lat": 35.5852,
   "lon": 139.23653,
+  "holeCount": 27,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    2,
+    4,
+    1,
+    7,
+    3,
+    6,
+    9,
+    2,
+    5,
+    8,
+    4,
+    1,
+    7,
+    3,
+    6,
+    9,
+    8,
+    5,
+    2,
+    7,
+    1,
+    4,
+    9,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    }
+  ],
+  "loops": [
+    {
+      "id": "rindo",
+      "name": "Rindo",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 2819
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2687
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2564
+        }
+      ]
+    },
+    {
+      "id": "shirayuri",
+      "name": "Shirayuri",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 2853
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2698
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2499
+        }
+      ]
+    },
+    {
+      "id": "yamabuki",
+      "name": "Yamabuki",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 2736
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2600
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2405
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 42-784-0321",
     "web": "https://www.tsukuiko-gc.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 津久井湖ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.tsukuiko-gc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 津久井湖ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }
