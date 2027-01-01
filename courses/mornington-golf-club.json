@@ -2,69 +2,141 @@
   "id": "mornington-golf-club",
   "name": "Mornington Golf Club",
   "club": "Mornington Golf Club",
-  "country": "AU",
-  "region": "Victoria",
-  "lat": -38.20816,
-  "lon": 145.06011,
+  "country": "NZ",
+  "region": "Wellington",
   "holeCount": 18,
   "pars": [
     4,
-    5,
+    3,
+    3,
     4,
     4,
     3,
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
     4,
     4,
     5,
+    3,
+    3,
+    4,
+    4,
+    4,
     4,
     3,
     4,
-    5
-  ],
-  "strokeIndex": [
-    18,
-    12,
-    8,
-    1,
-    16,
-    10,
-    6,
-    14,
-    5,
-    15,
-    2,
-    13,
-    3,
-    11,
-    4,
-    17,
-    7,
-    9
+    3
   ],
   "tees": [
     {
       "id": "white",
       "name": "White",
-      "par": 72,
-      "distance": 6040
+      "courseRating": 63.8,
+      "slopeRating": 111,
+      "par": 66,
+      "distance": 4206,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 111,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 118,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 62.6,
+      "slopeRating": 106,
+      "par": 66,
+      "distance": 3902,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 106,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 113,
+          "par": 69
+        }
+      }
     }
   ],
-  "contact": {
-    "web": "https://www.morningtongolf.com.au/"
+  "strokeIndex": [
+    5,
+    3,
+    11,
+    4,
+    6,
+    15,
+    13,
+    18,
+    12,
+    8,
+    9,
+    14,
+    16,
+    2,
+    1,
+    10,
+    7,
+    17
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      5,
+      3,
+      4,
+      4,
+      5,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5,
+      3
+    ],
+    "strokeIndex": [
+      8,
+      18,
+      6,
+      2,
+      12,
+      14,
+      4,
+      10,
+      16,
+      3,
+      7,
+      13,
+      9,
+      11,
+      1,
+      5,
+      15,
+      17
+    ]
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "lat": -41.325057,
+  "lon": 174.773662,
+  "contact": {
+    "web": "http://morningtongolf.co.nz",
+    "phone": "+64 4 389 6816",
+    "email": "admin@morningtongolf.co.nz"
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: průvodce poloostrovem Mornington Coastal Stays https://www.coastalstays.com/activities/golf-bowls/mornington/pg0; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/667c1bce-0ae6-0308-ee77-9f3c63ae7cf2 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Mornington Golf Club / Mornington), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T21:00:00.000Z"
 }
