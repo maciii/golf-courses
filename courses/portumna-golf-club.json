@@ -24,6 +24,109 @@
     5,
     3
   ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.2,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6335,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.4,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6149,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.2,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5520,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 125,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.0,
+      "slopeRating": 121,
+      "par": 74,
+      "distance": 5169,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 121,
+          "par": 74
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30295, trat Portumna), 2027-01-01; klub kartu s normami nezverejnuje; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
+  "lat": 53.0870122,
+  "lon": -8.2512782,
+  "region": "Galway",
+  "contact": {
+    "web": "http://www.portumnagolfclub.ie",
+    "phone": "+353909741059",
+    "email": "info@portumnagolfclub.ie"
+  },
+  "strokeIndex": [
+    7,
+    17,
+    1,
+    5,
+    9,
+    11,
+    3,
+    15,
+    13,
+    6,
+    12,
+    18,
+    10,
+    4,
+    16,
+    8,
+    2,
+    14
+  ],
   "women": {
     "pars": [
       5,
@@ -44,35 +147,26 @@
       4,
       5,
       3
+    ],
+    "strokeIndex": [
+      14,
+      16,
+      6,
+      4,
+      12,
+      8,
+      18,
+      2,
+      10,
+      13,
+      7,
+      3,
+      15,
+      1,
+      17,
+      9,
+      5,
+      11
     ]
-  },
-  "tees": [],
-  "source": "manual",
-  "attribution": "Scorekarta klubu: https://portumnagolfclub.ie/course/; web uvadi jen pary, na 1. a 3. jamce 4/5 podle pohlavi; karta v PDF byla v dobe kontroly nedostupna (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "lat": 53.0870122,
-  "lon": -8.2512782,
-  "region": "Galway",
-  "contact": {
-    "web": "http://www.portumnagolfclub.ie",
-    "phone": "+353909741059",
-    "email": "info@portumnagolfclub.ie"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "karta v PDF nedostupna"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "karta v PDF nedostupna"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "karta v PDF nedostupna"
-    }
   }
 }

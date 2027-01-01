@@ -91,13 +91,36 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5515
+      "distance": 5515,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 119,
+          "par": 70
+        }
+      },
+      "courseRating": 70.2,
+      "slopeRating": 119
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5143
+      "distance": 5143,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 115,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 122,
+          "par": 71
+        }
+      },
+      "courseRating": 68.6,
+      "slopeRating": 115
     },
     {
       "id": "red",
@@ -107,8 +130,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://kilkeegolfclub.ie/wp-content/uploads/2019/06/Kilkee-Golf-Club-Score-Card-1.pdf; karta uvadi jen SSS, ne Course Rating (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kilkeegolfclub.ie/wp-content/uploads/2019/06/Kilkee-Golf-Club-Score-Card-1.pdf; karta uvadi jen SSS, ne Course Rating (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30369, trat Kilkee), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 52.6906564,
   "lon": -9.6480921,
   "region": "Clare",

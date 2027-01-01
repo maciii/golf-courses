@@ -91,30 +91,71 @@
       "id": "black",
       "name": "Black",
       "par": 71,
-      "distance": 5846
+      "distance": 5846,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 131,
+          "par": 71
+        }
+      },
+      "courseRating": 71.1,
+      "slopeRating": 131
     },
     {
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5707
+      "distance": 5707,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 130,
+          "par": 71
+        }
+      },
+      "courseRating": 70.4,
+      "slopeRating": 130
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 5283
+      "distance": 5283,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 124,
+          "par": 71
+        }
+      },
+      "courseRating": 68.3,
+      "slopeRating": 124
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4894
+      "distance": 4894,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 124,
+          "par": 72
+        }
+      },
+      "courseRating": 66.0,
+      "slopeRating": 115
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.egc.ie/course/scorcard/; jednotku tabulka neuvadi, delky odpovidaji metrum podle jamek v OpenStreetMap; tabulky norem klub vyvesil jen jako prilohy, v kterych cislo zatim neni precteno; Black: karta uvadi soucet 5934, soucet jamek je 5846; White: karta uvadi soucet 5769, soucet jamek je 5707; Yellow: karta uvadi soucet 5410, soucet jamek je 5283 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.egc.ie/course/scorcard/; jednotku tabulka neuvadi, delky odpovidaji metrum podle jamek v OpenStreetMap; tabulky norem klub vyvesil jen jako prilohy, v kterych cislo zatim neni precteno; Black: karta uvadi soucet 5934, soucet jamek je 5846; White: karta uvadi soucet 5769, soucet jamek je 5707; Yellow: karta uvadi soucet 5410, soucet jamek je 5283 (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30278, trat Edmondstown), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.2729248,
   "lon": -6.2900535,
   "region": "South Dublin",
@@ -122,12 +163,5 @@
     "web": "http://www.egc.ie",
     "phone": "+35314931082",
     "email": "info@egc.ie"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "Klub odkazuje na tabulky WHS jako prilohy, zatim neprectene."
-    }
   }
 }

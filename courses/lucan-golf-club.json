@@ -44,6 +44,26 @@
       4,
       3,
       5
+    ],
+    "strokeIndex": [
+      8,
+      2,
+      14,
+      4,
+      18,
+      12,
+      10,
+      6,
+      16,
+      9,
+      11,
+      13,
+      3,
+      5,
+      15,
+      7,
+      17,
+      1
     ]
   },
   "tees": [
@@ -51,24 +71,56 @@
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 6014
+      "distance": 6014,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "par": 71
+        }
+      },
+      "courseRating": 71.9,
+      "slopeRating": 127
     },
     {
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5831
+      "distance": 5831,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "par": 71
+        }
+      },
+      "courseRating": 70.8,
+      "slopeRating": 126
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 5253
+      "distance": 5253,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 125,
+          "par": 73
+        }
+      },
+      "courseRating": 67.9,
+      "slopeRating": 115
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://lucangolfclub.ie/the-course/; karta v PDF na strance klubu, precteno v prohlizeci; stroke index ma u jamek 6 a 18 (zeny 2, 4, 13 a 18) dve cisla a karta nerika, ktere plati pro hru na rany, proto neni zapsany: muzi 4 5 6 18 15 3/1 10 2 12 16 9 17 8 13 7 11 14 1/3, zeny 8 2/4 14 4/2 18 12 10 6 16 9 11 13 3/1 5 15 7 17 1/3; karta uvadi jen Slope bez CR (modra 133, bila 132, cervena 132) a u nej par 73, 73 a 75, jamky davaji 71, 71 a 73 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lucangolfclub.ie/the-course/; karta v PDF na strance klubu, precteno v prohlizeci; stroke index ma u jamek 6 a 18 (zeny 2, 4, 13 a 18) dve cisla a karta nerika, ktere plati pro hru na rany, proto neni zapsany: muzi 4 5 6 18 15 3/1 10 2 12 16 9 17 8 13 7 11 14 1/3, zeny 8 2/4 14 4/2 18 12 10 6 16 9 11 13 3/1 5 15 7 17 1/3; karta uvadi jen Slope bez CR (modra 133, bila 132, cervena 132) a u nej par 73, 73 a 75, jamky davaji 71, 71 a 73 (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30165, trat Lucan), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.3508844,
   "lon": -6.4766805,
   "region": "South Dublin",
@@ -81,15 +133,24 @@
     "founded": 1897,
     "source": "https://lucangolfclub.ie"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "karta ma u nekterych jamek dve cisla"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  }
+  "strokeIndex": [
+    5,
+    9,
+    7,
+    15,
+    17,
+    3,
+    13,
+    2,
+    11,
+    18,
+    12,
+    16,
+    6,
+    10,
+    4,
+    14,
+    8,
+    1
+  ]
 }
