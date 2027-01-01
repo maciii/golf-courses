@@ -7,33 +7,79 @@
   "lat": 34.93459,
   "lon": 134.43305,
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    17,
+    5,
+    7,
+    13,
+    3,
+    11,
+    9,
+    2,
+    4,
+    16,
+    10,
+    18,
+    6,
+    12,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6275
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5870
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5541
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4991
+    }
+  ],
   "contact": {
     "phone": "+81 791-58-0109",
     "web": "http://www.storkhill.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: ストークヒルゴルフクラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: http://www.storkhill.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: ストークヒルゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

@@ -7,32 +7,79 @@
   "lat": 34.65281,
   "lon": 135.05699,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 垂水ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    15,
+    5,
+    9,
+    3,
+    7,
+    11,
+    1,
+    13,
+    18,
+    12,
+    16,
+    10,
+    14,
+    6,
+    8,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5176
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 4915
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 4724
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4442
+    }
+  ],
   "contact": {
-    "phone": "+81 78-707-8802"
+    "phone": "+81 78-707-8802",
+    "web": "https://www.tarumigolf.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.tarumigolf.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 垂水ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

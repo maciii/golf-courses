@@ -6,38 +6,188 @@
   "region": "Tottori",
   "lat": 35.49656,
   "lon": 134.09261,
+  "holeCount": 36,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "hakuto-out",
+      "name": "Hakuto Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3008
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2751
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2471
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2471
+        }
+      ]
+    },
+    {
+      "id": "hakuto-in",
+      "name": "Hakuto In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2884
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2704
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2380
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2365
+        }
+      ]
+    },
+    {
+      "id": "koyama-out",
+      "name": "Koyama Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2894
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2784
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2435
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2349
+        }
+      ]
+    },
+    {
+      "id": "koyama-in",
+      "name": "Koyama In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2473
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2292
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2095
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 1992
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 857-59-0181",
     "web": "http://www.asahi-36.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 旭国際浜村温泉ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: http://www.asahi-36.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 旭国際浜村温泉ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

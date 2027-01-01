@@ -7,32 +7,214 @@
   "lat": 35.25117,
   "lon": 140.18183,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 千葉夷隅ゴルフクラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    8,
+    4,
+    1,
+    7,
+    9,
+    6,
+    3,
+    2,
+    5,
+    8,
+    4,
+    1,
+    7,
+    9,
+    3,
+    6,
+    8,
+    2,
+    5,
+    7,
+    1,
+    4,
+    6,
+    9,
+    3
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3280
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3128
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2957
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2793
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2620
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2258
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3320
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3171
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2997
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2843
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2630
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2220
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3466
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3202
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3032
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2847
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2597
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2225
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 470-83-0211"
+    "phone": "+81 470-83-0211",
+    "web": "http://www.chibaisumi.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.chibaisumi.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 千葉夷隅ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

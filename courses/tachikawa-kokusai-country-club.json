@@ -6,38 +6,188 @@
   "region": "Tokyo",
   "lat": 35.74932,
   "lon": 139.29836,
+  "holeCount": 36,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "kusabana-out",
+      "name": "Kusabana Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2973
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2786
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2621
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2569
+        }
+      ]
+    },
+    {
+      "id": "kusabana-in",
+      "name": "Kusabana In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2985
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2794
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2660
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2565
+        }
+      ]
+    },
+    {
+      "id": "okutama-out",
+      "name": "Okutama Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3125
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2900
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2784
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2581
+        }
+      ]
+    },
+    {
+      "id": "okutama-in",
+      "name": "Okutama In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2826
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2639
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2494
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2299
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 42-558-1711",
     "web": "http://www.tachikawakokusai.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 立川国際カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.tachikawakokusai.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 立川国際カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

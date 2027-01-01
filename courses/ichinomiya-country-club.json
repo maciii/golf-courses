@@ -7,33 +7,197 @@
   "lat": 35.34602,
   "lon": 140.36747,
   "holeCount": 36,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    3,
+    1,
+    9,
+    13,
+    5,
+    11,
+    17,
+    12,
+    18,
+    6,
+    10,
+    4,
+    16,
+    2,
+    8,
+    14,
+    1,
+    11,
+    3,
+    17,
+    5,
+    15,
+    9,
+    13,
+    7,
+    12,
+    8,
+    10,
+    16,
+    18,
+    2,
+    6,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east-out",
+      "name": "East Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3031
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2914
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2463
+        }
+      ]
+    },
+    {
+      "id": "east-in",
+      "name": "East In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2991
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2890
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2421
+        }
+      ]
+    },
+    {
+      "id": "west-out",
+      "name": "West Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3037
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2834
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2259
+        }
+      ]
+    },
+    {
+      "id": "west-in",
+      "name": "West In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3105
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2964
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2498
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 475-42-3711",
     "web": "http://www.ichinomiya.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 一の宮カントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.ichinomiya.co.jp/golf-course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 一の宮カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

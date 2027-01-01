@@ -6,37 +6,85 @@
   "region": "Shiga",
   "lat": 35.03534,
   "lon": 136.07393,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 近江カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    17,
+    3,
+    5,
+    15,
+    1,
+    9,
+    11,
+    12,
+    4,
+    16,
+    8,
+    14,
+    18,
+    2,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6218
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5867
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5664
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 4835
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4835
+    }
+  ],
   "contact": {
-    "phone": "+81 748-74-0121"
+    "phone": "+81 748-74-0121",
+    "web": "https://www.omicc.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.omicc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 近江カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

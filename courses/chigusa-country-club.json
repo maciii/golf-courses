@@ -7,32 +7,84 @@
   "lat": 35.14062,
   "lon": 134.48554,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 千草カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    11,
+    1,
+    7,
+    13,
+    5,
+    15,
+    17,
+    6,
+    12,
+    2,
+    18,
+    10,
+    16,
+    8,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6355
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 6010
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5675
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 4975
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4820
+    }
+  ],
   "contact": {
-    "phone": "+81 790-76-3333"
+    "phone": "+81 790-76-3333",
+    "web": "http://chigusacc.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://chigusacc.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 千草カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

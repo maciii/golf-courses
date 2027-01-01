@@ -7,32 +7,84 @@
   "lat": 33.93476,
   "lon": 133.35362,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 新居浜カントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    7,
+    13,
+    1,
+    5,
+    17,
+    11,
+    10,
+    4,
+    16,
+    2,
+    8,
+    14,
+    6,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6181
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5902
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5465
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4694
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "distance": 3758
+    }
+  ],
   "contact": {
-    "phone": "+81 897-43-7164"
+    "phone": "+81 897-43-7164",
+    "web": "http://niihamacc.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://niihamacc.jp/courseguide/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 新居浜カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

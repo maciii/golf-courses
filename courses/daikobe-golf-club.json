@@ -6,37 +6,174 @@
   "region": "Hyogo",
   "lat": 34.71398,
   "lon": 135.06017,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 大神戸ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 36,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    11,
+    5,
+    17,
+    15,
+    3,
+    13,
+    7,
+    6,
+    18,
+    12,
+    10,
+    4,
+    14,
+    2,
+    16,
+    8,
+    5,
+    9,
+    15,
+    3,
+    11,
+    17,
+    7,
+    13,
+    1,
+    14,
+    2,
+    16,
+    12,
+    4,
+    6,
+    8,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "maya-out",
+      "name": "Maya Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2990
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2606
+        }
+      ]
+    },
+    {
+      "id": "maya-in",
+      "name": "Maya In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3059
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2451
+        }
+      ]
+    },
+    {
+      "id": "suma-out",
+      "name": "Suma Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2729
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2293
+        }
+      ]
+    },
+    {
+      "id": "suma-in",
+      "name": "Suma In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2844
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2432
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 78-991-0321"
+    "phone": "+81 78-991-0321",
+    "web": "https://www.daikobegc.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.daikobegc.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 大神戸ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

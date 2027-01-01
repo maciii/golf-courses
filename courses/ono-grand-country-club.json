@@ -7,33 +7,245 @@
   "lat": 34.86536,
   "lon": 135.02094,
   "holeCount": 36,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    17,
+    13,
+    1,
+    7,
+    15,
+    9,
+    5,
+    12,
+    4,
+    18,
+    8,
+    2,
+    14,
+    10,
+    16,
+    6,
+    3,
+    11,
+    17,
+    1,
+    7,
+    13,
+    9,
+    15,
+    5,
+    4,
+    14,
+    10,
+    8,
+    18,
+    2,
+    12,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    },
+    {
+      "id": "pink",
+      "name": "Pink"
+    }
+  ],
+  "loops": [
+    {
+      "id": "new-out",
+      "name": "New Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3229
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3058
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2867
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2657
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "distance": 2405
+        }
+      ]
+    },
+    {
+      "id": "new-in",
+      "name": "New In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3184
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2992
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2820
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2633
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "distance": 2307
+        }
+      ]
+    },
+    {
+      "id": "old-out",
+      "name": "Old Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3007
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2867
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2760
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2659
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "distance": 2497
+        }
+      ]
+    },
+    {
+      "id": "old-in",
+      "name": "Old In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2865
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2721
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2612
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2484
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "distance": 2439
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 794-67-1500",
     "web": "https://www.onogrand.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 小野グランドカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://onogrand.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 小野グランドカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }
