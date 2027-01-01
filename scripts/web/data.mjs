@@ -120,7 +120,8 @@ export function nacti(root) {
   for (const course of courses) {
     course.nearby = course.located
       ? located
-          .filter((other) => other !== course)
+          // Stupeň šířky je 111 km. Bez tohohle síta by se vzdálenost počítala každému s každým.
+          .filter((other) => other !== course && Math.abs(other.lat - course.lat) < 1)
           .map((other) => ({ course: other, km: km(course, other) }))
           .filter((other) => other.km <= 100)
           .sort((a, b) => a.km - b.km)
