@@ -5,10 +5,81 @@
   "country": "DE",
   "region": "Baden-Württemberg",
   "holeCount": 18,
-  "par": 73,
+  "pars": [
+    5,
+    3,
+    5,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    7,
+    17,
+    13,
+    1,
+    15,
+    3,
+    9,
+    18,
+    10,
+    6,
+    12,
+    2,
+    14,
+    8,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.6,
+      "slopeRating": 131,
+      "par": 73,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.1,
+      "slopeRating": 128,
+      "par": 73,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/7783; web klubu: https://www.drei-thermen-golfresort.de/ (overeno 2027-01-01); klub ma podle svazu 72 jamek, ostatni hriste zatim nezapsana; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary, stroke index a normy: kalkulacka handicapu klubu na PC Caddie (klub 0497783, https://www.pccaddie.net) cteno 2027-01-01, karta oznacena NEU; adresar svazu uvadi starsi normu 70,5/127; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T14:30:00.000Z",
   "lat": 47.71712,
   "lon": 7.56441,
   "contact": {
@@ -17,18 +88,9 @@
     "email": "info@dtgr.de"
   },
   "gaps": {
-    "pars": {
+    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz uvadi jen normu muzu bez barvy odpaliste: CR 70,5, Slope 127"
     }
   }
 }

@@ -5,9 +5,67 @@
   "country": "DE",
   "region": "Baden-Württemberg",
   "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    5,
+    7,
+    3,
+    2,
+    8,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 28.9,
+      "slopeRating": 91,
+      "par": 30,
+      "ratings": {
+        "men": {
+          "courseRating": 28.9,
+          "slopeRating": 91
+        },
+        "women": {
+          "courseRating": 29.3,
+          "slopeRating": 91
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 29.3,
+      "slopeRating": 88,
+      "par": 30,
+      "ratings": {
+        "men": {
+          "courseRating": 28.8,
+          "slopeRating": 92
+        },
+        "women": {
+          "courseRating": 29.3,
+          "slopeRating": 88
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.gc-breisgau.de/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Normy: tabulky klubu na https://www.gc-breisgau.de/; pary a stroke index: kalkulacka handicapu klubu na PC Caddie (klub 0497784, https://www.pccaddie.net) cteno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T14:30:00.000Z",
   "lat": 48.2245,
   "lon": 7.80346,
   "contact": {
@@ -16,15 +74,7 @@
     "email": "info@gc-breisgau.de"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
+    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
