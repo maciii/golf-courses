@@ -1,8 +1,11 @@
 {
   "id": "dubai-creek",
-  "name": "Dubai Creek",
-  "club": "Temecula Creek Inn",
-  "country": "US",
+  "name": "Dubai Creek Golf & Yacht Club",
+  "club": "Dubai Creek Golf & Yacht Club",
+  "country": "AE",
+  "region": "Dubai",
+  "lat": 25.24284,
+  "lon": 55.3342,
   "holeCount": 18,
   "pars": [
     4,
@@ -24,40 +27,6 @@
     4,
     4
   ],
-  "tees": [
-    {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 73.6,
-      "slopeRating": 136,
-      "par": 71,
-      "distance": 6378
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 70.7,
-      "slopeRating": 128,
-      "par": 71,
-      "distance": 5801
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 73,
-      "slopeRating": 135,
-      "par": 71,
-      "distance": 6277
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 71.2,
-      "slopeRating": 125,
-      "par": 71,
-      "distance": 4876
-    }
-  ],
   "strokeIndex": [
     12,
     4,
@@ -78,6 +47,85 @@
     9,
     3
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.4,
+      "slopeRating": 147,
+      "par": 71,
+      "distance": 6378,
+      "ratings": {
+        "men": {
+          "courseRating": 75.4,
+          "slopeRating": 147
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.8,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 5726,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 149
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.7,
+      "slopeRating": 145,
+      "par": 71,
+      "distance": 6277,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 145
+        },
+        "women": {
+          "courseRating": 80.9,
+          "slopeRating": 154
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.4,
+      "slopeRating": 139,
+      "par": 71,
+      "distance": 4876,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 139
+        }
+      }
+    }
+  ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "delky cernych, modrych a cervenych odpalist puvodni udaje Ceska golfova federace; pary, stroke index a bila odpaliste: karta trati z turnaje svazu EGF v systemu Golf Genius: https://egf-dubaicreekseniorsopen.golfgenius.com (overeno 2027-01-01); normy Emirates Golf Federation: https://egfgolf.ae/courses/dubai-creek-golf-yacht-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "contact": {
+    "web": "https://www.dubaigolf.com/dcgyc/",
+    "phone": "+971 4 602 1518"
+  },
+  "history": {
+    "founded": 1993,
+    "source": "https://egfgolf.ae/courses/dubai-creek-golf-yacht-club"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }

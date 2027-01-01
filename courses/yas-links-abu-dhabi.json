@@ -4,6 +4,8 @@
   "club": "Yas Links Abu Dhabi",
   "country": "AE",
   "region": "Abu Dhabi",
+  "lat": 24.476258,
+  "lon": 54.600898,
   "holeCount": 18,
   "pars": [
     4,
@@ -25,40 +27,6 @@
     3,
     5
   ],
-  "tees": [
-    {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 75.9,
-      "slopeRating": 141,
-      "par": 72,
-      "distance": 6788
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 71.7,
-      "slopeRating": 127,
-      "par": 72,
-      "distance": 4979
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 74.5,
-      "slopeRating": 138,
-      "par": 72,
-      "distance": 6443
-    },
-    {
-      "id": "orange",
-      "name": "Orange",
-      "courseRating": 72.3,
-      "slopeRating": 132,
-      "par": 72,
-      "distance": 6055
-    }
-  ],
   "strokeIndex": [
     12,
     8,
@@ -79,9 +47,71 @@
     15,
     5
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 76.1,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6788,
+      "ratings": {
+        "men": {
+          "courseRating": 76.1,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 4979,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.9,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6443,
+      "ratings": {
+        "men": {
+          "courseRating": 74.9,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 72.5,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6055,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 134
+        }
+      }
+    }
+  ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; zeme a region overeny 2026-12-31; poloha (areal) OpenStreetMap contributors (ODbL) 2026-12-31",
-  "lat": 24.476258,
-  "lon": 54.600898,
-  "updatedAt": "2026-12-31T19:30:00.000Z"
+  "attribution": "pary, stroke index a delky puvodni udaje Ceska golfova federace; normy Emirates Golf Federation: https://egfgolf.ae/courses/yas-links-abu-dhabi (overeno 2027-01-01); prirazeni podle delky: Black = 74, Blue = 70, Orange = 66, White = 54 (jen zeny); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.viyagolf.com/yaslinks/",
+    "phone": "+971 2 404 3000"
+  },
+  "history": {
+    "architect": "Kyle Phillips",
+    "source": "https://www.viyagolf.com/yaslinks/golf-course/"
+  }
 }
