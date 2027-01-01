@@ -1,0 +1,64 @@
+{
+  "id": "campo-de-logrono-pitch-putt",
+  "name": "Campo de Golf de Logroño – Pitch & Putt",
+  "club": "Club de Golf El Campo de Logroño",
+  "country": "ES",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    17,
+    13,
+    1,
+    7,
+    5,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 49.6,
+      "slopeRating": 58,
+      "par": 54,
+      "distance": 1128,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 49.6,
+          "slopeRating": 58
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Devět jamek pitch and putt podle klubu https://www.golflogrono.es/jugar-golf-la-rioja/; stroke index, délky a normy klub neuvádí, jsou z registru federace RFEG https://rfegolf.es/club/club-de-golf-el-campo-de-logrono; pánská norma 48,4/52 má slope pod dolní hranicí 55, proto chybí (ověřeno 2027-01-01); devět jamek hraných dvakrát, délka, par a norma odpališť jsou za 18 jamek; poloha trati OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T21:30:00.000Z",
+  "lat": 42.43899,
+  "lon": -2.50009,
+  "region": "La Rioja",
+  "contact": {
+    "web": "https://www.golflogrono.es/",
+    "phone": "+34 941 51 13 60",
+    "email": "golflogrono@fcc.es"
+  },
+  "gaps": {
+    "ratingsSex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "Pánská norma v registru je 48,4/52, slope pod 55."
+    }
+  }
+}
