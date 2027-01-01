@@ -1,0 +1,107 @@
+{
+  "id": "beeton-golf-and-country-club",
+  "name": "Beeton Golf & Country Club",
+  "country": "CA",
+  "region": "Ontario",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 61.6,
+      "slopeRating": 94,
+      "par": 68,
+      "distance": 4033,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 94,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 65,
+          "slopeRating": 101,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 60.2,
+      "slopeRating": 91,
+      "par": 68,
+      "distance": 3809,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 91,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "par": 68,
+      "distance": 3726,
+      "ratings": {
+        "women": {
+          "courseRating": 64,
+          "slopeRating": 93,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.8,
+      "slopeRating": 81,
+      "par": 68,
+      "distance": 3235,
+      "ratings": {
+        "men": {
+          "courseRating": 57.8,
+          "slopeRating": 87,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 60.8,
+          "slopeRating": 81,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "lat": 44.0827,
+  "lon": -79.7838,
+  "source": "manual",
+  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/beeton-golf-country-club-en/ (overeno 2027-01-01); delky prevedeny z yardu; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek, stroke index je poradi jamek prvniho kola; poloha podle svazu, v OpenStreetMap neoverena",
+  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "contact": {
+    "web": "https://www.tee-on.com/PubGolf/servlet/com.teeon.teesheet.servlets.golfersection.ComboLanding?Course"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "svaz uvadi neuplnou nebo vyplnovou radu"
+    }
+  }
+}
