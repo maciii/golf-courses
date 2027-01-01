@@ -45,7 +45,7 @@ function rozvrzeni(ctx, page) {
   }
   const asset = (name) => `${page.absolute ? '/' : toRoot}assets/${name}?v=${version}`
   const canonical = (code) => `${config.url}/${code === 'cs' ? '' : `${code}/`}${page.path}`
-  const nav = [['', 'nav_map', 'map'], ['regions/', 'nav_regions', 'regions'], ['cards/', 'cards', 'cards'], ...(config.ucet ? [['contribute/', 'nav_add', 'add']] : []), ['data/', 'nav_data', 'data']]
+  const nav = [['', 'nav_map', 'map'], ['cards/', 'cards', 'cards'], ...(config.ucet ? [['contribute/', 'nav_add', 'add']] : []), ['data/', 'nav_data', 'data']]
   const body = page.body({ href, asset })
   const settings = { root: page.absolute ? '/' : toRoot || './', base: page.absolute ? '/' : toLang || './', version, suffix, ...page.settings }
 
@@ -87,30 +87,29 @@ const pick = (dictionary, keys) => Object.fromEntries(keys.split(' ').map((key) 
 const MAP_TEXTS = 'zoom_in zoom_out basemap borders bm_own bm_aerial outlines holes or_more close load_err'
 
 function mapa(ctx) {
-  const { l, courses } = ctx
+  const { l, courses, countries } = ctx
   const { t } = l
+  const chip = (filter, value, text, label = '') => `<button class="chip" type="button" aria-pressed="false"${label ? ` aria-label="${esc(label)}"` : ''} data-filter="${filter}" data-value="${esc(value)}">${text}</button>`
   return {
     path: '', kind: 'map-page', nav: 'map', leaflet: true, script: 'mapa.js',
     title: `${t('nav_map')} | FairSome Golf Courses`,
     description: t('desc_map'),
     settings: {
-      t: pick(l.dictionary, `${MAP_TEXTS} courses h1_map all_countries filters show remove clear all_regions verified open_detail no_gps without_gps list_hide empty_h empty_p more age_ok age_none no_country par ${ctx.config.ucet ? 'better' : ''} ${ctx.cards.filter((card) => card.nameKey).map((card) => card.nameKey).join(' ')}`),
+      t: pick(l.dictionary, `${MAP_TEXTS} courses h1_map all_countries filters show remove clear all_regions verified open_detail no_gps without_gps whole empty_h empty_p more age_ok age_none no_country par ${ctx.config.ucet ? 'better' : ''} ${ctx.cards.filter((card) => card.nameKey).map((card) => card.nameKey).join(' ')}`),
     },
-    body: ({ href }) => `<main class="finder">
+    body: ({ href }) => `<main class="finder browse">
 <section class="panel" id="panel" aria-label="${esc(t('nav_map'))}">
-<div class="grip" id="uchyt" aria-hidden="true"></div>
+<button class="grip" id="uchyt" type="button" aria-hidden="true" tabindex="-1"></button>
 <div class="search">
 <h1 id="nadpis" aria-live="polite">${esc(t('h1_map', { n: courses.length }))}</h1>
 <div class="row"><label class="grow"><span class="sr">${esc(t('search'))}</span><input id="hledat" type="search" autocomplete="off" placeholder="${esc(t('search_ph'))}"></label>
 <button class="btn plain" id="filtry" type="button" aria-expanded="false" aria-controls="panel-filtru">${esc(t('filters'))}</button></div>
-<div class="row half"><label><span class="sr">${esc(t('country'))}</span><select id="zeme"><option value="">${esc(t('all_countries'))}</option></select></label>
-<label><span class="sr">${esc(t('region'))}</span><select id="region" disabled><option value="">${esc(t('all_regions'))}</option></select></label></div>
-<div class="chips" role="group" aria-label="${esc(t('holes_count'))}">${[['9', l.count('holes', 9), l.count('holes', 9)], ['18', l.count('holes', 18), l.count('holes', 18)], ['27', '27+', t('or_more', { n: 27 })]].map(([value, text, label]) => `<button class="chip" type="button" aria-pressed="false" aria-label="${esc(label)}" data-filter="holes" data-value="${value}">${dot(+value)}${esc(text)}</button>`).join('')}</div>
 <div class="active" id="aktivni"></div>
-<button class="btn plain" id="prepnout" type="button">${esc(t('show', { x: l.count('courses', courses.length) }))}</button>
 </div>
-<noscript><p class="pad">${esc(t('js_off'))} <a href="${href('regions/')}">${esc(t('nav_regions'))}</a></p></noscript>
+<noscript><p class="pad">${esc(t('js_off'))}</p></noscript>
+<div class="results" id="mista"><ul class="places">${countries.map((item) => radek(href(countryPath(item.code)), l.country(item.code), item.courses.length)).join('')}</ul></div>
 <div class="results" id="vysledky" hidden>
+<ul class="places" id="nalezena"></ul>
 <div class="sort"><span id="bezpolohy"></span><label>${esc(t('sort'))} <select id="razeni"><option value="name">${esc(t('sort_name'))}</option><option value="new">${esc(t('sort_new'))}</option>${ctx.config.ucet ? `<option value="rating">${esc(t('sort_rating'))}</option>` : ''}</select></label></div>
 <ul id="seznam"></ul>
 <div class="pad" id="konec"></div>
@@ -118,8 +117,11 @@ function mapa(ctx) {
 <div class="filters" id="panel-filtru" role="dialog" aria-label="${esc(t('filters'))}" hidden>
 <div class="head"><h2>${esc(t('filters'))}</h2><button class="icon" type="button" data-close aria-label="${esc(t('close'))}">${CROSS}</button></div>
 <div class="body">
-${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="chips">${[4, 4.5].map((n) => `<button class="chip" type="button" aria-pressed="false" data-filter="stars" data-value="${n}">${esc(t('better', { n: l.number(n, 1) }))}</button>`).join('')}</div></fieldset>\n` : ''}<fieldset><legend>${esc(t('cards'))}</legend><div class="chips">${ctx.cards.map((card) => `<button class="chip" type="button" aria-pressed="false" data-filter="card" data-value="${esc(card.id)}">${esc(l.cardName(card))} <small>${Object.keys(card.courses).length}</small></button>`).join('')}</div><p class="note"><a href="${href('cards/')}">${esc(t('c_all'))}</a></p></fieldset>
-<fieldset><legend>${esc(t('age'))}</legend><div class="chips">${[['ok', 'age_ok'], ['none', 'age_none']].map(([value, key]) => `<button class="chip" type="button" aria-pressed="false" data-filter="age" data-value="${value}">${esc(t(key))}</button>`).join('')}</div></fieldset>
+<fieldset><legend>${esc(t('holes_count'))}</legend><div class="chips">${[['9', l.count('holes', 9)], ['18', l.count('holes', 18)], ['27', '27+', t('or_more', { n: 27 })]].map(([value, text, label]) => chip('holes', value, `${dot(+value)}${esc(text)}`, label)).join('')}</div></fieldset>
+<div class="row half"><label><b>${esc(t('country'))}</b><select id="zeme"><option value="">${esc(t('all_countries'))}</option></select></label>
+<label><b>${esc(t('region'))}</b><select id="region" disabled><option value="">${esc(t('all_regions'))}</option></select></label></div>
+${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="chips">${[4, 4.5].map((n) => chip('stars', n, esc(t('better', { n: l.number(n, 1) })))).join('')}</div></fieldset>\n` : ''}<fieldset><legend>${esc(t('cards'))}</legend><div class="chips">${ctx.cards.map((card) => chip('card', card.id, `${esc(l.cardName(card))} <small>${Object.keys(card.courses).length}</small>`)).join('')}</div><p class="note"><a href="${href('cards/')}">${esc(t('c_all'))}</a></p></fieldset>
+<fieldset><legend>${esc(t('age'))}</legend><div class="chips">${[['ok', 'age_ok'], ['none', 'age_none']].map(([value, key]) => chip('age', value, esc(t(key)))).join('')}</div></fieldset>
 </div>
 <div class="foot"><button class="btn plain" type="button" data-reset>${esc(t('clear'))}</button><button class="btn grow" type="button" data-close id="ukaz"></button></div>
 </div>
@@ -155,13 +157,13 @@ const radek = (href, name, n, max) =>
 const radkyHrist = ({ l }, courses, href) =>
   courses.map((course) => `<li><a href="${href(`course/${course.id}/`)}">${esc(course.name)}<small>${dot(course.holeCount)} ${course.holeCount}, ${esc(l.t('par').toLowerCase())} ${course.par}</small></a></li>`).join('')
 
-/** Regiony se procházejí mapou: všechny země, země, region. Každý krok má vlastní adresu. */
+/** Mapa pokračuje z hlavní stránky do země a do regionu. Každý krok má vlastní adresu. */
 function regiony(ctx) {
   const { l, countries } = ctx
   const { t, country, count } = l
   const page = ({ path, title, heading, sum, crumbs = [], find, list, note = '', more = '', settings = {} }) => ({
-    path, kind: 'map-page', nav: 'regions', leaflet: true, script: 'regiony.js',
-    title, description: path === 'regions/' ? t('desc_map') : t('desc_reg', { r: heading }),
+    path, kind: 'map-page', nav: 'map', leaflet: true, script: 'regiony.js',
+    title, description: t('desc_reg', { r: heading }),
     settings: { country: '', region: '', ...settings, t: pick(l.dictionary, `${MAP_TEXTS} whole courses played${ctx.config.ucet ? ' played_acc played_note' : ''}`) },
     body: ({ href }) => `<main class="finder browse">
 <div class="mapbox"><div id="mapa" role="region" aria-label="${esc(t('map'))}"></div></div>
@@ -174,14 +176,7 @@ ${find ? `<label><span class="sr">${esc(find)}</span><input id="hledat" type="se
 </section></main>`,
   })
 
-  const total = countries.reduce((sum, item) => sum + item.courses.length, 0)
-  const known = countries.filter((item) => item.code)
-  const pages = [page({
-    path: 'regions/', title: `${t('nav_regions')} | FairSome Golf Courses`, heading: t('pick_country'),
-    sum: `${count('courses', total)}, ${count('n_countries', known.length)}`, find: t('find_country'),
-    list: (href) => countries.map((item) => radek(href(countryPath(item.code)), country(item.code), item.courses.length)).join(''),
-  })]
-
+  const pages = []
   for (const item of countries) {
     const list = [...item.regions]
       .map(([name, courses]) => ({ name, courses }))
@@ -193,7 +188,7 @@ ${find ? `<label><span class="sr">${esc(find)}</span><input id="hledat" type="se
     pages.push(page({
       path: countryPath(item.code), title: `${name}: ${count('courses', item.courses.length)} | FairSome Golf Courses`, heading: name,
       sum: [count('courses', item.courses.length), ...(list.length > 0 ? [count('n_regions', list.length)] : [])].join(', '),
-      crumbs: [['regions/', t('all_countries')]], find: list.length > 5 ? t('find_region') : '', settings,
+      crumbs: [['', t('all_countries')]], find: list.length > 5 ? t('find_region') : '', settings,
       list: (href) => list.map((entry) => radek(href(regionPath(item.code, entry.name)), entry.name, entry.courses.length, list[0].courses.length)).join(''),
       more: unknown.length > 0 && ((href) => `${list.length > 0 ? `<h2>${esc(t('no_region'))}</h2>` : ''}<ul class="places own">${radkyHrist(ctx, unknown, href)}</ul>`),
       note: unknown.length > 0 ? playedNote : '',
@@ -202,7 +197,7 @@ ${find ? `<label><span class="sr">${esc(find)}</span><input id="hledat" type="se
       pages.push(page({
         path: regionPath(item.code, region.name), title: `${region.name}, ${name}: ${count('courses', region.courses.length)} | FairSome Golf Courses`,
         heading: region.name, sum: count('courses', region.courses.length),
-        crumbs: [['regions/', t('all_countries')], [countryPath(item.code), name]], settings: { ...settings, region: region.name },
+        crumbs: [['', t('all_countries')], [countryPath(item.code), name]], settings: { ...settings, region: region.name },
         list: () => '', more: (href) => `<ul class="places own">${radkyHrist(ctx, region.courses, href)}</ul>${dealy(ctx, region.courses, href)}`,
         note: playedNote,
       }))
