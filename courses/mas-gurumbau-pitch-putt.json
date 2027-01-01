@@ -6,8 +6,8 @@
   "region": "Cataluña",
   "holeCount": 18,
   "source": "manual",
-  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); karta klubu https://www.masgurumbau.com/el-camp/ (2027-01-01): žlutá 1824 m, oranžová 1489 m, stroke index 14 18 9 7 13 12 17 15 3 6 5 11 8 2 4 10 16 1, pary neuvádí; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T14:00:00.000Z",
   "lat": 41.8763,
   "lon": 2.24526,
   "contact": {
@@ -18,19 +18,22 @@
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
+      "reason": "not-published",
+      "note": "Karta klubu pary neuvádí a tři žluté jamky jsou delší než 120 m."
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
+      "reason": "not-published",
+      "note": "Klub ho uvádí, bez parů se ale neukládá, je v popisu zdroje."
     },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
+      "reason": "not-published"
     },
     "distance": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
+      "reason": "not-published",
+      "note": "Klub ji uvádí, bez parů se ale neukládá, je v popisu zdroje."
     }
   }
 }
