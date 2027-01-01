@@ -33,7 +33,8 @@ courses/<id>.json     zdroj pravdy, upravuje se ručně
       └─ scripts/build.mjs      sestavení publikované podoby
                 │
                 ▼
-dist/index.json          rejstřík pro hledání (~41 kB)
+dist/index.json          rejstřík pro hledání, všechna hřiště
+dist/index/              týž rejstřík podle zemí: countries.json a <KÓD>.json
 dist/course/<id>.json    scorekarta jednoho hřiště
 dist/meta.json           datum sestavení, počty, licence
 dist/chybi.json          co kterému hřišti chybí, viz níže
