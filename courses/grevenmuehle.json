@@ -49,19 +49,43 @@
       "id": "yellow",
       "name": "Yellow",
       "par": 72,
-      "distance": 5885
+      "distance": 5885,
+      "courseRating": 72.2,
+      "slopeRating": 140,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5376
+      "distance": 5376,
+      "courseRating": 69.5,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5060
+      "distance": 5060,
+      "courseRating": 67.9,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "orange",
@@ -71,8 +95,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-grevenmuehle.de/wp-content/uploads/2021/05/Birdiebook.pdf; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; jamky 4, 6, 10 a 11 maji na planku par 5/4, zapsan je par 5; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclub-grevenmuehle.de/wp-content/uploads/2021/05/Birdiebook.pdf; panske normy z karty klubu v systemu https://www.pccaddie.net/clubs/0494550/app.php?cat=scorecard (bez data, overeno 2027-01-01); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; jamky 4, 6, 10 a 11 maji na planku par 5/4, zapsan je par 5; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 51.28299,
   "lon": 6.93092,
   "region": "Nordrhein-Westfalen",
@@ -83,8 +107,9 @@
   },
   "gaps": {
     "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "chybi damske normy a norma oranzovych"
     }
   }
 }
