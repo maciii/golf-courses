@@ -25,21 +25,60 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.5,
+      "slopeRating": 116,
+      "par": 68,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 116,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 64.0,
+      "slopeRating": 115,
+      "par": 68,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 115,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.4,
+      "slopeRating": 117,
+      "par": 69,
+      "ratings": {
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 117,
+          "par": 69
+        }
+      }
+    }
+  ],
   "lat": 55.90079,
   "lon": -3.36791,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 68 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 68 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit; normy z tabulky klubu: https://www.dalmahoyhotelandcountryclub.co.uk/media/4042/course-handicap-charts-east-west-1.pdf (2027-01-01); delky odpalist White, Yellow, Red klub neuvadi",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.dalmahoyhotelandcountryclub.co.uk/"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     },

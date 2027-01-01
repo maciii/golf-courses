@@ -58,11 +58,63 @@
           "slopeRating": 132
         }
       }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.5,
+      "slopeRating": 138,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.3,
+      "slopeRating": 137,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 132,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.7,
+      "slopeRating": 125,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Podklad klubu: https://www.glckoeln.de/platzbeschreibung-loch-1/; normy klub na webu neuvadi (overeno 2026-12-31); pary a stroke indexy ze stranek jednotlivych jamek na webu klubu, pary shodne s OpenStreetMap; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4442 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Podklad klubu: https://www.glckoeln.de/platzbeschreibung-loch-1/; normy klub na webu neuvadi (overeno 2026-12-31); pary a stroke indexy ze stranek jednotlivych jamek na webu klubu, pary shodne s OpenStreetMap; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4442 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; panske normy bilych, zlutych, modrych a cervenych z karty klubu v systemu https://www.pccaddie.net/clubs/0494442/app.php?cat=scorecard (bez data, delky tam nejsou, overeno 2027-01-01)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 50.971,
   "lon": 7.12634,
   "region": "Nordrhein-Westfalen",
@@ -70,5 +122,12 @@
     "web": "https://www.glckoeln.de",
     "phone": "+49 220492760",
     "email": "info@glckoeln.de"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "chybi damske normy"
+    }
   }
 }

@@ -24,17 +24,74 @@
     3,
     4
   ],
+  "strokeIndex": [
+    1,
+    3,
+    15,
+    17,
+    13,
+    7,
+    5,
+    11,
+    9,
+    12,
+    6,
+    8,
+    18,
+    16,
+    4,
+    10,
+    14,
+    2
+  ],
   "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.8,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6016,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 132
+        }
+      }
+    },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 72.0,
+      "courseRating": 72,
       "slopeRating": 132,
       "par": 72,
       "distance": 5863,
       "ratings": {
         "men": {
-          "courseRating": 72.0,
+          "courseRating": 72,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 138,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5457,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76,
           "slopeRating": 132
         }
       }
@@ -42,21 +99,40 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.2,
-      "slopeRating": 131,
+      "courseRating": 68.4,
+      "slopeRating": 125,
       "par": 72,
       "distance": 5195,
       "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 125,
+          "par": 70
+        },
         "women": {
-          "courseRating": 72.2,
+          "courseRating": 74.2,
           "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 72.8,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 4992,
+      "ratings": {
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 128
         }
       }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/3117415 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu se nepodařilo otevřít; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/1101 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.wannsee.de/wp-content/uploads/2026/05/WirmachenDruck_Scorekarte_18_Loch_Platz_Seite1-1.pdf; normy: https://www.wannsee.de/wp-content/uploads/2025/08/18-Loch-Meisterschaftsplatz-1101_1_1_9.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2026-12-31T23:51:00.000Z",
   "lat": 52.41063,
   "lon": 13.13002,
   "region": "Berlin",
@@ -64,11 +140,5 @@
     "web": "http://www.glcbw.de",
     "phone": "+49 308067060",
     "email": "info@wannsee.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
   }
 }

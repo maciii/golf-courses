@@ -25,21 +25,74 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 75.7,
+      "slopeRating": 133,
+      "par": 74,
+      "ratings": {
+        "men": {
+          "courseRating": 75.7,
+          "slopeRating": 133,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.9,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.7,
+      "slopeRating": 127,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75.0,
+      "slopeRating": 138,
+      "par": 74,
+      "ratings": {
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 138,
+          "par": 74
+        }
+      }
+    }
+  ],
   "lat": 55.90152,
   "lon": -3.36172,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 73 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 73 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit; normy z tabulky klubu: https://www.dalmahoyhotelandcountryclub.co.uk/media/4042/course-handicap-charts-east-west-1.pdf (2027-01-01); delky odpalist Blue, White, Yellow, Red klub neuvadi; celkove pary v tabulce norem (74, 72 a 71) se od souctu z OpenStreetMap lisi, pary jamek je potreba overit",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.dalmahoyhotelandcountryclub.co.uk/"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     },

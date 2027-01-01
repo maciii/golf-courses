@@ -16,27 +16,97 @@
     3,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    3,
+    1,
+    5,
+    8,
+    7,
+    9,
+    4,
+    6,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.8,
+      "slopeRating": 114,
+      "par": 68,
+      "distance": 4685,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 114,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 64.2,
+      "slopeRating": 113,
+      "par": 68,
+      "distance": 4561,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 113,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.8,
+      "slopeRating": 113,
+      "par": 68,
+      "distance": 4142,
+      "ratings": {
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 113,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "strokeIndex": [
+      3,
+      1,
+      2,
+      6,
+      7,
+      9,
+      5,
+      8,
+      4
+    ]
+  },
   "lat": 56.2558,
   "lon": -3.19618,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 34 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://falklandgolfclub.com/images%202025/scorecard.jpg (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); devet jamek hranych dvakrat; normy, par a delka odpalist jsou za dve kola; stroke index je poradi lichych cisel prvniho kola z karty",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.falklandgolfclub.com/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -49,20 +49,62 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.9,
+      "slopeRating": 127,
       "par": 69,
-      "distance": 5526
+      "distance": 5526,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 127,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.3,
+      "slopeRating": 123,
       "par": 69,
-      "distance": 5199
+      "distance": 5199,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 123,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 72,
-      "distance": 4951
+      "courseRating": 66.3,
+      "slopeRating": 117,
+      "par": 68,
+      "distance": 4951,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 117,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
     }
   ],
   "women": {
@@ -110,8 +152,8 @@
   "lat": 55.48759,
   "lon": -4.62265,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.prestwickstnicholas.com/links/hole-by-hole (overeno 2026-12-31); udaje ze stranek jednotlivych jamek; Course Rating ani Slope Rating klub na webu neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.prestwickstnicholas.com/links/hole-by-hole (overeno 2026-12-31); udaje ze stranek jednotlivych jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://www.prestwickstnicholas.com/visitors/course-handicap-chart/ (2027-01-01)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.prestwickstnicholas.com",
     "phone": "+44 1292 477608",
@@ -121,11 +163,5 @@
     "founded": 1851,
     "notes": "Klub spoluzaložil Old Tom Morris.",
     "source": "https://www.prestwickstnicholas.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

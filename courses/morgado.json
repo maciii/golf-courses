@@ -51,7 +51,13 @@
       "courseRating": 72.8,
       "slopeRating": 134,
       "par": 73,
-      "distance": 6581
+      "distance": 6581,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "yellow",
@@ -59,18 +65,40 @@
       "courseRating": 69.6,
       "slopeRating": 127,
       "par": 73,
-      "distance": 6035
+      "distance": 6035,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 125,
       "par": 73,
-      "distance": 5124
+      "distance": 5124,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.nauhotels.com/en/golf/morgado-golf-course; poradi norem odpovida poradi odpalist na karte, klub neurcuje pohlavi, u cervenych uvadi 64.8/118, coz delkou odpovida panske norme, proto prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T20:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.nauhotels.com/en/golf/morgado-golf-course (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31); normy klubu se shoduji s panskymi normami svazu, damske doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (2027-01-01)",
+  "updatedAt": "2027-01-01T01:00:00.000Z",
   "lat": 37.19179,
   "lon": -8.56364,
   "region": "Algarve",
@@ -83,12 +111,5 @@
     "founded": 2003,
     "architect": "European Golf Design",
     "source": "https://www.nauhotels.com/en/golf/morgado-golf-course"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "délky odpališť na kartě klubu a na kartě svazu se liší"
-    }
   }
 }

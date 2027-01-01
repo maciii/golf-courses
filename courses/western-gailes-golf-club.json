@@ -25,14 +25,60 @@
     4,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    13,
+    3,
+    11,
+    9,
+    1,
+    5,
+    15,
+    7,
+    17,
+    14,
+    2,
+    8,
+    18,
+    6,
+    16,
+    10,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 6414
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 6072
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 71,
+      "distance": 5583
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 4975
+    }
+  ],
   "lat": 55.58073,
   "lon": -4.66269,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 71 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://westerngailes.com/8th-hole/ (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); Course Rating ani Slope Rating klub na webu neuvadi; udaje ze stranek jednotlivych jamek; barvy podle barev sloupcu, sloupec bez barvy je zapsan jako bila; par 71 souhlasi s OpenStreetMap",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
-    "web": "https://www.westerngailes.com/"
+    "web": "https://www.westerngailes.com/",
+    "phone": "+44 1294 311649"
   },
   "history": {
     "founded": 1897,
@@ -40,15 +86,7 @@
     "source": "https://www.westerngailes.com/"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2026-12-31",
       "reason": "not-published"
     }
