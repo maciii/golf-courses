@@ -1,0 +1,93 @@
+{
+  "id": "parana-golfe-las-palmas",
+  "name": "Paraná Golfe (Las Palmas)",
+  "club": "Paraná Golfe (Las Palmas)",
+  "country": "BR",
+  "region": "Paraná",
+  "par": 70,
+  "tees": [
+    {
+      "id": "preto",
+      "name": "Preto",
+      "courseRating": 67.7,
+      "slopeRating": 120,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 66.5,
+      "slopeRating": 118,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 65.3,
+      "slopeRating": 117,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "verde",
+      "name": "Verde",
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 115
+        }
+      }
+    }
+  ],
+  "lat": -25.6557,
+  "lon": -49.1625,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

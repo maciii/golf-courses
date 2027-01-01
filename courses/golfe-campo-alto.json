@@ -1,0 +1,93 @@
+{
+  "id": "golfe-campo-alto",
+  "name": "Golfe Campo Alto",
+  "club": "Golfe Campo Alto",
+  "country": "BR",
+  "region": "São Paulo",
+  "par": 72,
+  "tees": [
+    {
+      "id": "dourado",
+      "name": "Dourado",
+      "courseRating": 72.1,
+      "slopeRating": 125,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "laranja",
+      "name": "Laranja",
+      "courseRating": 69.4,
+      "slopeRating": 125,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 70.6,
+      "slopeRating": 125,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "verde",
+      "name": "Verde",
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
+  "lat": -22.3888,
+  "lon": -47.3,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

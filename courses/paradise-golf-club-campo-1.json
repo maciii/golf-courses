@@ -1,0 +1,107 @@
+{
+  "id": "paradise-golf-club-campo-1",
+  "name": "Paradise Golf Club – Campo 1",
+  "club": "Paradise Golf Club",
+  "country": "BR",
+  "region": "São Paulo",
+  "par": 72,
+  "tees": [
+    {
+      "id": "preto",
+      "name": "Preto",
+      "courseRating": 72.9,
+      "slopeRating": 130,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 71,
+      "slopeRating": 121,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "amarelo",
+      "name": "Amarelo",
+      "courseRating": 69.3,
+      "slopeRating": 118,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 68.7,
+      "slopeRating": 116,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "lat": -23.5935,
+  "lon": -46.2492,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "goiania-golfe-clube",
+  "name": "Goiânia Golfe Clube",
+  "club": "Goiânia Golfe Clube",
+  "country": "BR",
+  "region": "Goiás",
+  "par": 72,
+  "tees": [
+    {
+      "id": "dourado",
+      "name": "Dourado",
+      "courseRating": 71.8,
+      "slopeRating": 124,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 69.5,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 67,
+      "slopeRating": 110,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 68,
+      "slopeRating": 115,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 115
+        }
+      }
+    }
+  ],
+  "lat": -16.7465,
+  "lon": -49.1697,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

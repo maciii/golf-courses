@@ -1,0 +1,95 @@
+{
+  "id": "paradise-golf-club-campo-2",
+  "name": "Paradise Golf Club – Campo 2",
+  "club": "Paradise Golf Club",
+  "country": "BR",
+  "region": "São Paulo",
+  "par": 70,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70,
+      "slopeRating": 112,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 112
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 68.2,
+      "slopeRating": 108,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 108
+        }
+      }
+    },
+    {
+      "id": "amarelo",
+      "name": "Amarelo",
+      "courseRating": 67.4,
+      "slopeRating": 105,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 105
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 70.3,
+      "slopeRating": 112,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 112
+        }
+      }
+    }
+  ],
+  "lat": -23.5935,
+  "lon": -46.2492,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

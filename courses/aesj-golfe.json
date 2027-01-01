@@ -1,0 +1,94 @@
+{
+  "id": "aesj-golfe",
+  "name": "Associação Esportiva São José",
+  "club": "Associação Esportiva São José",
+  "country": "BR",
+  "region": "São Paulo",
+  "par": 70,
+  "tees": [
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 66.9,
+      "slopeRating": 122,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "amarelo",
+      "name": "Amarelo",
+      "courseRating": 60.2,
+      "slopeRating": 104,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 104
+        },
+        "women": {
+          "courseRating": 63.4,
+          "slopeRating": 108
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 68.6,
+      "slopeRating": 118,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
+  "lat": -23.1912,
+  "lon": -45.9262,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.aesj.com.br/",
+    "phone": "+55 12 3949 9494",
+    "email": "secretaria@aesj.com.br"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

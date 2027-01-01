@@ -1,0 +1,81 @@
+{
+  "id": "iberostar-praia-do-forte-golf-club",
+  "name": "Iberostar Praia do Forte Golf Club",
+  "club": "Iberostar Praia do Forte Golf Club",
+  "country": "BR",
+  "region": "Bahia",
+  "par": 72,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 67.4,
+      "slopeRating": 127,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 65.6,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 67.2,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 119
+        }
+      }
+    }
+  ],
+  "lat": -12.5507,
+  "lon": -37.9923,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.iberostar.com/br/",
+    "phone": "+55 71 3676 4200"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo; obě devítky mají stejné normy, zřejmě jde o devítku hranou dvakrát"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

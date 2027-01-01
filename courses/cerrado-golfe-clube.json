@@ -1,0 +1,80 @@
+{
+  "id": "cerrado-golfe-clube",
+  "name": "Cerrado Golfe Clube",
+  "club": "Cerrado Golfe Clube",
+  "country": "BR",
+  "region": "Goiás",
+  "par": 72,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 67.1,
+      "slopeRating": 115,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 66.4,
+      "slopeRating": 113,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 113
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 67.8,
+      "slopeRating": 116,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "lat": -17.7692,
+  "lon": -50.934,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "email": "secretaria@cerradogolfclub.com.br"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

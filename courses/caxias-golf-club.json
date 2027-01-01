@@ -1,0 +1,79 @@
+{
+  "id": "caxias-golf-club",
+  "name": "Caxias Golf Club",
+  "club": "Caxias Golf Club",
+  "country": "BR",
+  "region": "Rio Grande do Sul",
+  "holeCount": 9,
+  "par": 35,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 67.7,
+      "slopeRating": 130,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "amarelo-verde",
+      "name": "Amarelo/Verde",
+      "courseRating": 69.1,
+      "slopeRating": 134,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 134
+        }
+      }
+    }
+  ],
+  "lat": -29.1058,
+  "lon": -51.0293,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://caxiasgolfe.com.br/conheca-o-clube/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://caxiasgolfe.com.br/"
+  },
+  "history": {
+    "founded": 2002,
+    "architect": "Ana Beatriz Chaves Barcellos",
+    "source": "https://caxiasgolfe.com.br/conheca-o-clube/"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

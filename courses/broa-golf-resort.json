@@ -1,0 +1,107 @@
+{
+  "id": "broa-golf-resort",
+  "name": "Broa Golf Resort",
+  "club": "Broa Golf Resort",
+  "country": "BR",
+  "region": "São Paulo",
+  "par": 72,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70,
+      "slopeRating": 137,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 66.8,
+      "slopeRating": 135,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "amarelo",
+      "name": "Amarelo",
+      "courseRating": 70.4,
+      "slopeRating": 138,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 69.9,
+      "slopeRating": 130,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
+  "lat": -22.2035,
+  "lon": -47.8757,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

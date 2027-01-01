@@ -1,0 +1,67 @@
+{
+  "id": "country-club-rio-grande",
+  "name": "Country Club da Cidade do Rio Grande",
+  "club": "Country Club da Cidade do Rio Grande",
+  "country": "BR",
+  "region": "Rio Grande do Sul",
+  "par": 70,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 67.7,
+      "slopeRating": 117,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 70.6,
+      "slopeRating": 122,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
+  "lat": -32.0802093,
+  "lon": -52.1874788,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

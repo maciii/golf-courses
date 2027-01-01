@@ -1,0 +1,86 @@
+{
+  "id": "guaruja-golf-clube",
+  "name": "Guarujá Golf Clube",
+  "club": "Guarujá Golf Clube",
+  "country": "BR",
+  "region": "São Paulo",
+  "par": 71,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70,
+      "slopeRating": 128,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 69.4,
+      "slopeRating": 127,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 71.3,
+      "slopeRating": 128,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
+  "lat": -23.9667,
+  "lon": -46.1941,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://www.guarujagolfclub.com.br/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.guarujagolfclub.com.br/",
+    "phone": "+55 13 3353 1090",
+    "email": "secretaria@guarujagolfclub.com.br"
+  },
+  "history": {
+    "architect": "Duarte Nuno Souto Mayor",
+    "source": "https://www.guarujagolfclub.com.br/"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "klub má 11 jamek a hraje z nich osmnáctku, druhá devítka z jiných odpališť"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

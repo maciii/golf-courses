@@ -1,0 +1,78 @@
+{
+  "id": "granja-azul-golf",
+  "name": "Country Club de Golf Granja Azul",
+  "club": "Country Club de Golf Granja Azul",
+  "country": "PE",
+  "region": "Lima",
+  "par": 71,
+  "tees": [
+    {
+      "id": "blanco-azul",
+      "name": "Blanco/Azul",
+      "courseRating": 71,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5446,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 132
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "amarillo",
+      "name": "Amarillo",
+      "courseRating": 69,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5230,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 129
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "rojo-azul",
+      "name": "Rojo/Azul",
+      "courseRating": 73.4,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 4985,
+      "ratings": {
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 129
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "lat": -12.0344,
+  "lon": -76.8861,
+  "source": "manual",
+  "attribution": "Normy a délky svazu: https://golfperu.pe/fg/tablaswhs/04ratings.pdf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "phone": "+51 1 356 0029"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "počet jamek zdroj neuvádí"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
