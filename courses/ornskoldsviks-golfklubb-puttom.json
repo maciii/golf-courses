@@ -70,6 +70,10 @@
         "men": {
           "courseRating": 71.3,
           "slopeRating": 142
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 142
         }
       }
     },
@@ -84,19 +88,31 @@
         "men": {
           "courseRating": 67.3,
           "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 131
         }
       }
     },
     {
       "id": "tee-41",
       "name": "Tee 41",
+      "courseRating": 67.4,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 4050
+      "distance": 4050,
+      "ratings": {
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ornskoldsviks-golfklubb-puttom; normy: https://www.puttom.se/slopekalkylator (hodnoceni 2018-07-25); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ornskoldsviks-golfklubb-puttom; normy: https://www.puttom.se/slopekalkylator (hodnoceni 2018-07-25, normy zen overeny 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 63.2994648,
   "lon": 18.9409035,
   "region": "Västernorrland",
@@ -104,12 +120,5 @@
     "web": "https://www.puttom.se",
     "phone": "+46 660 25 40 01",
     "email": "info@puttom.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }
