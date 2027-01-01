@@ -48,21 +48,63 @@
     {
       "id": "tee-52",
       "name": "Tee 52",
+      "courseRating": 68.4,
+      "slopeRating": 121,
       "par": 70,
       "distance": 5164,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "tee-47",
+      "name": "Tee 47",
+      "courseRating": 65.2,
+      "slopeRating": 115,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "tee-44",
       "name": "Tee 44",
+      "courseRating": 64.4,
+      "slopeRating": 109,
       "par": 70,
       "distance": 4383,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/allmag-golf-country-club; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, web klubu cteni robotem zakazuje; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/allmag-golf-country-club; normy: https://www.allmagsgk.se/slopetabell (hodnoceni 2026-05-06); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, karta po jamkach na webu klubu neni; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "lat": 58.2064365,
   "lon": 11.799196,
   "region": "Västra Götaland",
@@ -70,12 +112,5 @@
     "web": "https://allmagsgk.se",
     "phone": "+46 304 490 46",
     "email": "info@agcc.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked",
-      "note": "Normy jsou asi na https://allmagsgk.se/slopetabell, web zakazuje cteni robotem."
-    }
   }
 }
