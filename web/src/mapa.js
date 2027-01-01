@@ -139,8 +139,11 @@ function filtry() {
     chip.addEventListener('click', () => zmen({ [key]: '', ...(key === 'country' ? { region: '' } : {}) }, key === 'country' || key === 'region'))
     return chip
   }), ...(active.length > 0 ? [reset()] : []))
-  // Po otevření panel nabízí země, hřiště vypíše až při hledání.
+  // Po otevření je seznam zemí sbalený, hřiště se vypíšou až při hledání.
+  const before = filtered
   filtered = Boolean(active.length > 0 || state.q)
+  if (filtered) sheet.show()
+  else if (before) sheet.hide()
   byId('mista').hidden = filtered
   byId('vysledky').hidden = !filtered
   mista()
@@ -156,7 +159,7 @@ function reset() {
 const zrus = () => zmen({ country: '', region: '', holes: '', card: '', age: '', stars: '' }, true)
 
 /* ---------- mapa ---------- */
-const layers = { pins: L.layerGroup(), world: L.layerGroup(), regions: L.layerGroup(), names: L.layerGroup(), flag: null }
+const layers = { pins: L.layerGroup(), world: L.layerGroup(), names: L.layerGroup(), flag: null }
 
 /** Shluky se počítají pro celý výběr při daném přiblížení, posun je tedy nemění. */
 let groups = []
@@ -216,74 +219,75 @@ function okraje(edge = 30) {
   return { paddingTopLeft: [card ? 420 : 80, 50], paddingBottomRight: [byId('panel').offsetWidth + 50, 50] }
 }
 
-/** Plochy: zdálky země, zblízka a ve vybrané zemi regiony. Obarvené jsou podle počtu hřišť ve výběru. */
-let world = []
-const stranka = (code, region) => page(`regions/${code.toLowerCase()}/${region ? `${slug(region)}/` : ''}`)
-/** Klepnutí otevře stránku země nebo regionu. Při hledání výběr jen zúží, jinak by se ztratil. */
-function vyberPlochu(code, region) {
-  if (filtered) zmen({ country: code, region }, true)
-  else location.href = stranka(code, region)
-}
-function plocha(layer, name, numbers, key, action) {
-  layer.on('click', action)
-  layer.bindTooltip(() => `${name}: ${count('courses', numbers().get(key) ?? 0)}`, { sticky: true })
-  return layer
-}
+/** Plochy regionů jsou vidět od začátku, obarvené podle počtu hřišť ve výběru. Země bez regionů je jedna plocha. */
+let places = []
+let lines = []
 let numbers = new Map()
 let areas = new Map()
-
-function zeme(shapes) {
-  const renderer = L.canvas({ pane: 'regions', padding: 0.4 })
-  const known = new Set(courses.map((course) => course.c))
-  world = shapes.filter((shape) => known.has(shape.c)).map((shape) => ({
-    code: shape.c,
-    layer: plocha(L.polygon(outline(shape.p, 100), { renderer, pane: 'regions' }), country(shape.c), () => numbers, shape.c, () => vyberPlochu(shape.c, '')),
-  }))
+const stranka = (code, region) => page(`regions/${code.toLowerCase()}/${region ? `${slug(region)}/` : ''}`)
+/** Zdálky je region moc malý na trefení, ukazuje se a otevírá celá země. */
+const near = () => view.map.getZoom() >= 6
+const wanted = ({ code, region }) => (region && (near() || code === state.country) ? region : '')
+/** Klepnutí otevře stránku země nebo regionu. Při hledání výběr jen zúží, jinak by se ztratil. */
+function vyberPlochu(item) {
+  const region = wanted(item)
+  if (filtered) zmen({ country: item.code, region }, true)
+  else location.href = stranka(item.code, region)
+}
+function popis(item) {
+  const region = wanted(item)
+  const n = region ? areas.get(`${item.code} ${region}`) : numbers.get(item.code)
+  return `${region || country(item.code)}: ${count('courses', n ?? 0)}`
 }
 
-async function hranice() {
-  const near = () => view.map.getZoom() >= 7 && (view.isOwn() || view.borders())
-  if (state.country || near()) regions ??= load('geo/regiony.json')
-  const all = (await regions) ?? {}
+function plochy(shapes) {
+  const fills = L.canvas({ pane: 'regions', padding: 0.4 })
+  const known = new Set(courses.map((course) => course.c))
+  const add = (code, region, rings, unit) => {
+    const item = { code, region, layer: L.polygon(outline(rings, unit), { renderer: fills, pane: 'regions' }) }
+    item.layer.on('click', () => vyberPlochu(item))
+    item.layer.bindTooltip(() => popis(item), { sticky: true })
+    places.push(item)
+  }
+  for (const shape of shapes) if (known.has(shape.c) && !regions[shape.c]) add(shape.c, '', shape.p, 100)
+  for (const [code, list] of Object.entries(regions)) for (const shape of list) add(code, shape.n, shape.p, 1000)
+  // Hranice zemí jdou nad regiony, aby se v nich země neztratily.
+  lines = shapes.filter((shape) => regions[shape.c]).map((shape) => L.polygon(outline(shape.p, 100), { renderer: fills, pane: 'regions', interactive: false, fill: false }))
+  for (const { layer } of places) layers.world.addLayer(layer)
+}
+
+/** Barvy se mění jen s výběrem a podkladem, posun a přiblížení plochy nepřestavují. */
+function obarvi() {
+  if (!regions) return
   const own = view.isOwn()
-  const close = near()
   const line = own ? view.colours.line : '#7A5C8A'
-  const max = Math.max(1, ...numbers.values())
+  const close = view.map.getZoom() >= 7
   const top = Math.max(1, ...areas.values())
-  // Obrysy zemí jsou hrubší než regiony. Zblízka by se rozcházely, tak je regiony nahradí.
-  const split = (code) => Boolean(all[code]) && (close || code === state.country)
-  for (const { code, layer } of world) {
-    const n = numbers.get(code) ?? 0
-    if (split(code)) { layer.remove(); continue }
-    layer.options.interactive = n > 0 && code !== state.country
+  // Celá země se měří se zeměmi, mezi regiony by vyšla vždy nejsvětlejší.
+  const most = Math.max(1, ...numbers.values())
+  for (const { code, region, layer } of places) {
+    const n = (region ? areas.get(`${code} ${region}`) : numbers.get(code)) ?? 0
+    const picked = Boolean(region) && code === state.country && region === state.region
+    layer.options.interactive = (numbers.get(code) ?? 0) > 0 && !picked
     layer.setStyle({
-      color: line, weight: view.borders() ? 1.2 : 0,
-      fillColor: n > 0 ? (own ? shade(n / max) : view.colours.land) : view.colours.dim, fillOpacity: own ? 1 : 0.08,
+      color: line, weight: view.borders() ? (close ? 1.1 : 0.5) : 0,
+      fillColor: picked ? view.colours.region : n > 0 ? (own ? shade(n / (region ? top : most)) : view.colours.land) : filtered ? view.colours.dim : view.colours.land,
+      fillOpacity: own ? 1 : picked ? 0.45 : 0.08,
     })
-    layers.world.addLayer(layer)
   }
-  for (const [code, layer] of view.countries) layer.setStyle({ weight: split(code) ? 0 : 1.2 })
-  layers.regions.clearLayers()
+  for (const layer of lines) layer.setStyle({ color: line, weight: 1.8 })
+  hranice()
+}
+
+/** Obrysy zemí jsou hrubší než regiony, zblízka by se rozcházely. */
+function hranice() {
+  if (!regions) return
+  const close = view.map.getZoom() >= 7
+  if (close !== hranice.close) { hranice.close = close; return obarvi() }
+  for (const layer of lines) close ? layer.remove() : layers.world.addLayer(layer)
+  for (const [code, layer] of view.countries) layer.setStyle({ weight: close && regions[code] ? 0 : 1.2 })
   layers.names.clearLayers()
-  const bounds = view.map.getBounds().pad(0.3)
-  hranice.renderer ??= L.canvas({ pane: 'regions', padding: 0.4 })
-  for (const code of Object.keys(all).filter(split)) {
-    // Při hledání se porovnávají regiony všech zemí, jinak by jediné hřiště v zemi vyšlo jako nejvíc.
-    const most = filtered ? top : Math.max(1, ...all[code].map((shape) => areas.get(`${code} ${shape.n}`) ?? 0))
-    for (const shape of all[code]) {
-      const key = `${code} ${shape.n}`
-      const n = areas.get(key) ?? 0
-      const picked = code === state.country && shape.n === state.region
-      const layer = L.polygon(outline(shape.p, 1000), {
-        renderer: hranice.renderer, pane: 'regions', interactive: n > 0 && !picked, color: line, weight: view.borders() ? 1.1 : 0, opacity: 0.8,
-        fillColor: picked ? view.colours.region : n > 0 ? (own ? shade(n / most) : view.colours.land) : view.colours.dim,
-        fillOpacity: own ? 1 : picked ? 0.45 : 0.08,
-      })
-      if (!layer.getBounds().intersects(bounds)) continue
-      layers.regions.addLayer(plocha(layer, shape.n, () => areas, key, () => vyberPlochu(code, shape.n)))
-    }
-  }
-  if (state.country) popisky(all[state.country] ?? [])
+  if (state.country) popisky(regions[state.country] ?? [])
 }
 
 /** Jména regionů jen tam, kde nepřekryjí špendlíky ani jiné jméno. */
@@ -371,11 +375,10 @@ function zmen(change, fit = false) {
   // Otevřená karta by jinak ukazovala hřiště, které výběru neodpovídá.
   if (state.course && !shown.some((course) => course.id === state.course)) zavri()
   filtry(); seznam(); spendliky()
-  sheet.show()
   // Otevřené filtry na mobilu zakrývají skoro celou mapu, přiblíží se až po zavření.
   if (fit && !byId('panel-filtru').hidden) fitLater = true
   else if (fit) prizpusob()
-  hranice()
+  obarvi()
   adresa()
 }
 
@@ -415,6 +418,7 @@ function ovladani() {
 }
 
 async function start() {
+  const outlines = load('geo/regiony.json')
   const [data, marks, shapes] = await Promise.all([load('katalog.json'), ratings(), load('geo/zeme.json')])
   cards = Object.fromEntries(data.cards.map((card) => [card.id, card.nameKey ? t(card.nameKey) : card.name]))
   courses = data.courses
@@ -431,21 +435,27 @@ async function start() {
   if (!enabled || !['4', '4.5'].includes(state.stars)) state.stars = ''
 
   view = zalozMapu(byId('mapa'), { tools: 'topleft', onWhole: prizpusob })
-  zeme(shapes)
-  sheet = zalozPanel(byId('panel'), byId('uchyt'))
-  for (const layer of [layers.world, layers.regions, layers.pins, layers.names]) layer.addTo(view.map)
+  const list = byId('mista')
+  sheet = zalozPanel(byId('panel'), byId('uchyt'), (open) => { list.open = open })
+  list.addEventListener('toggle', () => { if (!filtered) list.open ? sheet.show() : sheet.hide() })
+  sheet.hide()
+  for (const layer of [layers.world, layers.pins, layers.names]) layer.addTo(view.map)
   shown = vyber()
   moznosti()
   prizpusob()
   view.map.on('zoomend', spendliky)
   view.map.on('moveend', vykresli)
   view.map.on('moveend', hranice)
-  view.onBase(hranice)
+  view.onBase(obarvi)
   ovladani()
-  const wanted = shown.find((course) => course.id === state.course)
-  zmen({ course: wanted ? state.course : '' })
-  if (wanted) otevri(wanted, !state.country)
-  await view.ready()
+  const opened = shown.find((course) => course.id === state.course)
+  zmen({ course: opened ? state.course : '' })
+  if (opened) otevri(opened, !state.country)
+  // Regiony jsou největší soubor, na ně špendlíky ani hledání nečekají.
+  const [all] = await Promise.all([outlines, view.ready()])
+  regions = all
+  plochy(shapes)
+  obarvi()
 }
 start().catch((error) => {
   console.error(error)
