@@ -6,38 +6,190 @@
   "region": "Shizuoka",
   "lat": 35.02968,
   "lon": 139.02682,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front-1",
+      "name": "Front 1"
+    },
+    {
+      "id": "front-2",
+      "name": "Front 2"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "fuji",
+      "name": "Fuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3191
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2961
+        },
+        {
+          "id": "front-1",
+          "name": "Front 1",
+          "distance": 2782
+        },
+        {
+          "id": "front-2",
+          "name": "Front 2",
+          "distance": 2764
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2420
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2268
+        }
+      ]
+    },
+    {
+      "id": "amagi",
+      "name": "Amagi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3126
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2956
+        },
+        {
+          "id": "front-1",
+          "name": "Front 1",
+          "distance": 2751
+        },
+        {
+          "id": "front-2",
+          "name": "Front 2",
+          "distance": 2751
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2462
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2125
+        }
+      ]
+    },
+    {
+      "id": "hakone",
+      "name": "Hakone",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3150
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2964
+        },
+        {
+          "id": "front-1",
+          "name": "Front 1",
+          "distance": 2848
+        },
+        {
+          "id": "front-2",
+          "name": "Front 2",
+          "distance": 2829
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2549
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2404
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 558-79-0221",
     "web": "https://www.izuohito.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 伊豆大仁カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.izuohito.com/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 伊豆大仁カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T12:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }
