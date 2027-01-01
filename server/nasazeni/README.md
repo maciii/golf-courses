@@ -7,7 +7,8 @@ GitHub web sestaví a vydá jako balík, server si ho sám stáhne. GitHub nemá
    vydání (release) `web` jako `web-<commit>.tar.gz` a do `verze.txt` zapíše commit a kontrolní součet.
 2. Na serveru cron uživatele `golfcourses` spouští `stahni.sh`. Skript porovná verzi,
    stáhne balík, ověří součet, povinné soubory a počet hřišť a přepne odkaz `aktualni`.
-   Soubory, které se nezměnily, sdílejí s předchozí verzí jedno místo na disku (hard link).
+   Na disku jsou dvě verze, nezměněné soubory mají společné (hard link). Nové vydání vzniká
+   předěláním té starší, zapisuje se jen to, co se změnilo. Změny pozná podle seznamu `OTISKY`.
    Ve `verze/` proto nic ručně neupravovat, změna by se projevila v obou verzích.
    Když by na disku zbylo méně než 2 GB, verze se odmítne a běží dál ta současná.
 3. Apache vydává `/srv/fairsome/aktualni/web` jako obyčejné soubory.
