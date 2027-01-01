@@ -70,9 +70,15 @@ export function sestavWeb(root, distDir) {
   }))
 
   // Otisk obsahu v adrese: po vydání prohlížeč nesmí míchat starý skript s novými daty.
+  // Data mají vlastní otisk a znají ho jen stránky, které je načítají (`data: true`).
+  // Stránky hřišť se tak s každým novým hřištěm nemění a server je nemusí ukládat znovu.
+  const otisk = (hash) => hash.digest('hex').slice(0, 8)
+  const dataHash = createHash('sha256')
+  for (const name of ['katalog.json', 'geo/regiony.json', 'geo/zeme.json']) dataHash.update(readFileSync(join(assets, name)))
+  const dataVersion = otisk(dataHash)
   const scripts = readdirSync(join(web, 'src')).filter((name) => name.endsWith('.js'))
   const hash = createHash('sha256')
-  for (const name of [...scripts, 'app.css', 'katalog.json', 'geo/regiony.json', 'geo/zeme.json']) {
+  for (const name of [...scripts, 'app.css']) {
     hash.update(readFileSync(join(assets, name)))
   }
   mkdirSync(join(assets, 'jazyk'))
@@ -86,7 +92,7 @@ export function sestavWeb(root, distDir) {
     const picture = obrazekPolohy(data, course)
     if (picture) writeFileSync(join(assets, 'poloha', `${course.id}.svg`), picture)
   }
-  const version = hash.digest('hex').slice(0, 8)
+  const version = otisk(hash)
   // Moduly se importují navzájem, takže otisk patří i do jejich importů.
   for (const name of scripts) {
     const path = join(assets, name)
@@ -101,7 +107,7 @@ export function sestavWeb(root, distDir) {
   const urls = []
   let pages = 0
   for (const lang of Object.keys(LANGS)) {
-    const context = { ...data, l: jazyk(lang, data.texts[lang]), version, suffix, today }
+    const context = { ...data, l: jazyk(lang, data.texts[lang]), version, dataVersion, suffix, today }
     for (const page of stranky(context)) {
       const path = (lang === 'cs' ? '' : `${lang}/`) + page.path
       const file = join(distDir, page.file ?? join(path, 'index.html'))

@@ -8,13 +8,11 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # Nasazení z main jdou po jednom a rozběhnuté se neruší. Kontroly větví
 # a pull requestů mají vlastní skupinu, novější commit nahradí starší kontrolu.
 concurrency:
-  group: ${{ github.ref == 'refs/heads/main' && 'pages' || format('kontrola-{0}', github.ref) }}
+  group: ${{ github.ref == 'refs/heads/main' && 'vydani' || format('kontrola-{0}', github.ref) }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
@@ -39,26 +37,22 @@ jobs:
         env:
           MAPY_KEY: ${{ secrets.MAPY_KEY }}
           GOOGLE_MAPS_KEY: ${{ secrets.GOOGLE_MAPS_KEY }}
+          NODE_OPTIONS: --max-old-space-size=10240
 
-      - uses: actions/upload-pages-artifact@v5
+      # Web má tisíce souborů na každou zemi, proto se mezi úlohami předává rovnou hotový balík.
+      - name: Balík webu
+        if: github.ref == 'refs/heads/main'
+        run: tar -C dist -czf web.tar.gz .
+      - uses: actions/upload-artifact@v7
         if: github.ref == 'refs/heads/main'
         with:
-          path: dist
-
-  deploy:
-    needs: build
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v5
+          name: web
+          path: web.tar.gz
+          compression-level: 0
+          retention-days: 1
 
   # Hotový web jako jeden balík ke stažení bez přihlášení. Vlastní server si ho
   # stahuje sám (server/nasazeni/stahni.sh), GitHub k němu nemá žádný přístup.
-  # Nečeká na Pages: ty mají limit 1 GB a nasazení na server na něm nesmí záviset.
   balik:
     needs: build
     if: github.ref == 'refs/heads/main'
@@ -71,12 +65,12 @@ jobs:
     steps:
       - uses: actions/download-artifact@v8
         with:
-          name: github-pages
+          name: web
       - name: Vydání balíku
         run: |
           set -euo pipefail
           balik="web-${GITHUB_SHA}.tar.gz"
-          gzip -c artifact.tar > "$balik"
+          mv web.tar.gz "$balik"
           printf '%s %s\n' "$GITHUB_SHA" "$(sha256sum "$balik" | cut -d' ' -f1)" > verze.txt
           gh release view web > /dev/null 2>&1 || gh release create web --latest=false \
             --title 'Hotový web' --notes 'Poslední sestavení webu. Přepisuje se samo při každé změně v main.'
