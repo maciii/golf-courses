@@ -5,12 +5,83 @@
   "country": "MX",
   "region": "Nayarit",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    10,
+    2,
+    12,
+    16,
+    8,
+    14,
+    6,
+    5,
+    15,
+    1,
+    3,
+    9,
+    7,
+    17,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6433
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5769
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5449
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4896
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4523
+    }
+  ],
   "lat": 20.768979,
   "lon": -105.5305926,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu: https://golfpuntamita.com; popis jamek na webu dává 73, klub ale uvádí par 72, proto pary chybí; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary z popisu jamek na webu klubu: https://golfpuntamita.com; 16. jamka je na webu jako par 4, podle délky (217 yardů z černých) a celkového paru 72 je to par 3; stroke index a délky z tabulek jamek: https://golfpuntamita.com/wp-content/uploads/2018/03/score_bahia-01.jpg až -18.jpg; jednotka tam není, součet černých 7035 souhlasí s yardy na webu; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T13:30:00.000Z",
   "contact": {
     "web": "https://golfpuntamita.com",
     "phone": "+52 329 291 5590",
@@ -21,21 +92,9 @@
     "source": "https://golfpuntamita.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
+      "reason": "not-published"
     }
   }
 }
