@@ -1,0 +1,211 @@
+{
+  "id": "hanoi-golf-club-b-and-c",
+  "name": "Hanoi Golf Club - B & C",
+  "club": "Hanoi Golf Club",
+  "country": "VN",
+  "region": "Vĩnh Phúc",
+  "lat": 21.2953,
+  "lon": 105.7652,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    4,
+    9,
+    8,
+    3,
+    7,
+    6,
+    1,
+    2,
+    6,
+    4,
+    1,
+    7,
+    3,
+    5,
+    8,
+    2,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6238,
+      "courseRating": 73.8,
+      "slopeRating": 140,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5837,
+      "courseRating": 72.1,
+      "slopeRating": 137,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5371,
+      "courseRating": 69.6,
+      "slopeRating": 132,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4908,
+      "courseRating": 70.7,
+      "slopeRating": 121,
+      "ratings": {
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
+  "loops": [
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        4,
+        9,
+        8,
+        3,
+        7,
+        6,
+        1,
+        2
+      ],
+      "tees": [
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2491
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2697
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2913
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3123
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        4,
+        1,
+        7,
+        3,
+        5,
+        8,
+        2,
+        9
+      ],
+      "tees": [
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2417
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2675
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2923
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3115
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://hanoigolfclub.com/",
+    "phone": "+84 243 599 1365",
+    "email": "office@hanoigolfclub.vn"
+  },
+  "history": {
+    "founded": 1998,
+    "architect": "Susumu Fujiwara",
+    "source": "https://www.golfasian.com/golf-courses/vietnam-golf-courses/"
+  },
+  "source": "manual",
+  "attribution": "karta a normy Vietnam Golf Association (systém VGA Handicap, https://vhandicap.com/) (ověřeno 2027-01-01); délky v yardech převedené na metry; poloha podle odpališť v systému VGA Handicap, ověřeno proti OpenStreetMap",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

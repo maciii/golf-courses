@@ -1,0 +1,170 @@
+{
+  "id": "chi-linh-golf-club-hill-and-lake",
+  "name": "Chi Linh Golf Club - Hill & Lake",
+  "club": "Chi Linh Golf Club",
+  "country": "VN",
+  "region": "Hải Dương",
+  "lat": 21.0994,
+  "lon": 106.4015,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    9,
+    1,
+    8,
+    3,
+    4,
+    5,
+    7,
+    2,
+    5,
+    1,
+    7,
+    8,
+    9,
+    3,
+    6,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6038,
+      "courseRating": 72.8,
+      "slopeRating": 146,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5637,
+      "courseRating": 70.9,
+      "slopeRating": 141,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5215,
+      "courseRating": 68.8,
+      "slopeRating": 137,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4593,
+      "courseRating": 70.4,
+      "slopeRating": 130,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
+  "loops": [
+    {
+      "id": "hill",
+      "name": "Hill",
+      "holeCount": 9,
+      "strokeIndex": [
+        6,
+        9,
+        1,
+        8,
+        3,
+        4,
+        5,
+        7,
+        2
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2530
+        }
+      ]
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        1,
+        7,
+        8,
+        9,
+        3,
+        6,
+        4,
+        2
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2728
+        }
+      ]
+    }
+  ],
+  "history": {
+    "founded": 2003,
+    "architect": "Independent Golf Course Services",
+    "source": "https://www.golfasian.com/golf-courses/vietnam-golf-courses/"
+  },
+  "source": "manual",
+  "attribution": "karta a normy Vietnam Golf Association (systém VGA Handicap, https://vhandicap.com/) (ověřeno 2027-01-01); délky v yardech převedené na metry; celková délka je ta, pro kterou svaz vydal normu, součet délek jamek se u části odpališť mírně liší; poloha podle odpališť v systému VGA Handicap, ověřeno proti OpenStreetMap",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
