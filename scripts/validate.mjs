@@ -50,6 +50,11 @@ for (const file of files) {
   seen.add(course.id)
 
   if (!course.name) errors.push(`${at}: chybí název`)
+  if (course.pars === undefined) {
+    checkWithoutPars(course, at)
+    continue
+  }
+  if (course.par !== undefined) errors.push(`${at}: par patří jen ke hřišti bez pars, smazat`)
   if (!Number.isInteger(course.holeCount) || course.holeCount <= 0) {
     errors.push(`${at}: holeCount není kladné celé číslo`)
     continue
@@ -129,6 +134,40 @@ for (const file of files) {
     checkTees(loop?.tees, `${at}/${loop?.id ?? '?'}`, loopPar, holeCount)
     loopStart += holeCount
   }
+}
+
+/**
+ * Hřiště, o kterém víme, že existuje, ale neznáme pary jamek.
+ *
+ * Do rejstříku pro aplikaci se nedostane, vychází v `bez-karty/<KÓD>.json`. Musí proto
+ * mít aspoň polohu, zdroj a zapsaný důvod, proč pary chybí.
+ */
+function checkWithoutPars(course, at) {
+  for (const key of ['country', 'source', 'attribution', 'updatedAt']) {
+    if (!course[key]) errors.push(`${at}: hřiště bez pars musí mít ${key}`)
+  }
+  if (!Number.isFinite(course.lat) || !Number.isFinite(course.lon)) {
+    errors.push(`${at}: hřiště bez pars musí mít polohu`)
+  }
+  if (!course.gaps?.pars) errors.push(`${at}: chybí pars i zápis v gaps/pars`)
+  if (course.holeCount === undefined) {
+    if (!course.gaps?.holeCount) errors.push(`${at}: chybí holeCount i zápis v gaps/holeCount`)
+  } else if (!Number.isInteger(course.holeCount) || course.holeCount <= 0) {
+    errors.push(`${at}: holeCount není kladné celé číslo`)
+  }
+  const { par, holeCount } = course
+  if (par !== undefined && (!Number.isInteger(par) || (holeCount ? par < holeCount * 3 || par > holeCount * 6 : par < 3))) {
+    errors.push(`${at}: par ${par} neodpovídá počtu jamek`)
+  }
+  for (const key of ['strokeIndex', 'women', 'loops']) {
+    if (course[key] !== undefined) errors.push(`${at}: ${key} bez pars nedává smysl`)
+  }
+  const gaps = zkontrolujGaps(course)
+  errors.push(...gaps.errors.map((message) => `${at}: ${message}`))
+  warnings.push(...gaps.warnings.map((message) => `${at}: ${message}`))
+  if (par === undefined) {
+    if (course.tees?.length) errors.push(`${at}: odpaliště bez pars potřebují aspoň celkový par`)
+  } else checkTees(course.tees, at, par, holeCount)
 }
 
 /**

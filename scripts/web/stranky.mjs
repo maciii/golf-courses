@@ -12,7 +12,7 @@ const safeUrl = (url) => (/^https?:\/\//.test(url ?? '') ? url : '')
 /** Wikimedia umí poslat zmenšenou podobu, vlastní fotky už zmenšené jsou. */
 const photoUrl = (url, width) => (url.includes('wikimedia.org') ? `${url}?width=${width}` : url)
 
-const kind = (holes) => (holes <= 9 ? 'j9' : holes <= 18 ? 'j18' : 'j27')
+const kind = (holes) => (!holes ? 'j0' : holes <= 9 ? 'j9' : holes <= 18 ? 'j18' : 'j27')
 const dot = (holes) => `<i class="dot ${kind(holes)}" aria-hidden="true"></i>`
 const countryPath = (code) => `regions/${code ? code.toLowerCase() : 'unknown'}/`
 const regionPath = (code, region) => `${countryPath(code)}${slug(region)}/`
@@ -155,7 +155,7 @@ const radek = (href, name, n, max) =>
 
 /** Praporky odehraných hřišť a známky doplní `regiony.js`, bez skriptu by stejně nefungovaly. */
 const radkyHrist = ({ l }, courses, href) =>
-  courses.map((course) => `<li><a href="${href(`course/${course.id}/`)}">${esc(course.name)}<small>${dot(course.holeCount)} ${course.holeCount}, ${esc(l.t('par').toLowerCase())} ${course.par}</small></a></li>`).join('')
+  courses.map((course) => `<li><a href="${href(`course/${course.id}/`)}">${esc(course.name)}<small>${dot(course.holeCount)} ${[course.holeCount, course.par && `${esc(l.t('par').toLowerCase())} ${course.par}`].filter(Boolean).join(', ')}</small></a></li>`).join('')
 
 /** Mapa pokračuje z hlavní stránky do země a do regionu. Každý krok má vlastní adresu. */
 function regiony(ctx) {
@@ -242,13 +242,13 @@ function detail(ctx, course) {
   let start = 0
   for (const loop of loops ?? [{ holeCount: course.holeCount, tees: course.tees }]) {
     const end = start + loop.holeCount
-    const pars = course.pars.slice(start, end)
+    const pars = (course.pars ?? []).slice(start, end)
     const index = course.strokeIndex?.slice(start, end)
     const women = course.women && {
       pars: (course.women.pars ?? course.pars).slice(start, end),
       index: (course.women.strokeIndex ?? course.strokeIndex)?.slice(start, end),
     }
-    const par = pars.reduce((a, b) => a + b, 0)
+    const par = course.pars ? pars.reduce((a, b) => a + b, 0) : course.par
     parts.push({ name: loop.name, holes: loop.holeCount, par, pars, index, women, tees: (loop.tees ?? []).map((tee) => normy(tee, par)) })
     start = end
   }
@@ -285,13 +285,15 @@ function detail(ctx, course) {
       course: course.id,
     },
     body: ({ href, asset }) => {
-      const add = (kind, key) => (ctx.config.ucet ? `<p><a href="${href('contribute/')}?kind=${kind}&amp;course=${esc(course.id)}">${esc(t(key))}</a></p>` : '')
+      // Server zná jen hřiště z index.json, návrh ani známku k hřišti bez parů nepřijme.
+      const ucet = ctx.config.ucet && course.pars
+      const add = (kind, key) => (ucet ? `<p><a href="${href('contribute/')}?kind=${kind}&amp;course=${esc(course.id)}">${esc(t(key))}</a></p>` : '')
       return `<main>
 <div class="hero">
 ${photo ? `<figure><img src="${esc(photoUrl(photo.url, 1280))}" alt="${esc(course.name)}" referrerpolicy="no-referrer"><figcaption>${esc(t('photo', { a: photo.author }))}, ${photo.url.includes('wikimedia.org') ? `<a href="${esc(safeUrl(photo.page) || photo.url)}" rel="noopener">Wikimedia Commons</a>, ` : ''}${esc(photo.license)}</figcaption></figure>` : picture ? `<img class="place" src="${asset(`poloha/${course.id}.svg`)}" alt="${esc(`${t('map')}: ${place}`)}">` : ''}
 <div class="wrap heading"><div class="grow"><a class="back" href="${href('')}">${esc(t('map_btn'))}</a><h1>${esc(course.name)}</h1><p>${esc([club, place].filter(Boolean).join(', '))}</p></div>
 ${cisla([
-  [loops ? course.holeCount : parts[0].holes, t('col_holes')], [loops ? course.par : parts[0].par, t('par'), ' id="par"'],
+  [(loops ? course.holeCount : parts[0].holes) ?? '–', t('col_holes')], [(loops ? course.par : parts[0].par) ?? '–', t('par'), ' id="par"'],
   ...(first ? [[first.m ? `${l.number(first.m)} m` : '–', [parts[0].name, first.name, t('length')].filter(Boolean).join(', '), ' id="delka"'], [rating(shown?.cr, 1), 'Course Rating', ' id="cr"'], [rating(shown?.sr), 'Slope Rating', ' id="sr"']] : []),
 ])}</div></div>
 <div class="wrap columns"><div class="content">
@@ -301,10 +303,10 @@ ${split ? `<div class="chips" role="group">${['men', 'women'].map((sex) => `<but
 ${parts.map((part, i) => `<div class="part stack" data-part-body="${i}">
 <div class="tees" role="group" aria-label="${esc(t('tees'))}">${part.tees.map((tee, j) => `<button type="button" data-tee="${j}" aria-pressed="${j === 0}"><i style="background:${COLOURS[tee.id.split('-')[0]] ?? '#DCE5DD'}" aria-hidden="true"></i>${esc(tee.name)} <span>${tee.men?.sr ? `${rating(tee.men.cr, 1)} / ${rating(tee.men.sr)}` : esc(t('no_rating'))}</span></button>`).join('')}</div>
 <div data-card="men">${scorekarta(l, part.pars, part.index)}</div>${part.women ? `<div data-card="women">${scorekarta(l, part.women.pars, part.women.index)}</div>` : ''}</div>`).join('')}
-${course.strokeIndex?.length ? '' : `<p class="note">${esc(t('no_si'))}</p>`}${add('oprava', 'suggest')}</section>
+${course.strokeIndex?.length ? '' : `<p class="note">${esc(t(course.pars ? 'no_si' : 'no_pars'))}</p>`}${add('oprava', 'suggest')}</section>
 <section><h2>${esc(t('cards'))}</h2>${course.cards.map((card) => karta(l, card, today, href, l.cardDays(card.courses[course.id]))).join('') || `<p>${esc(t('no_cards'))}</p>`}${course.cards.length > 0 ? `<p class="note">${esc(t('cards_note'))}</p>` : ''}${add('karta', 'know_card')}</section>
 ${course.perks.length > 0 ? `<section><h2>${esc(t('v_h'))}</h2>${course.perks.map((perk) => vyhoda(l, perk, today)).join('')}<p class="note">${esc(t('v_note'))}</p></section>` : ''}
-${ctx.config.ucet ? `<section><h2>${esc(t('rated_h'))}</h2><div class="mark" id="znamka"></div><div class="mine"><strong>${esc(t('been'))}</strong><span id="moje"></span></div></section>` : ''}
+${ucet ? `<section><h2>${esc(t('rated_h'))}</h2><div class="mark" id="znamka"></div><div class="mine"><strong>${esc(t('been'))}</strong><span id="moje"></span></div></section>` : ''}
 ${history?.founded || history?.notes || history?.architect ? `<section><h2>${esc(t('history'))}</h2>${history.founded ? `<p class="year">${esc(t('founded', { y: history.founded }))}</p>` : ''}${history.architect ? `<p>${esc(t('architect', { x: history.architect }))}</p>` : ''}${history.notes ? `<p${foreign}>${esc(history.notes)}</p>` : ''}${safeUrl(history.source) ? `<a href="${esc(history.source)}" rel="noopener">${esc(t('hist_src'))}</a>` : ''}</section>` : ''}
 <section class="inline"><h2>${esc(t('google_h'))}</h2><a class="btn plain" href="${esc(google)}" rel="noopener">${esc(t('open_google'))}</a></section>
 </div>

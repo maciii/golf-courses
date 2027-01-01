@@ -208,7 +208,7 @@ function moje(proposals) {
 const nazev = (item) => form.querySelector(`[data-kind="${item.kind}"]`).textContent
 
 async function start() {
-  const { courses } = await load('katalog.json')
+  const courses = (await load('katalog.json')).courses.filter((course) => !course.x)
   const taken = new Set()
   byId('hriste').append(...courses.map((course) => {
     let label = [course.n, course.k, course.r, course.c ? names.of(course.c) : ''].filter(Boolean).join(', ')

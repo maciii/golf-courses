@@ -94,7 +94,7 @@ async function mapa() {
       const [first] = group.list
       const one = group.list.length === 1
       if (!group.marker) {
-        const text = one ? `${first.n}, ${count('holes', first.h)}` : count('courses', group.list.length)
+        const text = one ? [first.n, first.h && count('holes', first.h)].filter(Boolean).join(', ') : count('courses', group.list.length)
         group.marker = L.marker(group.place, { icon: one ? pin(first.h) : clusterIcon(group.list), title: text, alt: text, riseOnHover: true })
         onPick(group.marker, () => otevri(group))
       }

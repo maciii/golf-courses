@@ -122,4 +122,4 @@ function znamky() {
   }
   onAccount(draw)
 }
-if (enabled) znamky()
+if (enabled && byId('znamka')) znamky()
