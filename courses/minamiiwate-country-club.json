@@ -7,32 +7,90 @@
   "lat": 38.87324,
   "lon": 141.15041,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 南岩手カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 191-82-2300"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5840,
+      "courseRating": 70.6,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 139
+        }
+      }
     },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5379,
+      "courseRating": 68.3,
+      "slopeRating": 124,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5037,
+      "courseRating": 66.3,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
+  "contact": {
+    "phone": "+81 191-82-2300",
+    "web": "https://minamiiwatecc.com/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://minamiiwatecc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 南岩手カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

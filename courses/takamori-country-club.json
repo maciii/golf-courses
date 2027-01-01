@@ -7,32 +7,84 @@
   "lat": 35.5951,
   "lon": 137.86509,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 高森カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    3,
+    11,
+    15,
+    7,
+    5,
+    9,
+    13,
+    14,
+    10,
+    12,
+    2,
+    4,
+    18,
+    16,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6143
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5720
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5443
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 4791
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4542
+    }
+  ],
   "contact": {
-    "phone": "+81 265-35-3355"
+    "phone": "+81 265-35-3355",
+    "web": "http://www.takamori-cc.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.takamori-cc.co.jp/courses (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 高森カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

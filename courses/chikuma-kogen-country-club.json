@@ -7,32 +7,69 @@
   "lat": 36.48881,
   "lon": 138.07888,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 千曲高原カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    11,
+    13,
+    15,
+    17,
+    3,
+    7,
+    9,
+    14,
+    12,
+    10,
+    2,
+    16,
+    18,
+    4,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5798
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5496
+    }
+  ],
   "contact": {
-    "phone": "+81 26-272-2490"
+    "phone": "+81 26-272-2490",
+    "web": "http://www.chikuma-golf.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.chikuma-golf.com/out.html (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 千曲高原カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

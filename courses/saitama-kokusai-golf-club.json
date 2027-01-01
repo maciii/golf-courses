@@ -7,32 +7,132 @@
   "lat": 36.14272,
   "lon": 139.05898,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 埼玉国際ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    }
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3038
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2831
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2598
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2930
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2758
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2613
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3112
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2957
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2772
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 274-52-3000"
+    "phone": "+81 274-52-3000",
+    "web": "https://www.saikoku.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.saikoku.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 埼玉国際ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

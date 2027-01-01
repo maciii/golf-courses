@@ -7,32 +7,89 @@
   "lat": 32.80278,
   "lon": 130.18073,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: 愛野カントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    3,
+    15,
+    1,
+    17,
+    5,
+    11,
+    7,
+    8,
+    16,
+    12,
+    18,
+    2,
+    10,
+    14,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6541
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 6158
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5777
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "distance": 5379
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5047
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4471
+    }
+  ],
   "contact": {
-    "phone": "+81 957-36-1800"
+    "phone": "+81 957-36-1800",
+    "web": "http://www.aino-cc.net/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.aino-cc.net/guide.php (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: 愛野カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

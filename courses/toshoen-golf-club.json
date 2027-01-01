@@ -7,32 +7,84 @@
   "lat": 36.32243,
   "lon": 139.51902,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東松苑ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    17,
+    7,
+    5,
+    9,
+    1,
+    3,
+    11,
+    2,
+    4,
+    12,
+    10,
+    18,
+    14,
+    6,
+    8,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6110
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5858
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5506
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "distance": 5112
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4821
+    }
+  ],
   "contact": {
-    "phone": "+81 284-91-1661"
+    "phone": "+81 284-91-1661",
+    "web": "https://www.toshoen.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.toshoen.co.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東松苑ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

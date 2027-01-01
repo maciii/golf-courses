@@ -7,32 +7,121 @@
   "lat": 39.35853,
   "lon": 140.42931,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 羽後カントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 182-26-3251"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    1,
+    7,
+    13,
+    11,
+    17,
+    5,
+    4,
+    10,
+    16,
+    2,
+    8,
+    14,
+    6,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6254,
+      "courseRating": 73.2,
+      "slopeRating": 134,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 79.4,
+          "slopeRating": 138
+        }
+      }
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5855,
+      "courseRating": 71.8,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 133
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5545,
+      "courseRating": 70.3,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 129
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4883,
+      "courseRating": 66.6,
+      "slopeRating": 117,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 120
+        }
+      }
     }
-  }
+  ],
+  "contact": {
+    "phone": "+81 182-26-3251",
+    "web": "http://www.ugocc.com"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://ugocc.com/courseguide/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 羽後カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }

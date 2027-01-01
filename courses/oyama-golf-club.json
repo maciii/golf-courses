@@ -7,32 +7,79 @@
   "lat": 36.34261,
   "lon": 139.81489,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小山ゴルフクラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    5,
+    7,
+    13,
+    1,
+    17,
+    11,
+    10,
+    18,
+    4,
+    8,
+    14,
+    2,
+    16,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6071
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5912
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5615
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5180
+    }
+  ],
   "contact": {
-    "phone": "+81 285-22-0975"
+    "phone": "+81 285-22-0975",
+    "web": "http://www.oyamagolf.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.oyamagolf.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小山ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

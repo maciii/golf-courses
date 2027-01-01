@@ -7,32 +7,95 @@
   "lat": 34.65674,
   "lon": 133.64725,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 吉備カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 866-96-0111"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    5,
+    3,
+    15,
+    9,
+    17,
+    13,
+    7,
+    14,
+    4,
+    12,
+    6,
+    10,
+    18,
+    2,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6321,
+      "courseRating": 73.4,
+      "slopeRating": 142
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 6001,
+      "courseRating": 71.8,
+      "slopeRating": 140
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5688,
+      "courseRating": 70.3,
+      "slopeRating": 135
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "silver",
+      "name": "Silver",
+      "distance": 5278,
+      "courseRating": 68.4,
+      "slopeRating": 130
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 4812,
+      "courseRating": 65.7,
+      "slopeRating": 125
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4495,
+      "courseRating": 64.6,
+      "slopeRating": 123
     }
-  }
+  ],
+  "contact": {
+    "phone": "+81 866-96-0111",
+    "web": "http://ww91.tiki.ne.jp/~kibicc/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://ww91.tiki.ne.jp/~kibicc/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 吉備カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }

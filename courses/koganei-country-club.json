@@ -27,27 +27,54 @@
     3,
     5
   ],
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小金井カントリー倶楽部; pary jamek OpenStreetMap contributors (ODbL) 2027-01-01, kartou klubu neoverene; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 42-381-1221"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "strokeIndex": [
+    13,
+    3,
+    7,
+    9,
+    1,
+    15,
+    17,
+    11,
+    5,
+    10,
+    4,
+    14,
+    2,
+    18,
+    8,
+    6,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6181
     },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5880
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5579
+    }
+  ],
+  "contact": {
+    "phone": "+81 42-381-1221",
+    "web": "http://koganeicc.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://koganeicc.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小金井カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

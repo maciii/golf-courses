@@ -7,32 +7,89 @@
   "lat": 35.34815,
   "lon": 140.00897,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 木更津ゴルフクラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    3,
+    13,
+    1,
+    15,
+    11,
+    17,
+    5,
+    2,
+    12,
+    10,
+    14,
+    8,
+    4,
+    18,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6209
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5858
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5579
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5179
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "distance": 4848
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "distance": 4077
+    }
+  ],
   "contact": {
-    "phone": "+81 438-75-5911"
+    "phone": "+81 438-75-5911",
+    "web": "http://www.kisarazugolfclub.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.kisarazugolfclub.jp/courseguide (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 木更津ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

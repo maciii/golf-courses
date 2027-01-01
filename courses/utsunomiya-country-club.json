@@ -7,32 +7,176 @@
   "lat": 36.60331,
   "lon": 139.86826,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 宇都宮カンツリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    9,
+    1,
+    7,
+    4,
+    8,
+    3,
+    6,
+    2,
+    5,
+    8,
+    1,
+    7,
+    4,
+    6,
+    3,
+    9,
+    2,
+    8,
+    5,
+    9,
+    4,
+    1,
+    6,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3032
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2823
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2709
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2468
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3010
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2812
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2736
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2486
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2911
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2743
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2585
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2206
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 28-624-7221"
+    "phone": "+81 28-624-7221",
+    "web": "http://www.utsunomiya-cc.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.utsunomiya-cc.co.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 宇都宮カンツリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

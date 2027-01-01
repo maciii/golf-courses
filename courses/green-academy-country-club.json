@@ -7,32 +7,79 @@
   "lat": 37.10168,
   "lon": 140.26837,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: グリーンアカデミーカントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    7,
+    1,
+    13,
+    5,
+    17,
+    11,
+    4,
+    16,
+    10,
+    8,
+    2,
+    14,
+    12,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6457
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5954
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5551
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4847
+    }
+  ],
   "contact": {
-    "phone": "+81 248-33-1777"
+    "phone": "+81 248-33-1777",
+    "web": "http://www.greenacademycc.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://greenacademycc.com/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: グリーンアカデミーカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

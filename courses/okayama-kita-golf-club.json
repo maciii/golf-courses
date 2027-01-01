@@ -7,32 +7,79 @@
   "lat": 34.75467,
   "lon": 133.91465,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 岡山北ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    12,
+    9,
+    5,
+    1,
+    14,
+    3,
+    7,
+    16,
+    13,
+    8,
+    18,
+    11,
+    10,
+    2,
+    17,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6143
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5728
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5083
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4546
+    }
+  ],
   "contact": {
-    "phone": "+81 86-724-1100"
+    "phone": "+81 86-724-1100",
+    "web": "https://okayamakita.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://okayamakita.com/courses (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 岡山北ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

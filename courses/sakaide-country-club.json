@@ -7,32 +7,74 @@
   "lat": 34.29141,
   "lon": 133.90779,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 坂出カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    1,
+    7,
+    13,
+    17,
+    11,
+    5,
+    10,
+    4,
+    16,
+    2,
+    8,
+    14,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6152
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5503
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4475
+    }
+  ],
   "contact": {
-    "phone": "+81 877-48-3500"
+    "phone": "+81 877-48-3500",
+    "web": "http://sakaide-cc.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://sakaide-cc.com/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 坂出カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }
