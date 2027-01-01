@@ -1,0 +1,53 @@
+{
+  "id": "yenda-golf-club",
+  "name": "Yenda Golf Club",
+  "club": "Yenda Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.24242,
+  "lon": 146.19405,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 4, 5, 3, 4, 4, 3, 4, 4, 4, 5, 3, 5, 4, 4, 3],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 5787,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5255,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.yendagolfclub.com.au/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/yenda-golf-club/ (tištěný součet délek se liší od součtu jamek (red 5155 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

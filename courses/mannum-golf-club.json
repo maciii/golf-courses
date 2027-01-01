@@ -1,0 +1,52 @@
+{
+  "id": "mannum-golf-club",
+  "name": "Mannum Golf Club",
+  "club": "Mannum Golf Club",
+  "country": "AU",
+  "region": "South Australia",
+  "lat": -34.92565,
+  "lon": 139.29997,
+  "holeCount": 18,
+  "pars": [5, 4, 5, 3, 4, 3, 5, 4, 4, 4, 4, 5, 3, 4, 3, 5, 4, 4],
+  "strokeIndex": [10, 2, 14, 18, 6, 16, 8, 4, 12, 1, 5, 13, 15, 7, 11, 9, 3, 17],
+  "women": {
+    "pars": [5, 4, 5, 3, 4, 3, 4, 4, 4, 5, 4, 5, 3, 4, 3, 4, 4, 4],
+    "strokeIndex": [5, 4, 11, 17, 7, 18, 3, 1, 14, 10, 8, 12, 15, 6, 16, 9, 2, 13]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 117,
+      "par": 73,
+      "distance": 5707,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5196,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://mannumgolfclub.com.au/"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://mannumgolfclub.com.au/ (odpaliště na kartě bez barvy, zapsaná jako Men a Women); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

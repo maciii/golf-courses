@@ -1,0 +1,56 @@
+{
+  "id": "coraki-golf-club",
+  "name": "Coraki Golf Club",
+  "club": "Coraki Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -28.99238,
+  "lon": 153.27111,
+  "holeCount": 18,
+  "pars": [4, 5, 3, 5, 4, 3, 4, 4, 4, 4, 5, 3, 5, 4, 3, 4, 4, 4],
+  "women": {
+    "pars": [4, 5, 3, 5, 4, 3, 5, 4, 4, 4, 5, 3, 5, 4, 3, 4, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 6061,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 117,
+      "par": 73,
+      "distance": 5288,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "contact": {
+    "phone": "+61 2 6683 2001"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/coraki-golf-club/ (tištěný součet délek se liší od součtu jamek (blue 6080 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

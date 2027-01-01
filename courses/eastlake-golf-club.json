@@ -1,0 +1,53 @@
+{
+  "id": "eastlake-golf-club",
+  "name": "Eastlake Golf Club",
+  "club": "Eastlake Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.93281,
+  "lon": 151.21032,
+  "holeCount": 18,
+  "pars": [4, 4, 4, 5, 4, 4, 5, 4, 3, 4, 4, 5, 3, 4, 5, 3, 3, 4],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5835,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 4865,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 133
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.eastlakegolfclub.com.au/cms/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/eastlake-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

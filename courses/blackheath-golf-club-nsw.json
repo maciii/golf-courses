@@ -1,0 +1,64 @@
+{
+  "id": "blackheath-golf-club-nsw",
+  "name": "Blackheath Golf Club",
+  "club": "Blackheath Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.64679,
+  "lon": 150.29318,
+  "holeCount": 18,
+  "pars": [5, 3, 4, 5, 3, 4, 3, 4, 4, 5, 4, 4, 3, 3, 4, 4, 3, 4],
+  "women": {
+    "pars": [5, 3, 4, 5, 3, 4, 3, 4, 5, 5, 4, 4, 3, 3, 4, 4, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69,
+      "slopeRating": 117,
+      "par": 69,
+      "distance": 5350,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 69,
+      "distance": 5081
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 4975,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 123
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://blackheathgolf.com.au/",
+    "phone": "+61 2 4787 8406",
+    "email": "info@blackheathgolf.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/blackheath-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "mullumbimby-golf-club",
+  "name": "Mullumbimby Golf Club",
+  "club": "Mullumbimby Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -28.56751,
+  "lon": 153.49092,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 5, 3, 4, 3, 4, 3, 5, 4, 3, 4, 4, 4, 4, 3, 4],
+  "women": {
+    "pars": [5, 4, 5, 5, 3, 4, 3, 4, 3, 5, 4, 3, 4, 4, 4, 4, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 127,
+      "par": 70,
+      "distance": 5790,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5539
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4868,
+      "ratings": {
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.mullumgolf.com.au",
+    "phone": "+61 2 6684 2273"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/mullumbimby-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

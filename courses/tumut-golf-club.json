@@ -1,0 +1,63 @@
+{
+  "id": "tumut-golf-club",
+  "name": "Tumut Golf Club",
+  "club": "Tumut Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -35.30896,
+  "lon": 148.20783,
+  "holeCount": 18,
+  "pars": [4, 5, 4, 3, 4, 4, 4, 4, 3, 4, 4, 4, 4, 4, 4, 5, 3, 4],
+  "women": {
+    "pars": [4, 5, 4, 3, 5, 4, 4, 4, 3, 5, 4, 4, 4, 5, 4, 5, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5753,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 76,
+      "slopeRating": 135,
+      "par": 74,
+      "distance": 5460,
+      "ratings": {
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5168
+    }
+  ],
+  "contact": {
+    "web": "https://www.tumutgolfclub.com.au/",
+    "phone": "+61 2 6947 1475"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/tumut-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

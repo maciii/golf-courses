@@ -1,0 +1,57 @@
+{
+  "id": "casino-golf-club",
+  "name": "Casino Golf Club",
+  "club": "Casino Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -28.84856,
+  "lon": 153.04863,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 4, 3, 5, 5, 4, 3, 4, 4, 3, 4, 5, 4, 4, 3, 4],
+  "women": {
+    "pars": [4, 4, 3, 4, 3, 5, 5, 4, 3, 5, 4, 3, 4, 5, 4, 4, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5648,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5221,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 133
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://www.casinogolfclub.com.au/",
+    "phone": "+61 2 6662 1259"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/casino-golf-club/ (součet parů mužů na kartě svazu je 69, jamky dávají 70; součet parů žen na kartě svazu je 71, jamky dávají 72; tištěný součet délek se liší od součtu jamek (white 5251 m, red 4850 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

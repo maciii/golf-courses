@@ -51,22 +51,66 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6030
+      "courseRating": 72.4,
+      "slopeRating": 132,
+      "distance": 6030,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5698
+      "courseRating": 70.7,
+      "slopeRating": 129,
+      "distance": 5698,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5250
+      "courseRating": 68.2,
+      "slopeRating": 125,
+      "distance": 5250,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 4663
+      "courseRating": 69.9,
+      "slopeRating": 123,
+      "distance": 4663,
+      "ratings": {
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "contact": {
@@ -75,11 +119,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.hachiojicc.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 八王子カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

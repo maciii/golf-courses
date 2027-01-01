@@ -1,0 +1,56 @@
+{
+  "id": "coonamble-golf-club",
+  "name": "Coonamble Golf Club",
+  "club": "Coonamble Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -30.94705,
+  "lon": 148.36803,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 3, 4, 3, 4, 5, 4, 4, 3, 5, 3, 4, 5, 4, 4, 3],
+  "women": {
+    "pars": [4, 3, 4, 3, 4, 3, 5, 5, 4, 4, 3, 5, 3, 4, 5, 4, 4, 3]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67,
+      "slopeRating": 103,
+      "par": 69,
+      "distance": 5666,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 103
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67,
+      "slopeRating": 105,
+      "par": 70,
+      "distance": 5097,
+      "ratings": {
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 105
+        }
+      }
+    }
+  ],
+  "contact": {
+    "phone": "+61 2 6822 1303"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/coonamble-golf-club/ (tištěný součet délek se liší od součtu jamek (blue 5673 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

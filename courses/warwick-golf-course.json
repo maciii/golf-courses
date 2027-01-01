@@ -1,0 +1,71 @@
+{
+  "id": "warwick-golf-course",
+  "name": "Warwick Golf Course",
+  "club": "Warwick Golf Course",
+  "country": "AU",
+  "region": "Queensland",
+  "lat": -28.19482,
+  "lon": 152.02657,
+  "holeCount": 18,
+  "pars": [4, 5, 4, 4, 3, 4, 3, 4, 3, 4, 3, 4, 3, 4, 5, 3, 4, 5],
+  "strokeIndex": [11, 5, 2, 15, 13, 6, 17, 7, 9, 4, 18, 3, 16, 8, 1, 12, 10, 14],
+  "women": {
+    "pars": [4, 5, 4, 4, 3, 5, 3, 4, 3, 5, 3, 4, 3, 4, 5, 3, 4, 5],
+    "strokeIndex": [7, 5, 9, 8, 14, 17, 16, 12, 11, 13, 18, 2, 10, 6, 1, 15, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69,
+      "slopeRating": 114,
+      "par": 69,
+      "distance": 5521,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5329,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 5102,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 107,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://warwickgolfclub.com.au/",
+    "phone": "+61 7 4661 3664"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://warwickgolfclub.com.au/?page_id=1269 (pary a index mužů z modrých, žen z bílých odpališť; červená mají par 70); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "the-royal-sydney-golf-club",
+  "name": "The Royal Sydney Golf Club",
+  "club": "The Royal Sydney Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.8781,
+  "lon": 151.26638,
+  "holeCount": 18,
+  "pars": [4, 5, 3, 4, 4, 3, 5, 4, 4, 4, 4, 4, 5, 3, 4, 5, 3, 4],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 75,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6344,
+      "ratings": {
+        "men": {
+          "courseRating": 75,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 6054
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 76,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5266,
+      "ratings": {
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 131
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.rsgc.com.au",
+    "phone": "+61 2 8362 7075"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/the-royal-sydney-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

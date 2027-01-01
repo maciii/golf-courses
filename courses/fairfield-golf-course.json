@@ -1,0 +1,54 @@
+{
+  "id": "fairfield-golf-course",
+  "name": "Fairfield Golf Course",
+  "club": "Fairfield Golf Course",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.86257,
+  "lon": 150.90693,
+  "holeCount": 18,
+  "pars": [3, 4, 4, 4, 3, 5, 4, 4, 3, 4, 4, 3, 4, 4, 4, 3, 4, 4],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65,
+      "slopeRating": 108,
+      "par": 68,
+      "distance": 4843,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 108
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70,
+      "slopeRating": 117,
+      "par": 68,
+      "distance": 4739,
+      "ratings": {
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://fairfieldgolf.com.au/",
+    "phone": "+61 2 9604 4007"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/fairfield-golf-course/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

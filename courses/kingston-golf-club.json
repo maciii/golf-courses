@@ -1,0 +1,52 @@
+{
+  "id": "kingston-golf-club",
+  "name": "Kingston Golf Club",
+  "club": "Kingston Golf Club",
+  "country": "AU",
+  "region": "South Australia",
+  "lat": -36.84944,
+  "lon": 139.84525,
+  "holeCount": 18,
+  "pars": [4, 4, 4, 3, 5, 3, 5, 4, 4, 4, 5, 4, 4, 4, 3, 4, 3, 5],
+  "strokeIndex": [4, 16, 14, 8, 6, 15, 12, 11, 3, 7, 2, 9, 13, 10, 17, 1, 18, 5],
+  "women": {
+    "strokeIndex": [4, 8, 12, 18, 9, 15, 10, 2, 6, 3, 11, 5, 14, 13, 17, 1, 16, 7]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 6066,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5252,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.kingstongolfclub.com.au/",
+    "email": "secretarykingstongolf@gmail.com"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://www.kingstongolfclub.com.au/ (odpaliště na kartě bez barvy, zapsaná jako Men a Ladies); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

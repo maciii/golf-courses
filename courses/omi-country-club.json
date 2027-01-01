@@ -51,27 +51,75 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6218
+      "courseRating": 73.1,
+      "slopeRating": 137,
+      "distance": 6218,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5867
+      "courseRating": 71.4,
+      "slopeRating": 134,
+      "distance": 5867,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5664
+      "courseRating": 70.3,
+      "slopeRating": 131,
+      "distance": 5664,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 4835
+      "courseRating": 66.2,
+      "slopeRating": 124,
+      "distance": 4835,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4835
+      "courseRating": 70.8,
+      "slopeRating": 126,
+      "distance": 4835,
+      "ratings": {
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +128,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.omicc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 近江カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

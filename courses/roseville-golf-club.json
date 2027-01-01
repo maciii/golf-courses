@@ -1,0 +1,57 @@
+{
+  "id": "roseville-golf-club",
+  "name": "Roseville Golf Club",
+  "club": "Roseville Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.77436,
+  "lon": 151.19394,
+  "holeCount": 18,
+  "pars": [4, 3, 3, 3, 3, 4, 4, 3, 3, 4, 4, 3, 4, 4, 3, 5, 4, 5],
+  "women": {
+    "pars": [4, 3, 3, 3, 3, 4, 4, 3, 3, 4, 4, 3, 4, 5, 3, 5, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67,
+      "slopeRating": 118,
+      "par": 66,
+      "distance": 4804,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70,
+      "slopeRating": 127,
+      "par": 67,
+      "distance": 4529,
+      "ratings": {
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.rosevillegolf.com.au/web/pages/portal-home",
+    "phone": "+61 2 8467 1800"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/roseville-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

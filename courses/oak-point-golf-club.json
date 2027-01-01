@@ -1,0 +1,69 @@
+{
+  "id": "oak-point-golf-club",
+  "name": "Oak Point Golf Club",
+  "club": "Oak Point Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.90534,
+  "lon": 150.97258,
+  "holeCount": 18,
+  "pars": [4, 4, 5, 3, 4, 3, 4, 5, 4, 4, 4, 4, 5, 3, 4, 4, 5, 3],
+  "women": {
+    "pars": [4, 4, 5, 3, 4, 3, 4, 5, 4, 4, 5, 4, 5, 3, 4, 5, 5, 3]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6332,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 74,
+      "distance": 6055
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75,
+      "slopeRating": 134,
+      "par": 74,
+      "distance": 5476,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 4309
+    }
+  ],
+  "contact": {
+    "web": "https://opgc.au/cms/",
+    "phone": "+61 2 9728 7777"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/oak-point-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

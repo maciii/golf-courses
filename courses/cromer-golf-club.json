@@ -1,0 +1,61 @@
+{
+  "id": "cromer-golf-club",
+  "name": "Cromer Golf Club",
+  "club": "Cromer Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.72604,
+  "lon": 151.27272,
+  "holeCount": 18,
+  "pars": [4, 3, 5, 3, 4, 4, 4, 4, 3, 5, 4, 4, 4, 4, 3, 5, 4, 3],
+  "women": {
+    "pars": [4, 3, 5, 3, 5, 4, 4, 4, 3, 5, 4, 4, 5, 4, 3, 5, 4, 3]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5998,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5764
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5433,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 134
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://cromergolfclub.com.au/",
+    "phone": "+61 2 9971 2263"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/cromer-golf-club/ (tištěný součet délek se liší od součtu jamek (black 6001 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "bonnie-doon-golf-club",
+  "name": "Bonnie Doon Golf Club",
+  "club": "Bonnie Doon Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.9381,
+  "lon": 151.22245,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 4, 4, 3, 5, 4, 5, 4, 3, 4, 3, 5, 3, 4, 4, 4],
+  "women": {
+    "pars": [5, 4, 4, 4, 5, 3, 5, 4, 5, 5, 3, 4, 3, 5, 3, 4, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5964,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5665
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75,
+      "slopeRating": 129,
+      "par": 75,
+      "distance": 5183,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4469
+    },
+    {
+      "id": "gold-women",
+      "name": "Gold Women",
+      "par": 75,
+      "distance": 4461
+    }
+  ],
+  "contact": {
+    "web": "https://www.bdgc.com.au",
+    "phone": "+61 2 9349 2101"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/bonnie-doon-golf-club/ (součet parů mužů na kartě svazu je 71, jamky dávají 72); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

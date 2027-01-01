@@ -1,0 +1,64 @@
+{
+  "id": "new-south-wales-golf-club",
+  "name": "New South Wales Golf Club",
+  "club": "New South Wales Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.99352,
+  "lon": 151.24437,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 4, 5, 3, 4, 5, 4, 4, 3, 5, 4, 4, 4, 4, 3, 5],
+  "women": {
+    "pars": [4, 3, 4, 4, 5, 3, 5, 5, 4, 4, 3, 5, 4, 4, 5, 5, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 76,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6245,
+      "ratings": {
+        "men": {
+          "courseRating": 76,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5948
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 78,
+      "slopeRating": 142,
+      "par": 75,
+      "distance": 5534,
+      "ratings": {
+        "women": {
+          "courseRating": 78,
+          "slopeRating": 142
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.nswgolfclub.com.au/cms/",
+    "phone": "+61 2 9661 4455",
+    "email": "admin@nswgolfclub.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/new-south-wales-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}
