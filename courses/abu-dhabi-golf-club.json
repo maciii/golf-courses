@@ -4,6 +4,8 @@
   "club": "Abu Dhabi Golf Club",
   "country": "AE",
   "region": "Abu Dhabi",
+  "lat": 24.420215,
+  "lon": 54.526755,
   "holeCount": 18,
   "pars": [
     4,
@@ -25,40 +27,6 @@
     4,
     5
   ],
-  "tees": [
-    {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 76.2,
-      "slopeRating": 141,
-      "par": 72,
-      "distance": 7283
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 71.1,
-      "slopeRating": 130,
-      "par": 72,
-      "distance": 6271
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 73.8,
-      "slopeRating": 131,
-      "par": 72,
-      "distance": 5802
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 73.7,
-      "slopeRating": 136,
-      "par": 72,
-      "distance": 6796
-    }
-  ],
   "strokeIndex": [
     11,
     9,
@@ -79,9 +47,75 @@
     6,
     12
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; zeme a region overeny 2026-12-31; poloha (klubovna) OpenStreetMap contributors (ODbL) 2026-12-31",
-  "lat": 24.420215,
-  "lon": 54.526755,
-  "updatedAt": "2026-12-31T19:30:00.000Z"
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 76.2,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6660,
+      "ratings": {
+        "men": {
+          "courseRating": 76.2,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5734,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.8,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5305,
+      "ratings": {
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 73.7,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6214,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 136
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.abudhabigolfclub.abudhabi/_files/ugd/83f667_aace18ae630a4281934372af6b35c00d.pdf (overeno 2027-01-01); normy Emirates Golf Federation: https://egfgolf.ae/courses/abu-dhabi-golf-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.abudhabigolfclub.abudhabi/",
+    "phone": "+971 2 885 3555",
+    "email": "info.adgc@abudhabigolfclub.abudhabi"
+  },
+  "history": {
+    "founded": 2000,
+    "architect": "Peter Harradine",
+    "source": "https://www.abudhabigolfclub.abudhabi/_files/ugd/83f667_aace18ae630a4281934372af6b35c00d.pdf"
+  }
 }
