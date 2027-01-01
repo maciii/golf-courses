@@ -1,0 +1,73 @@
+{
+  "id": "golf-park-ngong-racecourse",
+  "name": "Golf Park (Ngong Racecourse)",
+  "club": "Golf Park (Ngong Racecourse)",
+  "country": "KE",
+  "region": "Nairobi",
+  "lat": -1.302,
+  "lon": 36.7278,
+  "par": 70,
+  "tees": [
+    {
+      "id": "simba",
+      "name": "Simba",
+      "par": 70,
+      "courseRating": 70.5,
+      "slopeRating": 121,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 121,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 139,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "chui",
+      "name": "Chui",
+      "par": 70,
+      "courseRating": 65.7,
+      "slopeRating": 102,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 102,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 121,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Člen svazu Kenya Golf Union: https://kenyagolfunion.org/golf-courses/; par a normy odpališť z tabulek svazu (WHS, 2023): https://kenyagolfunion.org/whs-conversion/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unreachable",
+      "note": "web golfpark.or.ke má neplatný certifikát"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unreachable",
+      "note": "web golfpark.or.ke má neplatný certifikát"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
