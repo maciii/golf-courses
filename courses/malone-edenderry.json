@@ -5,20 +5,74 @@
   "country": "GB",
   "holeCount": 9,
   "pars": [
-    5,
+    4,
     4,
     4,
     4,
     3,
     4,
     4,
-    5,
+    4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 117,
+      "par": 68,
+      "distance": 5324,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 117,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.4,
+      "slopeRating": 113,
+      "par": 68,
+      "distance": 5099,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 113,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4693,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 107,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 118,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary OpenStreetMap contributors (ODbL), jamky way 1066257465 az 1066260893, stav 2026-12-31; soucet 36 souhlasi s brozurou Tourism NI 2021 (https://fonts.tourismni.com/pdfs/TNI_Golf_Brochure_June_2021.pdf); stroke index, delky a normy jsme na webu klubu nenasli, proto chybi (overeno 2026-12-31). Poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30248, trat Malone-Edenderry), 2027-01-01; klub kartu s normami nezverejnuje; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.53933,
   "lon": -5.96645,
   "region": "County Antrim",
@@ -27,18 +81,39 @@
     "phone": "+44 28 9061 2758",
     "email": "reception@malonegolfclub.co.uk"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    5,
+    3,
+    1,
+    9,
+    8,
+    7,
+    2,
+    4,
+    6
+  ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3
+    ],
+    "strokeIndex": [
+      6,
+      3,
+      1,
+      4,
+      9,
+      7,
+      5,
+      2,
+      8
+    ]
   }
 }

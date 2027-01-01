@@ -49,19 +49,56 @@
       "id": "white",
       "name": "White",
       "par": 69,
-      "distance": 5694
+      "distance": 5694,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 120,
+          "par": 69
+        }
+      },
+      "courseRating": 70.5,
+      "slopeRating": 120
     },
     {
       "id": "green",
       "name": "Green",
       "par": 69,
-      "distance": 5484
+      "distance": 5484,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 113,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 129,
+          "par": 72
+        }
+      },
+      "courseRating": 69.3,
+      "slopeRating": 113
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5166
+      "distance": 5166,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 111,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 125,
+          "par": 72
+        }
+      },
+      "courseRating": 67.7,
+      "slopeRating": 111
     }
   ],
   "women": {
@@ -107,8 +144,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.balmoralgolf.com/club/scorecard/; chybi: Course Rating a Slope Rating (klub uvadi jen SSS) (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.balmoralgolf.com/club/scorecard/ (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30414, trat Balmoral), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.56357,
   "lon": -5.97092,
   "region": "County Antrim",

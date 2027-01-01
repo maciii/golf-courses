@@ -15,28 +15,81 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 60.6,
+      "slopeRating": 102,
+      "par": 64,
+      "distance": 3817,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 102,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 63.4,
+          "slopeRating": 103,
+          "par": 64
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 60.6,
+      "slopeRating": 102,
+      "par": 64,
+      "distance": 3694,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 102,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 62.6,
+          "slopeRating": 102,
+          "par": 64
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary OpenStreetMap contributors (ODbL), jamky way 1229906545 az 1229906598, stav 2026-12-31; soucet 32 odpovida paru 64 na dve kola devitky v adresari Golfshake, klub ani svaz par neuvadi; stroke index, delky a normy jsme na webu klubu nenasli, proto chybi (overeno 2026-12-31). Poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30250, trat Manor), 2027-01-01; klub kartu s normami nezverejnuje; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.9509,
   "lon": -6.5478,
   "region": "County Londonderry",
   "contact": {
     "phone": "+44 28 2954 1636"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
+  "strokeIndex": [
+    6,
+    1,
+    4,
+    8,
+    9,
+    3,
+    7,
+    5,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      9,
+      1,
+      8,
+      7,
+      4,
+      3,
+      5,
+      6,
+      2
+    ]
   }
 }

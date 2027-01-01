@@ -19,25 +19,65 @@
     {
       "id": "white",
       "name": "White",
-      "par": 34,
-      "distance": 2545
+      "courseRating": 66.6,
+      "slopeRating": 117,
+      "par": 68,
+      "distance": 5077,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 117,
+          "par": 68
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
       "name": "Green",
-      "par": 34,
-      "distance": 2429
+      "courseRating": 65.4,
+      "slopeRating": 112,
+      "par": 68,
+      "distance": 4839,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 112,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 123,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 34,
-      "distance": 2397
+      "courseRating": 70.4,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 4777,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 111,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 122,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://ormeaugolfclub.com/course-guide/; pary a delky podle stranek jednotlivych jamek (https://ormeaugolfclub.com/hole/...); prehled course-guide ma u vetsiny jamek jen vzorovych 400 yardu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://ormeaugolfclub.com/course-guide/; pary a delky podle stranek jednotlivych jamek (https://ormeaugolfclub.com/hole/...); prehled course-guide ma u vetsiny jamek jen vzorovych 400 yardu (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30241, trat Ormeau), 2027-01-01; odpaliste, delky a normy jsou ze svazu za 18 jamek (devitka hrana dvakrat); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.58295,
   "lon": -5.91446,
   "region": "County Down",
@@ -50,14 +90,15 @@
     "founded": 1893,
     "source": "https://ormeaugolfclub.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  }
+  "strokeIndex": [
+    3,
+    8,
+    2,
+    9,
+    1,
+    5,
+    7,
+    4,
+    6
+  ]
 }
