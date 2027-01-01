@@ -49,24 +49,81 @@
       "id": "yellow",
       "name": "Yellow",
       "par": 72,
-      "distance": 5853
+      "distance": 5853,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 79,
+          "slopeRating": 138,
+          "par": 74
+        }
+      },
+      "courseRating": 72.2,
+      "slopeRating": 132
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5479
+      "distance": 5479,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 136,
+          "par": 74
+        }
+      },
+      "courseRating": 69.7,
+      "slopeRating": 126
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4877
+      "distance": 4877,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 126,
+          "par": 74
+        }
+      },
+      "courseRating": 66.5,
+      "slopeRating": 117
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 102
+        },
+        "women": {
+          "courseRating": 62.1,
+          "slopeRating": 107,
+          "par": 74
+        }
+      },
+      "courseRating": 60,
+      "slopeRating": 102
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfsaar.de/platz/spielbahnen.html; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfsaar.de/platz/spielbahnen.html; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; damske pary, normy, ktere klub na webu neuvadi z karty klubu v systemu https://www.pccaddie.net/clubs/0499910/app.php?cat=scorecard (bez data a delek, overeno 2027-01-01)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 49.37643,
   "lon": 7.28608,
   "region": "Saarland",
@@ -75,10 +132,26 @@
     "phone": "+49 6841777760",
     "email": "info@golfsaar.de"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "women": {
+    "pars": [
+      5,
+      5,
+      4,
+      5,
+      3,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      5,
+      3,
+      5,
+      3,
+      4
+    ]
   }
 }
