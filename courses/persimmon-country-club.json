@@ -1,99 +1,167 @@
 {
   "id": "persimmon-country-club",
   "name": "Persimmon Country Club",
-  "country": "US",
-  "region": "Oregon",
-  "holeCount": 18,
+  "club": "Persimmon Country Club",
+  "country": "JP",
+  "region": "Fukushima",
+  "lat": 37.7655,
+  "lon": 140.60277,
+  "holeCount": 27,
   "pars": [
-    4,
-    5,
-    3,
-    3,
-    5,
     5,
     3,
     4,
     4,
     4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
     4,
     3,
     5,
+    5,
     4,
-    3,
     4,
     5,
+    3,
+    4,
+    4,
+    3,
     4
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    5,
+    7,
+    4,
+    1,
+    9,
+    3,
+    6,
+    2,
+    8,
+    5,
+    7,
+    4,
+    1,
+    6,
+    9,
+    3,
+    2,
+    8,
+    5,
+    1,
+    7,
+    4,
+    6,
+    9,
+    3
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
-      "courseRating": 71.2,
-      "slopeRating": 125,
-      "par": 72,
-      "distance": 6106,
-      "ratings": {
-        "men": {
-          "courseRating": 71.2,
-          "slopeRating": 125,
-          "par": 72
-        }
-      }
+      "id": "blue",
+      "name": "Blue"
     },
     {
-      "id": "middle",
-      "name": "Middle",
-      "par": 72,
-      "distance": 5696
+      "id": "white",
+      "name": "White"
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "par": 72,
-      "distance": 5152
-    },
-    {
-      "id": "other",
-      "name": "Other",
-      "courseRating": 66.1,
-      "slopeRating": 112,
-      "par": 72,
-      "distance": 4437,
-      "ratings": {
-        "men": {
-          "courseRating": 66.1,
-          "slopeRating": 112,
-          "par": 72
-        }
-      }
+      "id": "red",
+      "name": "Red"
     }
   ],
-  "strokeIndex": [
-    17,
-    3,
-    11,
-    13,
-    9,
-    5,
-    7,
-    15,
-    1,
-    18,
-    16,
-    14,
-    12,
-    4,
-    8,
-    6,
-    10,
-    2
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3018
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2783
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2392
+        }
+      ]
+    },
+    {
+      "id": "central",
+      "name": "Central",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2844
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2526
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2201
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3038
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2767
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2311
+        }
+      ]
+    }
   ],
-  "lat": 45.465813,
-  "lon": -122.422133,
-  "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5a80256a-b22b-42d4-8e5f-4ee2852a0212, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
-    "web": "http://www.persimmoncountryclub.com"
-  }
+    "web": "https://booking.pacificgolf.co.jp/?cc_id=18&p=guide.course_layout",
+    "phone": "+81 24-586-1100"
+  },
+  "history": {
+    "founded": 1987,
+    "source": "https://booking.pacificgolf.co.jp/?cc_id=18&p=guide.access_map"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta provozovatele PGM: https://booking.pacificgolf.co.jp/?cc_id=18&p=guide.course_layout (overeno 2027-01-01); mistni nazev: パーシモンカントリークラブ; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }

@@ -1,0 +1,72 @@
+{
+  "id": "katathong-golf-resort-and-spa",
+  "name": "Katathong Golf Resort & Spa",
+  "club": "Katathong Golf Resort & Spa",
+  "country": "TH",
+  "region": "Phang Nga",
+  "lat": 8.5599,
+  "lon": 98.4781,
+  "holeCount": 18,
+  "pars": [4, 5, 3, 5, 4, 4, 4, 3, 4, 3, 5, 4, 5, 4, 4, 4, 3, 4],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6593
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5978
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5270,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5101,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.katathong.com/",
+    "phone": "+66 76 592 999",
+    "email": "info@katathong.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "norma chybí u části odpališť"
+    }
+  },
+  "source": "manual",
+  "attribution": "web klubu https://www.katathong.com/golf/golf-course-layout; normy Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/katathong-golf-resort-spa/ (odhadované hodnoty svazu vynechány); barvy odpališť podle tabulky svazu, u modré a bílé se délka od svazu liší, proto bez normy; overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
