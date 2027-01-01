@@ -6,6 +6,49 @@ set -euo pipefail
 ROOT=${FAIRSOME_ROOT:-/srv/fairsome}
 URL=${FAIRSOME_URL:-https://github.com/maciii/golf-courses/releases/download/web}
 
+# Pod tuhle rezervu se disk nezaplní, sdílí ho i ostatní weby na serveru.
+REZERVA_MB=${FAIRSOME_REZERVA_MB:-2000}
+ROZBALIT=$(cat <<'PYTHON'
+import os, sys, tarfile
+new, old, reserve = sys.argv[1], sys.argv[2], int(sys.argv[3]) * 1000000
+linked = written = 0
+made = set()
+with tarfile.open(fileobj=sys.stdin.buffer, mode='r|') as tar:
+    for item in tar:
+        tar.members = []
+        if item.isdir():
+            continue
+        path = os.path.normpath(item.name)
+        if not item.isfile() or path.startswith(('/', '..')):
+            sys.exit('Nečekaná položka v balíku: ' + item.name)
+        body = tar.extractfile(item).read()
+        target, before = os.path.join(new, path), os.path.join(old, path)
+        folder = os.path.dirname(target)
+        if folder not in made:
+            os.makedirs(folder, exist_ok=True)
+            made.add(folder)
+        try:
+            same = os.path.getsize(before) == len(body)
+            if same:
+                with open(before, 'rb') as file:
+                    same = file.read() == body
+        except OSError:
+            same = False
+        if same:
+            os.link(before, target)
+            linked += 1
+            continue
+        if written % 500 == 0:
+            disk = os.statvfs(new)
+            if disk.f_bavail * disk.f_frsize < reserve:
+                sys.exit('Na disku dochází místo')
+        with open(target, 'wb') as file:
+            file.write(body)
+        written += 1
+print(f'Souborů beze změny {linked}, nových a změněných {written}')
+PYTHON
+)
+
 mkdir -p "$ROOT/verze"
 exec 9>"$ROOT/stahni.lock"
 flock -n 9 || exit 0
@@ -23,8 +66,14 @@ rm -rf "$ROOT"/verze/*.tmp
 curl -fsSL --retry 2 -m 600 -o "$ROOT/balik.tar.gz" "$URL/web-$SHA.tar.gz" || konec 'Balík nejde stáhnout'
 vadny() { echo "$SHA $SOUCET" > "$ROOT/vadny"; konec "$1"; }
 echo "$SOUCET  $ROOT/balik.tar.gz" | sha256sum --quiet -c - || vadny 'Balík nemá správný kontrolní součet'
+# Předchozí verze se maže už teď, aby na disku nebyly tři. Běžící web zůstává na místě.
+DNES=$(readlink -f "$ROOT/aktualni" 2>/dev/null || true)
+for d in "$ROOT"/verze/*/; do
+  [ ! -d "$d" ] || [ "$(readlink -f "$d")" = "$DNES" ] || rm -rf "$d"
+done
 mkdir -p "$NEW.tmp/web"
-tar -xzf "$ROOT/balik.tar.gz" -C "$NEW.tmp/web" --no-same-owner --no-same-permissions
+# Soubor, který se od běžící verze nezměnil, je jen další odkaz na stejná data (hard link).
+gzip -dc "$ROOT/balik.tar.gz" | python3 -c "$ROZBALIT" "$NEW.tmp/web" "${DNES:-/nic}/web" "$REZERVA_MB" || vadny 'Balík nejde rozbalit'
 
 for file in index.html index.json meta.json presmerovani.json 404.html; do
   [ -s "$NEW.tmp/web/$file" ] || vadny "V balíku chybí $file"

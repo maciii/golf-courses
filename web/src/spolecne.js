@@ -19,7 +19,7 @@ export const asset = (name) => `${settings.root}assets/${name}?v=${settings.vers
 export const page = (path) => `${settings.base}${path}${settings.suffix}`
 
 export async function load(name) {
-  const response = await fetch(asset(name))
+  const response = await fetch(`${settings.root}assets/${name}?v=${settings.data}`)
   if (!response.ok) throw new Error(`${name}: ${response.status}`)
   return response.json()
 }
