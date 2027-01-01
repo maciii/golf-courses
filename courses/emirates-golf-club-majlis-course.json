@@ -4,6 +4,8 @@
   "club": "Emirates Golf Club",
   "country": "AE",
   "region": "Dubai",
+  "lat": 25.086137,
+  "lon": 55.164924,
   "holeCount": 18,
   "pars": [
     4,
@@ -25,40 +27,6 @@
     4,
     5
   ],
-  "tees": [
-    {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 75.3,
-      "slopeRating": 143,
-      "par": 72,
-      "distance": 7293
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 71.9,
-      "slopeRating": 135,
-      "par": 72,
-      "distance": 6532
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 73.6,
-      "slopeRating": 139,
-      "par": 72,
-      "distance": 6896
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 72.9,
-      "slopeRating": 131,
-      "par": 72,
-      "distance": 5568
-    }
-  ],
   "strokeIndex": [
     9,
     13,
@@ -79,9 +47,90 @@
     18,
     10
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 77.5,
+      "slopeRating": 151,
+      "par": 72,
+      "distance": 6669,
+      "ratings": {
+        "men": {
+          "courseRating": 77.5,
+          "slopeRating": 151
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 5973,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 142
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 152
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 75.2,
+      "slopeRating": 146,
+      "par": 72,
+      "distance": 6306,
+      "ratings": {
+        "men": {
+          "courseRating": 75.2,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.2,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 5091,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 73.7,
+      "slopeRating": 144,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 144
+        }
+      }
+    }
+  ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; zeme a region overeny 2026-12-31; poloha (hriste) OpenStreetMap contributors (ODbL) 2026-12-31",
-  "lat": 25.086137,
-  "lon": 55.164924,
-  "updatedAt": "2026-12-31T19:30:00.000Z"
+  "attribution": "pary, stroke index a delky puvodni udaje Ceska golfova federace; delky byly v yardech, prevedeny na metry (overeno 2027-01-01 podle karty Junior Dubai Desert Classic 2025 v klubu, modra 6896 yardu); normy Emirates Golf Federation: https://egfgolf.ae/courses/emirates-golf-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.dubaigolf.com/egc/",
+    "phone": "+971 4 417 9999"
+  }
 }

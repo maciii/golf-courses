@@ -1,9 +1,11 @@
 {
   "id": "tower-link",
-  "name": "Tower Link",
-  "club": "Tower Link",
+  "name": "Tower Links Golf Club",
+  "club": "Tower Links Golf Club",
   "country": "AE",
   "region": "Ras Al Khaimah",
+  "lat": 25.76355,
+  "lon": 55.95607,
   "holeCount": 18,
   "pars": [
     4,
@@ -25,45 +27,94 @@
     4,
     5
   ],
+  "strokeIndex": [
+    11,
+    15,
+    7,
+    17,
+    1,
+    3,
+    9,
+    13,
+    5,
+    10,
+    8,
+    18,
+    2,
+    12,
+    14,
+    16,
+    4,
+    6
+  ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 72,
-      "slopeRating": 113,
+      "courseRating": 75.2,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 6592
+      "distance": 6490,
+      "ratings": {
+        "men": {
+          "courseRating": 75.2,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 73.6,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6075,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5658,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72,
-      "slopeRating": 113,
+      "courseRating": 72.7,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5078
+      "distance": 5026,
+      "ratings": {
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 131
+        }
+      }
     }
   ],
-  "strokeIndex": [
-    15,
-    7,
-    11,
-    17,
-    5,
-    1,
-    9,
-    13,
-    3,
-    6,
-    14,
-    18,
-    2,
-    16,
-    10,
-    12,
-    4,
-    8
-  ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; zeme a region overeny 2026-12-31; poloha v OpenStreetMap nenalezena",
-  "updatedAt": "2026-12-31T19:30:00.000Z"
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2024: https://towerlinks.ae/wp-content/uploads/2024/02/SCORE-CARD_new-1.jpg (overeno 2027-01-01); normy Emirates Golf Federation: https://egfgolf.ae/courses/tower-links-golf-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://towerlinks.ae/",
+    "phone": "+971 7 227 8555"
+  },
+  "history": {
+    "founded": 2004,
+    "architect": "Gerald Williams",
+    "source": "https://towerlinks.ae/course-description/"
+  }
 }
