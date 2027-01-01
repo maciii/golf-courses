@@ -1,0 +1,62 @@
+{
+  "id": "maple-hill-golf-course",
+  "name": "Maple Hill Golf Course",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 70,
+      "distance": 4385
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 70,
+      "distance": 3323
+    }
+  ],
+  "lat": 42.865237,
+  "lon": -85.745711,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://maplehillgolf.com/content/pdf/MHG_GrandvilleScoreCard.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://maplehillgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293637049, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://maplehillgolf.com/",
+    "phone": "+1 616 538 0290"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}

@@ -3,40 +3,90 @@
   "name": "LedgeStone Championship Golf Course",
   "country": "US",
   "region": "Missouri",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 74.0,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 6292
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.3,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4786,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 71,
+      "distance": 3468
+    }
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    14,
+    6,
+    18,
+    2,
+    10,
+    8,
+    4,
+    5,
+    17,
+    3,
+    7,
+    13,
+    15,
+    1,
+    9,
+    11
+  ],
   "lat": 36.687771,
   "lon": -93.317281,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.ledgestonegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296221874, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ledgestonegolf.com/s/2024-Scorecard.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.ledgestonegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296221874, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.ledgestonegolf.com/",
     "phone": "+1 417 335 8187"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

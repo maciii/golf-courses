@@ -24,12 +24,48 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5996
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5695
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5438,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "par": 72,
+      "distance": 4485
+    }
+  ],
   "lat": 40.104324,
   "lon": -82.791956,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7786383, 2027-01-01, klubem neověřeno; web klubu https://www.newalbanylinks.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.newalbanylinks.com/wp-content/uploads/sites/8864/2023/05/Scorecard-holes.png (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7786383, 2027-01-01, klubem neověřeno; web klubu https://www.newalbanylinks.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.newalbanylinks.com/",
     "phone": "+1 614 855 8532"

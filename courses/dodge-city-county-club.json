@@ -4,31 +4,55 @@
   "country": "US",
   "region": "Kansas",
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4537
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 4535
+    }
+  ],
   "lat": 37.768979,
   "lon": -100.006302,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://countryclubdodgecity.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4622888, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://countryclubdodgecity.com/wp-content/uploads/2019/03/dodgecity_course_scorecard.png (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://countryclubdodgecity.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4622888, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://countryclubdodgecity.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

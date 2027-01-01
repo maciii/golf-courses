@@ -1,0 +1,79 @@
+{
+  "id": "windridge-country-club",
+  "name": "Windridge Country Club",
+  "country": "US",
+  "region": "Kentucky",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.0,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5496,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.4,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 5061,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 116,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 125,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 37.727778,
+  "lon": -87.031611,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.windridgecountryclub.com/images/galleries/ScoreCard-1920w.png (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.windridgecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1564552351, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.windridgecountryclub.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}

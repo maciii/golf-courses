@@ -3,40 +3,116 @@
   "name": "North Bend Golf Course",
   "country": "US",
   "region": "Nebraska",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.7,
+      "slopeRating": 107,
+      "par": 70,
+      "distance": 5276,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 107,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 117,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.1,
+      "slopeRating": 103,
+      "par": 70,
+      "distance": 4954,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 103,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.6,
+      "slopeRating": 96,
+      "par": 70,
+      "distance": 4404,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 96,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 107,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    17,
+    3,
+    13,
+    9,
+    7,
+    11,
+    5,
+    18,
+    12,
+    14,
+    4,
+    6,
+    10,
+    8,
+    2,
+    16
+  ],
   "lat": 41.458765,
   "lon": -96.788566,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.northbendgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/448134487, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.northbendgolfcourse.com/wp-content/uploads/sites/7677/2024/02/NBGC-Scorecard-PDF.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.northbendgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/448134487, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.northbendgolfcourse.com/",
     "phone": "+1 402 652 3666"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

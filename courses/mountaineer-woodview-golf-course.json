@@ -4,36 +4,84 @@
   "country": "US",
   "region": "Ohio",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5547
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.1,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 4868
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "courseRating": 68.8,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4670,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 109,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    6,
+    14,
+    10,
+    4,
+    18,
+    16,
+    2,
+    7,
+    3,
+    5,
+    9,
+    15,
+    17,
+    1,
+    11,
+    13
+  ],
   "lat": 40.484792,
   "lon": -80.583278,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfmountaineer.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/299132591, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfmountaineer.com/wp-content/uploads/sites/8345/2022/08/Scorecard.jpg (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfmountaineer.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/299132591, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.golfmountaineer.com/",
     "phone": "+1 304 564 5765"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

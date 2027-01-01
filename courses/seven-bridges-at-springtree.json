@@ -3,40 +3,86 @@
   "name": "Seven Bridges at Springtree",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 61.1,
+      "slopeRating": 102,
+      "par": 62,
+      "distance": 3696
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 59.0,
+      "slopeRating": 97,
+      "par": 62,
+      "distance": 3169
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 56.1,
+      "slopeRating": 91,
+      "par": 62,
+      "distance": 2765
+    },
+    {
+      "id": "beige",
+      "name": "Beige",
+      "par": 62,
+      "distance": 2387
+    }
+  ],
+  "strokeIndex": [
+    16,
+    14,
+    4,
+    8,
+    18,
+    2,
+    10,
+    12,
+    6,
+    15,
+    1,
+    11,
+    17,
+    3,
+    9,
+    13,
+    5,
+    7
+  ],
   "lat": 26.171997,
   "lon": -80.260656,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.springtreegc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/305086186, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.springtreegc.com/wp-content/uploads/sites/6854/2022/09/image003.png (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.springtreegc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/305086186, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.springtreegc.com/",
     "phone": "+1 954 572 2270"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

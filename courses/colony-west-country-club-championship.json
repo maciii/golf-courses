@@ -25,7 +25,36 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.7,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5560
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.3,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4692,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     17,
     3,
@@ -49,17 +78,10 @@
   "lat": 26.20457,
   "lon": -80.260811,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a0dbf750-ef03-40f4-a3b3-6a1c47dbaaf6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.colonywestgolfclub.com/wp-content/uploads/sites/9657/2025/08/scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a0dbf750-ef03-40f4-a3b3-6a1c47dbaaf6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.colonywestgolfclub.com/",
     "phone": "+1 954 721 7710"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

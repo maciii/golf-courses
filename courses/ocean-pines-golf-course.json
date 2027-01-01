@@ -3,39 +3,111 @@
   "name": "Ocean Pines Golf Course",
   "country": "US",
   "region": "Maryland",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "professional",
+      "name": "Professional",
+      "courseRating": 74.9,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6468
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6064
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 70.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5650,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 64.1,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4400,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    11,
+    1,
+    17,
+    9,
+    13,
+    5,
+    3,
+    2,
+    14,
+    8,
+    18,
+    12,
+    10,
+    16,
+    6,
+    4
+  ],
   "lat": 38.383667,
   "lon": -75.140019,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.oceanpinesgolf.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/9104764, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.oceanpinesgolf.org/images/scorecard2024.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.oceanpinesgolf.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/9104764, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.oceanpinesgolf.org/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

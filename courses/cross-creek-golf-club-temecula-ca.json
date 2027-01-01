@@ -28,18 +28,24 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 140,
       "par": 71,
       "distance": 6200
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 132,
       "par": 71,
       "distance": 5752
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 123,
       "par": 71,
       "distance": 5269
     },
@@ -52,8 +58,22 @@
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 62.6,
+      "slopeRating": 104,
       "par": 71,
-      "distance": 4099
+      "distance": 4099,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 104,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -79,8 +99,8 @@
   "lat": 33.496714,
   "lon": -117.225698,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.crosscreekgolfclub.com/course/scorecard (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1242553642, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.crosscreekgolfclub.com/course/scorecard (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://www.crosscreekgolfclub.com/course/scorecard (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1242553642, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.crosscreekgolfclub.com/",
     "phone": "+1 951 506 3402"

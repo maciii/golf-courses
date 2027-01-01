@@ -24,10 +24,45 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5900
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5264
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4608,
+      "ratings": {
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 40.085064,
   "lon": -86.142702,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20044144, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://www.chathamhills.com/golf/championship-course (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20044144, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.chathamhills.com/golf"
+  }
 }

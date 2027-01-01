@@ -19,14 +19,42 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 31.5,
+      "slopeRating": 104,
       "par": 33,
-      "distance": 2159
+      "distance": 2159,
+      "ratings": {
+        "men": {
+          "courseRating": 31.5,
+          "slopeRating": 104,
+          "par": 33
+        },
+        "women": {
+          "courseRating": 33.4,
+          "slopeRating": 107,
+          "par": 33
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 30.5,
+      "slopeRating": 99,
       "par": 33,
-      "distance": 1962
+      "distance": 1962,
+      "ratings": {
+        "men": {
+          "courseRating": 30.5,
+          "slopeRating": 99,
+          "par": 33
+        },
+        "women": {
+          "courseRating": 32.2,
+          "slopeRating": 102,
+          "par": 33
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -43,17 +71,10 @@
   "lat": 42.002592,
   "lon": -87.684785,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c7ba917b-1d91-4887-866c-bb3aa8ce9e8d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://robertblack.cpdgolf.com/wp-content/uploads/sites/9684/2025/08/robert-a-black-il-8.20.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c7ba917b-1d91-4887-866c-bb3aa8ce9e8d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://robertblack.cpdgolf.com/",
     "phone": "+1 773 596 2581"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

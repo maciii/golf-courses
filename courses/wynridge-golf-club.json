@@ -1,0 +1,64 @@
+{
+  "id": "wynridge-golf-club",
+  "name": "Wynridge Golf Club",
+  "country": "US",
+  "region": "Tennessee",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5674
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5282
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4222
+    }
+  ],
+  "lat": 36.353342,
+  "lon": -89.144203,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://wynridgegolf.com/wp-content/uploads/sites/71/2024/05/Scorecard_01.png (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://wynridgegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/648246676, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://wynridgegolf.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}

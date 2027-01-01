@@ -4,35 +4,100 @@
   "country": "US",
   "region": "Minnesota",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    3,
+    5,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 69.6,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5403
+    },
+    {
+      "id": "men-s",
+      "name": "Men's",
+      "courseRating": 68.2,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5115,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "courseRating": 67.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4783
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies'",
+      "courseRating": 68.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4327,
+      "ratings": {
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    6,
+    16,
+    10,
+    2,
+    18,
+    14,
+    8,
+    9,
+    17,
+    13,
+    15,
+    1,
+    11,
+    5,
+    7,
+    3
+  ],
   "lat": 47.608085,
   "lon": -94.751604,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://golfcastles.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1002685481, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfcastles.com/course_card.php (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golfcastles.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1002685481, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://golfcastles.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

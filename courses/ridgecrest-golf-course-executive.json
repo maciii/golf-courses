@@ -20,14 +20,28 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 29.3,
+      "slopeRating": 84,
       "par": 32,
-      "distance": 1912
+      "distance": 1912,
+      "ratings": {
+        "men": {
+          "courseRating": 29.3,
+          "slopeRating": 84,
+          "par": 32
+        },
+        "women": {
+          "courseRating": 30.6,
+          "slopeRating": 98,
+          "par": 32
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 32,
-      "distance": 1712
+      "distance": 1684
     },
     {
       "id": "junior",
@@ -50,17 +64,10 @@
   "lat": 43.60463,
   "lon": -116.523969,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4e643a0d-5909-4eba-9396-1f798f263720, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://ridgecrestgolf.com/-wee-9-course (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4e643a0d-5909-4eba-9396-1f798f263720, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://ridgecrestgolf.com/",
     "phone": "+1 208 468 5888"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

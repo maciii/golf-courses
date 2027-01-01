@@ -19,14 +19,20 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 36,
-      "distance": 2986
+      "courseRating": 71.7,
+      "slopeRating": 124,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5971
     },
     {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 2761
+      "courseRating": 69.4,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5521
     },
     {
       "id": "gold",
@@ -38,8 +44,8 @@
   "lat": 42.288521,
   "lon": -71.648227,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4edb8b94-92e6-495f-8b1c-55d869f7f9bb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.indianmeadowsgolfclub.com/wp-content/uploads/sites/7/2020/06/indianmeadows-scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4edb8b94-92e6-495f-8b1c-55d869f7f9bb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://indianmeadowsgolfclub.com/",
     "phone": "+1 508 836 5460"
@@ -49,11 +55,6 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
     }
   }
 }

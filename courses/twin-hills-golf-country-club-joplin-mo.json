@@ -28,32 +28,78 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 72.4,
+      "slopeRating": 132,
       "par": 72,
       "distance": 6256
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 128,
       "par": 72,
       "distance": 5831
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.5,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5501
+      "distance": 5501,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 64.9,
+      "slopeRating": 118,
       "par": 72,
-      "distance": 4809
+      "distance": 4809,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 61.1,
+      "slopeRating": 97,
       "par": 72,
-      "distance": 3776
+      "distance": 3776,
+      "ratings": {
+        "men": {
+          "courseRating": 61.1,
+          "slopeRating": 97,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 63.5,
+          "slopeRating": 98,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -79,8 +125,8 @@
   "lat": 37.066869,
   "lon": -94.563153,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://twinhillsgolf.net/wp-content/uploads/2020/02/Twin-Hills-Scorecard-2019.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/360435563, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://twinhillsgolf.net/wp-content/uploads/2020/02/Twin-Hills-Scorecard-2019.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://twinhillsgolf.net/wp-content/uploads/2020/02/Twin-Hills-Scorecard-2019.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/360435563, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://twinhillsgolf.net/",
     "phone": "+1 417 623 4112"

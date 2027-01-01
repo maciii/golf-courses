@@ -3,39 +3,63 @@
   "name": "Sugar Ridge Golf Club",
   "country": "US",
   "region": "Indiana",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.7,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5154
+    }
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    9,
+    3,
+    17,
+    13,
+    1,
+    15,
+    5,
+    18,
+    12,
+    6,
+    4,
+    10,
+    14,
+    8,
+    2,
+    16
+  ],
   "lat": 39.175228,
   "lon": -84.826278,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.sugarridgegc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20204025, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.sugarridgegc.com/wp-content/uploads/sites/8895/2023/06/Sugar-Ridge-Scorecard-Front.jpg (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.sugarridgegc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20204025, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.sugarridgegc.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

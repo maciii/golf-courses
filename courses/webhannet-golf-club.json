@@ -24,12 +24,62 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5578
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.4,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5259,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.0,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4879,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 71,
+      "distance": 3677
+    }
+  ],
   "lat": 43.349682,
   "lon": -70.498714,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/290468825, 2027-01-01, klubem neověřeno; web klubu https://webhannetgolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://webhannetgolfclub.com/documents/10184/0/new/4a62fc60-9a51-47bb-88d6-5355261d1dc9 (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/290468825, 2027-01-01, klubem neověřeno; web klubu https://webhannetgolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://webhannetgolfclub.com/",
     "phone": "+1 207 967 2061"

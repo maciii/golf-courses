@@ -1,0 +1,95 @@
+{
+  "id": "coyote-crossing-golf-club",
+  "name": "Coyote Crossing Golf Club",
+  "country": "US",
+  "region": "Indiana",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6254
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "courseRating": 70.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5890
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.8,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4992,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "courseRating": 63.8,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 4463,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 40.497247,
+  "lon": -86.901417,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.coyotecrossinggolf.com/images/pictures/inside_scorecard.png (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.coyotecrossinggolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/487263330, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.coyotecrossinggolf.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}

@@ -15,12 +15,87 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 35.4,
+      "slopeRating": 128,
+      "par": 36,
+      "distance": 2901
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 34.7,
+      "slopeRating": 124,
+      "par": 36,
+      "distance": 2763,
+      "ratings": {
+        "men": {
+          "courseRating": 34.7,
+          "slopeRating": 124,
+          "par": 36
+        },
+        "women": {
+          "courseRating": 37.6,
+          "slopeRating": 131,
+          "par": 36
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 33.1,
+      "slopeRating": 117,
+      "par": 36,
+      "distance": 2437,
+      "ratings": {
+        "men": {
+          "courseRating": 33.1,
+          "slopeRating": 117,
+          "par": 36
+        },
+        "women": {
+          "courseRating": 35.6,
+          "slopeRating": 123,
+          "par": 36
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 35.0,
+      "slopeRating": 120,
+      "par": 36,
+      "distance": 2249,
+      "ratings": {
+        "women": {
+          "courseRating": 35.0,
+          "slopeRating": 120,
+          "par": 36
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    7,
+    17,
+    1,
+    11,
+    9,
+    15,
+    3
+  ],
   "lat": 47.274909,
   "lon": -91.313673,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/167813941, 2027-01-01, klubem neověřeno; web klubu https://www.silverbaygolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.silverbaygolf.com/wp-content/uploads/2020/12/Scorecard-scaled-e1609292775313.bmp (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/167813941, 2027-01-01, klubem neověřeno; web klubu https://www.silverbaygolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.silverbaygolf.com/",
     "phone": "+1 218 226 3111"

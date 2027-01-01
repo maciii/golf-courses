@@ -4,32 +4,100 @@
   "country": "US",
   "region": "New Hampshire",
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5639
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.3,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5487,
+      "ratings": {
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.8,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5011,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 64.8,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4645,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 44.28106,
   "lon": -71.664509,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.maplewoodgolfresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/341005918, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://moccasin-cod-766238.hostingersite.com/wp-content/uploads/2024/02/MW_Scorecard_Inside-scaled.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.maplewoodgolfresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/341005918, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.maplewoodgolfresort.com/",
     "phone": "+1 877 869 3335"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

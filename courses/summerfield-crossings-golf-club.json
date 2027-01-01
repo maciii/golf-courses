@@ -3,40 +3,76 @@
   "name": "Summerfield Crossings Golf Club",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 6312
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 67.4,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5284
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 71,
+      "distance": 4699
+    }
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    1,
+    9,
+    3,
+    11,
+    5,
+    15,
+    7,
+    14,
+    6,
+    18,
+    8,
+    10,
+    16,
+    12,
+    2,
+    4
+  ],
   "lat": 27.801099,
   "lon": -82.311342,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.summerfieldgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16938024, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.summerfieldgc.com/wp-content/uploads/sites/9080/2023/07/summerscorecard-1030x228-1.png?w=1024 (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.summerfieldgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16938024, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.summerfieldgc.com/",
     "phone": "+1 813 671 3311"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

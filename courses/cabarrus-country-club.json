@@ -3,37 +3,97 @@
   "name": "Cabarrus Country Club",
   "country": "US",
   "region": "North Carolina",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.7,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6348
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5892
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.7,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5398
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.0,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4779,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.0,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 3967,
+      "ratings": {
+        "women": {
+          "courseRating": 66.0,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 35.395678,
   "lon": -80.633061,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.cabarruscc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/435751277, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cabarruscc.org/2025_Scorecard_Inside.aspx?width=800&height=600 (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.cabarruscc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/435751277, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.cabarruscc.org/",
     "phone": "+1 704 786 3104"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

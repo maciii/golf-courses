@@ -40,8 +40,22 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 69.0,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5359
+      "distance": 5169,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
@@ -73,17 +87,10 @@
   "lat": 43.621129,
   "lon": -84.620921,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 842d40b6-40b7-48cd-9a25-658c0da62345, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/fcb59a_e4774360a26a476bb9539eb3a98398fb~mv2.jpg/v1/fill/w_722,h_540,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Bucks-Run-Golf-Scorecard-Back.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 842d40b6-40b7-48cd-9a25-658c0da62345, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.bucksrun.com/",
     "phone": "+1 989 773 6830"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

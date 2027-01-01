@@ -1,0 +1,121 @@
+{
+  "id": "wellman-golf-club",
+  "name": "Wellman Golf Club",
+  "country": "US",
+  "region": "South Carolina",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 74.3,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6518
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6115
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5724,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.3,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5275,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 63.4,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4268,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 33.801676,
+  "lon": -79.442974,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.wellmangolfclub.com/wp-content/uploads/sites/8449/2024/08/Wellman-Scorecard-Trifold-18-PROOF10-2.png?w=1024 (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.wellmangolfclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.wellmangolfclub.com/",
+    "phone": "+1 843 970 2724"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    }
+  }
+}

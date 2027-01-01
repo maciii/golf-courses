@@ -3,37 +3,80 @@
   "name": "Saint Johnsbury Country Club",
   "country": "US",
   "region": "Vermont",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.3,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4874,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 113,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 123,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.8,
+      "slopeRating": 108,
+      "par": 70,
+      "distance": 4240,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 108,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 115,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 44.4925,
   "lon": -72.011077,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://golfstjcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316364183, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfstjcc.com/wp-content/uploads/sites/112/2025/04/Scorecard-for-Website-2023.webp (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golfstjcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316364183, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://golfstjcc.com/",
     "phone": "+1 802 748 2442"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

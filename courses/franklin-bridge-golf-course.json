@@ -3,37 +3,76 @@
   "name": "Franklin Bridge Golf Course",
   "country": "US",
   "region": "Tennessee",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71.9,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 6080
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 66.4,
+      "slopeRating": 109,
+      "par": 71,
+      "distance": 4953
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 63.0,
+      "slopeRating": 102,
+      "par": 71,
+      "distance": 4249,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 102,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 106,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 35.893505,
   "lon": -86.838933,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://franklinbridgegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/382366596, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://franklinbridgegolf.com/wp-content/uploads/2023/04/Scorecard-Back-3.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://franklinbridgegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/382366596, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://franklinbridgegolf.com/",
     "phone": "+1 615 794 9400"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

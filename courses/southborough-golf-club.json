@@ -15,7 +15,17 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65.8,
+      "slopeRating": 115,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4852
+    }
+  ],
   "strokeIndex": [
     8,
     18,
@@ -30,17 +40,10 @@
   "lat": 42.299967,
   "lon": -71.524949,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1dc7a3ca-4c57-4bc5-98f6-e868fa5f5fbd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://cdn.cybergolf.com/images/2291/scorecard__element54.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1dc7a3ca-4c57-4bc5-98f6-e868fa5f5fbd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.southboroughgolfclub.com/",
     "phone": "+1 508 460 0946"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

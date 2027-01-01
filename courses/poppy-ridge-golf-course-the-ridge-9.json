@@ -19,8 +19,44 @@
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 72.7,
+      "slopeRating": 129,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 6368
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 60.7,
+      "slopeRating": 98,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 3808,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 98,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 64.5,
+          "slopeRating": 99,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
       "par": 34,
-      "distance": 2543
+      "distance": 2976
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 34,
+      "distance": 2758
     },
     {
       "id": "orange-blue",
@@ -29,10 +65,10 @@
       "distance": 2437
     },
     {
-      "id": "blue",
-      "name": "Blue",
+      "id": "gold",
+      "name": "Gold",
       "par": 34,
-      "distance": 2350
+      "distance": 2355
     },
     {
       "id": "blue-white",
@@ -41,22 +77,10 @@
       "distance": 2128
     },
     {
-      "id": "white",
-      "name": "White",
-      "par": 34,
-      "distance": 2056
-    },
-    {
       "id": "white-gold",
       "name": "White/Gold",
       "par": 34,
       "distance": 1896
-    },
-    {
-      "id": "gold",
-      "name": "Gold",
-      "par": 34,
-      "distance": 1786
     }
   ],
   "strokeIndex": [
@@ -73,16 +97,9 @@
   "lat": 37.652417,
   "lon": -121.68435,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e006b809-62f3-4235-8328-8b1536ab2303, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://poppyridgegolf.ncga.org/scorecard (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e006b809-62f3-4235-8328-8b1536ab2303, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://poppyridgegolf.ncga.org/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

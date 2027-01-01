@@ -24,12 +24,50 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.3,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 5978
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 5731
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.4,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 4893
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.8,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4383,
+      "ratings": {
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 44.056765,
   "lon": -70.266566,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/297775546, 2027-01-01, klubem neověřeno; web klubu https://www.martindalecc.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.martindalecc.com/wp-content/uploads/2025/09/Martindale-Scorecards.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/297775546, 2027-01-01, klubem neověřeno; web klubu https://www.martindalecc.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.martindalecc.com/",
     "phone": "+1 207 782 1107"

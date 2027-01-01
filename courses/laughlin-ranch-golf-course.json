@@ -26,16 +26,47 @@
   ],
   "tees": [
     {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.6,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6543
+    },
+    {
       "id": "gold-m",
       "name": "Gold M",
       "par": 72,
       "distance": 6543
     },
     {
+      "id": "zinc",
+      "name": "Zinc",
+      "courseRating": 71.4,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6003
+    },
+    {
       "id": "zinc-m",
       "name": "Zinc M",
       "par": 72,
       "distance": 6003
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5570,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "silver-w",
@@ -53,8 +84,8 @@
   "lat": 35.137998,
   "lon": -114.527913,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://laughlinranch.com/wp-content/uploads/2023/09/LRN-SC.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3525035, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://laughlinranch.com/wp-content/uploads/2023/09/LRN-SC.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://laughlinranch.com/wp-content/uploads/2023/09/LRN-SC.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3525035, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://laughlinranch.com/",
     "phone": "+1 054 978 7384"

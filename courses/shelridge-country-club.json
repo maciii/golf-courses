@@ -26,6 +26,14 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.1,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6157
+    },
+    {
       "id": "blue",
       "name": "Blue",
       "par": 72,
@@ -40,8 +48,22 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 65.3,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 5129
+      "distance": 4611,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -67,16 +89,9 @@
   "lat": 43.217496,
   "lon": -78.418091,
   "source": "opengolfapi",
-  "attribution": "Stroke index: scorekarta klubu https://shelridgecc.com/wp-content/uploads/2025/02/Shelridge_NY_12.16.pdf (ověřeno 2027-01-01); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f0bf7365-e8e2-42cb-a2d9-d7f6ccdc73ae, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://shelridgecc.com/wp-content/uploads/2025/02/Shelridge_NY_12.16.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Stroke index: scorekarta klubu https://shelridgecc.com/wp-content/uploads/2025/02/Shelridge_NY_12.16.pdf (ověřeno 2027-01-01); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f0bf7365-e8e2-42cb-a2d9-d7f6ccdc73ae, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://shelridgecc.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

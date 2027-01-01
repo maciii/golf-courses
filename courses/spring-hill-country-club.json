@@ -1,0 +1,96 @@
+{
+  "id": "spring-hill-country-club",
+  "name": "Spring Hill Country Club",
+  "country": "US",
+  "region": "Georgia",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.1,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5998
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5797
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.1,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4776,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.5,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4321,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 31.451004,
+  "lon": -83.581644,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.springhillcountryclub.com/images/documents/springhillcc-scorecard.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.springhillcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/611676862, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.springhillcountryclub.com/",
+    "phone": "+1 229 382 6745"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    }
+  }
+}

@@ -4,35 +4,95 @@
   "country": "US",
   "region": "Minnesota",
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 58.6,
+      "slopeRating": 95,
+      "par": 65,
+      "distance": 3284
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 57.7,
+      "slopeRating": 92,
+      "par": 65,
+      "distance": 3027
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 57.0,
+      "slopeRating": 91,
+      "par": 65,
+      "distance": 2852
+    },
+    {
+      "id": "geezer",
+      "name": "Geezer",
+      "courseRating": 54.9,
+      "slopeRating": 87,
+      "par": 65,
+      "distance": 2409
+    },
+    {
+      "id": "junior",
+      "name": "Junior",
+      "courseRating": 53.9,
+      "slopeRating": 84,
+      "par": 65,
+      "distance": 2152
+    }
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    3,
+    9,
+    17,
+    7,
+    5,
+    15,
+    11,
+    12,
+    18,
+    14,
+    10,
+    4,
+    8,
+    6,
+    2,
+    16
+  ],
   "lat": 45.751649,
   "lon": -94.955741,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.saukgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/590548460, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.saukgolf.com/wp-content/uploads/photo-gallery/OldCourseScoreCardBack2025.png?bwg=1750372713 (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.saukgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/590548460, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.saukgolf.com/",
     "phone": "+1 320 238 8001"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -4,36 +4,93 @@
   "country": "US",
   "region": "North Carolina",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.7,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 5874
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5492
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.9,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5055
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.5,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4794
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4246
+    }
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    7,
+    13,
+    9,
+    17,
+    1,
+    15,
+    3,
+    18,
+    4,
+    12,
+    14,
+    6,
+    8,
+    2,
+    10,
+    16
+  ],
   "lat": 35.982773,
   "lon": -78.806387,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://crossingsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13183954, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://crossingsgolf.com/wp-content/uploads/2024/08/Crossings-Scorecard.png (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://crossingsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13183954, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://crossingsgolf.com/",
     "phone": "+1 919 598 8686"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

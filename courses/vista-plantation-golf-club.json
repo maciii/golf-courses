@@ -4,36 +4,81 @@
   "country": "US",
   "region": "Florida",
   "holeCount": 18,
-  "par": 62,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 60.1,
+      "slopeRating": 104,
+      "par": 62,
+      "distance": 3381
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 62,
+      "distance": 3153
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "par": 62,
+      "distance": 2872
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 62,
+      "distance": 2749
+    }
+  ],
+  "strokeIndex": [
+    1,
+    11,
+    9,
+    5,
+    3,
+    17,
+    7,
+    13,
+    15,
+    14,
+    6,
+    10,
+    16,
+    4,
+    12,
+    18,
+    8,
+    2
+  ],
   "lat": 27.642758,
   "lon": -80.467316,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.vistaplantationgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4055758, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.vistaplantationgolf.com/wp-content/uploads/sites/8500/2025/10/scorecard-2.png?w=1024 (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.vistaplantationgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4055758, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.vistaplantationgolf.com/",
     "phone": "+1 772 569 2223"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

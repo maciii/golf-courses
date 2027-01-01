@@ -3,39 +3,88 @@
   "name": "Chickasaw Pointe Golf Club",
   "country": "US",
   "region": "Oklahoma",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 72,
+      "distance": 6411
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 72,
+      "distance": 5770
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 68.6,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5244,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "distance": 4360
+    }
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    5,
+    11,
+    7,
+    13,
+    9,
+    1,
+    15,
+    10,
+    8,
+    16,
+    12,
+    2,
+    14,
+    18,
+    4,
+    6
+  ],
   "lat": 34.00522,
   "lon": -96.648576,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://pointevista.com/golf/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1593035721, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://pointevista.com/wp-content/uploads/2024/11/Scorecard.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://pointevista.com/golf/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1593035721, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://pointevista.com/golf/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

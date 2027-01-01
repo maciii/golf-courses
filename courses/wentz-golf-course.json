@@ -4,31 +4,82 @@
   "country": "US",
   "region": "Oklahoma",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 5725
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5440
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 71,
+      "distance": 5079
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4544
+    }
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    17,
+    5,
+    11,
+    13,
+    9,
+    7,
+    3,
+    8,
+    4,
+    14,
+    6,
+    16,
+    12,
+    18,
+    2,
+    10
+  ],
   "lat": 36.733015,
   "lon": -97.026314,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.poncacityok.gov/235/Lew-Wentz-Golf-Course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/605641935, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.poncacityok.gov/697/Golf-Course-Hole-by-Hole (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.poncacityok.gov/235/Lew-Wentz-Golf-Course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/605641935, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.poncacityok.gov/235/Lew-Wentz-Golf-Course"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

@@ -3,39 +3,129 @@
   "name": "Colwood Golf Center",
   "country": "US",
   "region": "Oregon",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5858
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5495,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.4,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 5042,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4211
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.1,
+      "slopeRating": 100,
+      "par": 72,
+      "distance": 3981,
+      "ratings": {
+        "men": {
+          "courseRating": 62.1,
+          "slopeRating": 100,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.0,
+          "slopeRating": 105,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    15,
+    13,
+    17,
+    1,
+    9,
+    5,
+    11,
+    6,
+    12,
+    10,
+    8,
+    14,
+    18,
+    16,
+    4,
+    2
+  ],
   "lat": 45.568189,
   "lon": -122.586675,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://portlandparksgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/751364558, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://portlandparksgolf.com/wp-content/uploads/2026/04/rose-city-7.252.jpg (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://portlandparksgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/751364558, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://portlandparksgolf.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -19,6 +19,8 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 30.3,
+      "slopeRating": 89,
       "par": 31,
       "distance": 1727
     },
@@ -26,13 +28,19 @@
       "id": "red",
       "name": "Red",
       "par": 31,
-      "distance": 1551
+      "distance": 1569
     },
     {
       "id": "gold",
       "name": "Gold",
       "par": 31,
       "distance": 1210
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "par": 31,
+      "distance": 815
     },
     {
       "id": "teal-par-3",
@@ -55,16 +63,9 @@
   "lat": 36.456463,
   "lon": -94.196332,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0a8a9e8d-414c-4b81-a2ce-556dedc8dae2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bellavistapoa.com/wp-content/uploads/2023/03/Brittany_SC_NEW-1.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0a8a9e8d-414c-4b81-a2ce-556dedc8dae2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://bellavistapoa.com/thingstodo/golf/#brittany"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

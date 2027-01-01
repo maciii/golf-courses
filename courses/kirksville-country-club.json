@@ -4,32 +4,71 @@
   "country": "US",
   "region": "Missouri",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 71,
+      "distance": 5495
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5305
+    }
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    15,
+    9,
+    13,
+    1,
+    7,
+    11,
+    3,
+    2,
+    12,
+    16,
+    10,
+    14,
+    4,
+    6,
+    18,
+    8
+  ],
   "lat": 40.171698,
   "lon": -92.567134,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://kirksvillecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/385798307, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kirksvillecountryclub.com/wp-content/uploads/2019/09/2019-09-24-15.50.28.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://kirksvillecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/385798307, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://kirksvillecountryclub.com/",
     "phone": "+1 660 665 5335"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

@@ -3,39 +3,87 @@
   "name": "Two Rivers Golf Course",
   "country": "US",
   "region": "Virginia",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 72.5,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6104
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.5,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5701
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 68.8,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5386
+    },
+    {
+      "id": "green-gold",
+      "name": "Green/Gold",
+      "courseRating": 66.5,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4837
+    }
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    9,
+    11,
+    1,
+    15,
+    17,
+    13,
+    7,
+    8,
+    16,
+    4,
+    10,
+    2,
+    6,
+    12,
+    18,
+    14
+  ],
   "lat": 37.247561,
   "lon": -76.854157,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://governorsland.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5487092, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://governorsland.com/wp-content/uploads/2020/04/score-card.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://governorsland.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5487092, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://governorsland.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

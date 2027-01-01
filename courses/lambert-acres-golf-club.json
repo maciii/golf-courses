@@ -1,0 +1,73 @@
+{
+  "id": "lambert-acres-golf-club",
+  "name": "Lambert Acres Golf Club",
+  "country": "US",
+  "region": "Tennessee",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5744
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5390
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4712
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4255
+    }
+  ],
+  "lat": 35.748636,
+  "lon": -83.883837,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.lambertacresgc.com/wp-content/uploads/sites/6591/2026/03/Score-Card-1.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.lambertacresgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1109707105, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.lambertacresgc.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}
