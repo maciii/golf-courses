@@ -1,0 +1,98 @@
+{
+  "id": "club-de-golf-cachagua",
+  "name": "Club de Golf Cachagua",
+  "club": "Club de Golf Cachagua",
+  "country": "CL",
+  "region": "Valparaíso",
+  "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5913,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5769
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5421,
+      "ratings": {
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.3,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4919,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4886,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 111
+        }
+      }
+    }
+  ],
+  "lat": -32.5903615,
+  "lon": -71.439719,
+  "source": "manual",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-Cachagua/id:54578aa4-34d4-4753-9a74-080c0a6407ac; stejné CR 72 u Blue a White s různou délkou svaz nevysvětluje, normy vynechány; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.clubdegolfcachagua.cl/",
+    "phone": "+56 33 277 1595",
+    "email": "recepcion@clubdegolfcachagua.cl"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "Svaz má u dvou různě dlouhých odpališť stejné CR."
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
