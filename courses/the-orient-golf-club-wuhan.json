@@ -7,20 +7,57 @@
   "lat": 30.50569,
   "lon": 114.18657,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6280
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5850
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2001. Jako architekta portál uvádí: Ronald Fream.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=264 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 湖北武汉东方国际高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a delky: tabulka hriste z verejneho turnaje na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=36908 (overeno 2027-01-01), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=264 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 湖北武汉东方国际高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T18:34:37.000Z"
 }

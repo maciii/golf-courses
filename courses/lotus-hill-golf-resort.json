@@ -7,20 +7,69 @@
   "lat": 22.99892,
   "lon": 113.4933,
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6230
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5884
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5481
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5008
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 1996. Jako architekta portál uvádí: Bernhard Langer.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=133 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 广州番禺莲花山高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a delky: Sina Golf http://sports.sina.com.cn/golf/2006-02-09/15412033328.shtml a http://sports.sina.com.cn/golf/2006-02-09/15414201304.shtml (unor 2006, starsi novinovy zdroj, overeno 2027-01-01); provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=133 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 广州番禺莲花山高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T18:34:37.000Z"
 }

@@ -7,20 +7,77 @@
   "lat": 22.83307,
   "lon": 113.81012,
   "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": []
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": []
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": []
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2009. Jako architekta portál uvádí: J. Michael Poellot.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=152 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 东莞长安高尔夫乡村俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary: Sina Golf http://sports.sina.com.cn/golf/course/gd/dongguanchanganclub/temp/ (devitky East, West, North; starsi novinovy zdroj, overeno 2027-01-01); provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=152 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 东莞长安高尔夫乡村俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "Sina Golf uvadi jednu radu delek bez barvy odpaliste, neprevzata"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T18:34:37.000Z"
 }
