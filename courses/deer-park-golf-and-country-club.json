@@ -9,7 +9,7 @@
     4,
     5,
     3,
-    5,
+    4,
     4,
     4,
     3,
@@ -25,27 +25,68 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6137
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5755
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5680
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73,
+      "distance": 5286
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      5,
+      4,
+      3,
+      4,
+      4
+    ]
+  },
   "lat": 55.91284,
   "lon": -3.53767,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); pary neoverene, soucet 73 neni s cim porovnat; web klubu automatickou ctecku odmita, karta zatim neprectena.",
+  "attribution": "Scorekarta klubu: https://www.deer-park.co.uk/hole_1 (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; udaje ze stranek jednotlivych jamek; cervena maji u jamky 4 par 5, zapsana jako damska; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
-    "web": "https://www.deer-park.co.uk/"
+    "web": "https://www.deer-park.co.uk",
+    "phone": "+44 1506 446699",
+    "email": "reception@deer-park.co.uk"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
+      "reason": "not-published"
     }
   }
 }
