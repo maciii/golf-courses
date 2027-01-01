@@ -7,27 +7,88 @@
   "lat": -28.07557,
   "lon": 153.37205,
   "holeCount": 18,
-  "pars": [4, 4, 3, 4, 3, 5, 5, 4, 4, 4, 5, 5, 3, 4, 4, 4, 3, 4],
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    14,
+    12,
+    10,
+    16,
+    8,
+    6,
+    2,
+    7,
+    15,
+    13,
+    11,
+    5,
+    3,
+    17,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.0,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6431,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5876,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "par": 72,
+      "distance": 5085
+    }
+  ],
   "contact": {
     "web": "https://www.glades.com.au/",
     "phone": "+61 7 5569 1900",
     "email": "golfshop@theglades.com.au"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "pary web klubu, popis jamek https://www.glades.com.au/golf/premier-golf-course/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary web klubu, popis jamek https://www.glades.com.au/golf/premier-golf-course/; stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/3198dff1-7ddb-e07d-e8e0-eae710f3ab9c (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

@@ -11,25 +11,132 @@
     "web": "https://pagc.org.au/",
     "phone": "+61 8 8642 2930"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "pars": [
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    18,
+    14,
+    8,
+    4,
+    16,
+    6,
+    12,
+    7,
+    17,
+    15,
+    11,
+    3,
+    9,
+    1,
+    13,
+    5
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      3,
+      4,
+      5,
+      4,
+      4,
+      4,
+      3,
+      3,
+      4,
+      4,
+      5,
+      4,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      1,
+      5,
+      17,
+      15,
+      3,
+      13,
+      11,
+      7,
+      9,
+      6,
+      18,
+      12,
+      10,
+      14,
+      8,
+      16,
+      4,
+      2
+    ]
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5757,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 117
+        }
+      },
+      "courseRating": 70.1,
+      "slopeRating": 117
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 116
+        }
+      },
+      "courseRating": 69.4,
+      "slopeRating": 116
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5274,
+      "ratings": {
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 120
+        }
+      },
+      "courseRating": 73.3,
+      "slopeRating": 120
+    }
+  ],
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://pagc.org.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta klubu https://pagc.org.au/course-gallery/ (sloupce Mens a Ladies na kartě bez barvy); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

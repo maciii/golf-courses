@@ -6,32 +6,137 @@
   "region": "Western Australia",
   "lat": -34.9824,
   "lon": 116.71253,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    17,
+    13,
+    5,
+    15,
+    1,
+    7,
+    9,
+    8,
+    10,
+    12,
+    6,
+    14,
+    16,
+    4,
+    18,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      9,
+      3,
+      15,
+      7,
+      13,
+      17,
+      1,
+      11,
+      5,
+      12,
+      16,
+      6,
+      2,
+      14,
+      10,
+      8,
+      18,
+      4
+    ],
+    "pars": [
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 6625,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 6182,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.8,
+      "slopeRating": 129,
+      "par": 70,
+      "distance": 5546,
+      "ratings": {
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 129
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://www.walpolecountryclub.org.au"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/dfa1cea6-9bd4-4409-bc65-0c67dd36d0e8 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

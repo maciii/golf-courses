@@ -6,29 +6,64 @@
   "region": "Western Australia",
   "lat": -32.00935,
   "lon": 117.37844,
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "holeCount": 18,
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    7,
+    13,
+    9,
+    17,
+    11,
+    1,
+    5,
+    10,
+    12,
+    8,
+    2,
+    14,
+    18,
+    4,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 5715,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 106
+        }
+      }
     }
-  },
+  ],
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha Golf WA (svaz Západní Austrálie)",
-  "updatedAt": "2027-01-01T16:57:08.000Z"
+  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/49eb3aa7-545c-42a0-9e62-1e8609ba2eb4 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha Golf WA (svaz Západní Austrálie)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

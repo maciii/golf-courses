@@ -7,45 +7,137 @@
   "lat": -27.68726,
   "lon": 153.25003,
   "holeCount": 18,
-  "pars": [4, 3, 4, 5, 4, 4, 3, 5, 4, 4, 3, 4, 4, 3, 4, 5, 4, 4],
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    17,
+    6,
+    15,
+    3,
+    9,
+    18,
+    14,
+    7,
+    13,
+    11,
+    1,
+    2,
+    16,
+    8,
+    10,
+    4,
+    5
+  ],
   "women": {
-    "pars": [4, 3, 4, 5, 4, 4, 3, 5, 4, 4, 3, 5, 4, 3, 4, 5, 4, 4]
+    "pars": [
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      10,
+      16,
+      5,
+      14,
+      4,
+      6,
+      18,
+      3,
+      12,
+      13,
+      15,
+      2,
+      1,
+      17,
+      7,
+      9,
+      8,
+      11
+    ]
   },
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 6146
+      "distance": 6146,
+      "courseRating": 72.0,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5839
+      "distance": 5839,
+      "courseRating": 70.0,
+      "slopeRating": 122,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5400
+      "distance": 5400,
+      "courseRating": 73.0,
+      "slopeRating": 127,
+      "ratings": {
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "contact": {
     "web": "https://carbrookgolfclub.com.au/",
     "phone": "+61 7 3287 6499"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "karta klubu https://carbrookgolfclub.com.au/scorecard/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta klubu https://carbrookgolfclub.com.au/scorecard/; stroke index a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/7f71f8ee-7f55-fe54-79a4-6537711594de (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

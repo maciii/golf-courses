@@ -6,34 +6,125 @@
   "region": "Queensland",
   "lat": -27.49817,
   "lon": 153.44102,
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    10,
+    14,
+    6,
+    9,
+    1,
+    3,
+    16,
+    15,
+    7,
+    12,
+    18,
+    13,
+    11,
+    2,
+    4,
+    17
+  ],
+  "women": {
+    "strokeIndex": [
+      2,
+      9,
+      11,
+      17,
+      7,
+      13,
+      5,
+      3,
+      15,
+      12,
+      8,
+      10,
+      16,
+      6,
+      18,
+      1,
+      4,
+      14
+    ],
+    "pars": [
+      4,
+      5,
+      3,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.0,
+      "slopeRating": 105,
+      "par": 71,
+      "distance": 5282,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 105
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.0,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4812,
+      "ratings": {
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 109
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://northstradbrokeislandgolfclub.com.au/",
     "phone": "+61 7 3409 9999",
     "email": "info@northstradbrokeislandgolfclub.com.au"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://northstradbrokeislandgolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://northstradbrokeislandgolfclub.com.au/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/26a08991-f209-4346-843d-be95db50cde8 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

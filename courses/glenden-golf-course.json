@@ -6,33 +6,79 @@
   "region": "Queensland",
   "lat": -21.3458,
   "lon": 148.12054,
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    9,
+    7,
+    1,
+    5,
+    2,
+    6,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      8,
+      2,
+      9,
+      5,
+      1,
+      3,
+      4,
+      7,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 35.0,
+      "slopeRating": 111,
+      "par": 36,
+      "distance": 3148,
+      "ratings": {
+        "men": {
+          "courseRating": 35.0,
+          "slopeRating": 111
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 36.0,
+      "slopeRating": 108,
+      "par": 36,
+      "distance": 2700,
+      "ratings": {
+        "women": {
+          "courseRating": 36.0,
+          "slopeRating": 108
+        }
+      }
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: článek o obci na Wikipedii https://en.wikipedia.org/wiki/Glenden,_Queensland; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: článek o obci na Wikipedii https://en.wikipedia.org/wiki/Glenden,_Queensland; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/30a33559-3f59-4176-a3e1-d01ae814fc24 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

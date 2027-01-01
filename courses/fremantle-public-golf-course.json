@@ -6,32 +6,63 @@
   "region": "Western Australia",
   "lat": -32.05268,
   "lon": 115.76924,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    3,
+    7,
+    6,
+    2,
+    5,
+    8,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 33.0,
+      "slopeRating": 125,
+      "par": 34,
+      "distance": 2643,
+      "ratings": {
+        "men": {
+          "courseRating": 33.0,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 35.0,
+      "slopeRating": 114,
+      "par": 34,
+      "distance": 2511,
+      "ratings": {
+        "women": {
+          "courseRating": 35.0,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://fremantlepublicgolfcourse.com/"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/b3bbf3ca-7ea3-4464-8a6d-f0a8657cd8c6 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

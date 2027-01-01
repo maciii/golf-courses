@@ -6,20 +6,47 @@
   "region": "Queensland",
   "lat": -16.98483,
   "lon": 145.41254,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5987
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5977
+    }
+  ],
   "contact": {
     "web": "https://www.mareebagolfclub.com.au/",
     "phone": "+61 7 4092 1528",
     "email": "manager@mareebagolfclub.com.au"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -27,13 +54,9 @@
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://www.mareebagolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://www.mareebagolfclub.com.au/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/7024013f-e8e1-49fc-aa9a-14859a36cfd1 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

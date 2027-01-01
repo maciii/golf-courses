@@ -7,30 +7,69 @@
   "lat": -33.64058,
   "lon": 151.32959,
   "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    8,
+    6,
+    9,
+    3,
+    4,
+    2,
+    7
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      1,
+      8,
+      6,
+      7,
+      3,
+      4,
+      2,
+      9
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 32,
+      "distance": 1800
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 31.0,
+      "slopeRating": 111,
+      "par": 32,
+      "distance": 1767,
+      "ratings": {
+        "women": {
+          "courseRating": 31.0,
+          "slopeRating": 111
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://avalongolfcourse.com.au/",
     "phone": "+61 2 9918 2606",
     "email": "manager@avalongolfcourse.com.au"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/avalon-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/avalon-golf-club/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/30e959b1-f498-4bb5-bdc7-7316b68e8ea5 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

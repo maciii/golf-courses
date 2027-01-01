@@ -6,34 +6,78 @@
   "region": "Queensland",
   "lat": -27.32535,
   "lon": 151.85231,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    5,
+    1,
+    7,
+    2,
+    8,
+    9,
+    6,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      4,
+      3,
+      9,
+      2,
+      6,
+      7,
+      8,
+      1
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 33.0,
+      "slopeRating": 101,
+      "par": 35,
+      "distance": 2661,
+      "ratings": {
+        "men": {
+          "courseRating": 33.0,
+          "slopeRating": 101
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 35.0,
+      "slopeRating": 109,
+      "par": 35,
+      "distance": 2548,
+      "ratings": {
+        "women": {
+          "courseRating": 35.0,
+          "slopeRating": 109
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://www.goombungeegolfclub.com.au/",
     "phone": "+61 7 4696 5245",
     "email": "goombungeegolfclub@bigpond.com"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://www.goombungeegolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://www.goombungeegolfclub.com.au/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/e97c1549-4f77-4449-84e6-30342ba12e28 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

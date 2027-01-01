@@ -7,30 +7,130 @@
   "lat": -33.7977,
   "lon": 151.11914,
   "holeCount": 18,
-  "pars": [4, 4, 3, 4, 4, 3, 4, 3, 5, 3, 4, 4, 5, 3, 4, 4, 5, 3],
-  "strokeIndex": [3, 8, 18, 5, 2, 14, 1, 7, 10, 12, 11, 16, 9, 17, 13, 4, 6, 15],
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    8,
+    18,
+    5,
+    2,
+    14,
+    1,
+    7,
+    10,
+    12,
+    11,
+    16,
+    9,
+    17,
+    13,
+    4,
+    6,
+    15
+  ],
   "women": {
-    "pars": [4, 4, 3, 4, 4, 3, 5, 3, 5, 3, 4, 4, 5, 3, 4, 4, 5, 3],
-    "strokeIndex": [5, 6, 17, 4, 3, 15, 8, 14, 1, 16, 10, 12, 7, 18, 11, 9, 2, 13]
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      5,
+      3,
+      5,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      5,
+      3
+    ],
+    "strokeIndex": [
+      5,
+      6,
+      17,
+      4,
+      3,
+      15,
+      8,
+      14,
+      1,
+      16,
+      10,
+      12,
+      7,
+      18,
+      11,
+      9,
+      2,
+      13
+    ]
   },
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
       "par": 69,
-      "distance": 5307
+      "distance": 5307,
+      "courseRating": 67.0,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4960
+      "distance": 4960,
+      "courseRating": 71.0,
+      "slopeRating": 123,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 69,
-      "distance": 4645
+      "distance": 4645,
+      "courseRating": 65.0,
+      "slopeRating": 116,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "contact": {
@@ -38,13 +138,7 @@
     "phone": "+61 2 9887 4422",
     "email": "proshop@northrydegolfclub.com.au"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "karta klubu https://www.northrydegolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta klubu https://www.northrydegolfclub.com.au/; normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/71f8bebb-dc2e-49c6-9b72-f5e4fbf4fae0 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

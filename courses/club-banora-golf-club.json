@@ -7,29 +7,79 @@
   "lat": -28.22006,
   "lon": 153.53686,
   "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    8,
+    4,
+    7,
+    6,
+    9,
+    2,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      1,
+      6,
+      9,
+      2,
+      5,
+      3,
+      7,
+      4,
+      8
+    ],
+    "pars": [
+      5,
+      3,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      5
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 34,
+      "distance": 2735
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 37.0,
+      "slopeRating": 129,
+      "par": 36,
+      "distance": 2467,
+      "ratings": {
+        "women": {
+          "courseRating": 37.0,
+          "slopeRating": 129
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://clubbanoragolfclub.com.au",
     "phone": "+61 7 5524 6666"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/club-banora-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/club-banora-golf-club/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/0ea1c4d8-9d72-43e5-bd99-6967c3b2f796 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

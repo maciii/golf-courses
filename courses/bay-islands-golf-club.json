@@ -6,24 +6,63 @@
   "region": "Queensland",
   "lat": -27.62024,
   "lon": 153.36866,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    5,
+    11,
+    15,
+    13,
+    1,
+    17,
+    9,
+    4,
+    8,
+    6,
+    12,
+    16,
+    14,
+    2,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 66,
+      "distance": 4246
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 66,
+      "distance": 4026
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
@@ -33,6 +72,6 @@
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: seznam klubů Brisbane and District Ladies Golf Association https://bdlga.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: seznam klubů Brisbane and District Ladies Golf Association https://bdlga.com.au/; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/fdb9ba53-9ce5-4db7-be21-8a1ecf6d6250 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }
