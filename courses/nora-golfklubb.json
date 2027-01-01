@@ -48,43 +48,103 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 72.2,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6125
+      "distance": 6125,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5771
+      "distance": 5771,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.2,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5514
+      "distance": 5514,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.3,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5135
+      "distance": 5135,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.0,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4560
+      "distance": 4560,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 116
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 67.7,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 4344
+      "distance": 4344,
+      "ratings": {
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 113
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/nora-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/nora-golfklubb; normy: https://www.noragolfklubb.se/scorekort (hodnoceni 2021-09-22, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 59.4977306,
   "lon": 15.083724,
   "region": "Örebro",
@@ -92,12 +152,5 @@
     "web": "https://www.noragolfklubb.se",
     "phone": "+46 587 120 00",
     "email": "info@noragolfklubb.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

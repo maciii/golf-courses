@@ -30,21 +30,45 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 57.6,
+      "slopeRating": 91,
       "par": 60,
       "distance": 2950,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 57.6,
+          "slopeRating": 91
+        },
+        "women": {
+          "courseRating": 58.5,
+          "slopeRating": 89
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 57.9,
+      "slopeRating": 88,
       "par": 60,
       "distance": 2766,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 57.1,
+          "slopeRating": 90
+        },
+        "women": {
+          "courseRating": 57.9,
+          "slopeRating": 88
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/flygstadens-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/flygstadens-golfklubb; normy: https://flygstadensgolfklubb.se/wp-content/uploads/2020/02/FLYGSTADENS_GK_Course_Men-1.pdf a https://flygstadensgolfklubb.se/wp-content/uploads/2020/02/FLYGSTADENS_GK_Course_Women-1.pdf (hodnoceni 2013-09-13, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 56.6758576,
   "lon": 12.8168273,
   "region": "Halland",
@@ -52,12 +76,5 @@
     "web": "https://flygstadensgolfklubb.se",
     "phone": "+46 35 10 05 55",
     "email": "info@flygstadensgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

@@ -48,25 +48,57 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5460
+      "distance": 5460,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.6,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 4555
+      "distance": 4555,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 69.2,
+      "slopeRating": 118,
       "par": 71,
-      "distance": 4220
+      "distance": 4220,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ekarnas-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ekarnas-golfklubb; normy: https://ekarnasgk.se/wp-content/uploads/2026/04/Slopetabell-Herr.pdf a https://ekarnasgk.se/wp-content/uploads/2026/04/Slopetabell-Dam.pdf (hodnoceni 2018-08-15 a 2018-08-16, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi; klub uvadi normu i pro white, delku tohoto odpaliste nezname (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 58.3368834,
   "lon": 12.6628295,
   "region": "Västra Götaland",
@@ -74,12 +106,5 @@
     "web": "https://ekarnasgk.se",
     "phone": "+46 514 120 60",
     "email": "info@ekarnasgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

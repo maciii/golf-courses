@@ -48,43 +48,80 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.3,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5920
+      "distance": 5920,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.1,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5695
+      "distance": 5695,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.1,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 5380
+      "distance": 5380,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.6,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 4806
+      "distance": 4806,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/lycke-golf-country-club-marstrand; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/lycke-golf-country-club-marstrand; normy: https://www.lyckegc.se/banan (hodnoceni 2020-05-30, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 57.8646035,
   "lon": 11.7086676,
   "region": "Västra Götaland",
   "contact": {
     "web": "https://www.lyckegc.se",
     "phone": "+46 303 625 70"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }
