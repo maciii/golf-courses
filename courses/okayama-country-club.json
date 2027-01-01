@@ -7,33 +7,79 @@
   "lat": 34.71497,
   "lon": 133.88984,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    11,
+    9,
+    15,
+    3,
+    5,
+    13,
+    7,
+    8,
+    14,
+    4,
+    16,
+    2,
+    6,
+    12,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6200
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5907
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5541
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4849
+    }
+  ],
   "contact": {
     "phone": "+81 86-294-3111",
     "web": "http://occ-momonosato.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 岡山カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: http://occ-momonosato.co.jp/courselist (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 岡山カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

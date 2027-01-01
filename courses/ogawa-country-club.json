@@ -7,33 +7,157 @@
   "lat": 36.0631,
   "lon": 139.28224,
   "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    9,
+    1,
+    2,
+    6,
+    8,
+    4,
+    5,
+    7,
+    6,
+    8,
+    1,
+    4,
+    9,
+    5,
+    2,
+    3,
+    6,
+    8,
+    3,
+    7,
+    2,
+    4,
+    5,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2947
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2745
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2398
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2874
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2680
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2484
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2846
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2660
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2345
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 493-72-1515",
     "web": "https://www.ogawacc.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小川カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.ogawacc.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小川カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

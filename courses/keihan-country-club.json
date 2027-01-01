@@ -6,38 +6,177 @@
   "region": "Shiga",
   "lat": 34.89547,
   "lon": 135.88292,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    1,
+    7,
+    4,
+    3,
+    9,
+    6,
+    2,
+    5,
+    8,
+    4,
+    1,
+    7,
+    9,
+    3,
+    6,
+    2,
+    8,
+    5,
+    7,
+    1,
+    4,
+    6,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "sozuka",
+      "name": "Sozuka",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3110
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2977
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2761
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2471
+        }
+      ]
+    },
+    {
+      "id": "oishi",
+      "name": "Oishi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3079
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2932
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2705
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2426
+        }
+      ]
+    },
+    {
+      "id": "uji",
+      "name": "Uji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3029
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2872
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2685
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2375
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 77-546-0271",
     "web": "https://www.keihan-cc.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 京阪カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://keihan-cc.co.jp/course/course01/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 京阪カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

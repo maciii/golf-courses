@@ -7,33 +7,107 @@
   "lat": 35.50853,
   "lon": 139.43411,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 5993,
+      "courseRating": 72.2,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5810,
+      "courseRating": 71.2,
+      "slopeRating": 129,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5566,
+      "courseRating": 69.8,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5335,
+      "courseRating": 68.6,
+      "slopeRating": 124,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 131
+        }
+      }
+    }
+  ],
   "contact": {
     "phone": "+81 46-274-3130",
     "web": "https://www.sagamicc.org/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 相模カンツリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://sagamicc.org/course/hole1/ (overeno 2027-01-01); delky prepocteny z yardu; par podle slovniho oznaceni jamky na webu klubu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 相模カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

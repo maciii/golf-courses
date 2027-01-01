@@ -7,33 +7,195 @@
   "lat": 36.06914,
   "lon": 139.37984,
   "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    5,
+    1,
+    8,
+    4,
+    2,
+    7,
+    6,
+    3,
+    9,
+    5,
+    7,
+    1,
+    8,
+    2,
+    4,
+    6,
+    5,
+    7,
+    1,
+    6,
+    9,
+    3,
+    8,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3121
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2956
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2842
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2614
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2540
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3256
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3090
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2932
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2724
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2577
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3178
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3030
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2920
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2716
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2456
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 493-39-1010",
     "web": "https://www.hmcc.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東松山カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.hmcc.co.jp/east-course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東松山カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

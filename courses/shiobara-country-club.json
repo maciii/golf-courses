@@ -6,38 +6,190 @@
   "region": "Tochigi",
   "lat": 36.96332,
   "lon": 139.93339,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    },
+    {
+      "id": "pink",
+      "name": "Pink"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3117
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2967
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2890
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2642
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2468
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "distance": 2095
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3047
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2943
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2852
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2664
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2557
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "distance": 2120
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3319
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3090
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2943
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2687
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2587
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "distance": 2075
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 287-35-2211",
     "web": "http://www.shiobara-cc.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 塩原カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.shiobara-cc.com/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 塩原カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

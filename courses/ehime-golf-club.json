@@ -7,33 +7,133 @@
   "lat": 33.56582,
   "lon": 132.64553,
   "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "king",
+      "name": "King",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3228
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2816
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2441
+        }
+      ]
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3228
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2816
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2423
+        }
+      ]
+    },
+    {
+      "id": "queen",
+      "name": "Queen",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3228
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2816
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2423
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 893-44-4121",
     "web": "http://www.ehimegc.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 愛媛ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://ehimegc.com/wp-content/themes/ehimeGC/course/k1/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 愛媛ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "note": "Indexy na kartě se opakují nebo některý chybí."
     }
   }
 }
