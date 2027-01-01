@@ -183,10 +183,11 @@ export function zalozMapu(node, { onWhole, tools: position = 'topright' } = {}) 
 }
 
 /** Panel má na mobilu úchyt: tah nahoru ho zvětší, tah dolů schová seznam, klepnutí přepne. */
-export function zalozPanel(panel, grip) {
+export function zalozPanel(panel, grip, onResize = () => {}) {
   let size = 1
   const resize = (next) => {
     size = Math.max(0, Math.min(2, next))
+    onResize(size > 0)
     panel.classList.toggle('low', size === 0)
     panel.classList.toggle('high', size === 2)
   }
@@ -200,8 +201,11 @@ export function zalozPanel(panel, grip) {
     if (Math.abs(by) < 10) resize(size === 1 ? 0 : 1)
     else resize(size + (by < 0 ? 1 : -1))
   })
-  /** Schovaný seznam znovu ukáže, zvětšený nechá být. */
-  return { show: () => { if (size === 0) resize(1) } }
+  return {
+    /** Schovaný seznam znovu ukáže, zvětšený nechá být. */
+    show: () => { if (size === 0) resize(1) },
+    hide: () => resize(0),
+  }
 }
 
 /** Čím víc hřišť, tím světlejší plocha. */
