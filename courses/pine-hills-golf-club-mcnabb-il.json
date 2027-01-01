@@ -11,49 +11,54 @@
     4,
     4,
     3,
-    4,
+    5,
     3,
     5
   ],
   "tees": [
     {
-      "id": "black",
-      "name": "Black",
-      "par": 35,
-      "distance": 2864
-    },
-    {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2741
+      "par": 36,
+      "distance": 2906
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2564
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 2387
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2003
     }
   ],
   "strokeIndex": [
     15,
     9,
     7,
-    3,
+    1,
     13,
     17,
-    1,
+    5,
     11,
-    5
+    3
   ],
   "lat": 41.301716,
   "lon": -88.845422,
-  "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3a83163b-1678-492d-a8d5-c6eb620b31f9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://ottawapinehills.com/wp-content/uploads/sites/257/2026/05/2026-Pine-Hills-Golf-Course-Scorecard.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T18:00:00.000Z",
   "contact": {
     "web": "https://www.ottawapinehillsgolfclub.com/",
     "phone": "+1 815 434 3985"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }
