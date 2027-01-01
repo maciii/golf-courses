@@ -7,9 +7,54 @@
   "lat": 25.58975,
   "lon": 91.89802,
   "holeCount": 18,
-  "par": 70,
-  "source": "manual",
-  "attribution": "Web klubu: https://www.shillongclub.com/; adresář indických hřišť gradygolf.in (ověřeno tam 24. srpna 2026): https://gradygolf.in/where-to-play/shillong-golf-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 70,
+      "distance": 5579
+    }
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    17,
+    5,
+    11,
+    1,
+    15,
+    3,
+    7,
+    6,
+    4,
+    18,
+    12,
+    10,
+    2,
+    16,
+    14,
+    8
+  ],
   "contact": {
     "web": "https://www.shillongclub.com/",
     "phone": "+91 60096 21305",
@@ -20,23 +65,13 @@
     "notes": "Podle jiných pramenů 1878; na 18 jamek rozšířeno v roce 1924.",
     "source": "https://gradygolf.in/where-to-play/shillong-golf-club"
   },
+  "source": "manual",
+  "attribution": "Pary, stroke index a délky podle turnajové karty PGTI (Professional Golf Tour of India), turnaj od 10. 11. 2016: https://www.pgtofindia.com/tournament/282/course (ověřeno 2027-01-01); délky v yardech sečtené a převedené na metry; klub kartu po jamkách na webu nezveřejňuje; karta je z roku 2016, klub mohl hřiště mezitím upravit; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T21:30:00.000Z"
 }
