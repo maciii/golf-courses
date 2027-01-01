@@ -1,0 +1,57 @@
+{
+  "id": "strathfield-golf-club",
+  "name": "Strathfield Golf Club",
+  "club": "Strathfield Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.88241,
+  "lon": 151.06843,
+  "holeCount": 18,
+  "pars": [4, 3, 5, 4, 3, 3, 4, 5, 4, 3, 5, 4, 3, 4, 5, 3, 4, 4],
+  "women": {
+    "pars": [5, 3, 5, 4, 3, 3, 4, 5, 4, 3, 5, 4, 3, 4, 5, 3, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5640,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5056,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.strathfieldgolf.com.au/cms/",
+    "phone": "+61 2 9642 0326"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/strathfield-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

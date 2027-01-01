@@ -1,0 +1,56 @@
+{
+  "id": "batlow-golf-club",
+  "name": "Batlow Golf Club",
+  "club": "Batlow Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -35.52117,
+  "lon": 148.15638,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 4, 3, 5, 4, 4, 4, 4, 4, 3, 4, 3, 5, 4, 4, 4],
+  "women": {
+    "pars": [4, 4, 3, 4, 3, 5, 4, 4, 5, 4, 4, 3, 4, 3, 5, 4, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 5737,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5545,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "contact": {
+    "phone": "+61 2 6949 1799"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/batlow-golf-club/ (tištěný součet délek se liší od součtu jamek (red 5410 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

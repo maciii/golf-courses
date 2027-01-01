@@ -1,0 +1,57 @@
+{
+  "id": "dorrigo-golf-club",
+  "name": "Dorrigo Golf Club",
+  "club": "Dorrigo Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -30.3474,
+  "lon": 152.69795,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 3, 4, 3, 3, 4, 4, 4, 3, 4, 3, 4, 3, 3, 4, 4],
+  "women": {
+    "pars": [4, 3, 4, 3, 4, 3, 4, 5, 4, 4, 3, 4, 3, 4, 3, 3, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65,
+      "slopeRating": 104,
+      "par": 64,
+      "distance": 4657,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 104
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68,
+      "slopeRating": 117,
+      "par": 66,
+      "distance": 4443,
+      "ratings": {
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.dorrigogolfclub.com.au/cms/",
+    "phone": "+61 2 6657 2006"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/dorrigo-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "massey-park-golf-club",
+  "name": "Massey Park Golf Club",
+  "club": "Massey Park Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.85384,
+  "lon": 151.11188,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 4, 5, 3, 4, 4, 3, 4, 3, 3, 4, 3, 3, 4, 4, 4],
+  "women": {
+    "pars": [5, 3, 4, 4, 5, 3, 4, 4, 3, 4, 3, 3, 4, 3, 3, 4, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 64,
+      "slopeRating": 117,
+      "par": 66,
+      "distance": 4525,
+      "ratings": {
+        "men": {
+          "courseRating": 64,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68,
+      "slopeRating": 119,
+      "par": 68,
+      "distance": 4366,
+      "ratings": {
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 66,
+      "distance": 4310
+    }
+  ],
+  "contact": {
+    "web": "https://www.masseypark.com.au/",
+    "phone": "+61 2 9743 4113"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/massey-park-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "lucindale-golf-course",
+  "name": "Lucindale Golf Course",
+  "club": "Lucindale Golf Course",
+  "country": "AU",
+  "region": "South Australia",
+  "lat": -36.96817,
+  "lon": 140.41318,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 4, 4, 5, 4, 4, 4, 5, 4, 3, 4, 4, 4, 3, 4, 5],
+  "strokeIndex": [14, 2, 18, 16, 6, 10, 4, 8, 12, 15, 1, 5, 9, 7, 3, 17, 11, 13],
+  "women": {
+    "strokeIndex": [10, 2, 17, 6, 11, 3, 8, 14, 9, 7, 1, 18, 15, 13, 12, 16, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5942,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5275,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://lucindalecountryclub.com.au/"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://lucindalecountryclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

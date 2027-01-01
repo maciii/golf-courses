@@ -1,0 +1,69 @@
+{
+  "id": "the-australian-golf-club",
+  "name": "The Australian Golf Club",
+  "club": "The Australian Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.91763,
+  "lon": 151.21519,
+  "holeCount": 18,
+  "pars": [5, 3, 4, 3, 5, 4, 4, 4, 4, 4, 3, 4, 4, 5, 3, 4, 4, 5],
+  "women": {
+    "pars": [5, 3, 4, 3, 5, 5, 4, 4, 4, 4, 3, 4, 4, 5, 3, 5, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 76,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6667,
+      "ratings": {
+        "men": {
+          "courseRating": 76,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6274
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 6018
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 77,
+      "slopeRating": 124,
+      "par": 74,
+      "distance": 5360,
+      "ratings": {
+        "women": {
+          "courseRating": 77,
+          "slopeRating": 124
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.australiangolfclub.com",
+    "phone": "+61 2 9663 2273"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/the-australian-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

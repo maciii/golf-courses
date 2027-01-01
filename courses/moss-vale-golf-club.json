@@ -1,0 +1,57 @@
+{
+  "id": "moss-vale-golf-club",
+  "name": "Moss Vale Golf Club",
+  "club": "Moss Vale Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.5595,
+  "lon": 150.37526,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 5, 4, 3, 5, 4, 4, 4, 3, 4, 4, 4, 4, 3, 5, 4],
+  "women": {
+    "pars": [4, 3, 4, 5, 5, 3, 5, 4, 4, 4, 3, 4, 4, 4, 5, 3, 5, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5796,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 132,
+      "par": 73,
+      "distance": 5278,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 132
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.mossvalegolfclub.com.au/",
+    "phone": "+61 2 4868 1811"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/moss-vale-golf-club/ (tištěný součet délek se liší od součtu jamek (red 5275 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

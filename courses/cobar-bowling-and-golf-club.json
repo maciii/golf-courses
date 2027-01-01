@@ -1,0 +1,57 @@
+{
+  "id": "cobar-bowling-and-golf-club",
+  "name": "Cobar Bowling and Golf Club",
+  "club": "Cobar Bowling and Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -31.50605,
+  "lon": 145.83492,
+  "holeCount": 18,
+  "pars": [5, 4, 3, 5, 4, 4, 3, 3, 4, 4, 3, 4, 4, 4, 3, 5, 5, 4],
+  "women": {
+    "pars": [5, 4, 3, 5, 4, 4, 3, 3, 4, 4, 3, 4, 4, 4, 3, 5, 5, 5]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69,
+      "slopeRating": 109,
+      "par": 71,
+      "distance": 5804,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 109
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5417,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.cobarbowls.com.au/",
+    "phone": "+61 2 6836 2214"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/cobar-bowling-and-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

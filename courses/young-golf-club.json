@@ -1,0 +1,58 @@
+{
+  "id": "young-golf-club",
+  "name": "Young Golf Club",
+  "club": "Young Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.3032,
+  "lon": 148.29066,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 4, 4, 4, 3, 4, 4, 4, 4, 5, 3, 4, 4, 3, 3, 4],
+  "women": {
+    "pars": [5, 4, 4, 4, 4, 4, 3, 5, 4, 4, 4, 5, 4, 4, 4, 3, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5618,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5080,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 119
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.younggolfclub.com.au/",
+    "phone": "+61 2 6382 5816",
+    "email": "younggolfclub@gmail.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/young-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

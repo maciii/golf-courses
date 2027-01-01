@@ -1,0 +1,61 @@
+{
+  "id": "gerringong-golf-club",
+  "name": "Gerringong Golf Club",
+  "club": "Gerringong Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.76343,
+  "lon": 150.82376,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 5, 4, 5, 4, 3, 4, 4, 5, 4, 4, 3, 4, 4, 5, 3],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5674,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5439
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 5216,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 138
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.gerringonggolf.com.au/",
+    "phone": "+61 2 4234 3333",
+    "email": "proshop@gerringonggolf.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/gerringong-golf-club/ (tištěný součet délek se liší od součtu jamek (blue 5638 m, white 5403 m, red 5182 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

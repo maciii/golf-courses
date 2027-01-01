@@ -1,0 +1,50 @@
+{
+  "id": "moree-golf-club",
+  "name": "Moree Golf Club",
+  "club": "Moree Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -29.46551,
+  "lon": 149.83064,
+  "holeCount": 18,
+  "pars": [3, 4, 5, 4, 4, 4, 3, 4, 5, 4, 4, 4, 3, 4, 5, 4, 3, 5],
+  "women": {
+    "pars": [3, 4, 5, 4, 5, 4, 3, 4, 5, 4, 4, 4, 3, 4, 5, 5, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 6107
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 130,
+      "par": 74,
+      "distance": 5491,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.moreegolfclub.com.au",
+    "phone": "+61 2 6752 1405",
+    "email": "admin@moreegolfclub.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/moree-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

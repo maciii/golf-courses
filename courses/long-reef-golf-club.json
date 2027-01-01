@@ -1,0 +1,65 @@
+{
+  "id": "long-reef-golf-club",
+  "name": "Long Reef Golf Club",
+  "club": "Long Reef Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.74125,
+  "lon": 151.3093,
+  "holeCount": 18,
+  "pars": [5, 3, 4, 4, 4, 4, 3, 4, 5, 3, 4, 4, 3, 4, 5, 4, 4, 4],
+  "women": {
+    "pars": [5, 3, 4, 5, 4, 4, 3, 4, 5, 3, 4, 4, 3, 4, 5, 5, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5955,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 73,
+      "distance": 5782,
+      "ratings": {
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73,
+      "distance": 5303
+    }
+  ],
+  "contact": {
+    "web": "https://longreefgolfclub.com.au/",
+    "phone": "+61 2 9971 8113"
+  },
+  "history": {
+    "founded": 1921,
+    "source": "https://longreefgolfclub.com.au/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/long-reef-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

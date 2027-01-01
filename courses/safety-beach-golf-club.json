@@ -1,0 +1,63 @@
+{
+  "id": "safety-beach-golf-club",
+  "name": "Safety Beach Golf Club",
+  "club": "Safety Beach Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -30.09083,
+  "lon": 153.19328,
+  "holeCount": 18,
+  "pars": [4, 4, 5, 3, 4, 4, 3, 4, 3, 5, 3, 4, 5, 5, 4, 4, 4, 4],
+  "women": {
+    "pars": [4, 4, 5, 3, 4, 4, 3, 4, 3, 5, 3, 4, 5, 5, 3, 4, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5678,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5395
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 4975,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 132
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://safetybeachgolf.com.au/",
+    "phone": "+61 2 6654 2111"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/safety-beach-golf-club/ (součet parů mužů na kartě svazu je 71, jamky dávají 72; součet parů žen na kartě svazu je 72, jamky dávají 71); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

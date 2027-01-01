@@ -1,0 +1,52 @@
+{
+  "id": "euroa-golf-course",
+  "name": "Euroa Golf Course",
+  "club": "Euroa Golf Course",
+  "country": "AU",
+  "region": "Victoria",
+  "lat": -36.76793,
+  "lon": 145.56201,
+  "holeCount": 18,
+  "pars": [5, 4, 5, 4, 3, 5, 4, 3, 4, 5, 4, 3, 5, 4, 3, 4, 4, 3],
+  "strokeIndex": [18, 4, 12, 3, 9, 13, 8, 15, 6, 7, 11, 10, 16, 2, 1, 5, 14, 17],
+  "women": {
+    "strokeIndex": [14, 8, 3, 13, 16, 5, 11, 17, 6, 4, 10, 15, 2, 1, 12, 7, 9, 18]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5884,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5069,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 119
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://euroagolfclub.com/",
+    "phone": "+61 3 5795 2160"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://euroagolfclub.com/golf-course/ (odpaliště na kartě bez barvy, zapsaná jako Men a Ladies); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

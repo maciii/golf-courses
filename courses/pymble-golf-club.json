@@ -1,0 +1,75 @@
+{
+  "id": "pymble-golf-club",
+  "name": "Pymble Golf Club",
+  "club": "Pymble Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.72948,
+  "lon": 151.15214,
+  "holeCount": 18,
+  "pars": [5, 5, 3, 4, 4, 4, 5, 3, 4, 4, 3, 5, 4, 5, 3, 4, 4, 3],
+  "women": {
+    "pars": [5, 5, 3, 5, 4, 4, 5, 3, 4, 5, 3, 5, 4, 5, 3, 4, 4, 3]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6032,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5875
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75,
+      "slopeRating": 128,
+      "par": 74,
+      "distance": 5452,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5271
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5228
+    }
+  ],
+  "contact": {
+    "web": "https://www.pymblegolf.com.au",
+    "phone": "+61 2 9144 2884"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/pymble-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

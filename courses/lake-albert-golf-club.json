@@ -1,0 +1,51 @@
+{
+  "id": "lake-albert-golf-club",
+  "name": "Lake Albert Golf Club",
+  "club": "Lake Albert Golf Club",
+  "country": "AU",
+  "region": "South Australia",
+  "lat": -35.69717,
+  "lon": 139.33376,
+  "holeCount": 18,
+  "pars": [4, 5, 5, 3, 4, 3, 5, 4, 3, 5, 4, 3, 5, 3, 4, 4, 4, 4],
+  "strokeIndex": [9, 7, 1, 17, 13, 16, 2, 8, 14, 11, 3, 18, 5, 15, 6, 10, 4, 12],
+  "women": {
+    "strokeIndex": [4, 6, 2, 14, 12, 18, 8, 10, 16, 3, 11, 17, 1, 15, 7, 9, 13, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5747,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5007,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.lakealbertgolfclub.com.au/"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://www.lakealbertgolfclub.com.au/ (odpaliště na kartě bez barvy, zapsaná jako Men a Ladies); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

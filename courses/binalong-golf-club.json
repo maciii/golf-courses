@@ -1,0 +1,49 @@
+{
+  "id": "binalong-golf-club",
+  "name": "Binalong Golf Club",
+  "club": "Binalong Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.68397,
+  "lon": 148.63911,
+  "holeCount": 18,
+  "pars": [4, 4, 5, 3, 4, 4, 5, 4, 5, 5, 3, 4, 4, 4, 5, 4, 3, 4],
+  "women": {
+    "pars": [4, 4, 5, 3, 4, 3, 4, 4, 4, 4, 3, 4, 4, 3, 4, 4, 5, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 74,
+      "distance": 6522
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 4956,
+      "ratings": {
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 111
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://www.binalongclub.com.au/",
+    "phone": "+61 2 6227 4241"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/binalong-golf-club/ (součet parů mužů na kartě svazu je 70, jamky dávají 74; tištěný součet délek se liší od součtu jamek (blue 6529 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

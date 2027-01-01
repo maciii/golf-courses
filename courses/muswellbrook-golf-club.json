@@ -1,0 +1,63 @@
+{
+  "id": "muswellbrook-golf-club",
+  "name": "Muswellbrook Golf Club",
+  "club": "Muswellbrook Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -32.27679,
+  "lon": 150.9003,
+  "holeCount": 18,
+  "pars": [4, 4, 5, 4, 3, 4, 4, 3, 5, 5, 3, 4, 4, 3, 5, 4, 3, 5],
+  "women": {
+    "pars": [4, 4, 5, 4, 3, 3, 5, 3, 5, 5, 3, 4, 4, 3, 5, 4, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6066,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5924
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5167,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://muswellbrookrsl.com.au/",
+    "phone": "+61 2 6543 2128"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/muswellbrook-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

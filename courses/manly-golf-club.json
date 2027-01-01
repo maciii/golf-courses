@@ -1,0 +1,60 @@
+{
+  "id": "manly-golf-club",
+  "name": "Manly Golf Club",
+  "club": "Manly Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.78712,
+  "lon": 151.27506,
+  "holeCount": 18,
+  "pars": [4, 5, 5, 3, 4, 4, 3, 4, 4, 4, 3, 4, 4, 4, 3, 4, 5, 4],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 5885,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5593
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5221,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 131
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.manlygolf.com.au/",
+    "phone": "+61 2 9948 0256"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/manly-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

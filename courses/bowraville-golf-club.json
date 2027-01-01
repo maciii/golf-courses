@@ -1,0 +1,48 @@
+{
+  "id": "bowraville-golf-club",
+  "name": "Bowraville Golf Club",
+  "club": "Bowraville Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -30.65077,
+  "lon": 152.84811,
+  "holeCount": 18,
+  "pars": [4, 3, 3, 5, 4, 5, 4, 3, 4, 4, 4, 3, 5, 4, 5, 3, 5, 3],
+  "women": {
+    "pars": [4, 3, 3, 5, 4, 5, 4, 3, 4, 4, 3, 3, 5, 4, 5, 4, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 5362
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 4739,
+      "ratings": {
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 119
+        }
+      }
+    }
+  ],
+  "contact": {
+    "phone": "+61 2 6564 7349"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/bowraville-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

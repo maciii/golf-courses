@@ -1,0 +1,76 @@
+{
+  "id": "toukley-golf-club",
+  "name": "Toukley Golf Club",
+  "club": "Toukley Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.25069,
+  "lon": 151.55462,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 5, 4, 3, 4, 3, 4, 4, 4, 5, 3, 4, 5, 4, 3, 4],
+  "women": {
+    "pars": [5, 4, 4, 5, 4, 3, 4, 3, 5, 4, 4, 5, 3, 4, 5, 4, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6142,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 6024
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5760
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75,
+      "slopeRating": 131,
+      "par": 74,
+      "distance": 5551,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "par": 74,
+      "distance": 5079
+    }
+  ],
+  "contact": {
+    "web": "https://toukleygolfclub.com.au/",
+    "phone": "+61 2 4396 5811",
+    "email": "admin@toukleygolfclub.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/toukley-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

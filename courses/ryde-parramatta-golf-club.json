@@ -1,0 +1,63 @@
+{
+  "id": "ryde-parramatta-golf-club",
+  "name": "Ryde-Parramatta Golf Club",
+  "club": "Ryde-Parramatta Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.81115,
+  "lon": 151.07582,
+  "holeCount": 18,
+  "pars": [4, 4, 4, 3, 5, 4, 3, 4, 4, 4, 5, 3, 4, 4, 4, 4, 3, 5],
+  "women": {
+    "pars": [4, 4, 4, 3, 5, 5, 3, 4, 4, 5, 5, 3, 4, 4, 4, 4, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 6045,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5773
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75,
+      "slopeRating": 131,
+      "par": 73,
+      "distance": 5325,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 131
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://www.rydeparramatta.com.au",
+    "phone": "+61 2 9874 1204"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/ryde-parramatta-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}
