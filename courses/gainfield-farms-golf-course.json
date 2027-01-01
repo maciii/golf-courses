@@ -1,0 +1,52 @@
+{
+  "id": "gainfield-farms-golf-course",
+  "name": "Gainfield Farms Golf Course",
+  "country": "US",
+  "region": "Connecticut",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "middle",
+      "name": "middle",
+      "par": 28,
+      "distance": 1266
+    },
+    {
+      "id": "forward",
+      "name": "forward",
+      "par": 28,
+      "distance": 1100
+    }
+  ],
+  "lat": 41.476725,
+  "lon": -73.22476,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d93e7c3a-a552-477d-b222-3df5578668cf, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://gainfieldgolf.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

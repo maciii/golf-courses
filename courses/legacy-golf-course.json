@@ -1,0 +1,105 @@
+{
+  "id": "legacy-golf-course",
+  "name": "Legacy Golf Course",
+  "country": "US",
+  "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.4,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5867,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5488,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.1,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4600,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "junior",
+      "name": "Junior",
+      "par": 72,
+      "distance": 2806
+    }
+  ],
+  "lat": 44.307174,
+  "lon": -93.253028,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8d8cef4a-2bbb-4f2d-85f5-5a6a9d66d05c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.legacygolf.net/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

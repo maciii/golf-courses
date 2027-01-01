@@ -1,0 +1,84 @@
+{
+  "id": "peddie-golf-club",
+  "name": "Peddie Golf Club",
+  "country": "US",
+  "region": "New Jersey",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5741
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 73,
+      "distance": 5083
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.5,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5052,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    17,
+    1,
+    15,
+    7,
+    13,
+    9,
+    3,
+    8,
+    18,
+    2,
+    10,
+    14,
+    6,
+    16,
+    12,
+    4
+  ],
+  "lat": 40.253981,
+  "lon": -74.522664,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d6a88dc6-646a-4891-ada4-08de8b71a29a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.peddie.org/golf"
+  }
+}

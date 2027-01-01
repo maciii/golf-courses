@@ -1,0 +1,58 @@
+{
+  "id": "sassamon-trace-golf-course",
+  "name": "Sassamon Trace Golf Course",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 32,
+      "distance": 2179
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 32,
+      "distance": 1982
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 32,
+      "distance": 1595
+    }
+  ],
+  "lat": 42.266767,
+  "lon": -71.367648,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 21fca76c-5d69-489d-80f7-57c07b7c4ee0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.sassamontrace.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

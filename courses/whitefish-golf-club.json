@@ -1,0 +1,126 @@
+{
+  "id": "whitefish-golf-club",
+  "name": "Whitefish Golf club",
+  "country": "US",
+  "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.4,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5916,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5603,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5242,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 122,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    15,
+    1,
+    9,
+    17,
+    5,
+    13,
+    4,
+    12,
+    18,
+    8,
+    10,
+    14,
+    2,
+    16,
+    6
+  ],
+  "lat": 46.65735,
+  "lon": -94.235933,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste db8ff370-d975-4b2c-af24-de569f43615a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://whitefishgolf.com"
+  }
+}

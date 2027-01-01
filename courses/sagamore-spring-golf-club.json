@@ -1,0 +1,87 @@
+{
+  "id": "sagamore-spring-golf-club",
+  "name": "Sagamore Spring Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 68.6,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 5461,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.5,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 5034,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 114,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 70,
+      "distance": 4309
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 3345
+    }
+  ],
+  "lat": 42.559517,
+  "lon": -71.039811,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 806f0590-5675-437d-9095-ffa1f01871e1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.sagamoregolf.com/sagamore-spring-home",
+    "phone": "+1 781 334 3151"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

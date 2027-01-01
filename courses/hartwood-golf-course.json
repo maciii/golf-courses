@@ -1,0 +1,46 @@
+{
+  "id": "hartwood-golf-course",
+  "name": "Hartwood Golf Course",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 29,
+      "distance": 1339
+    }
+  ],
+  "lat": 45.714083,
+  "lon": -122.520409,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 135003dd-6c8c-42bd-ab48-e51adb85e7fb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://hartwoodgolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "sugar-bush-golf-course",
+  "name": "Sugar Bush Golf Course",
+  "country": "US",
+  "region": "Ohio",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.4,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 6184,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5857
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5053
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4258,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 106,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 41.298093,
+  "lon": -81.092864,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3bf53217-b288-4fa7-84c7-765c121a83fb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

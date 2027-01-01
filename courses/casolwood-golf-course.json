@@ -1,0 +1,97 @@
+{
+  "id": "casolwood-golf-course",
+  "name": "Casolwood Golf Course",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65,
+      "slopeRating": 106,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 106,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.1,
+      "slopeRating": 104,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 104,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 103,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    9,
+    15,
+    11,
+    13,
+    5,
+    7,
+    3,
+    4,
+    12,
+    14,
+    18,
+    16,
+    2,
+    10,
+    6,
+    8
+  ],
+  "lat": 43.089658,
+  "lon": -75.781695,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4a6532e3-a014-4a0d-be83-a13e9c2c2cd5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.casolwoodgc.com"
+  }
+}

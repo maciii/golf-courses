@@ -1,0 +1,110 @@
+{
+  "id": "manor-golf-course",
+  "name": "Manor Golf Course",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66.5,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 4990,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4682,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 117,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.4,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4244,
+      "ratings": {
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.2,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4244,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 40.288702,
+  "lon": -76.047496,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7514caf3-1abe-4a1b-987f-9e2f9ecd4165, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://themanorgolfclub.com",
+    "phone": "+1 610 678 9597"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "crane-meadows-golf-course",
+  "name": "Crane Meadows Golf Course",
+  "country": "US",
+  "region": "Wisconsin",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6275,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5934,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5635,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4709,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 44.884273,
+  "lon": -89.519186,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste edc6fe18-ae28-4ae6-898a-959d231bb038, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.golfcranemeadows.com/",
+    "phone": "+1 715 355 1264"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "los-alamos-golf-course",
+  "name": "Los Alamos Golf Course",
+  "country": "US",
+  "region": "New Mexico",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.1,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4743,
+      "ratings": {
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 120,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.7,
+      "slopeRating": 108,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    1,
+    17,
+    7,
+    13,
+    3,
+    5,
+    11,
+    8,
+    14,
+    10,
+    6,
+    18,
+    2,
+    4,
+    12,
+    16
+  ],
+  "lat": 35.899051,
+  "lon": -106.308234,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ee51f59e-0c18-491f-b643-7373b6f33e81, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://losalamosnm.us"
+  }
+}

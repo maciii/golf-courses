@@ -1,0 +1,91 @@
+{
+  "id": "beaver-valley-golf-club",
+  "name": "Beaver Valley Golf Club",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 72,
+      "distance": 5770
+    },
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "courseRating": 70.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5571,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 73,
+      "distance": 5086,
+      "ratings": {
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 124,
+          "par": 73
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    7,
+    15,
+    1,
+    17,
+    13,
+    9,
+    3,
+    12,
+    18,
+    2,
+    14,
+    6,
+    10,
+    8,
+    4,
+    16
+  ],
+  "lat": 40.729996,
+  "lon": -80.319438,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3e4ff0fd-6820-4ebd-9784-f90592f326aa, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.beavervalleygc.com"
+  }
+}

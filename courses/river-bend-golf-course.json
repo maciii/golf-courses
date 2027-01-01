@@ -1,0 +1,132 @@
+{
+  "id": "river-bend-golf-course",
+  "name": "River Bend Golf Course",
+  "country": "US",
+  "region": "Idaho",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.3,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 6295,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.9,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 5459,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.6,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4702,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 98,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 113,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    11,
+    5,
+    1,
+    15,
+    7,
+    3,
+    9,
+    6,
+    4,
+    14,
+    12,
+    18,
+    16,
+    8,
+    2,
+    10
+  ],
+  "lat": 43.644648,
+  "lon": -116.956216,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4823f023-0deb-4949-ba91-06eb8ddf433d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://golfriverbend.net/",
+    "phone": "+1 208 482 7169"
+  }
+}

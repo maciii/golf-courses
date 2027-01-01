@@ -1,0 +1,70 @@
+{
+  "id": "weathervane-golf-club",
+  "name": "Weathervane Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 2850
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2588
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2309
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 36,
+      "distance": 1966
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 1765
+    }
+  ],
+  "lat": 42.168537,
+  "lon": -70.931769,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 718d3416-3fd7-43d0-8ac7-3862c487dd5b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.weathervanegolfclub.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

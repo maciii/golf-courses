@@ -1,0 +1,58 @@
+{
+  "id": "candler-park-golf-course",
+  "name": "Candler Park Golf Course",
+  "country": "US",
+  "region": "Georgia",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 31,
+      "distance": 1811
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 31,
+      "distance": 1699
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 31,
+      "distance": 1580
+    }
+  ],
+  "lat": 33.769257,
+  "lon": -84.337655,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9a300ab2-68c2-42e0-9ef9-5937294a8754, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.cityofatlantagolf.com/candler-park-golf-course/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

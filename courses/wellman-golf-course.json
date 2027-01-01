@@ -1,0 +1,49 @@
+{
+  "id": "wellman-golf-course",
+  "name": "Wellman Golf Course",
+  "country": "US",
+  "region": "Iowa",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "par": 34,
+      "distance": 2371
+    },
+    {
+      "id": "womens-juniors",
+      "name": "Womens/Juniors",
+      "par": 34,
+      "distance": 2307
+    }
+  ],
+  "lat": 41.469224,
+  "lon": -91.831732,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f02ddb5b-4dfb-477d-b14a-5b25f5305c7e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

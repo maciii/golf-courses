@@ -1,0 +1,59 @@
+{
+  "id": "amherst-golf-club",
+  "name": "Amherst Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2812
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2728
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2491
+    }
+  ],
+  "lat": 42.362992,
+  "lon": -72.526627,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 14525827-690f-43e7-a9a2-569f146cf5f5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://amherstgolfclub.org/",
+    "phone": "+1 413 256 6894"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

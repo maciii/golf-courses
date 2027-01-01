@@ -1,0 +1,46 @@
+{
+  "id": "barney-road-golf-course",
+  "name": "Barney Road Golf Course",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 28,
+      "distance": 1217
+    }
+  ],
+  "lat": 42.847723,
+  "lon": -73.806564,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c75a45b8-eb9a-43d7-88c7-d34ceecf53f4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.barneyroadgolf.org"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

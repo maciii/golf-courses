@@ -1,0 +1,81 @@
+{
+  "id": "bedford-trails-golf-course",
+  "name": "Bedford Trails Golf Course",
+  "country": "US",
+  "region": "Ohio",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5797
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67,
+      "slopeRating": 115,
+      "par": 70,
+      "distance": 5555,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 115,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.3,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4721,
+      "ratings": {
+        "women": {
+          "courseRating": 65.3,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 41.079718,
+  "lon": -80.524842,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste be8c5cff-18a4-44cc-9540-61823b559b78, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.bedfordtrails.com/",
+    "phone": "+1 330 536 2234"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

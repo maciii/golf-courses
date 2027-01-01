@@ -1,0 +1,89 @@
+{
+  "id": "faribault-golf-club",
+  "name": "Faribault Golf Club",
+  "country": "US",
+  "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5895,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5717,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 126,
+      "par": 73,
+      "distance": 5000,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 126,
+          "par": 73
+        }
+      }
+    }
+  ],
+  "lat": 44.312547,
+  "lon": -93.297863,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b54a1064-13bf-48eb-8da3-a99b3e195198, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.faribaultgolf.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

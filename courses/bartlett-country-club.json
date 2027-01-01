@@ -1,0 +1,86 @@
+{
+  "id": "bartlett-country-club",
+  "name": "Bartlett Country Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5768,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 5577,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 118,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 4961
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4610
+    }
+  ],
+  "lat": 42.094306,
+  "lon": -78.416625,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8b33b560-d5d4-4128-a16e-1a511bab6280, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.bartlettcountryclub.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

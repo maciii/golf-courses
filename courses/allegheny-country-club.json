@@ -1,0 +1,113 @@
+{
+  "id": "allegheny-country-club",
+  "name": "Allegheny Country Club",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 135,
+      "par": 70,
+      "distance": 6041,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 135,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.4,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5141,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 130,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 134,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 134,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 126,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 40.561808,
+  "lon": -80.161936,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 292878a2-1a45-468e-8c1f-141f3d07226c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.alleghenycountryclub.com",
+    "phone": "+1 412 741 7500"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

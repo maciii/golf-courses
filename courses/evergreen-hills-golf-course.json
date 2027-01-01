@@ -1,0 +1,52 @@
+{
+  "id": "evergreen-hills-golf-course",
+  "name": "Evergreen Hills Golf Course",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 32,
+      "distance": 1950
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 32,
+      "distance": 1783
+    }
+  ],
+  "lat": 43.41162,
+  "lon": -76.528916,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ed127a20-3dac-46af-9e00-df879de4a89b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://evergreenhillsgolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

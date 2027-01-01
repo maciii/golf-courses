@@ -1,0 +1,63 @@
+{
+  "id": "wheatland-golf-club",
+  "name": "Wheatland Golf Club",
+  "country": "US",
+  "region": "Wyoming",
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-blue-18-hole",
+      "name": "White/Blue (18-hole)",
+      "courseRating": 67.6,
+      "slopeRating": 116,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red-gold-18-hole",
+      "name": "Red/Gold (18-hole)",
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 42.041311,
+  "lon": -104.958323,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e09baab8-7428-4f5b-8b72-d65b681c21e4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.wheatlandgolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

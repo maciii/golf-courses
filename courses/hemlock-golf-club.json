@@ -1,0 +1,99 @@
+{
+  "id": "hemlock-golf-club",
+  "name": "Hemlock Golf Club",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 70.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5860,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 68.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5500,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 64.1,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 4655,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 105,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 43.986933,
+  "lon": -86.402424,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 434cdb72-d61e-4bd8-ab7a-d61752711a29, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.hemlockgolfclub.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

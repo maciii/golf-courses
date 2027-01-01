@@ -1,0 +1,104 @@
+{
+  "id": "barracks-golf-course",
+  "name": "Barracks Golf Course",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "championship-blue",
+      "name": "Championship/Blue",
+      "courseRating": 72.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6270,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "regular-white",
+      "name": "Regular/White",
+      "courseRating": 69.7,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5625,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "women-s-red",
+      "name": "Women's/Red",
+      "courseRating": 68.7,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4579,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "senior-gold",
+      "name": "Senior/Gold",
+      "courseRating": 65.5,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4579,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 44.653921,
+  "lon": -73.450552,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 799f5b30-4d39-488e-82ec-5fbaa4155c3b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.thebarracksgolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

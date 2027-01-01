@@ -1,0 +1,47 @@
+{
+  "id": "grantsburg-golf-course",
+  "name": "Grantsburg Golf Course",
+  "country": "US",
+  "region": "Wisconsin",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 32,
+      "distance": 1768
+    }
+  ],
+  "lat": 45.774303,
+  "lon": -92.687648,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a990a072-ee2e-410a-9d53-272653e7437a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://golfgrantsburg.com/",
+    "phone": "+1 715 463 2300"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

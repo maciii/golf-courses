@@ -1,0 +1,52 @@
+{
+  "id": "storm-king-golf-club",
+  "name": "Storm King Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2879
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2673
+    }
+  ],
+  "lat": 41.428113,
+  "lon": -74.031571,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d995f602-e542-47bb-a83b-9b57a90e67fd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.stormkinggolfclub.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

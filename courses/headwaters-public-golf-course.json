@@ -1,0 +1,55 @@
+{
+  "id": "headwaters-public-golf-course",
+  "name": "Headwaters Public Golf Course",
+  "country": "US",
+  "region": "Montana",
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2877
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2704
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2381
+    }
+  ],
+  "lat": 45.894887,
+  "lon": -111.540143,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9673871f-3440-49b5-a01b-f57c5bc02950, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

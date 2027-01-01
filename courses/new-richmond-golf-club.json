@@ -1,0 +1,128 @@
+{
+  "id": "new-richmond-golf-club",
+  "name": "New Richmond Golf Club",
+  "country": "US",
+  "region": "Wisconsin",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5853,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5574,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 130,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.9,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5227,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4602,
+      "ratings": {
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    17,
+    3,
+    7,
+    1,
+    9,
+    11,
+    13,
+    5,
+    16,
+    6,
+    18,
+    2,
+    10,
+    14,
+    12,
+    4,
+    8
+  ],
+  "lat": 45.123438,
+  "lon": -92.561562,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 00214e4f-f82b-426b-818c-acad0ed0eaba, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.newpraguegolf.com",
+    "phone": "+1 715 246 6724"
+  }
+}

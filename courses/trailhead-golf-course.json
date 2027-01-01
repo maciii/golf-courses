@@ -1,0 +1,46 @@
+{
+  "id": "trailhead-golf-course",
+  "name": "Trailhead Golf Course",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    3,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 33,
+      "distance": 1895
+    }
+  ],
+  "lat": 47.663325,
+  "lon": -117.101073,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 40cd47cb-c436-4e9e-9a39-dc7b4128e8cd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.libertylakewa.gov"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

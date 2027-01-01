@@ -1,0 +1,70 @@
+{
+  "id": "needham-golf-club",
+  "name": "Needham Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2843
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 36,
+      "distance": 2837
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2708
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2640
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 36,
+      "distance": 2328
+    }
+  ],
+  "lat": 42.274019,
+  "lon": -71.216933,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste eb9f804e-cc38-4ddf-95c5-95f5a7415ec2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.needhamgolfclub.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

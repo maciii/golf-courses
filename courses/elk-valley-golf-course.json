@@ -1,0 +1,103 @@
+{
+  "id": "elk-valley-golf-course",
+  "name": "Elk Valley Golf Course",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5944,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.5,
+      "slopeRating": 104,
+      "par": 72,
+      "distance": 4631,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 104,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4463,
+      "ratings": {
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.9,
+      "slopeRating": 119,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 41.979209,
+  "lon": -80.213269,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 26233ca9-8154-4f86-9ff8-e66d250f3bbd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://elkvalleygc.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

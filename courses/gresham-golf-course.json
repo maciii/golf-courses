@@ -1,0 +1,100 @@
+{
+  "id": "gresham-golf-course",
+  "name": "Gresham Golf Course",
+  "country": "US",
+  "region": "Oregon",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.2,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5526,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.3,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 5348,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 109,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    18,
+    8,
+    14,
+    16,
+    12,
+    6,
+    4,
+    9,
+    3,
+    17,
+    1,
+    13,
+    15,
+    7,
+    5,
+    11
+  ],
+  "lat": 45.50885,
+  "lon": -122.407375,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dc71d236-ec0b-4904-8c14-631531209f3b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://greshamgolf.com",
+    "phone": "+1 503 665 3352"
+  }
+}

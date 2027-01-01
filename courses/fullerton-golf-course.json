@@ -1,0 +1,116 @@
+{
+  "id": "fullerton-golf-course",
+  "name": "Fullerton Golf Course",
+  "country": "US",
+  "region": "California",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 64.4,
+      "slopeRating": 111,
+      "par": 67,
+      "distance": 4487,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 111,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 120,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 61.1,
+      "slopeRating": 103,
+      "par": 66,
+      "distance": 3166,
+      "ratings": {
+        "men": {
+          "courseRating": 58.8,
+          "slopeRating": 97,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 61.1,
+          "slopeRating": 103,
+          "par": 66
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65.4,
+      "slopeRating": 114,
+      "par": 67,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 114,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "par": 67
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    1,
+    9,
+    13,
+    15,
+    17,
+    11,
+    5,
+    8,
+    18,
+    6,
+    12,
+    2,
+    14,
+    4,
+    10,
+    16
+  ],
+  "lat": 33.902813,
+  "lon": -117.921207,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d6450e74-c8e6-45df-8f7c-5f6e1707b039, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.fullertongc.com"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "tekoa-golf-course",
+  "name": "Tekoa Golf Course",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 35,
+      "distance": 2460
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 35,
+      "distance": 2332
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 35,
+      "distance": 2167
+    }
+  ],
+  "strokeIndex": [
+    3,
+    5,
+    1,
+    9,
+    15,
+    7,
+    11,
+    17,
+    13
+  ],
+  "lat": 47.219176,
+  "lon": -117.062158,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8040f25e-1fab-48cf-9f51-1e2fdc54f2a9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.tekoagolfcourse.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

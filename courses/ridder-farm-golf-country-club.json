@@ -1,0 +1,89 @@
+{
+  "id": "ridder-farm-golf-country-club",
+  "name": "Ridder Farm Golf Country Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.1,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 5411,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.3,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 5086,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 110,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.1,
+      "slopeRating": 107,
+      "par": 70,
+      "distance": 4446,
+      "ratings": {
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 107,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 42.063098,
+  "lon": -70.914247,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 65bc62b1-f717-41ac-af7f-7f52db034127, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.ridderfarm.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

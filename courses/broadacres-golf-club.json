@@ -1,0 +1,58 @@
+{
+  "id": "broadacres-golf-club",
+  "name": "Broadacres Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2869
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2786
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2399
+    }
+  ],
+  "lat": 41.05083,
+  "lon": -73.966739,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 39dfed42-e375-466d-ae5d-ad35e6bc7b96, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.broadacresgolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

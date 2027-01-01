@@ -1,0 +1,88 @@
+{
+  "id": "capitol-city-golf-club",
+  "name": "Capitol City Golf Club",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.6,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6015,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5667,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72,
+      "slopeRating": 124,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 46.992462,
+  "lon": -122.815703,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c904b757-f451-4d33-912b-21dacac8e048, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.golfcapitolcity.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

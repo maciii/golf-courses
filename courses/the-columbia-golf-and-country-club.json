@@ -1,0 +1,52 @@
+{
+  "id": "the-columbia-golf-and-country-club",
+  "name": "The Columbia Golf and Country Club",
+  "country": "US",
+  "region": "Mississippi",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2866
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2498
+    }
+  ],
+  "lat": 31.26581,
+  "lon": -89.830332,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2962e566-8449-4dcc-964e-020108a308d5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.thecolumbiagolfclub.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

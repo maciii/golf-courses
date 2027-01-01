@@ -1,0 +1,140 @@
+{
+  "id": "charleston-municipal-golf-course",
+  "name": "Charleston Municipal Golf Course",
+  "country": "US",
+  "region": "South Carolina",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6003,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5569,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.2,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4906,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.9,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4193,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 61.6,
+      "slopeRating": 105,
+      "par": 68,
+      "distance": 3283,
+      "ratings": {
+        "women": {
+          "courseRating": 61.6,
+          "slopeRating": 105,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "carolin",
+      "name": "Carolin",
+      "par": 72,
+      "distance": 2501
+    }
+  ],
+  "lat": 32.754446,
+  "lon": -79.99606,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste efe0ef29-379c-4f2f-9e1e-42b0d0e18bf0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.charleston-sc.gov/644/Golf"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

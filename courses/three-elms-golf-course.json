@@ -1,0 +1,59 @@
+{
+  "id": "three-elms-golf-course",
+  "name": "Three Elms Golf Course",
+  "country": "US",
+  "region": "Iowa",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2725
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2505
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2291
+    }
+  ],
+  "lat": 42.452521,
+  "lon": -91.872591,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d7cae0e0-900d-4e4a-90f1-2d9f2127660c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.threeelmsgolf.com/",
+    "phone": "+1 319 334 4235"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

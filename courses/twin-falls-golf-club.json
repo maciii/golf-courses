@@ -1,0 +1,47 @@
+{
+  "id": "twin-falls-golf-club",
+  "name": "Twin Falls Golf Club",
+  "country": "US",
+  "region": "Idaho",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 34,
+      "distance": 2079
+    }
+  ],
+  "lat": 42.557036,
+  "lon": -114.494289,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2e87af00-30ce-49e5-8959-e917decb5dd0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://twinfallsgc.com/",
+    "phone": "+1 208 733 3326"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

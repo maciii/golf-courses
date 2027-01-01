@@ -1,0 +1,110 @@
+{
+  "id": "blissful-meadows-golf-club",
+  "name": "Blissful Meadows Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6126,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.3,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5678,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.3,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5272,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4631,
+      "ratings": {
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 42.030993,
+  "lon": -71.678904,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3d99af92-b264-4271-8cb1-2e86672eea34, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.blissfulmeadows.com",
+    "phone": "+1 508 278 6110"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

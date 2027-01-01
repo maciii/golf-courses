@@ -1,0 +1,92 @@
+{
+  "id": "captains-golf-course-starboard",
+  "name": "Captains Golf Course Starboard",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6196,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5667,
+      "ratings": {
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5334,
+      "ratings": {
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4900
+    }
+  ],
+  "lat": 41.732306,
+  "lon": -70.015905,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b66dfebd-cadb-486d-ad16-f8dd7f2e1e32, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.captainsgolfcourse.com/",
+    "phone": "+1 508 896 1716"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

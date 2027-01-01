@@ -1,0 +1,118 @@
+{
+  "id": "berwick-golf-club",
+  "name": "Berwick Golf Club",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    5,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5915,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5668,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.7,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4680,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 111,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.4,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4534,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    14,
+    10,
+    2,
+    4,
+    18,
+    12,
+    6,
+    9,
+    7,
+    5,
+    1,
+    11,
+    13,
+    3,
+    15,
+    17
+  ],
+  "lat": 41.06554,
+  "lon": -76.262596,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 63de4eb1-000b-4941-845e-bd8dd187e7e2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://berwickgolfclub.com",
+    "phone": "+1 570 752 6691"
+  }
+}

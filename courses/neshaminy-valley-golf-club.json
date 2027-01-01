@@ -1,0 +1,78 @@
+{
+  "id": "neshaminy-valley-golf-club",
+  "name": "Neshaminy Valley Golf Club",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.7,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 5499,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 118,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 70,
+      "distance": 5060
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4341,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 108,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 40.238631,
+  "lon": -75.070001,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9ddbf919-b561-40a5-96e1-b97ccd360908, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.neshaminygolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

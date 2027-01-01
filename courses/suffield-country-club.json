@@ -1,0 +1,67 @@
+{
+  "id": "suffield-country-club",
+  "name": "Suffield Country Club",
+  "country": "US",
+  "region": "Connecticut",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "middle-18-hole",
+      "name": "Middle (18-hole)",
+      "courseRating": 69.9,
+      "slopeRating": 117,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward-18-hole",
+      "name": "Forward (18-hole)",
+      "par": 74,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 122,
+          "par": 74
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    3,
+    5,
+    11,
+    17,
+    1,
+    9,
+    15
+  ],
+  "lat": 41.992865,
+  "lon": -72.653327,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 98aae370-b512-47b0-add7-f2d02ee36dcb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://suffieldcc.com/"
+  }
+}

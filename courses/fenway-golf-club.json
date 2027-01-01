@@ -1,0 +1,111 @@
+{
+  "id": "fenway-golf-club",
+  "name": "Fenway Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 140,
+      "par": 70,
+      "distance": 6132,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 140,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 138,
+      "par": 70,
+      "distance": 5955,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 138,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71,
+      "slopeRating": 136,
+      "par": 70,
+      "distance": 5697,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 136,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "tillie",
+      "name": "Tillie",
+      "par": 70,
+      "distance": 5374
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5111,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 40.99883,
+  "lon": -73.768911,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ae8a3ecf-6999-4c4d-9bcb-4c4d29f16f0f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.fenwaygolfclub.com",
+    "phone": "+1 914 723 6000"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "the-wizard-golf-course",
+  "name": "The Wizard Golf Course",
+  "country": "US",
+  "region": "South Carolina",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 6146,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 69.3,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5613,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "courseRating": 66.3,
+      "slopeRating": 108,
+      "par": 71,
+      "distance": 5072,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 108,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 71,
+      "distance": 4546,
+      "ratings": {
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    7,
+    17,
+    9,
+    13,
+    3,
+    5,
+    11,
+    14,
+    4,
+    18,
+    10,
+    2,
+    12,
+    6,
+    16,
+    8
+  ],
+  "lat": 33.773514,
+  "lon": -78.963736,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b611340c-703a-4f6f-9b28-47838f5fb57e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.mysticalgolf.com/the-wizard/",
+    "phone": "+1 843 251 4050"
+  }
+}

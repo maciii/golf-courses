@@ -1,0 +1,58 @@
+{
+  "id": "pakachoag-golf-course",
+  "name": "Pakachoag Golf Course",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2976
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2840
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2273
+    }
+  ],
+  "lat": 42.219522,
+  "lon": -71.811328,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste cb9e5ae3-107c-4ed1-9646-d4b28f60d982, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://pakachoaggolfcourse.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

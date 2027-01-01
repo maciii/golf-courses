@@ -1,0 +1,86 @@
+{
+  "id": "rancho-sierra-golf-course",
+  "name": "Rancho Sierra Golf Course",
+  "country": "US",
+  "region": "California",
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red-18-hole",
+      "name": "Red (18-hole)",
+      "par": 35,
+      "distance": 2639
+    },
+    {
+      "id": "blue-18-hole",
+      "name": "Blue (18-hole)",
+      "courseRating": 63.8,
+      "slopeRating": 105,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 105,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white-18-hole",
+      "name": "White (18-hole)",
+      "courseRating": 63,
+      "slopeRating": 101,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63,
+          "slopeRating": 101,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 118,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    12,
+    2,
+    14,
+    18,
+    16,
+    8,
+    10,
+    4,
+    6
+  ],
+  "lat": 34.742106,
+  "lon": -118.025596,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b99d8aae-0bd7-4a1c-baf8-6545d6fb513c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.ranchosierragolf.com/",
+    "phone": "+1 661 946 1080"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "woodland-golf-club",
+  "name": "Woodland Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.9,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6146,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5872
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5138
+    }
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    13,
+    17,
+    7,
+    3,
+    9,
+    1,
+    11,
+    2,
+    4,
+    12,
+    18,
+    6,
+    10,
+    16,
+    8,
+    14
+  ],
+  "lat": 42.334405,
+  "lon": -71.247794,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 611f87e8-2185-432c-a068-3b8d749d6c9c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://woodlandgolfclub.com/",
+    "phone": "+1 617 527 1900"
+  }
+}

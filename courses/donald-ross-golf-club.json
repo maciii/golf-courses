@@ -1,0 +1,65 @@
+{
+  "id": "donald-ross-golf-club",
+  "name": "Donald Ross Golf Club",
+  "country": "US",
+  "region": "Indiana",
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 3175
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2921
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 36,
+      "distance": 2612
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 36,
+      "distance": 2376
+    }
+  ],
+  "lat": 41.020525,
+  "lon": -85.139055,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 47eb5a5f-1458-47d2-a792-ea445dec944c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.donaldrossgolfclub.com/",
+    "phone": "+1 260 745 7093"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

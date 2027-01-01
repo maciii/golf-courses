@@ -1,0 +1,105 @@
+{
+  "id": "rio-mimbres-country-club",
+  "name": "Rio Mimbres Country Club",
+  "country": "US",
+  "region": "New Mexico",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 6125,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5575,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5133,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4687,
+      "ratings": {
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 32.26259,
+  "lon": -107.729856,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4408bc66-e7a4-413c-bbd1-a5c2bfc1278f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://riomimbres.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

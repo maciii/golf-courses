@@ -1,0 +1,77 @@
+{
+  "id": "hersheys-mill-golf-club",
+  "name": "Hersheys Mill Golf Club",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "championship",
+      "courseRating": 73.2,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6128,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "middle",
+      "par": 72,
+      "distance": 5753
+    },
+    {
+      "id": "forward",
+      "name": "forward",
+      "par": 72,
+      "distance": 5152
+    },
+    {
+      "id": "other",
+      "name": "other",
+      "par": 72,
+      "distance": 5072
+    }
+  ],
+  "lat": 40.00647,
+  "lon": -75.559484,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 47771c54-9ac9-4267-ba29-2f3ad7b9ba4b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.hersheysmillgolfclub.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

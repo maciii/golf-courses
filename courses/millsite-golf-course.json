@@ -1,0 +1,106 @@
+{
+  "id": "millsite-golf-course",
+  "name": "Millsite Golf Course",
+  "country": "US",
+  "region": "Utah",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    5,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5780,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 5154,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 111,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.3,
+      "slopeRating": 105,
+      "par": 71,
+      "ratings": {
+        "women": {
+          "courseRating": 63.3,
+          "slopeRating": 105,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    1,
+    15,
+    17,
+    7,
+    5,
+    11,
+    9,
+    14,
+    8,
+    18,
+    16,
+    2,
+    6,
+    12,
+    4,
+    10
+  ],
+  "lat": 39.091816,
+  "lon": -111.18633,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a6088c77-725a-44de-a458-b227f2c0ee8f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.millsitegolfcourse.com"
+  }
+}

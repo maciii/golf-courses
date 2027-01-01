@@ -1,0 +1,86 @@
+{
+  "id": "fendrich-golf-course",
+  "name": "Fendrich Golf Course",
+  "country": "US",
+  "region": "Indiana",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.1,
+      "slopeRating": 106,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 106,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 109,
+      "par": 70,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 109,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    17,
+    1,
+    11,
+    5,
+    3,
+    9,
+    7,
+    4,
+    14,
+    10,
+    6,
+    2,
+    16,
+    8,
+    18,
+    12
+  ],
+  "lat": 38.002476,
+  "lon": -87.532714,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d8fabc97-c4f1-4e05-b445-592e4027a516, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.fendrichgolfcourse.org/",
+    "phone": "+1 812 435 6070"
+  }
+}
