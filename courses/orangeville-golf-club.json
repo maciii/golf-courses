@@ -1,0 +1,81 @@
+{
+  "id": "orangeville-golf-club",
+  "name": "Orangeville Golf Club",
+  "country": "CA",
+  "region": "Ontario",
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    6,
+    9,
+    4,
+    8,
+    2,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.8,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 5097,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 113,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 122,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.8,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4557,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 103,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 114,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "lat": 43.895571,
+  "lon": -80.062043,
+  "source": "manual",
+  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/orangeville-golf-club-en/ (overeno 2027-01-01); delky prevedeny z yardu; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek, stroke index je poradi jamek prvniho kola; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "contact": {
+    "web": "http://www.golforangeville.ca/"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "smoky-lake-golf-club",
+  "name": "Smoky Lake Golf Club",
+  "country": "CA",
+  "region": "Alberta",
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    9,
+    6,
+    3,
+    5,
+    7,
+    8,
+    1,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.5,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6000,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 129,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5635,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 138,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.3,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5170,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 124,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "lat": 54.1259,
+  "lon": -112.4875,
+  "source": "manual",
+  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/smoky-lake-town-country-golf-club-en/ (overeno 2027-01-01); delky prevedeny z yardu; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek, stroke index je poradi jamek prvniho kola; poloha podle svazu, v OpenStreetMap neoverena",
+  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "contact": {
+    "web": "http://smokylakegolf.org/",
+    "phone": "+1 780 656 2121"
+  },
+  "gaps": {
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "svaz uvadi neuplne nebo nemozne delky"
+    }
+  }
+}
