@@ -7,27 +7,47 @@
   "lat": 33.28776,
   "lon": 126.40679,
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
   "tees": [
     {
       "id": "back",
       "name": "Back",
       "courseRating": 75.8,
       "slopeRating": 143,
+      "par": 72,
       "distance": 6513,
       "ratings": {
         "men": {
           "courseRating": 75.8,
           "slopeRating": 143
         }
-      },
-      "par": 72
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
       "courseRating": 70.0,
       "slopeRating": 135,
+      "par": 72,
       "distance": 5507,
       "ratings": {
         "men": {
@@ -38,22 +58,21 @@
           "courseRating": 75.4,
           "slopeRating": 136
         }
-      },
-      "par": 72
+      }
     },
     {
       "id": "lady",
       "name": "Lady",
       "courseRating": 71.7,
       "slopeRating": 129,
+      "par": 72,
       "distance": 4961,
       "ratings": {
         "women": {
           "courseRating": 71.7,
           "slopeRating": 129
         }
-      },
-      "par": 72
+      }
     }
   ],
   "contact": {
@@ -61,16 +80,12 @@
     "phone": "+82 64-731-2000"
   },
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 롯데스카이힐 제주CC; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary: web klubu https://www.lotteskyhill.com/ (2027-01-01); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 롯데스카이힐 제주CC; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "robots-blocked"
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }

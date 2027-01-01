@@ -7,26 +7,361 @@
   "lat": 35.25404,
   "lon": 128.8084,
   "holeCount": 27,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    6,
+    7,
+    8,
+    4,
+    3,
+    9,
+    2,
+    1,
+    4,
+    8,
+    3,
+    9,
+    6,
+    5,
+    2,
+    7,
+    1,
+    4,
+    5,
+    2,
+    6,
+    7,
+    8,
+    9,
+    3,
+    1
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "star",
+      "name": "Star",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        6,
+        7,
+        8,
+        4,
+        3,
+        9,
+        2,
+        1
+      ],
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "courseRating": 37.9,
+          "slopeRating": 143,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 37.9,
+              "slopeRating": 143
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.7,
+          "slopeRating": 138,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.7,
+              "slopeRating": 138
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.5,
+          "slopeRating": 136,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.5,
+              "slopeRating": 136
+            },
+            "women": {
+              "courseRating": 38.7,
+              "slopeRating": 142
+            }
+          }
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "courseRating": 34.0,
+          "slopeRating": 126,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 34.0,
+              "slopeRating": 126
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.8,
+          "slopeRating": 131,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.8,
+              "slopeRating": 131
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
+      "holeCount": 9,
+      "strokeIndex": [
+        4,
+        8,
+        3,
+        9,
+        6,
+        5,
+        2,
+        7,
+        1
+      ],
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "courseRating": 37.3,
+          "slopeRating": 136,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 37.3,
+              "slopeRating": 136
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.1,
+          "slopeRating": 131,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.1,
+              "slopeRating": 131
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.2,
+          "slopeRating": 130,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.2,
+              "slopeRating": 130
+            },
+            "women": {
+              "courseRating": 38.4,
+              "slopeRating": 137
+            }
+          }
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "courseRating": 32.9,
+          "slopeRating": 119,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 32.9,
+              "slopeRating": 119
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.1,
+          "slopeRating": 126,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 36.1,
+              "slopeRating": 126
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "holeCount": 9,
+      "strokeIndex": [
+        4,
+        5,
+        2,
+        6,
+        7,
+        8,
+        9,
+        3,
+        1
+      ],
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "courseRating": 38.5,
+          "slopeRating": 144,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 38.5,
+              "slopeRating": 144
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 37.1,
+          "slopeRating": 142,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 37.1,
+              "slopeRating": 142
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.7,
+          "slopeRating": 142,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.7,
+              "slopeRating": 142
+            },
+            "women": {
+              "courseRating": 39.0,
+              "slopeRating": 144
+            }
+          }
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "courseRating": 34.1,
+          "slopeRating": 132,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 34.1,
+              "slopeRating": 132
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 36.3,
+          "slopeRating": 134,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 36.3,
+              "slopeRating": 134
+            }
+          }
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.jeongsancc.co.kr/main/",
     "phone": "+82 55-338-8300"
   },
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); devitky: Star, Sun, Moon; mistni nazev: 정산; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a stroke index: web klubu https://www.jeongsancc.co.kr/main/ (2027-01-01); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 정산; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
+    "distance": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "normy kombinaci devitek jsou v databazi KGA, zapisou se s pary"
+      "reason": "not-published",
+      "note": "delky jen za 18 jamek"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }

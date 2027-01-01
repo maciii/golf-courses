@@ -7,49 +7,68 @@
   "lat": 37.33233,
   "lon": 127.72808,
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
       "courseRating": 72.6,
       "slopeRating": 135,
+      "par": 72,
       "distance": 6254,
       "ratings": {
         "men": {
           "courseRating": 72.6,
           "slopeRating": 135
         }
-      },
-      "par": 72
+      }
     },
     {
       "id": "white",
       "name": "White",
       "courseRating": 71.0,
       "slopeRating": 131,
+      "par": 72,
       "distance": 5922,
       "ratings": {
         "men": {
           "courseRating": 71.0,
           "slopeRating": 131
         }
-      },
-      "par": 72
+      }
     },
     {
       "id": "lady",
       "name": "Lady",
       "courseRating": 73.9,
       "slopeRating": 131,
+      "par": 72,
       "distance": 5492,
       "ratings": {
         "women": {
           "courseRating": 73.9,
           "slopeRating": 131
         }
-      },
-      "par": 72
+      }
     }
   ],
   "contact": {
@@ -57,16 +76,12 @@
     "phone": "+82 31-880-8800"
   },
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 스카이밸리; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary: web klubu https://www.skyvalley.co.kr/skyvalley (2027-01-01); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 스카이밸리; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }
