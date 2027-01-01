@@ -24,6 +24,26 @@
     4,
     4
   ],
+  "strokeIndex": [
+    5,
+    13,
+    1,
+    17,
+    7,
+    11,
+    9,
+    15,
+    3,
+    12,
+    14,
+    6,
+    18,
+    10,
+    16,
+    2,
+    8,
+    4
+  ],
   "tees": [
     {
       "id": "white",
@@ -42,25 +62,29 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 69.5,
-      "slopeRating": 124,
+      "courseRating": 70.4,
+      "slopeRating": 138,
       "par": 70,
       "distance": 5431,
       "ratings": {
         "men": {
-          "courseRating": 69.5,
-          "slopeRating": 124
+          "courseRating": 70.4,
+          "slopeRating": 138
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.8,
-      "slopeRating": 137,
+      "courseRating": 69.3,
+      "slopeRating": 134,
       "par": 70,
       "distance": 5208,
       "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 134
+        },
         "women": {
           "courseRating": 74.8,
           "slopeRating": 137
@@ -75,6 +99,10 @@
       "par": 70,
       "distance": 4538,
       "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 122
+        },
         "women": {
           "courseRating": 70.3,
           "slopeRating": 131
@@ -83,8 +111,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Birdiebook klubu s normami: https://pfaff-interaktiv.de/BB-Hofgut-Georgenthal/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Birdiebook klubu s normami: https://pfaff-interaktiv.de/BB-Hofgut-Georgenthal/ (overeno 2027-01-01); stroke index a normy muzu zlute, modre a cervene: kalkulacka handicapu klubu na PC Caddie (klub 0496670, https://www.pccaddie.net) cteno 2027-01-01; birdiebook ma u zlutych 69,5/124; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T14:30:00.000Z",
   "lat": 50.18393,
   "lon": 8.14964,
   "region": "Hessen",
@@ -92,12 +120,5 @@
     "web": "https://www.hofgut-georgenthal.de",
     "phone": "+49 6128943410",
     "email": "golfclub@hofgut-georgenthal.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "klub uvadi index 7 u jamek 1 i 5, index 5 chybi"
-    }
   }
 }
