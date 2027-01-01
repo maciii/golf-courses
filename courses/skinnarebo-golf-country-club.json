@@ -48,31 +48,75 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.4,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 6025
+      "distance": 6025,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.5,
+      "slopeRating": 130,
       "par": 71,
-      "distance": 5704
+      "distance": 5704,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.7,
+      "slopeRating": 117,
       "par": 71,
-      "distance": 5058
+      "distance": 5058,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 4920
+      "distance": 4920,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/skinnarebo-golf-country-club; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi; u jamky 16 ma OpenStreetMap par 3 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/skinnarebo-golf-country-club; normy: https://skinnarebo.se/index.php/spela-golf (hodnoceni 2024-09-13, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi; u jamky 16 ma OpenStreetMap par 3 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 57.7098479,
   "lon": 14.0446944,
   "region": "Jönköping",
@@ -80,12 +124,5 @@
     "web": "https://www.skinnarebo.se",
     "phone": "+46 36 36 29 32",
     "email": "info@skinnarebogcc.golf.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

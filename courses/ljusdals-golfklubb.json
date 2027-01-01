@@ -48,31 +48,71 @@
     {
       "id": "tee-59",
       "name": "Tee 59",
+      "courseRating": 71.6,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5893
+      "distance": 5893,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "tee-56",
       "name": "Tee 56",
+      "courseRating": 70.3,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5638
+      "distance": 5638,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "tee-49",
       "name": "Tee 49",
+      "courseRating": 67.0,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 4971
+      "distance": 4971,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "tee-44",
       "name": "Tee 44",
+      "courseRating": 69.0,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 4422
+      "distance": 4422,
+      "ratings": {
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ljusdals-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ljusdals-golfklubb; normy: https://www.golfiljusdal.nu/banan/slope/ (hodnoceni 2019-08-07, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 61.8144503,
   "lon": 16.1252984,
   "region": "Gävleborg",
@@ -80,12 +120,5 @@
     "web": "https://www.golfiljusdal.nu",
     "phone": "+46 651 168 83",
     "email": "kansli@golfiljusdal.nu"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

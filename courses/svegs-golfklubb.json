@@ -30,21 +30,45 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.4,
+      "slopeRating": 134,
       "par": 72,
       "distance": 5630,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.5,
+      "slopeRating": 124,
       "par": 72,
       "distance": 4422,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/svegs-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; delky druheho kola se mirne lisi, ulozene je prvni kolo; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/svegs-golfklubb; normy: https://www.svegsgk.se/banan/slope/ (hodnoceni 2021-08-10, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; delky druheho kola se mirne lisi, ulozene je prvni kolo; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 62.0245157,
   "lon": 14.4647381,
   "region": "Jämtland",
@@ -52,12 +76,5 @@
     "web": "https://www.svegsgk.se",
     "phone": "+46 680 121 00",
     "email": "info@svegsgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }
