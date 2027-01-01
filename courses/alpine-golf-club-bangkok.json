@@ -1,0 +1,77 @@
+{
+  "id": "alpine-golf-club-bangkok",
+  "name": "Alpine Golf Club",
+  "club": "Alpine Golf Club",
+  "country": "TH",
+  "region": "Pathum Thani",
+  "lat": 14.1084,
+  "lon": 100.7155,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 4, 5, 3, 5, 4, 4, 4, 4, 3, 4, 5, 3, 4, 5, 4],
+  "strokeIndex": [17, 3, 13, 15, 5, 7, 9, 1, 11, 2, 6, 14, 16, 8, 12, 18, 4, 10],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.8,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6492,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6021
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5530,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4779,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.alpinegolfclub.com/",
+    "phone": "+66 2 577 3333",
+    "email": "alpine@alpinegolfclub.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "norma chybí u části odpališť"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://www.alpinegolfclub.com/golf-course; normy Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/alpine-golf-club/ (odhadované hodnoty svazu vynechány); overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
