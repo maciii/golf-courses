@@ -33,9 +33,12 @@
       "ratings": {
         "men": {
           "courseRating": 68.9,
-          "slopeRating": 119
+          "slopeRating": 119,
+          "par": 69
         }
-      }
+      },
+      "distance": 5382,
+      "par": 69
     },
     {
       "id": "yellow",
@@ -45,9 +48,12 @@
       "ratings": {
         "men": {
           "courseRating": 67.5,
-          "slopeRating": 117
+          "slopeRating": 117,
+          "par": 69
         }
-      }
+      },
+      "distance": 5084,
+      "par": 69
     },
     {
       "id": "red",
@@ -57,18 +63,22 @@
       "ratings": {
         "men": {
           "courseRating": 65.5,
-          "slopeRating": 116
+          "slopeRating": 116,
+          "par": 71
         },
         "women": {
           "courseRating": 70.5,
-          "slopeRating": 121
+          "slopeRating": 121,
+          "par": 71
         }
-      }
+      },
+      "distance": 4679,
+      "par": 71
     }
   ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par souhlasi s adresarem Golfshake; jamka 7 ma v mape par 6, zapsan je par 5, se kterym celkovy par souhlasi; normy: https://hawardengolfclub.co.uk/hawarden-course-rating/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:27:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100539, trat Hawarden), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; normy: https://hawardengolfclub.co.uk/hawarden-course-rating/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 53.1798,
   "lon": -3.0362,
   "region": "Flintshire",
@@ -76,14 +86,66 @@
     "web": "https://www.hawardengolfclub.co.uk",
     "phone": "+44 1244 531447"
   },
-  "gaps": {
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    11,
+    13,
+    7,
+    3,
+    17,
+    1,
+    15,
+    5,
+    9,
+    2,
+    16,
+    12,
+    8,
+    18,
+    6,
+    10,
+    4,
+    14
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      4,
+      3,
+      5,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3
+    ],
+    "strokeIndex": [
+      7,
+      15,
+      5,
+      11,
+      17,
+      13,
+      9,
+      3,
+      1,
+      10,
+      14,
+      2,
+      4,
+      18,
+      8,
+      6,
+      12,
+      16
+    ]
   }
 }

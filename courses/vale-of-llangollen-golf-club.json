@@ -55,7 +55,8 @@
           "courseRating": 72.6,
           "slopeRating": 123
         }
-      }
+      },
+      "distance": 6140
     },
     {
       "id": "white",
@@ -68,6 +69,11 @@
         "men": {
           "courseRating": 72.6,
           "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 133,
           "par": 72
         }
       }
@@ -107,7 +113,8 @@
           "slopeRating": 125,
           "par": 74
         }
-      }
+      },
+      "distance": 5316
     }
   ],
   "women": {
@@ -153,8 +160,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.vlgc.co.uk/wp-content/uploads/sites/8462/2024/09/new-scorecard-2024.jpg; karta 2024; delky modrych klub neuvadi; cervene maji na jamce 18 dve varianty (celkem 5784 nebo 5814 yardu) a karta neurcuje, ktera patri k norme, delka je proto prazdna; pary a stroke index zen jsou ze sloupce cervenych odpalist (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.vlgc.co.uk/wp-content/uploads/sites/8462/2024/09/new-scorecard-2024.jpg; karta 2024; delky modrych klub neuvadi; cervene maji na jamce 18 dve varianty (celkem 5784 nebo 5814 yardu) a karta neurcuje, ktera patri k norme, delka je proto prazdna; pary a stroke index zen jsou ze sloupce cervenych odpalist (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101400), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 52.96864,
   "lon": -3.13422,
   "region": "Denbighshire",
@@ -166,12 +173,5 @@
   "history": {
     "founded": 1908,
     "source": "https://www.vlgc.co.uk/"
-  },
-  "gaps": {
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "modré klub neuvádí, červené mají na kartě dvě varianty jamky 18"
-    }
   }
 }
