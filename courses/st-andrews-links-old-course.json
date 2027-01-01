@@ -25,32 +25,126 @@
     4,
     4
   ],
+  "strokeIndex": [
+    10,
+    6,
+    16,
+    8,
+    2,
+    12,
+    4,
+    14,
+    18,
+    15,
+    7,
+    3,
+    11,
+    1,
+    9,
+    13,
+    5,
+    17
+  ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 6099
+      "distance": 6099,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5811,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.2,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5527,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 140,
+          "par": 76
+        }
+      }
     }
   ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      4,
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      5,
+      5,
+      4,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      12,
+      14,
+      8,
+      6,
+      2,
+      10,
+      4,
+      18,
+      16,
+      13,
+      17,
+      3,
+      11,
+      1,
+      5,
+      9,
+      7,
+      15
+    ]
+  },
   "lat": 56.35253,
   "lon": -2.81693,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); soucet paru 72 souhlasi s celkovym parem klubu; karty klubu se zatim nepodarilo precist cele; celkova delka a par z webu klubu: https://standrews.com/golf/courses (2027-01-01), barvu odpalist stranka neuvadi; delky prepocteny z yardu.",
-  "updatedAt": "2027-01-01T01:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://standrews.com/golf/courses/old-course (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); karta klubu z roku 2026, platnost norem neuvadi; normy zen z cernych a modrych karta neuvadi; jamka 18 je na karte z modrych delsi nez z cernych",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.standrews.com/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karty klub na webu ma, zatim se je nepodarilo precist cele"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karty klub na webu ma, zatim se je nepodarilo precist cele"
-    }
   }
 }

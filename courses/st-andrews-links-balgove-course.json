@@ -16,32 +16,46 @@
     3,
     3
   ],
+  "strokeIndex": [
+    2,
+    3,
+    8,
+    4,
+    5,
+    1,
+    9,
+    6,
+    7
+  ],
   "tees": [
     {
       "id": "standard",
       "name": "Standard",
-      "par": 30,
-      "distance": 1364
+      "courseRating": 57.0,
+      "slopeRating": 79,
+      "par": 60,
+      "distance": 2729,
+      "ratings": {
+        "men": {
+          "courseRating": 57.0,
+          "slopeRating": 79,
+          "par": 60
+        },
+        "women": {
+          "courseRating": 57.6,
+          "slopeRating": 80,
+          "par": 60
+        }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 56.34842,
   "lon": -2.8209,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); soucet paru 30 souhlasi s celkovym parem klubu; karty klubu se zatim nepodarilo precist cele; celkova delka a par z webu klubu: https://standrews.com/golf/courses (2027-01-01), barvu odpalist stranka neuvadi; delky prepocteny z yardu.",
-  "updatedAt": "2027-01-01T01:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://standrews.com/golf/courses/balgove-course (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); karta klubu z roku 2024; barvu odpalist neuvadi; normy, par a delka odpaliste jsou za dve kola; stroke index je poradi lichych cisel prvniho kola z karty",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.standrews.com/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karty klub na webu ma, zatim se je nepodarilo precist cele"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karty klub na webu ma, zatim se je nepodarilo precist cele"
-    }
   }
 }
