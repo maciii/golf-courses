@@ -24,17 +24,123 @@
     4,
     5
   ],
+  "strokeIndex": [
+    11,
+    5,
+    3,
+    15,
+    17,
+    7,
+    13,
+    9,
+    1,
+    8,
+    14,
+    16,
+    4,
+    12,
+    18,
+    6,
+    10,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      7,
+      9,
+      17,
+      15,
+      13,
+      3,
+      11,
+      1,
+      10,
+      16,
+      2,
+      6,
+      12,
+      18,
+      14,
+      8,
+      4
+    ]
+  },
   "tees": [
     {
       "id": "championship",
       "name": "Championship",
       "par": 72,
-      "distance": 6866
+      "distance": 6866,
+      "courseRating": 76.4,
+      "slopeRating": 137,
+      "ratings": {
+        "men": {
+          "courseRating": 76.4,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.1,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5948,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.1,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5358,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.4,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4682,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.adaremanor.com/golf/our-course/; delky prevedeny z yardu; z popisu jamek, jedna sada delek z mistrovskych odpalist (soucet 7509 yardu sedi s webem); stroke index, CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.adaremanor.com/golf/our-course/; delky prevedeny z yardu; z popisu jamek, jedna sada delek z mistrovskych odpalist (soucet 7509 yardu sedi s webem); stroke index, CR a SR klub neuvadi (overeno 2026-12-31); stroke index, normy a odpaliste White, Green a Red doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30233, trat Adare), 2027-01-01; norma Championship je norma odpaliste Gold svazu (7458 yardu); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "lat": 52.5585,
   "lon": -8.774,
   "region": "Limerick",
@@ -46,15 +152,5 @@
     "architect": "Tom Fazio",
     "notes": "Prestavba 2016 az 2017",
     "source": "https://www.adaremanor.com/golf/our-course/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
