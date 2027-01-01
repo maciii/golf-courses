@@ -82,6 +82,11 @@
         "men": {
           "courseRating": 72.3,
           "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 146,
+          "par": 77
         }
       }
     },
@@ -95,6 +100,11 @@
         "men": {
           "courseRating": 70.0,
           "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 140,
+          "par": 77
         }
       }
     },
@@ -108,12 +118,17 @@
         "men": {
           "courseRating": 68.7,
           "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 139,
+          "par": 77
         }
       }
     }
   ],
   "source": "manual",
-  "attribution": "Podklad klubu: https://www.glckoeln.de/platzbeschreibung-loch-1/; normy klub na webu neuvadi (overeno 2026-12-31); pary a stroke indexy ze stranek jednotlivych jamek na webu klubu, pary shodne s OpenStreetMap; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4442 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; panske normy bilych, zlutych, modrych a cervenych z karty klubu v systemu https://www.pccaddie.net/clubs/0494442/app.php?cat=scorecard (bez data, delky tam nejsou, overeno 2027-01-01)",
+  "attribution": "Podklad klubu: https://www.glckoeln.de/platzbeschreibung-loch-1/; normy klub na webu neuvadi (overeno 2026-12-31); pary a stroke indexy ze stranek jednotlivych jamek na webu klubu, pary shodne s OpenStreetMap; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4442 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; panske normy bilych, zlutych, modrych a cervenych z karty klubu v systemu https://www.pccaddie.net/clubs/0494442/app.php?cat=scorecard (bez data, delky tam nejsou, overeno 2027-01-01); damske pary, normy, ktere klub na webu neuvadi z karty klubu v systemu https://www.pccaddie.net/clubs/0494442/app.php?cat=scorecard (bez data a delek, overeno 2027-01-01)",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 50.971,
   "lon": 7.12634,
@@ -123,11 +138,26 @@
     "phone": "+49 220492760",
     "email": "info@glckoeln.de"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "chybi damske normy"
-    }
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      4,
+      4,
+      5,
+      5,
+      3,
+      5,
+      4,
+      5,
+      3,
+      5,
+      5,
+      3,
+      5,
+      4,
+      5
+    ]
   }
 }

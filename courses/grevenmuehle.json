@@ -70,6 +70,11 @@
         "men": {
           "courseRating": 69.5,
           "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 137,
+          "par": 71
         }
       }
     },
@@ -84,6 +89,11 @@
         "men": {
           "courseRating": 67.9,
           "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 136,
+          "par": 71
         }
       }
     },
@@ -91,11 +101,38 @@
       "id": "orange",
       "name": "Orange",
       "par": 72,
-      "distance": 4774
+      "distance": 4774,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 132,
+          "par": 71
+        }
+      },
+      "courseRating": 71.4,
+      "slopeRating": 132
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 58.2,
+          "slopeRating": 99
+        },
+        "women": {
+          "courseRating": 60.1,
+          "slopeRating": 107,
+          "par": 71
+        }
+      },
+      "courseRating": 58.2,
+      "slopeRating": 99
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-grevenmuehle.de/wp-content/uploads/2021/05/Birdiebook.pdf; panske normy z karty klubu v systemu https://www.pccaddie.net/clubs/0494550/app.php?cat=scorecard (bez data, overeno 2027-01-01); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; jamky 4, 6, 10 a 11 maji na planku par 5/4, zapsan je par 5; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "attribution": "Scorekarta klubu: https://www.golfclub-grevenmuehle.de/wp-content/uploads/2021/05/Birdiebook.pdf; panske normy z karty klubu v systemu https://www.pccaddie.net/clubs/0494550/app.php?cat=scorecard (bez data, overeno 2027-01-01); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; jamky 4, 6, 10 a 11 maji na planku par 5/4, zapsan je par 5; poloha OpenStreetMap contributors (ODbL) 2026-12-31; damske pary, normy, ktere klub na webu neuvadi z karty klubu v systemu https://www.pccaddie.net/clubs/0494550/app.php?cat=scorecard (bez data a delek, overeno 2027-01-01)",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 51.28299,
   "lon": 6.93092,
@@ -105,11 +142,26 @@
     "phone": "+49 210295950",
     "email": "golfclub@grevenmuehle.de"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "chybi damske normy a norma oranzovych"
-    }
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      5,
+      4,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      3,
+      5,
+      3,
+      4,
+      4
+    ]
   }
 }
