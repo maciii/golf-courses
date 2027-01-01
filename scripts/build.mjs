@@ -3,7 +3,6 @@
  * Sestaví publikovanou podobu katalogu ze zdrojových souborů.
  *
  *   courses/<id>.json   ->   dist/index.json
- *                            dist/index/countries.json, dist/index/<KÓD>.json
  *                            dist/course/<id>.json
  *                            dist/meta.json
  *                            dist/bez-karty/<KÓD>.json (hřiště bez parů podle zemí)
@@ -13,11 +12,11 @@
  * Zdrojem pravdy jsou soubory v `courses/`, které se upravují ručně. `dist/`
  * je odvozený a při každém buildu se přepisuje - nikdy se needituje.
  *
- * Rejstřík vychází dvakrát: celý v `index.json` a rozdělený podle zemí
- * v `index/`, aby telefon nemusel stahovat hřiště celého světa.
+ * Rejstřík je zatím jeden soubor. Při dnešních stovkách hřišť má desítky
+ * kilobajtů, takže dělení podle polohy by byla složitost bez užitku; jakmile
+ * katalog vyroste na tisíce, rozdělí se podle geohashe.
  */
 
-import { createHash } from 'node:crypto'
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -91,24 +90,6 @@ for (const [country, list] of Object.entries(bezKarty)) {
 // Které země soubor mají a kolik hřišť v něm je.
 const pocty = Object.fromEntries(Object.entries(bezKarty).map(([country, list]) => [country, list.length]))
 writeFileSync(join(distDir, 'bez-karty', 'index.json'), JSON.stringify(pocty))
-
-// Země bez kódu mají `ZZ`, soubor vychází vždy. `cells` jsou stupňové čtverce
-// s aspoň jedním hřištěm, podle nich telefon pozná i sousední země. Hřiště bez
-// polohy je v `count`, v `cells` ne. `hash` se mění jen se souborem dané země.
-const byCountry = new Map([['ZZ', []]])
-for (const item of index) {
-  const code = item.country ?? 'ZZ'
-  if (!byCountry.has(code)) byCountry.set(code, [])
-  byCountry.get(code).push(item)
-}
-mkdirSync(join(distDir, 'index'))
-const countries = [...byCountry].sort(([a], [b]) => (a < b ? -1 : 1)).map(([code, items]) => {
-  const text = JSON.stringify(items)
-  writeFileSync(join(distDir, 'index', `${code}.json`), text)
-  const cells = new Set(items.filter((item) => item.lat !== undefined).map((item) => `${Math.floor(item.lat)},${Math.floor(item.lon)}`))
-  return { code, count: items.length, hash: createHash('sha256').update(text).digest('hex').slice(0, 12), cells: [...cells].sort() }
-})
-writeFileSync(join(distDir, 'index', 'countries.json'), JSON.stringify(countries))
 writeFileSync(
   join(distDir, 'meta.json'),
   JSON.stringify(

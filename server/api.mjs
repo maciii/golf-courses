@@ -75,7 +75,7 @@ export function createApi({ db, verify, catalogue, publisher, isAdmin, origins, 
     return user
   }
   async function known(id) {
-    const course = await catalogue.find(id)
+    const course = (await catalogue.courses()).find((item) => item.id === id)
     if (!course) throw new Refuse(404, 'course')
     return course
   }
@@ -135,9 +135,7 @@ export function createApi({ db, verify, catalogue, publisher, isAdmin, origins, 
     const user = await account(request)
     const { ids } = await body(request)
     if (!Array.isArray(ids) || ids.length > 5000) throw new Refuse(400, 'body')
-    // Obvyklé je jedno hřiště po klepnutí na praporek, celý rejstřík je jen na hromadné převzetí.
-    const few = ids.length <= 10
-    const valid = new Set((few ? (await Promise.all(ids.map((id) => catalogue.find(String(id))))).filter(Boolean) : await catalogue.courses()).map((course) => course.id))
+    const valid = new Set((await catalogue.courses()).map((course) => course.id))
     const list = [...new Set(ids)].filter((id) => valid.has(id))
     for (let i = 0; i < list.length; i += 50) {
       await db.batch(list.slice(i, i + 50).map((id) => [
