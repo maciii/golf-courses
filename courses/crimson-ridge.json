@@ -1,6 +1,6 @@
 {
   "id": "crimson-ridge",
-  "name": "Crimson Ridge",
+  "name": "Crimson Ridge Golf Club",
   "country": "CA",
   "region": "Ontario",
   "holeCount": 18,
@@ -24,66 +24,6 @@
     3,
     5
   ],
-  "tees": [
-    {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 72.4,
-      "slopeRating": 138,
-      "par": 72,
-      "distance": 6243,
-      "ratings": {
-        "men": {
-          "courseRating": 72.4,
-          "slopeRating": 138,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 70.4,
-      "slopeRating": 136,
-      "par": 72,
-      "distance": 5897,
-      "ratings": {
-        "men": {
-          "courseRating": 70.4,
-          "slopeRating": 136,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 67.8,
-      "slopeRating": 130,
-      "par": 72,
-      "distance": 5441,
-      "ratings": {
-        "men": {
-          "courseRating": 67.8,
-          "slopeRating": 130,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "par": 72,
-      "distance": 4823,
-      "ratings": {
-        "men": {
-          "courseRating": 65.1,
-          "slopeRating": 118,
-          "par": 72
-        }
-      }
-    }
-  ],
   "strokeIndex": [
     1,
     13,
@@ -104,12 +44,196 @@
     12,
     10
   ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.9,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6227,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 143,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold/Blue",
+      "courseRating": 72.7,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6034,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 139,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5882,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 71,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5678,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5431,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 68,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5079,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4813,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red-orange",
+      "name": "Red/Orange",
+      "courseRating": 66.8,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4252,
+      "ratings": {
+        "men": {
+          "courseRating": 63,
+          "slopeRating": 106,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 64.9,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 3874,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 104,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.9,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 46.572133,
   "lon": -84.370688,
-  "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 13c12e42-75a6-4485-81c3-d09e0bd28b7e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; zeme opravena podle adresy v OpenStreetMap (P6A 0B5, Sault Ste. Marie, Ontario)",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "source": "manual",
+  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/crimson-ridge-golf-course-en/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T18:00:00.000Z",
   "contact": {
-    "web": "https://www.crimsonridge.com"
+    "web": "https://www.crimsonridge.com/",
+    "phone": "+1 705 254 4653",
+    "email": "info@golfcrimsonridge.com"
   }
 }
