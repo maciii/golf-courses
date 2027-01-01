@@ -24,7 +24,39 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 55.7,
+      "slopeRating": 86,
+      "par": 59,
+      "ratings": {
+        "men": {
+          "courseRating": 55.7,
+          "slopeRating": 86,
+          "par": 59
+        },
+        "women": {
+          "courseRating": 57.2,
+          "slopeRating": 87,
+          "par": 59
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 59,
+      "ratings": {
+        "women": {
+          "courseRating": 56.6,
+          "slopeRating": 86,
+          "par": 59
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     1,
@@ -49,7 +81,7 @@
   "lon": -117.86834,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 586c65e2-f656-488b-b096-a52dfea02a4a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://birchhillsgolf.com/",
     "phone": "+1 714 831 0550"

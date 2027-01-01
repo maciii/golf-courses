@@ -24,7 +24,73 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.4,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 6232,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.3,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5947,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 134,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.1,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5678,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.7,
+      "slopeRating": 122,
+      "par": 74,
+      "distance": 5076,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 122,
+          "par": 74
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     9,
@@ -49,9 +115,8 @@
   "lon": -116.494097,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0c6edf2c-5803-4ae2-aec1-2fd217c2c827, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.tahquitzgolfresort.com/",
-    "phone": "+1 402 924 0328"
+    "web": "http://www.tahquitzgolfresort.com/"
   }
 }

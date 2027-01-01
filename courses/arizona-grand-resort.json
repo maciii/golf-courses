@@ -24,7 +24,73 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 68.5,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5750,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5369,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.2,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4973,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 4232,
+      "ratings": {
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 110,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     9,
@@ -49,9 +115,8 @@
   "lon": -111.971677,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste bfedf744-890c-48f7-bf38-d6198a32cbb5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.arizonagrandgolf.com/",
-    "phone": "+1 333 333 3333"
+    "web": "http://www.arizonagrandgolf.com/"
   }
 }

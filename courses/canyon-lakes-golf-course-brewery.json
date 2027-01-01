@@ -24,7 +24,56 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5827,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5459,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 131,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 134,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 4747,
+      "ratings": {
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     17,
     9,
@@ -49,9 +98,8 @@
   "lon": -121.944598,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d7fb4676-bcde-4221-80a6-443b5383c35a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.canyonlakesgolfbrew.com/",
-    "phone": "+1 254 535 2419"
+    "web": "http://www.canyonlakesgolfbrew.com/"
   }
 }

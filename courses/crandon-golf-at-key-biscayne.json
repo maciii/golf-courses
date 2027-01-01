@@ -24,7 +24,66 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 76.2,
+      "slopeRating": 145,
+      "par": 72,
+      "distance": 6676,
+      "ratings": {
+        "men": {
+          "courseRating": 76.2,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 74.1,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6256,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 72.2,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 5969,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 73,
+      "distance": 4959,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     8,
     6,
@@ -49,7 +108,7 @@
   "lon": -80.157803,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d846c857-9fe5-49fd-8f79-1efc84a5a067, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://golfcrandon.com/"
   }

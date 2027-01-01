@@ -24,7 +24,63 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5850,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5620,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5178,
+      "ratings": {
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 76.6,
+          "slopeRating": 140,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     12,
     6,
@@ -49,9 +105,8 @@
   "lon": -117.20006,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ff2d9d21-57c2-4994-8b0b-7ed40857cdc4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.linksatlakehouse.com/",
-    "phone": "+1 246 472 9615"
+    "web": "http://www.linksatlakehouse.com/"
   }
 }

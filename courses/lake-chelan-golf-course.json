@@ -1,0 +1,111 @@
+{
+  "id": "lake-chelan-golf-course",
+  "name": "Lake Chelan Golf Course",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5893,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5631,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 119,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    1,
+    9,
+    11,
+    13,
+    15,
+    7,
+    3,
+    2,
+    18,
+    16,
+    12,
+    10,
+    4,
+    8,
+    6,
+    14
+  ],
+  "lat": 47.852821,
+  "lon": -120.025781,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste db16970e-f45e-411d-9a2d-2ce5d16e471e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://cityofchelan.us/golf-course"
+  }
+}

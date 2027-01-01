@@ -1,0 +1,85 @@
+{
+  "id": "enumclaw-golf-course",
+  "name": "Enumclaw Golf Course",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 66,
+      "slopeRating": 105,
+      "par": 70,
+      "distance": 5085,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 105,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 71,
+      "distance": 4765,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 110,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    13,
+    1,
+    15,
+    7,
+    11,
+    5,
+    17,
+    8,
+    2,
+    10,
+    18,
+    12,
+    14,
+    4,
+    16,
+    6
+  ],
+  "lat": 47.192838,
+  "lon": -121.956518,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4851723f-f702-4e56-94f7-1d04008e0e37, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.golfenumclaw.com"
+  }
+}

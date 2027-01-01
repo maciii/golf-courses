@@ -24,7 +24,35 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 68.2,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5502,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 72,
+      "distance": 4947
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4623
+    }
+  ],
   "strokeIndex": [
     10,
     6,
@@ -49,7 +77,7 @@
   "lon": -88.037061,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4cf01c0e-645d-4c50-a210-4e355ffbc5f2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.eaglewoodresort.com/"
   }

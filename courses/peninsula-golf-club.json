@@ -1,0 +1,120 @@
+{
+  "id": "peninsula-golf-club",
+  "name": "Peninsula Golf Club",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5790,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5545,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "par": 72,
+      "distance": 5017,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.4,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4788,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    13,
+    17,
+    11,
+    1,
+    7,
+    5,
+    15,
+    18,
+    8,
+    2,
+    16,
+    10,
+    6,
+    12,
+    14,
+    4
+  ],
+  "lat": 48.101573,
+  "lon": -123.39823,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b5a1f626-1425-4bda-b7fd-e5a079ab9ff6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://golfinportangeles.com"
+  }
+}

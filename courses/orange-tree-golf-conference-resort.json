@@ -24,7 +24,86 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6163,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5801,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "courseRating": 66.2,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5181,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "copper-orange",
+      "name": "Copper/Orange",
+      "par": 72,
+      "distance": 4707,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 66.5,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4368,
+      "ratings": {
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     13,
     1,
@@ -49,9 +128,8 @@
   "lon": -111.956534,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b18fea8c-41b3-4118-b969-6ad0a3bf474a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://orangetreegolfcourse.com",
-    "phone": "+1 664 532 2606"
+    "web": "http://orangetreegolfcourse.com"
   }
 }

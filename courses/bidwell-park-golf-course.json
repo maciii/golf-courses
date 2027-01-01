@@ -24,7 +24,26 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5818
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5478
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4828
+    }
+  ],
   "strokeIndex": [
     9,
     17,
@@ -49,8 +68,15 @@
   "lon": -121.783784,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3c8f817e-0d6a-4f44-82bf-56d0bac1fd5e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.golfbidwellpark.com/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

@@ -24,7 +24,26 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship-blue",
+      "name": "Championship/Blue",
+      "par": 72,
+      "distance": 5876
+    },
+    {
+      "id": "regular-white",
+      "name": "Regular/White",
+      "par": 72,
+      "distance": 5483
+    },
+    {
+      "id": "ladies-red",
+      "name": "Ladies/Red",
+      "par": 72,
+      "distance": 4979
+    }
+  ],
   "strokeIndex": [
     14,
     4,
@@ -49,9 +68,16 @@
   "lon": -81.942594,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 68df9587-8276-41f0-9c67-95ff1bcda9d9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.clevelandheightsgolf.com/",
     "phone": "+1 863 834 2377"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

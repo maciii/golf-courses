@@ -24,7 +24,20 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 58,
+      "distance": 2469
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 58,
+      "distance": 2035
+    }
+  ],
   "strokeIndex": [
     7,
     5,
@@ -49,9 +62,15 @@
   "lon": -117.217082,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 343b952b-9662-406f-bc02-73e0455170ec, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.execatlakehouse.com/",
-    "phone": "+1 246 472 9615"
+    "web": "http://www.execatlakehouse.com/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

@@ -24,7 +24,58 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66.7,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 5382,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.9,
+      "slopeRating": 107,
+      "par": 71,
+      "distance": 4887,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 107,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.3,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4257,
+      "ratings": {
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 106,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     15,
     7,
@@ -49,7 +100,7 @@
   "lon": -80.629666,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 98b9dfa0-034d-4fad-938a-b2dd1dbca2d1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.melbourneflorida.org/departments/parks-recreation/golf"
   }

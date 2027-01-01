@@ -1,0 +1,85 @@
+{
+  "id": "vista-golf-course",
+  "name": "Vista Golf Course",
+  "country": "US",
+  "region": "Ohio",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 6127
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.2,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 5835,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 111,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4644
+    }
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    14,
+    10,
+    16,
+    2,
+    8,
+    18,
+    4,
+    3,
+    7,
+    1,
+    13,
+    11,
+    17,
+    5,
+    15,
+    9
+  ],
+  "lat": 40.03405,
+  "lon": -82.034382,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 76e62c1f-57bc-4c88-808d-a425f9207561, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.vistagolfcourse.com",
+    "phone": "+1 740 453 4758"
+  }
+}

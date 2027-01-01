@@ -24,7 +24,46 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "par": 72,
+      "distance": 6286
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 72,
+      "distance": 5975
+    },
+    {
+      "id": "resort",
+      "name": "Resort",
+      "par": 72,
+      "distance": 5513
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 64.4,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4633,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     11,
@@ -49,7 +88,7 @@
   "lon": -155.811229,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1fc2fd0a-2dd3-475c-aab5-79f51f8f632d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.maunakearesort.com/golf/hapuna-golf-course"
   }

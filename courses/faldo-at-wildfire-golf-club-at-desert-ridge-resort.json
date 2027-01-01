@@ -24,7 +24,91 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.3,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6260,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "champinoship",
+      "name": "Champinoship",
+      "courseRating": 70.5,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5913,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 71,
+      "distance": 5913,
+      "ratings": {
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 67.7,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5501,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 64.8,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4796,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 113,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 116,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     5,
@@ -49,9 +133,8 @@
   "lon": -111.964049,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 77216484-4982-48e1-84bd-01c1b13d9ecb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://wildfiregolf.com",
-    "phone": "+1 825 202 5122"
+    "web": "http://wildfiregolf.com"
   }
 }

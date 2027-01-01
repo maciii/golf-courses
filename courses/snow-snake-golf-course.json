@@ -24,7 +24,50 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 70,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5613,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 67.9,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5187,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 71,
+      "distance": 4673
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 71,
+      "distance": 4145
+    }
+  ],
   "strokeIndex": [
     17,
     11,
@@ -49,7 +92,7 @@
   "lon": -84.782748,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7aea85ed-f608-4159-948a-1165df0d492f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.snowsnake.net/",
     "phone": "+1 989 539 6583"

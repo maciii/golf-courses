@@ -24,7 +24,58 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 64.2,
+      "slopeRating": 107,
+      "par": 65,
+      "distance": 4190,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 107,
+          "par": 65
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 62.5,
+      "slopeRating": 103,
+      "par": 65,
+      "distance": 3932,
+      "ratings": {
+        "men": {
+          "courseRating": 62.5,
+          "slopeRating": 103,
+          "par": 65
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 60,
+      "slopeRating": 97,
+      "par": 65,
+      "distance": 3415,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 97,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 61.8,
+          "slopeRating": 102,
+          "par": 65
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     14,
     2,
@@ -49,7 +100,7 @@
   "lon": -117.362341,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a5db4106-8733-4159-a164-9227aaf6c151, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.goathillpark.com/"
   }

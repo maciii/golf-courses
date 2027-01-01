@@ -24,7 +24,42 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 71.8,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5989,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 72,
+      "distance": 5619,
+      "ratings": {
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4913
+    }
+  ],
   "strokeIndex": [
     15,
     11,
@@ -49,7 +84,7 @@
   "lon": -122.220121,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 730e2f0f-4ce0-450d-baea-4192844eb032, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://franklincanyongolf.com/",
     "phone": "+1 510 799 6191"

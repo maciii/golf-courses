@@ -24,7 +24,63 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6609,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5932,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 4938,
+      "ratings": {
+        "men": {
+          "courseRating": 63.9,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     5,
@@ -49,7 +105,7 @@
   "lon": -107.062499,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 987dd1c9-85cb-440e-9ffd-90028f37795f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.golfpagosa.com/",
     "phone": "+1 970 731 4755"

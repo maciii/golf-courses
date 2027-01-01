@@ -24,7 +24,14 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 54,
+      "distance": 1901
+    }
+  ],
   "strokeIndex": [
     7,
     13,
@@ -49,9 +56,16 @@
   "lon": -80.038516,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b97223c3-1a41-4ee5-a6ed-629f1d9feffd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.golfontheocean.com/",
     "phone": "+1 561 547 0598"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

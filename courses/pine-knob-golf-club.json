@@ -24,7 +24,56 @@
     5,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 70.5,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5904,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 67.5,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5254,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 71,
+      "distance": 4443,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 114,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     11,
     9,
@@ -49,7 +98,7 @@
   "lon": -83.369906,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3ac50bdf-4987-44f1-8f3d-7eb9d3983f6b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://pineknobmansion.com/golf/",
     "phone": "+1 248 625 4430"

@@ -24,7 +24,63 @@
     3,
     6
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5472,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.3,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5134,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.1,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4729,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 116,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     1,
     13,
@@ -49,9 +105,8 @@
   "lon": -122.121332,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5faf63dc-27f2-4f9e-9e20-cb2067e32cb5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.lakechabotgolf.com/",
-    "phone": "+1 528 971 5613"
+    "web": "http://www.lakechabotgolf.com/"
   }
 }

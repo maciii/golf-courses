@@ -1,0 +1,133 @@
+{
+  "id": "detroit-golf-club",
+  "name": "Detroit Golf Club",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.8,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6413,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.9,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6057,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 145,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5711,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 140,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5212,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 130,
+          "par": 74
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    17,
+    5,
+    7,
+    9,
+    15,
+    11,
+    3,
+    10,
+    16,
+    2,
+    12,
+    6,
+    18,
+    14,
+    4,
+    8
+  ],
+  "lat": 42.424598,
+  "lon": -83.124508,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b5d4ada3-2dee-4204-9580-9cd24cec0365, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.detroitgolfclub.org/",
+    "phone": "+1 313 345 4400"
+  }
+}

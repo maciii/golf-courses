@@ -1,0 +1,98 @@
+{
+  "id": "cobblestone-golf-course",
+  "name": "Cobblestone Golf Course",
+  "country": "US",
+  "region": "Georgia",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 139,
+      "par": 71,
+      "distance": 6180,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 139,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 5735
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5343,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 134,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 4938
+    }
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    13,
+    17,
+    15,
+    3,
+    5,
+    11,
+    10,
+    2,
+    8,
+    14,
+    6,
+    12,
+    16,
+    18,
+    4
+  ],
+  "lat": 34.051167,
+  "lon": -84.676181,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2cd93d1b-a593-4829-b49c-7e85faf02911, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://cobblestonegolf.com/",
+    "phone": "+1 770 917 5151"
+  }
+}

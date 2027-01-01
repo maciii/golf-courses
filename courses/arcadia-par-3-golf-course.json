@@ -24,7 +24,20 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 54,
+      "distance": 1780
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 54,
+      "distance": 1715
+    }
+  ],
   "strokeIndex": [
     5,
     11,
@@ -49,9 +62,16 @@
   "lon": -118.017876,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ac3d90cf-bbe7-4e62-a97b-71c04bcc431a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.arcadiagc.com/",
     "phone": "+1 626 443 9367"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

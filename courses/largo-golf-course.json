@@ -1,0 +1,82 @@
+{
+  "id": "largo-golf-course",
+  "name": "Largo Golf Course",
+  "country": "US",
+  "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 58,
+      "slopeRating": 95,
+      "par": 62,
+      "distance": 3050,
+      "ratings": {
+        "men": {
+          "courseRating": 58,
+          "slopeRating": 95,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 62,
+      "distance": 2428,
+      "ratings": {
+        "women": {
+          "courseRating": 58,
+          "slopeRating": 95,
+          "par": 62
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    15,
+    5,
+    7,
+    3,
+    13,
+    11,
+    9,
+    4,
+    18,
+    10,
+    6,
+    14,
+    12,
+    16,
+    2,
+    8
+  ],
+  "lat": 27.884079,
+  "lon": -82.822121,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 696b76e3-6201-448f-ac8e-ac6641813987, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

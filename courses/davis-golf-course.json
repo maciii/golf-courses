@@ -1,0 +1,107 @@
+{
+  "id": "davis-golf-course",
+  "name": "Davis Golf Course",
+  "country": "US",
+  "region": "California",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 63.4,
+      "slopeRating": 105,
+      "par": 67,
+      "distance": 4529,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 105,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 61.4,
+      "slopeRating": 99,
+      "par": 67,
+      "distance": 4089,
+      "ratings": {
+        "men": {
+          "courseRating": 61.4,
+          "slopeRating": 99,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.9,
+      "slopeRating": 105,
+      "par": 67,
+      "distance": 4089,
+      "ratings": {
+        "women": {
+          "courseRating": 64.9,
+          "slopeRating": 105,
+          "par": 67
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    10,
+    8,
+    12,
+    2,
+    16,
+    14,
+    18,
+    13,
+    7,
+    15,
+    3,
+    5,
+    17,
+    11,
+    9,
+    1
+  ],
+  "lat": 38.586565,
+  "lon": -121.772126,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6029797b-2126-437d-b2fa-2b4024d83543, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.davisgolfcourse.com/"
+  }
+}

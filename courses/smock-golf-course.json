@@ -1,0 +1,116 @@
+{
+  "id": "smock-golf-course",
+  "name": "Smock Golf Course",
+  "country": "US",
+  "region": "Indiana",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6223,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5861,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.2,
+      "slopeRating": 112,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.8,
+      "slopeRating": 112,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    13,
+    3,
+    17,
+    5,
+    11,
+    15,
+    9,
+    7,
+    2,
+    12,
+    10,
+    18,
+    14,
+    16,
+    8,
+    4,
+    6
+  ],
+  "lat": 39.639742,
+  "lon": -86.096581,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 31f8fd81-6742-4f72-9f5d-669fac264111, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.smockgolf.com/",
+    "phone": "+1 317 888 0036"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "banbury-golf-club",
+  "name": "Banbury Golf Club",
+  "country": "US",
+  "region": "Idaho",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "red-black",
+      "name": "Red/Black",
+      "par": 71,
+      "distance": 5965
+    },
+    {
+      "id": "black-white",
+      "name": "Black/White",
+      "par": 71,
+      "distance": 5486,
+      "ratings": {
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 140,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5242
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 78.5,
+      "slopeRating": 149,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 135,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 149,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.8,
+      "slopeRating": 129,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 142,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65,
+      "slopeRating": 114,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    16,
+    10,
+    14,
+    12,
+    18,
+    8,
+    4,
+    6,
+    2,
+    3,
+    15,
+    5,
+    1,
+    11,
+    13,
+    17,
+    7,
+    9
+  ],
+  "lat": 43.671834,
+  "lon": -116.367085,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ac78ef77-8426-49cf-acd2-ab39cd52f32c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://banburygolf.com/",
+    "phone": "+1 208 939 3600"
+  }
+}

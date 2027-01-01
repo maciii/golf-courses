@@ -1,0 +1,136 @@
+{
+  "id": "oak-grove-golf-course",
+  "name": "Oak Grove Golf Course",
+  "country": "US",
+  "region": "Illinois",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "professional",
+      "name": "Professional",
+      "courseRating": 75,
+      "slopeRating": 142,
+      "par": 71,
+      "distance": 6420,
+      "ratings": {
+        "men": {
+          "courseRating": 75,
+          "slopeRating": 142,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 73.1,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 6047,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 138,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 71.1,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5719,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.7,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5246,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 71,
+      "distance": 4804,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    15,
+    17,
+    9,
+    5,
+    11,
+    13,
+    7,
+    8,
+    6,
+    14,
+    4,
+    16,
+    2,
+    12,
+    18,
+    10
+  ],
+  "lat": 42.46317,
+  "lon": -88.533036,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6576b865-32f2-404f-a2e4-90d9265ad2af, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.oakgrovegolfcourse.com/",
+    "phone": "+1 815 648 2550"
+  }
+}

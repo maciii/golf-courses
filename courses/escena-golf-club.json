@@ -24,7 +24,123 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 74.4,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6559,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 71.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6049,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.1,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "combo-i",
+      "name": "Combo I",
+      "courseRating": 70.8,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5859,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 69.4,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5592,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "combo-ii",
+      "name": "Combo II",
+      "courseRating": 68.4,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5389,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 66.6,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5032,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     1,
     7,
@@ -49,9 +165,8 @@
   "lon": -116.498071,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1d9891b7-7433-4349-bda7-01167b16a39c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.escenagolf.com/",
-    "phone": "+1 754 531 0932"
+    "web": "http://www.escenagolf.com/"
   }
 }

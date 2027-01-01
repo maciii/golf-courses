@@ -1,0 +1,97 @@
+{
+  "id": "las-vegas-golf-club",
+  "name": "Las Vegas Golf Club",
+  "country": "US",
+  "region": "Nevada",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.8,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5796,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 5411
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 72,
+      "distance": 4810,
+      "ratings": {
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "par": 72,
+      "distance": 3937
+    }
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    17,
+    3,
+    13,
+    7,
+    5,
+    1,
+    15,
+    4,
+    16,
+    18,
+    14,
+    2,
+    12,
+    6,
+    8,
+    10
+  ],
+  "lat": 36.184673,
+  "lon": -115.199247,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0c60ec19-7823-463c-ba5a-ee25dc269426, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.lasvegasgc.com"
+  }
+}

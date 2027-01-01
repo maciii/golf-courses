@@ -24,7 +24,49 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.1,
+      "slopeRating": 112,
+      "par": 69,
+      "distance": 4385,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 112,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66.4,
+      "slopeRating": 121,
+      "par": 69,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 121,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "ratings": {
+        "women": {
+          "courseRating": 62,
+          "slopeRating": 102,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     15,
@@ -49,7 +91,7 @@
   "lon": -82.713824,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9de50d3d-2f48-48fc-b1df-edc50203f406, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.chichi.org/golf-club"
   }

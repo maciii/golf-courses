@@ -24,7 +24,56 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6341,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.8,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5877,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5301
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4753
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4547
+    }
+  ],
   "strokeIndex": [
     9,
     11,
@@ -49,9 +98,8 @@
   "lon": -82.510017,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c5c5efe5-55bc-4d29-81d9-0aed00f395a2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://www.southernwoodsgc.com/",
-    "phone": "+1 666 666 6667"
+    "web": "https://www.southernwoodsgc.com/"
   }
 }

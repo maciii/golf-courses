@@ -24,7 +24,124 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.7,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 6239,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.3,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5957,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow-tan",
+      "name": "Yellow/Tan",
+      "courseRating": 68.2,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5528,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tan",
+      "name": "Tan",
+      "courseRating": 65.9,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 5065,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 61.8,
+      "slopeRating": 103,
+      "par": 72,
+      "distance": 4234,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 103,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.7,
+          "slopeRating": 102,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.3,
+      "slopeRating": 89,
+      "par": 72,
+      "distance": 3480,
+      "ratings": {
+        "men": {
+          "courseRating": 59.5,
+          "slopeRating": 83,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 60.3,
+          "slopeRating": 89,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 2259
+    }
+  ],
   "strokeIndex": [
     5,
     15,
@@ -49,7 +166,7 @@
   "lon": -121.403535,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 02bbc8f4-e5d3-42c6-8d66-681a8b45d21a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.hagginoaks.com/",
     "phone": "+1 916 808 2531"

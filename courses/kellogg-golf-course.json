@@ -1,0 +1,100 @@
+{
+  "id": "kellogg-golf-course",
+  "name": "Kellogg Golf Course",
+  "country": "US",
+  "region": "Illinois",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6195,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5851,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5004
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4855
+    }
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    5,
+    17,
+    15,
+    9,
+    3,
+    7,
+    11,
+    12,
+    4,
+    14,
+    2,
+    6,
+    18,
+    16,
+    8,
+    10
+  ],
+  "lat": 40.781859,
+  "lon": -89.645518,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 03aec5d3-5c81-4fe1-ac53-0605ee7b6209, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.ppdgolf.org/kellogg/",
+    "phone": "+1 309 691 0293"
+  }
+}

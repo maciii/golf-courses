@@ -1,0 +1,91 @@
+{
+  "id": "madison-golf-course",
+  "name": "Madison Golf Course",
+  "country": "US",
+  "region": "Illinois",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 69,
+      "distance": 5007
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 69,
+      "distance": 4876
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.8,
+      "slopeRating": 90,
+      "par": 69,
+      "distance": 4639,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 90,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 69,
+      "distance": 4639
+    }
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    5,
+    17,
+    11,
+    7,
+    3,
+    9,
+    15,
+    2,
+    6,
+    10,
+    16,
+    8,
+    14,
+    12,
+    18,
+    4
+  ],
+  "lat": 40.685136,
+  "lon": -89.634936,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 594f99b9-3b46-4798-8181-b9b7b8247a6b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://ppdgolf.org/madison/",
+    "phone": "+1 309 673 7161"
+  }
+}

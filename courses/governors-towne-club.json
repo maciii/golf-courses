@@ -24,7 +24,32 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "par": 72,
+      "distance": 6629
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "par": 72,
+      "distance": 6156
+    },
+    {
+      "id": "member",
+      "name": "Member",
+      "par": 72,
+      "distance": 5580
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "distance": 4572
+    }
+  ],
   "strokeIndex": [
     13,
     17,
@@ -49,9 +74,16 @@
   "lon": -84.736682,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c650b7c0-729a-4f40-8946-0fa0dfcbac02, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://governorstowneclub.com/",
     "phone": "+1 770 966 5353"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

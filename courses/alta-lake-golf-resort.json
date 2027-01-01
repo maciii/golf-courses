@@ -24,7 +24,44 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6106,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5653
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 76.2,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5061,
+      "ratings": {
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     1,
     17,
@@ -49,7 +86,7 @@
   "lon": -119.934212,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste fc7f380a-ce80-46f3-96de-e2ffe57ec75f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.altalakegolf.com",
     "phone": "+1 509 923 2359"

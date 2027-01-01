@@ -1,0 +1,113 @@
+{
+  "id": "lido-golf-club",
+  "name": "Lido Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.5,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6401,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4490,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 126,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 121,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    18,
+    12,
+    10,
+    8,
+    16,
+    14,
+    6,
+    4,
+    2,
+    11,
+    17,
+    15,
+    3,
+    7,
+    13,
+    1,
+    5,
+    9
+  ],
+  "lat": 40.591548,
+  "lon": -73.623289,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b2e9337d-c969-4606-9fb8-4e6f96472db6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.lidogolf.com"
+  }
+}

@@ -24,7 +24,50 @@
     5,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.8,
+      "slopeRating": 135,
+      "par": 70,
+      "distance": 6285,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 135,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.9,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5720,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 5057
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4543
+    }
+  ],
   "strokeIndex": [
     9,
     3,
@@ -49,9 +92,8 @@
   "lon": -79.870166,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 984b05f1-f5ab-46f8-88c4-cfdbed84a006, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://omnihotels.com/hotels/homestead-virginia",
-    "phone": "+1 621 355 9680"
+    "web": "http://omnihotels.com/hotels/homestead-virginia"
   }
 }

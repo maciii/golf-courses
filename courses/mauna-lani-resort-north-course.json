@@ -24,7 +24,50 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 74.2,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6321,
+      "ratings": {
+        "men": {
+          "courseRating": 74.2,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.6,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6016,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 72,
+      "distance": 5539
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "distance": 4853
+    }
+  ],
   "strokeIndex": [
     3,
     17,
@@ -49,9 +92,8 @@
   "lon": -155.866051,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a34382cf-7e0c-4cc4-868e-3ed8c8d8e2cf, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.maunalanigolf.com/",
-    "phone": "+1 214 748 3647"
+    "web": "http://www.maunalanigolf.com/"
   }
 }

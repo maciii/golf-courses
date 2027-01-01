@@ -1,0 +1,123 @@
+{
+  "id": "medallion-golf-club",
+  "name": "Medallion Golf Club",
+  "country": "US",
+  "region": "Ohio",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.5,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6598,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6149,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5633,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.3,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4714,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    18,
+    2,
+    10,
+    12,
+    14,
+    8,
+    4,
+    7,
+    11,
+    1,
+    15,
+    13,
+    5,
+    9,
+    17,
+    3
+  ],
+  "lat": 40.166876,
+  "lon": -82.888786,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e378bf9c-d321-47fb-bd9b-8856fa82f6f1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.medallionclub.com",
+    "phone": "+1 614 794 6999"
+  }
+}

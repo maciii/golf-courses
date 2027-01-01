@@ -24,7 +24,63 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6271,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5772,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 141,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.4,
+      "slopeRating": 126,
+      "par": 73,
+      "distance": 5106,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 126,
+          "par": 73
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     11,
@@ -49,7 +105,7 @@
   "lon": -117.661825,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b03eab00-efa4-4774-8cfc-bb31854a0a47, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.elpradogolfcourses.com/"
   }

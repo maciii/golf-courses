@@ -24,7 +24,77 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "dark-green",
+      "name": "Dark Green",
+      "courseRating": 71,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5912,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "courseRating": 68.2,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5295,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "light-green",
+      "name": "Light Green",
+      "courseRating": 66.1,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4894,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.8,
+      "slopeRating": 137,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     17,
     5,
@@ -49,9 +119,8 @@
   "lon": -77.551185,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 403193d9-3340-4340-9c9d-aaa65a189f28, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.penngolf.com",
-    "phone": "+1 482 298 4118"
+    "web": "http://www.penngolf.com"
   }
 }

@@ -24,7 +24,81 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.1,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5389,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 122,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 129,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5101,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 120,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.1,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 4300,
+      "ratings": {
+        "men": {
+          "courseRating": 63,
+          "slopeRating": 106,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 121,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 4184,
+      "ratings": {
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     15,
@@ -49,7 +123,7 @@
   "lon": -120.720429,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 848d6a9d-1681-4e90-bb7e-407e7861d700, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://kahlermountainclub.com",
     "phone": "+1 509 763 4025"

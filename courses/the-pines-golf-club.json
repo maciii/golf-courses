@@ -1,0 +1,98 @@
+{
+  "id": "the-pines-golf-club",
+  "name": "The Pines Golf Club",
+  "country": "US",
+  "region": "Ohio",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 6004,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5478
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 4834,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 112,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4510
+    }
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    11,
+    15,
+    7,
+    1,
+    3,
+    9,
+    17,
+    18,
+    14,
+    8,
+    10,
+    2,
+    16,
+    12,
+    6,
+    4
+  ],
+  "lat": 40.81763,
+  "lon": -81.817966,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3cf3ad1c-a930-4a1c-8225-9a28a20463ab, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.thepinesgolf.com",
+    "phone": "+1 330 684 1010"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "san-ramon-golf-club",
+  "name": "San Ramon Golf Club",
+  "country": "US",
+  "region": "California",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5906,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5556,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.4,
+      "slopeRating": 128,
+      "par": 73,
+      "distance": 5193,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 128,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 64.3,
+      "slopeRating": 102,
+      "par": 72,
+      "distance": 4342,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 102,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 111,
+          "par": 73
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    17,
+    1,
+    11,
+    15,
+    7,
+    9,
+    3,
+    10,
+    6,
+    14,
+    12,
+    8,
+    16,
+    2,
+    18,
+    4
+  ],
+  "lat": 37.737396,
+  "lon": -121.931158,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 04091fe5-5249-441e-8c94-2f110cc03c96, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://golfsanramon.com/",
+    "phone": "+1 925 828 6100"
+  }
+}

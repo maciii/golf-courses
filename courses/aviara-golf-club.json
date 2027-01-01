@@ -24,7 +24,111 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "palmer",
+      "name": "Palmer",
+      "courseRating": 74.6,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6407,
+      "ratings": {
+        "men": {
+          "courseRating": 74.6,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6027,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 71.4,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5797,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5536,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "par": 72,
+      "distance": 4947,
+      "ratings": {
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.1,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4578,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     3,
@@ -49,7 +153,7 @@
   "lon": -117.286808,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 438f5194-838f-42bb-8af2-6ab0ec1dd4af, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://parkhyattaviara.com/golf/"
   }

@@ -24,7 +24,76 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6689,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5909,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 126,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.5,
+      "slopeRating": 121,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 105,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     15,
     7,
@@ -49,9 +118,8 @@
   "lon": -113.412151,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7b91591c-9e7d-4823-80f4-9feb2f41c652, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.sandhollowresorts.com",
-    "phone": "+1 740 816 4035"
+    "web": "http://www.sandhollowresorts.com"
   }
 }

@@ -24,7 +24,67 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 134,
+      "par": 70,
+      "distance": 5824,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 134,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 129,
+      "par": 70,
+      "distance": 5374,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 129,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.9,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4771,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 121,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     11,
     17,
@@ -49,7 +109,7 @@
   "lon": -75.990826,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ba21a369-e520-4b8e-b0c6-f84a2f614add, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.traditionsresort.com"
   }

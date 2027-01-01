@@ -25,7 +25,20 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "par": 54,
+      "distance": 1960
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 54,
+      "distance": 1960
+    }
+  ],
   "strokeIndex": [
     17,
     3,
@@ -50,9 +63,15 @@
   "lon": -118.488447,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9df6cf1d-ad2e-4951-a481-eb45b19a3a00, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://www.vannuysgolfclub.com/",
-    "phone": "+1 254 535 2419"
+    "web": "https://www.vannuysgolfclub.com/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

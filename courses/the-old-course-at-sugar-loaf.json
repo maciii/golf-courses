@@ -24,7 +24,35 @@
     5,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6230,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "middle",
+      "par": 72,
+      "distance": 5600
+    },
+    {
+      "id": "forward",
+      "name": "forward",
+      "par": 74,
+      "distance": 4695
+    }
+  ],
   "strokeIndex": [
     6,
     8,
@@ -49,7 +77,7 @@
   "lon": -85.811264,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7de8c95e-c3b2-4b00-8a68-420f9a6a6b90, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.sugarloaftheoldcourse.com/",
     "phone": "+1 231 228 2040"

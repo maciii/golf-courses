@@ -1,0 +1,112 @@
+{
+  "id": "jackpot-golf-club",
+  "name": "Jackpot Golf Club",
+  "country": "US",
+  "region": "Nevada",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6377,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 70,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5908,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 65.3,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 5111,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    3,
+    7,
+    13,
+    1,
+    17,
+    11,
+    9,
+    6,
+    8,
+    14,
+    10,
+    16,
+    2,
+    18,
+    4,
+    12
+  ],
+  "lat": 41.989249,
+  "lon": -114.660706,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste afb29ffd-265d-427e-8640-24aa5cb9e1f4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://jackpotgolfclub.com"
+  }
+}

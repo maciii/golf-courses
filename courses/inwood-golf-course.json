@@ -1,0 +1,104 @@
+{
+  "id": "inwood-golf-course",
+  "name": "Inwood Golf Course",
+  "country": "US",
+  "region": "Illinois",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.7,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5386,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 125,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 4278,
+      "ratings": {
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 111,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.1,
+      "slopeRating": 131,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    2,
+    16,
+    10,
+    12,
+    18,
+    4,
+    14,
+    11,
+    3,
+    15,
+    1,
+    13,
+    5,
+    7,
+    9,
+    17
+  ],
+  "lat": 41.51829,
+  "lon": -88.158404,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0e1648ea-5822-4a84-9023-b8471766c0cc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.golfjoliet.com/"
+  }
+}

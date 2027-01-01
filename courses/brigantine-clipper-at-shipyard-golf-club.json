@@ -24,7 +24,86 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.8,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6268,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5812,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5472,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.7,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4757,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-red",
+      "name": "Green/Red",
+      "par": 72,
+      "distance": 4578,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     1,
@@ -49,9 +128,8 @@
   "lon": -80.747107,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9eae20c0-24b6-48c4-b08d-0d9ac0b4d771, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.hiltonheadgolf.net/shipyard-golf-club/",
-    "phone": "+1 843 681 1750"
+    "web": "http://www.hiltonheadgolf.net/shipyard-golf-club/"
   }
 }

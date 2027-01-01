@@ -24,7 +24,67 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6626
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6104
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5626
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5233,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.5,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 4908,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 72,
+      "distance": 3895
+    }
+  ],
   "strokeIndex": [
     11,
     1,
@@ -49,7 +109,7 @@
   "lon": -78.40655,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 39f32f47-3061-4820-aaa8-b1a12156646e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.golfthemanor.com",
     "phone": "+1 434 392 2244"

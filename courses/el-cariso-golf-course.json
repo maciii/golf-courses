@@ -1,0 +1,106 @@
+{
+  "id": "el-cariso-golf-course",
+  "name": "El Cariso Golf Course",
+  "country": "US",
+  "region": "California",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 60,
+      "slopeRating": 95,
+      "par": 62,
+      "distance": 3735,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 95,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 61.9,
+          "slopeRating": 93,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 59,
+      "slopeRating": 89,
+      "par": 62,
+      "distance": 3237,
+      "ratings": {
+        "women": {
+          "courseRating": 59,
+          "slopeRating": 89,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 61.1,
+      "slopeRating": 98,
+      "par": 62,
+      "ratings": {
+        "men": {
+          "courseRating": 61.1,
+          "slopeRating": 98,
+          "par": 62
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    13,
+    9,
+    1,
+    15,
+    7,
+    17,
+    5,
+    6,
+    16,
+    14,
+    8,
+    12,
+    2,
+    10,
+    18,
+    4
+  ],
+  "lat": 34.31223,
+  "lon": -118.414149,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 232abff0-a785-43d4-9afc-aecfa9a0a4d2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.playelcariso.com/"
+  }
+}

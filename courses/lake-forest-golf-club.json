@@ -1,0 +1,104 @@
+{
+  "id": "lake-forest-golf-club",
+  "name": "Lake Forest Golf Club",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.8,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6053,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 72,
+      "distance": 5687
+    },
+    {
+      "id": "middle-m",
+      "name": "Middle (M)",
+      "par": 72,
+      "distance": 5331
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 72,
+      "distance": 5331,
+      "ratings": {
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "distance": 4896
+    }
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    5,
+    13,
+    7,
+    11,
+    9,
+    17,
+    1,
+    14,
+    6,
+    8,
+    16,
+    18,
+    10,
+    4,
+    12,
+    2
+  ],
+  "lat": 42.23183,
+  "lon": -83.78885,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2eb5c3ab-a5f0-4339-b3b5-5619dbd408f0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.lakeforestgc.com/",
+    "phone": "+1 734 994 8580"
+  }
+}

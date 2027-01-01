@@ -1,0 +1,121 @@
+{
+  "id": "rustic-glen-golf-course",
+  "name": "Rustic Glen Golf Course",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "pro",
+      "name": "Pro",
+      "courseRating": 71.1,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5915,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "mens",
+      "name": "Mens",
+      "courseRating": 69,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5570,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "courseRating": 66.7,
+      "slopeRating": 109,
+      "par": 71,
+      "distance": 5067,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 109,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 71,
+      "distance": 4401,
+      "ratings": {
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 110,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    1,
+    17,
+    3,
+    5,
+    7,
+    15,
+    13,
+    10,
+    8,
+    16,
+    14,
+    4,
+    2,
+    12,
+    18,
+    6
+  ],
+  "lat": 42.112124,
+  "lon": -83.894865,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c5030562-f816-452d-ab47-f9cf15b92e21, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.rusticglen.com/",
+    "phone": "+1 734 429 7679"
+  }
+}

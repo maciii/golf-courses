@@ -24,7 +24,88 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "saguaro",
+      "name": "Saguaro",
+      "courseRating": 72,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 6370,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 137,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 70.2,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6038,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5717,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "composite",
+      "name": "Composite",
+      "courseRating": 66.9,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5291,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67,
+      "slopeRating": 109,
+      "par": 71,
+      "distance": 4628,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 109,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     11,
@@ -49,9 +130,8 @@
   "lon": -111.688358,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4fec40a2-b475-43a7-81cd-4a9a358026a6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.wekopa.com",
-    "phone": "+1 999 999 9999"
+    "web": "http://www.wekopa.com"
   }
 }

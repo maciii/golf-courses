@@ -24,7 +24,27 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 55,
+      "slopeRating": 103,
+      "par": 54,
+      "ratings": {
+        "men": {
+          "courseRating": 55,
+          "slopeRating": 103,
+          "par": 54
+        },
+        "women": {
+          "courseRating": 56.3,
+          "slopeRating": 105,
+          "par": 54
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     7,
@@ -49,7 +69,7 @@
   "lon": -116.197059,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ee0ce8a4-6c60-44cc-b69b-9c52986e757d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.rcboa.com/"
   }

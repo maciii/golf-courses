@@ -1,0 +1,127 @@
+{
+  "id": "montclair-golf-club",
+  "name": "Montclair Golf Club",
+  "country": "US",
+  "region": "Virginia",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5562,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5309,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 130,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.4,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 4939,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4533,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    8,
+    18,
+    14,
+    12,
+    4,
+    16,
+    2,
+    15,
+    3,
+    9,
+    17,
+    5,
+    13,
+    11,
+    7,
+    1
+  ],
+  "lat": 38.609549,
+  "lon": -77.333194,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3fc8a483-c8d6-4ce0-8122-b4976fded5a9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.montclaircc.org/"
+  }
+}
