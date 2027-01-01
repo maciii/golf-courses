@@ -88,38 +88,69 @@
   },
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.4,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5890
+      "distance": 5827,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "middle",
-      "name": "Middle",
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.3,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 5477
+      "distance": 5421,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 125,
+          "par": 73
+        }
+      }
     },
     {
-      "id": "forward",
-      "name": "Forward",
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.6,
+      "slopeRating": 115,
       "par": 73,
-      "distance": 4636
+      "distance": 4588,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 103,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 115,
+          "par": 73
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://mainevalleygolfclub.com/course/; delky prevedeny z yardu; z popisu jamek; barvy odpalist stranka neuvadi; u 15. jamky (504 yd) pise par 4, klubovy soucet 72 vychazi jen s parem 5; Back: karta uvadi soucet 6411, soucet jamek je 6441 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://mainevalleygolfclub.com/course/; delky prevedeny z yardu; z popisu jamek; barvy odpalist stranka neuvadi; u 15. jamky (504 yd) pise par 4, klubovy soucet 72 vychazi jen s parem 5; Back: karta uvadi soucet 6411, soucet jamek je 6441 (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30128, trat Maine Valley), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 52.119889,
   "lon": -9.7584412,
   "region": "Kerry",
   "contact": {
     "web": "https://mainevalleygolfclub.com",
     "phone": "+353669761979"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

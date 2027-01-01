@@ -91,30 +91,81 @@
       "id": "black",
       "name": "Black",
       "par": 70,
-      "distance": 6089
+      "distance": 6089,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 131,
+          "par": 70
+        }
+      },
+      "courseRating": 73.0,
+      "slopeRating": 131
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 6088
+      "distance": 6088,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 72.9,
+      "slopeRating": 132
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.2,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5942,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 5863
+      "distance": 5863,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "courseRating": 71.7,
+      "slopeRating": 130
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 5027
+      "distance": 5027,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 127,
+          "par": 73
+        }
+      },
+      "courseRating": 72.2,
+      "slopeRating": 127
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://douglasgolf.ie/the-course/course-overview/; jednotku tabulka neuvadi, delky odpovidaji metrum podle jamek v OpenStreetMap; z cernych odpalist ma jamka 3 a 18 par 4, celkem 70; Blue: karta uvadi soucet 6080, soucet jamek je 6088; White: karta uvadi soucet 5821, soucet jamek je 5863; Red: karta uvadi soucet 5031, soucet jamek je 5027 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://douglasgolf.ie/the-course/course-overview/; jednotku tabulka neuvadi, delky odpovidaji metrum podle jamek v OpenStreetMap; z cernych odpalist ma jamka 3 a 18 par 4, celkem 70; Blue: karta uvadi soucet 6080, soucet jamek je 6088; White: karta uvadi soucet 5821, soucet jamek je 5863; Red: karta uvadi soucet 5031, soucet jamek je 5027 (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30422, trat Douglas), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 51.8677673,
   "lon": -8.4224437,
   "region": "Cork",
@@ -122,11 +173,5 @@
     "web": "http://douglasgolf.ie",
     "phone": "+353214895297",
     "email": "info@douglasgolfclub.ie"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

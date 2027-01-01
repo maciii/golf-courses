@@ -17,15 +17,83 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "par": 36,
-      "distance": 2735
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5466,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 131,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 70.0,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5369,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5272,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 137,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4411,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 124,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://parknasillagolfclub.ie/golf-course/; z popisu jamek, jen jedna delka na jamku (overeno 2026-12-31); poloha Golf Ireland 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://parknasillagolfclub.ie/golf-course/; z popisu jamek, jen jedna delka na jamku (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30186, trat Parknasilla), 2027-01-01; poloha Golf Ireland 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 51.8148079,
   "lon": -9.8677635,
   "region": "Kerry",
@@ -33,14 +101,15 @@
     "web": "https://parknasillagolfclub.ie",
     "phone": "+353646675600"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  }
+  "strokeIndex": [
+    6,
+    9,
+    3,
+    8,
+    1,
+    2,
+    5,
+    4,
+    7
+  ]
 }

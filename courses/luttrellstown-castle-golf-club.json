@@ -71,30 +71,71 @@
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 6718
+      "distance": 6718,
+      "ratings": {
+        "men": {
+          "courseRating": 76.5,
+          "slopeRating": 142,
+          "par": 72
+        }
+      },
+      "courseRating": 76.5,
+      "slopeRating": 142
     },
     {
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 6204
+      "distance": 6204,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 135,
+          "par": 72
+        }
+      },
+      "courseRating": 74.1,
+      "slopeRating": 135
     },
     {
       "id": "green",
       "name": "Green",
       "par": 72,
-      "distance": 5885
+      "distance": 5885,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "courseRating": 72.1,
+      "slopeRating": 130
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5036
+      "distance": 5036,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "courseRating": 67.2,
+      "slopeRating": 117
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.luttrellstowncastle.com/wp-content/uploads/2019/01/Luttrellstown_Castle_Score_Card.pdf; delky prevedeny z yardu; karta z ledna 2019, uvadi jen SSS; White: karta uvadi soucet 6779, soucet jamek je 6785; Green: karta uvadi soucet 6437, soucet jamek je 6436; Red: karta uvadi soucet 5518, soucet jamek je 5507 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.luttrellstowncastle.com/wp-content/uploads/2019/01/Luttrellstown_Castle_Score_Card.pdf; delky prevedeny z yardu; karta z ledna 2019, uvadi jen SSS; White: karta uvadi soucet 6779, soucet jamek je 6785; Green: karta uvadi soucet 6437, soucet jamek je 6436; Red: karta uvadi soucet 5518, soucet jamek je 5507 (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30167, trat Luttrellstown Castle), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.3754201,
   "lon": -6.4239975,
   "region": "Fingal",
@@ -110,11 +151,5 @@
       "author": "Harold Strong",
       "license": "CC BY-SA 2.0"
     }
-  ],
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  }
+  ]
 }

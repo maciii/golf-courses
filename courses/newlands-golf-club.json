@@ -29,18 +29,61 @@
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 5960
+      "distance": 5960,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 133,
+          "par": 71
+        }
+      },
+      "courseRating": 72.1,
+      "slopeRating": 133
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5744,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 131,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 135,
+          "par": 73
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 5155
+      "distance": 5155,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 125,
+          "par": 73
+        }
+      },
+      "courseRating": 68.6,
+      "slopeRating": 117
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.newlandsgolfclub.com/hole_1; ze stranek jamek; u jamky 5 web pise par 4/5, ulozeno 4; damske pary a stroke index web neuvadi; soucty delek web neuvadi; precteno v prohlizeci (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.newlandsgolfclub.com/hole_1; ze stranek jamek; u jamky 5 web pise par 4/5, ulozeno 4; damske pary a stroke index web neuvadi; soucty delek web neuvadi; precteno v prohlizeci (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30185, trat Newlands), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.3085622,
   "lon": -6.393342,
   "region": "South Dublin",
@@ -53,14 +96,66 @@
     "founded": 1910,
     "source": "https://www.newlandsgolfclub.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    6,
+    16,
+    10,
+    14,
+    1,
+    12,
+    4,
+    8,
+    18,
+    13,
+    5,
+    17,
+    9,
+    7,
+    3,
+    15,
+    2,
+    11
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      5,
+      5
+    ],
+    "strokeIndex": [
+      6,
+      10,
+      8,
+      16,
+      14,
+      11,
+      1,
+      12,
+      18,
+      2,
+      5,
+      17,
+      7,
+      3,
+      9,
+      15,
+      13,
+      4
+    ]
   }
 }
