@@ -51,17 +51,53 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6122
+      "courseRating": 72.0,
+      "slopeRating": 129,
+      "distance": 6122,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5796
+      "courseRating": 70.3,
+      "slopeRating": 127,
+      "distance": 5796,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 4270
+      "courseRating": 63.0,
+      "slopeRating": 112,
+      "distance": 4270,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "contact": {
@@ -70,11 +106,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://shonan-cc.co.jp/?page_id=2960 (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 湘南カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

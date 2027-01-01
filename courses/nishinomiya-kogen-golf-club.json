@@ -51,27 +51,79 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6361
+      "courseRating": 74.3,
+      "slopeRating": 143,
+      "distance": 6361,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 143
+        },
+        "women": {
+          "courseRating": 81.2,
+          "slopeRating": 147
+        }
+      }
     },
     {
       "id": "back",
       "name": "Back",
-      "distance": 6011
+      "courseRating": 72.7,
+      "slopeRating": 139,
+      "distance": 6011,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5619
+      "courseRating": 70.4,
+      "slopeRating": 134,
+      "distance": 5619,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 5250
+      "courseRating": 68.6,
+      "slopeRating": 132,
+      "distance": 5250,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 5107
+      "courseRating": 73.5,
+      "slopeRating": 132,
+      "distance": 5107,
+      "ratings": {
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 132
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +132,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.nishinomiyakogen-gc.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 西宮高原ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

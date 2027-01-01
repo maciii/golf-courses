@@ -51,22 +51,62 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6086
+      "courseRating": 72.5,
+      "slopeRating": 135,
+      "distance": 6086,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 79.3,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5713
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "distance": 5713,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "senior",
       "name": "Senior",
-      "distance": 5377
+      "courseRating": 68.6,
+      "slopeRating": 127,
+      "distance": 5377,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4930
+      "courseRating": 72.0,
+      "slopeRating": 128,
+      "distance": 4930,
+      "ratings": {
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "contact": {
@@ -74,11 +114,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: http://www.tajicc.com/courseguide/index.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 多治見カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

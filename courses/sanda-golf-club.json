@@ -51,27 +51,79 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 5940
+      "courseRating": 72.6,
+      "slopeRating": 141,
+      "distance": 5940,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 141
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 149
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5725
+      "courseRating": 71.6,
+      "slopeRating": 139,
+      "distance": 5725,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5528
+      "courseRating": 70.6,
+      "slopeRating": 136,
+      "distance": 5528,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 4949
+      "courseRating": 67.5,
+      "slopeRating": 128,
+      "distance": 4949,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4792
+      "courseRating": 71.3,
+      "slopeRating": 135,
+      "distance": 4792,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 135
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +132,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://sanda-golf.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 三田ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }
