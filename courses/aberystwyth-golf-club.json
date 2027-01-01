@@ -24,10 +24,56 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5602,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.9,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5306,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.5,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4746,
+      "ratings": {
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par souhlasi s adresarem Golfshake; par jamky 16 mapa neuvadi, 3 je dopoctena z celkoveho paru a z delky 111 metru; web klubu: https://www.aberystwythgolfclub.com/the-course/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100055, trat Aberystwyth), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; web klubu: https://www.aberystwythgolfclub.com/the-course/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 52.4238,
   "lon": -4.0722,
   "region": "Ceredigion",
@@ -40,18 +86,66 @@
     "architect": "Harry Vardon",
     "source": "https://www.aberystwythgolfclub.com/the-course/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    5,
+    1,
+    17,
+    13,
+    7,
+    3,
+    11,
+    15,
+    9,
+    4,
+    18,
+    2,
+    10,
+    14,
+    12,
+    16,
+    6,
+    8
+  ],
+  "women": {
+    "pars": [
+      5,
+      5,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      4,
+      5,
+      3,
+      4,
+      3
+    ],
+    "strokeIndex": [
+      4,
+      2,
+      17,
+      6,
+      9,
+      7,
+      14,
+      16,
+      12,
+      1,
+      3,
+      8,
+      15,
+      13,
+      5,
+      18,
+      10,
+      11
+    ]
   }
 }

@@ -24,10 +24,71 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6087,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.3,
+          "slopeRating": 139,
+          "par": 77
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5850,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 135,
+          "par": 77
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.6,
+      "slopeRating": 128,
+      "par": 74,
+      "distance": 5261,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 128,
+          "par": 74
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par souhlasi s adresarem Golfshake; web klubu: https://www.trefloyne.com/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101376, trat Trefloyne), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; web klubu: https://www.trefloyne.com/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 51.6671,
   "lon": -4.7413,
   "region": "Pembrokeshire",
@@ -35,18 +96,66 @@
     "web": "https://www.trefloyne.com",
     "phone": "+44 1834 842165"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    5,
+    2,
+    16,
+    9,
+    3,
+    15,
+    11,
+    13,
+    7,
+    12,
+    14,
+    17,
+    1,
+    10,
+    6,
+    18,
+    8,
+    4
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      5,
+      4,
+      3,
+      5,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      4,
+      5
+    ],
+    "strokeIndex": [
+      9,
+      11,
+      17,
+      1,
+      13,
+      15,
+      5,
+      7,
+      3,
+      8,
+      16,
+      14,
+      2,
+      12,
+      6,
+      18,
+      10,
+      4
+    ]
   }
 }

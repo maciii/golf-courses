@@ -24,10 +24,71 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5671,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 130,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 140,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.3,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5468,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 128,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 137,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 129,
+      "par": 73,
+      "distance": 4944,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 120,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 129,
+          "par": 73
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par souhlasi s adresarem Golfshake; web klubu: https://www.glynabbey.co.uk/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:27:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100462, trat Glyn Abbey), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; web klubu: https://www.glynabbey.co.uk/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 51.7405,
   "lon": -4.2347,
   "region": "Carmarthenshire",
@@ -35,18 +96,66 @@
     "web": "https://www.glynabbey.co.uk",
     "phone": "+44 1554 810278"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    10,
+    14,
+    12,
+    16,
+    8,
+    6,
+    2,
+    18,
+    4,
+    5,
+    1,
+    9,
+    13,
+    11,
+    17,
+    15,
+    3,
+    7
+  ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      3,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      14,
+      12,
+      4,
+      16,
+      8,
+      6,
+      10,
+      18,
+      2,
+      9,
+      1,
+      3,
+      13,
+      11,
+      17,
+      15,
+      7,
+      5
+    ]
   }
 }

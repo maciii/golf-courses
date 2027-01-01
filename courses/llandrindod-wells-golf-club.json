@@ -72,6 +72,11 @@
           "courseRating": 67.5,
           "slopeRating": 114,
           "par": 69
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 129,
+          "par": 72
         }
       }
     },
@@ -84,8 +89,14 @@
         "men": {
           "courseRating": 66.8,
           "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 122,
+          "par": 72
         }
-      }
+      },
+      "distance": 4912
     },
     {
       "id": "red",
@@ -95,6 +106,11 @@
       "par": 72,
       "distance": 4849,
       "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 112,
+          "par": 67
+        },
         "women": {
           "courseRating": 71.2,
           "slopeRating": 126,
@@ -146,8 +162,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.lwgc.co.uk/the-course/scorecard.html; normy z tabulky klubu (https://www.lwgc.co.uk/the-course/course-slope-chart.html); delku zelenych klub neuvadi (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lwgc.co.uk/the-course/scorecard.html; normy z tabulky klubu (https://www.lwgc.co.uk/the-course/course-slope-chart.html); delku zelenych klub neuvadi (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100616), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 52.2285,
   "lon": -3.362,
   "region": "Powys",
@@ -159,12 +175,5 @@
   "history": {
     "architect": "Harry Vardon a James Braid",
     "source": "https://www.lwgc.co.uk/"
-  },
-  "gaps": {
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "chybí jen u zelených"
-    }
   }
 }

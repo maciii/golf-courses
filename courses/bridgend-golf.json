@@ -15,10 +15,53 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 57.4,
+      "slopeRating": 93,
+      "par": 58,
+      "distance": 3135,
+      "ratings": {
+        "men": {
+          "courseRating": 57.4,
+          "slopeRating": 93,
+          "par": 58
+        },
+        "women": {
+          "courseRating": 59.6,
+          "slopeRating": 95,
+          "par": 58
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 57,
+      "slopeRating": 91,
+      "par": 58,
+      "distance": 3027,
+      "ratings": {
+        "men": {
+          "courseRating": 57,
+          "slopeRating": 91,
+          "par": 58
+        },
+        "women": {
+          "courseRating": 59.2,
+          "slopeRating": 93,
+          "par": 58
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par na dve kola (58) souhlasi s adresarem Golfshake; web klubu: https://www.bridgendgolf.co.uk/golf-course (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6300013, trat Bridgend Golf), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; web klubu: https://www.bridgendgolf.co.uk/golf-course (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 51.488,
   "lon": -3.5487,
   "region": "Bridgend",
@@ -27,18 +70,15 @@
     "phone": "+44 1656 647926",
     "email": "info@bridgendgolf.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  }
+  "strokeIndex": [
+    8,
+    1,
+    5,
+    2,
+    9,
+    3,
+    6,
+    7,
+    4
+  ]
 }
