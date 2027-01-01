@@ -7,12 +7,54 @@
   "holeCount": 18,
   "lat": 18.31992,
   "lon": 99.74398,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/mae-moh-golf-course/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/314106392; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "phone": "+66 54 254 970"
   },
+  "par": 72,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6243,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5738,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.3,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4840,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 123
+        }
+      }
+    }
+  ],
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
@@ -21,11 +63,9 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/mae-moh-golf-course/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/314106392; průvodce LENGOLF, ceny ověřené Dec 2026 https://www.len.golf/golf-courses/north-misc/mae-moh-golf-course/; overeno 2027-01-01",
+  "updatedAt": "2027-01-01T22:30:00.000Z"
 }

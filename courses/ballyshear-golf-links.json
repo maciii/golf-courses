@@ -7,14 +7,68 @@
   "holeCount": 18,
   "lat": 13.61137,
   "lon": 100.88396,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/297096902; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.facebook.com/ballysheargolflinks",
     "phone": "+66 2 060 8500",
     "email": "info@brc.co.th"
   },
+  "par": 72,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6506,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71.5,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6117,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.1,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5625,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 4622,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
@@ -26,8 +80,11 @@
     },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
+      "reason": "not-published",
+      "note": "svaz má u části odpališť jen odhad"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/297096902; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/ban-rakat-club-ballyshear-golf-links; overeno 2027-01-01",
+  "updatedAt": "2027-01-01T22:30:00.000Z"
 }
