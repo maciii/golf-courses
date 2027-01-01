@@ -3,32 +3,68 @@
   "name": "Pitch & Putt Peralada",
   "club": "Golf Peralada",
   "country": "ES",
-  "region": "Cataluña",
-  "holeCount": 9,
+  "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    1,
+    7,
+    13,
+    11,
+    17,
+    5,
+    4,
+    8,
+    18,
+    6,
+    14,
+    10,
+    12,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 54,
+      "distance": 1315
+    }
+  ],
   "source": "manual",
-  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); devět jamek s dvojími odpališti; poloha je společná s osmnáctkou areálu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Délky, pary a stroke index z webu klubu https://www.golfperalada.com/es/pitch-and-putt; devět greenů s osmnácti odpališti; normu klub ani federace RFEG neuvádí, barvu odpaliště karta neuvádí (ověřeno 2027-01-01); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T21:30:00.000Z",
   "lat": 42.31566,
   "lon": 3.02625,
+  "region": "Cataluña",
   "contact": {
-    "web": "https://www.golfperalada.com/",
+    "web": "https://www.golfperalada.com/es/pitch-and-putt",
     "phone": "+34 972 53 82 87",
     "email": "pitchandputt@golfperalada.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
