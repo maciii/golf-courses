@@ -4,7 +4,7 @@ import { mezery, prehled, zkontrolujGaps } from '../../scripts/chybi.mjs'
 
 const men = { courseRating: 70, slopeRating: 120 }
 const full = {
-  id: 'a', name: 'A', country: 'PT', region: 'Algarve', lat: 1, lon: 1, strokeIndex: [1], contact: { web: 'https://a.pt' },
+  id: 'a', name: 'A', country: 'PT', region: 'Algarve', lat: 1, lon: 1, holeCount: 1, pars: [4], strokeIndex: [1], contact: { web: 'https://a.pt' },
   photos: [{}], tees: [{ id: 'white', distance: 5000, ...men, ratings: { men } }],
 }
 const gap = { checked: '2026-12-31', reason: 'not-published' }
@@ -26,6 +26,13 @@ test('norma chybí celá, u části odpališť, nebo jí chybí pohlaví', () =>
 test('resort s normami u devítek není mezera', () => {
   const course = { ...full, tees: [{ id: 'white', name: 'White' }], loops: [{ id: 'x', tees: full.tees }] }
   assert.deepEqual(mezery(course), {})
+})
+
+test('hřiště bez parů, popřípadě i bez počtu jamek', () => {
+  const { pars, strokeIndex, holeCount, ...bez } = full
+  assert.deepEqual(mezery({ ...bez, holeCount }), { pars: true, strokeIndex: true })
+  assert.deepEqual(mezery(bez), { holeCount: true, pars: true, strokeIndex: true })
+  assert.equal(prehled([bez]).complete, 0)
 })
 
 test('gaps: platný zápis, vyřešená mezera a chyby', () => {
