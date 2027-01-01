@@ -2,89 +2,41 @@
   "id": "phoenix-country-club",
   "name": "Phoenix Country Club",
   "club": "Phoenix Country Club",
-  "country": "KR",
-  "region": "Gangwon-do",
-  "lat": 37.58821,
-  "lon": 128.33745,
-  "holeCount": 18,
-  "par": 72,
-  "tees": [
-    {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 74.7,
-      "slopeRating": 146,
-      "distance": 6329,
-      "ratings": {
-        "men": {
-          "courseRating": 74.7,
-          "slopeRating": 146
-        }
-      },
-      "par": 72
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 72.5,
-      "slopeRating": 141,
-      "distance": 5853,
-      "ratings": {
-        "men": {
-          "courseRating": 72.5,
-          "slopeRating": 141
-        }
-      },
-      "par": 72
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 70.0,
-      "slopeRating": 130,
-      "distance": 5417,
-      "ratings": {
-        "men": {
-          "courseRating": 70.0,
-          "slopeRating": 130
-        },
-        "women": {
-          "courseRating": 76.2,
-          "slopeRating": 141
-        }
-      },
-      "par": 72
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 70.9,
-      "slopeRating": 134,
-      "distance": 4589,
-      "ratings": {
-        "women": {
-          "courseRating": 70.9,
-          "slopeRating": 134
-        }
-      },
-      "par": 72
-    }
-  ],
-  "contact": {
-    "web": "https://www.phoenixhnr.co.kr/",
-    "phone": "1577-0755"
-  },
+  "country": "JP",
+  "region": "Miyazaki",
+  "lat": 31.97448,
+  "lon": 131.47277,
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 휘닉스; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: フェニックスカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "phone": "+81 985-21-1301"
+  },
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
+      "reason": "unclear",
+      "note": "Klubový web zatím nebyl projitý."
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "Klubový web zatím nebyl projitý."
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unreachable"
+      "reason": "unclear",
+      "note": "Klubový web zatím nebyl projitý."
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unreachable",
+      "note": "Web svazu JGA s normami je mimo provoz."
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "Klubový web zatím nebyl projitý."
     }
-  },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  }
 }

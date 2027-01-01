@@ -1,0 +1,86 @@
+{
+  "id": "livorno",
+  "name": "Livorno",
+  "club": "Golf Club Livorno",
+  "country": "IT",
+  "region": "Toscana",
+  "holeCount": 9,
+  "par": 28,
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 58.8,
+      "slopeRating": 100,
+      "par": 56,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 58.8,
+          "slopeRating": 100
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 55.6,
+      "slopeRating": 90,
+      "par": 56,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 55.6,
+          "slopeRating": 90
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.0,
+      "slopeRating": 98,
+      "par": 56,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 60.0,
+          "slopeRating": 98
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 57.2,
+      "slopeRating": 88,
+      "par": 56,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 57.2,
+          "slopeRating": 88
+        }
+      }
+    }
+  ],
+  "lat": 43.5113,
+  "lon": 10.32207,
+  "source": "manual",
+  "attribution": "par a normy z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche), normy na dve kola; overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T12:04:00.000Z",
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
