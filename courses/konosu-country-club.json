@@ -27,27 +27,59 @@
     3,
     5
   ],
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鴻巣カントリークラブ; pary jamek OpenStreetMap contributors (ODbL) 2027-01-01, kartou klubu neoverene; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 48-569-1141"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "strokeIndex": [
+    7,
+    3,
+    17,
+    13,
+    9,
+    1,
+    15,
+    5,
+    11,
+    10,
+    16,
+    4,
+    14,
+    2,
+    6,
+    18,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6425
     },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5990
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5620
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4900
+    }
+  ],
+  "contact": {
+    "phone": "+81 48-569-1141",
+    "web": "http://www.kanbun-group.co.jp/kcc/index.html"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.kanbun-group.co.jp/kcc/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鴻巣カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

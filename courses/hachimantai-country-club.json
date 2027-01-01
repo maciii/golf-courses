@@ -7,32 +7,79 @@
   "lat": 39.63525,
   "lon": 140.93839,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 八幡平カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    9,
+    1,
+    13,
+    7,
+    11,
+    5,
+    15,
+    12,
+    14,
+    8,
+    18,
+    4,
+    6,
+    16,
+    2,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5996
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5742
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5403
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4791
+    }
+  ],
   "contact": {
-    "phone": "+81 19-695-2326"
+    "phone": "+81 19-695-2326",
+    "web": "http://www.hachimantai-cc.com"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://hachimantai-cc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 八幡平カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

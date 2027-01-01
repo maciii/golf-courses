@@ -7,32 +7,74 @@
   "lat": 36.2189,
   "lon": 138.92502,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小幡郷ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    3,
+    7,
+    1,
+    17,
+    5,
+    9,
+    11,
+    10,
+    4,
+    14,
+    8,
+    18,
+    2,
+    6,
+    16,
+    12
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6062
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5597
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5083
+    }
+  ],
   "contact": {
-    "phone": "+81 274-74-6161"
+    "phone": "+81 274-74-6161",
+    "web": "http://www.obatago-golf.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.obatago-golf.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 小幡郷ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

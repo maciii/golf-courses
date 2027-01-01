@@ -7,32 +7,79 @@
   "lat": 34.92096,
   "lon": 135.64466,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: ベニーカントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    7,
+    15,
+    5,
+    11,
+    13,
+    1,
+    9,
+    12,
+    2,
+    6,
+    10,
+    4,
+    18,
+    8,
+    16,
+    14
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5996
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5739
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5104
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "distance": 4669
+    }
+  ],
   "contact": {
-    "phone": "+81 75-961-2381"
+    "phone": "+81 75-961-2381",
+    "web": "https://bennycc.net/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://bennycc.net/course/index.html (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: ベニーカントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

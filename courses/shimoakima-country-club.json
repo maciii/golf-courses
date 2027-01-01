@@ -7,32 +7,81 @@
   "lat": 36.35825,
   "lon": 138.89424,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 下秋間カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 27-382-5111"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    7,
+    13,
+    1,
+    17,
+    11,
+    5,
+    10,
+    16,
+    4,
+    2,
+    14,
+    8,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6769,
+      "courseRating": 75.4,
+      "slopeRating": 134
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6278,
+      "courseRating": 72.5,
+      "slopeRating": 129
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5720,
+      "courseRating": 69.6,
+      "slopeRating": 125
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4659,
+      "courseRating": 64.2,
+      "slopeRating": 113
     }
-  }
+  ],
+  "contact": {
+    "phone": "+81 27-382-5111",
+    "web": "http://www.shimoakima.co.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.shimoakima.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 下秋間カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }

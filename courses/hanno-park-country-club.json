@@ -7,32 +7,104 @@
   "lat": 35.83949,
   "lon": 139.25896,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 飯能パークカントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 42-977-1811"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    7,
+    11,
+    5,
+    1,
+    13,
+    3,
+    17,
+    4,
+    2,
+    18,
+    8,
+    6,
+    16,
+    12,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5956,
+      "courseRating": 71.5,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 143
+        }
+      }
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5599,
+      "courseRating": 69.8,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 138
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4825,
+      "courseRating": 66.2,
+      "slopeRating": 120,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 129
+        }
+      }
     }
-  }
+  ],
+  "contact": {
+    "phone": "+81 42-977-1811",
+    "web": "https://www.hanno-park.co.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.hanno-park.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 飯能パークカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }

@@ -7,32 +7,79 @@
   "lat": 35.98339,
   "lon": 139.55684,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 大宮ゴルフコース; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    17,
+    1,
+    13,
+    7,
+    11,
+    15,
+    5,
+    16,
+    10,
+    8,
+    4,
+    2,
+    12,
+    6,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6320
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5998
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4891
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "distance": 4250
+    }
+  ],
   "contact": {
-    "phone": "+81 48-771-2377"
+    "phone": "+81 48-771-2377",
+    "web": "https://omiyagc.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://omiyagc.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 大宮ゴルフコース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

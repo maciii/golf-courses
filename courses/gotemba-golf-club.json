@@ -6,37 +6,99 @@
   "region": "Shizuoka",
   "lat": 35.25494,
   "lon": 138.95131,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 御殿場ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    1,
+    13,
+    7,
+    5,
+    17,
+    11,
+    10,
+    4,
+    16,
+    8,
+    14,
+    2,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5743,
+      "courseRating": 70.5,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5415,
+      "courseRating": 69.1,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4394
+    }
+  ],
   "contact": {
-    "phone": "+81 550-87-1555"
+    "phone": "+81 550-87-1555",
+    "web": "https://www.gotembagolf.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.gotembagolf.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 御殿場ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

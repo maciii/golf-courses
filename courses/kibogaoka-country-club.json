@@ -7,32 +7,58 @@
   "lat": 36.45143,
   "lon": 140.18003,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 希望丘カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6440
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 6071
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4605
+    }
+  ],
   "contact": {
-    "phone": "+81 285-65-0331"
+    "phone": "+81 285-65-0331",
+    "web": "http://www.kibougaokacc.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.kibougaokacc.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 希望丘カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

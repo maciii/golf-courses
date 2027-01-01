@@ -27,27 +27,53 @@
     3,
     5
   ],
-  "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 岡山金陵カントリークラブ; pary jamek OpenStreetMap contributors (ODbL) 2027-01-01, kartou klubu neoverene; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 86-294-3888"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6309
     },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5932
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5587
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5074
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4488
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "distance": 4259
+    }
+  ],
+  "contact": {
+    "phone": "+81 86-294-3888",
+    "web": "http://www.okcc.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://okcc.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 岡山金陵カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+      "reason": "not-published"
     },
-    "distance": {
+    "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

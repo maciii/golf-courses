@@ -7,32 +7,79 @@
   "lat": 37.25344,
   "lon": 140.0498,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 白河メドウゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    13,
+    1,
+    7,
+    17,
+    11,
+    5,
+    10,
+    4,
+    16,
+    14,
+    8,
+    2,
+    6,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 6215
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5900
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5597
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4887
+    }
+  ],
   "contact": {
-    "phone": "+81 248-85-1000"
+    "phone": "+81 248-85-1000",
+    "web": "https://www.meadow-golf.com"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.meadow-golf.com/courseguide/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 白河メドウゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

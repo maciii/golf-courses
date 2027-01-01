@@ -6,37 +6,80 @@
   "region": "Fukushima",
   "lat": 37.16844,
   "lon": 140.33161,
-  "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 矢吹ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    15,
+    17,
+    1,
+    5,
+    13,
+    7,
+    3,
+    16,
+    12,
+    6,
+    18,
+    14,
+    8,
+    2,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6410
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5875
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5652
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4791
+    }
+  ],
   "contact": {
-    "phone": "+81 248-44-3886"
+    "phone": "+81 248-44-3886",
+    "web": "https://www.yabukigc.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.yabukigc.com/courses (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 矢吹ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

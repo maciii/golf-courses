@@ -6,37 +6,60 @@
   "region": "Tokyo",
   "lat": 35.63399,
   "lon": 139.47705,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 多摩カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 42-331-1411"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6183
     },
-    "holeCount": {
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5856
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5272
+    }
+  ],
+  "contact": {
+    "phone": "+81 42-331-1411",
+    "web": "http://www.tfn-style.jp/tcc/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.tfn-style.jp/tcc/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 多摩カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "note": "Indexy na kartě se opakují nebo některý chybí."
     }
   }
 }

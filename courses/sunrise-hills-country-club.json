@@ -7,32 +7,157 @@
   "lat": 34.15674,
   "lon": 133.94866,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: サンライズヒルズ カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    1,
+    7,
+    3,
+    6,
+    4,
+    9,
+    8,
+    2,
+    9,
+    8,
+    4,
+    5,
+    3,
+    1,
+    6,
+    7,
+    1,
+    5,
+    4,
+    6,
+    7,
+    9,
+    2,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3044
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2736
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2134
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3114
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2765
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2300
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3120
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2719
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2252
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 877-85-2888"
+    "phone": "+81 877-85-2888",
+    "web": "http://www.sunrisehills.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://sunrisehills.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: サンライズヒルズ カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

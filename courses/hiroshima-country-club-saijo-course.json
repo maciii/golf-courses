@@ -7,32 +7,73 @@
   "lat": 34.38828,
   "lon": 132.77357,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 広島カンツリー倶楽部西条コース; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    9,
+    1,
+    11,
+    3,
+    13,
+    17,
+    5,
+    10,
+    8,
+    2,
+    14,
+    4,
+    6,
+    12,
+    18,
+    16
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6111
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5790
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5510
+    }
+  ],
   "contact": {
     "phone": "+81 82-426-0123"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.hiroshima-cc.golf-web.jp/saijo/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 広島カンツリー倶楽部西条コース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

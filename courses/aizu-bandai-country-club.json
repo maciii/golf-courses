@@ -7,32 +7,74 @@
   "lat": 37.52569,
   "lon": 139.99616,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 会津磐梯カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    1,
+    13,
+    7,
+    17,
+    5,
+    11,
+    4,
+    10,
+    16,
+    2,
+    8,
+    14,
+    12,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6178
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5777
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5149
+    }
+  ],
   "contact": {
-    "phone": "+81 242-94-2011"
+    "phone": "+81 242-94-2011",
+    "web": "http://www.aizubandai-cc.co.jp"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.aizubandai-cc.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 会津磐梯カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

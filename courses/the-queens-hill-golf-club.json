@@ -6,37 +6,80 @@
   "region": "Fukuoka",
   "lat": 33.53411,
   "lon": 130.20433,
-  "source": "manual",
-  "attribution": "Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: ザ・クイーンズヒルゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    1,
+    9,
+    17,
+    5,
+    3,
+    13,
+    11,
+    16,
+    6,
+    14,
+    4,
+    2,
+    10,
+    18,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6326
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5695
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5262
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4994
+    }
+  ],
   "contact": {
-    "phone": "+81 92-324-5333"
+    "phone": "+81 92-324-5333",
+    "web": "https://www.queenshill.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://queenshill.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: ザ・クイーンズヒルゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

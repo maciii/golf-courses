@@ -7,32 +7,68 @@
   "lat": 36.73804,
   "lon": 139.78996,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 杉ノ郷カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6475
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5993
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5690
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5014
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4460
+    }
+  ],
   "contact": {
-    "phone": "+81 288-26-2111"
+    "phone": "+81 288-26-2111",
+    "web": "http://www.suginosato.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.suginosato.co.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 杉ノ郷カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

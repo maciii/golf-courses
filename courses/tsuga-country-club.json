@@ -7,32 +7,100 @@
   "lat": 36.44826,
   "lon": 139.68084,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 都賀カンツリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    5,
+    2,
+    9,
+    1,
+    4,
+    6,
+    3,
+    7,
+    7,
+    9,
+    3,
+    1,
+    4,
+    6,
+    8,
+    2,
+    5,
+    3,
+    9,
+    6,
+    4,
+    2,
+    1,
+    8,
+    7,
+    5
+  ],
+  "tees": [],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": []
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": []
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": []
+    }
+  ],
   "contact": {
-    "phone": "+81 282-31-1135"
+    "phone": "+81 282-31-1135",
+    "web": "http://www.tsugacc.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.tsugacc.co.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 都賀カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+      "reason": "not-published"
     },
     "distance": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "unclear"
     }
   }
 }

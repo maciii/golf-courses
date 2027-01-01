@@ -7,32 +7,79 @@
   "lat": 35.86395,
   "lon": 140.05361,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 我孫子ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    13,
+    7,
+    1,
+    17,
+    5,
+    11,
+    4,
+    16,
+    10,
+    8,
+    2,
+    14,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6330
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5920
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5630
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4910
+    }
+  ],
   "contact": {
-    "phone": "+81 4-7182-0111"
+    "phone": "+81 4-7182-0111",
+    "web": "https://www.abikogc.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.abikogc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 我孫子ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

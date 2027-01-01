@@ -7,32 +7,64 @@
   "lat": 32.9827,
   "lon": 129.99092,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: 大村湾カントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    7,
+    15,
+    12,
+    9,
+    17,
+    1,
+    13,
+    5,
+    8,
+    14,
+    6,
+    2,
+    16,
+    10,
+    3,
+    11,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4813
+    }
+  ],
   "contact": {
-    "phone": "+81 957-55-7151"
+    "phone": "+81 957-55-7151",
+    "web": "http://ohmurawan.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://ohmurawan.co.jp/oldcourse.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: 大村湾カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

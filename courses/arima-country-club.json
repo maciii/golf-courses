@@ -7,32 +7,73 @@
   "lat": 34.90417,
   "lon": 135.17516,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 有馬カンツリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6161
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "distance": 5891
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5703
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "distance": 5273
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4866
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "distance": 4408
+    }
+  ],
   "contact": {
-    "phone": "+81 79-565-2111"
+    "phone": "+81 79-565-2111",
+    "web": "https://www.arimacc.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.arimacc.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 有馬カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

@@ -7,32 +7,157 @@
   "lat": 36.49723,
   "lon": 139.12828,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 赤城国際カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    7,
+    1,
+    13,
+    11,
+    5,
+    17,
+    16,
+    10,
+    4,
+    14,
+    2,
+    8,
+    6,
+    18,
+    12,
+    8,
+    2,
+    5,
+    4,
+    7,
+    1,
+    9,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3279
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2954
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2594
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3216
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2976
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2631
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3241
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3033
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2352
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 27-288-3111"
+    "phone": "+81 27-288-3111",
+    "web": "https://www.akagi-icc.co.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.akagi-icc.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; soucet na karte nesedi se souctem jamek; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 赤城国際カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }
