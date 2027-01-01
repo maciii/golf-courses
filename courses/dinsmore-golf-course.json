@@ -1,0 +1,85 @@
+{
+  "id": "dinsmore-golf-course",
+  "name": "Dinsmore Golf Course",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "regulation",
+      "name": "Regulation",
+      "courseRating": 65.7,
+      "slopeRating": 106,
+      "par": 70,
+      "distance": 5266,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 106,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 70,
+      "distance": 4176,
+      "ratings": {
+        "women": {
+          "courseRating": 64.2,
+          "slopeRating": 103,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    5,
+    13,
+    7,
+    17,
+    9,
+    3,
+    1,
+    8,
+    6,
+    12,
+    16,
+    18,
+    2,
+    10,
+    4,
+    14
+  ],
+  "lat": 41.857925,
+  "lon": -73.921931,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f63ce06f-37ea-4c36-9a70-3e1becaad8ff, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://parks.ny.gov"
+  }
+}
