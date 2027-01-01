@@ -7,9 +7,65 @@
   "holeCount": 18,
   "lat": 13.8178,
   "lon": 100.30681,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/royal-gems-golf-sports-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/761771987; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "par": 72,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6361,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5849,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5394,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4797,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 124
+        }
+      }
+    }
+  ],
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
@@ -19,14 +75,12 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/royal-gems-golf-sports-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/761771987; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/the-rg-salaya-golf-resort; overeno 2027-01-01",
+  "updatedAt": "2027-01-01T22:30:00.000Z"
 }
