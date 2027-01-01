@@ -49,19 +49,51 @@
       "id": "white",
       "name": "White",
       "par": 67,
-      "distance": 4201
+      "distance": 4201,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 112,
+          "par": 67
+        }
+      },
+      "courseRating": 64.3,
+      "slopeRating": 112
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 67,
-      "distance": 4021
+      "distance": 4021,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 106,
+          "par": 67
+        }
+      },
+      "courseRating": 63.7,
+      "slopeRating": 106
     },
     {
       "id": "red",
       "name": "Red",
       "par": 67,
-      "distance": 3857
+      "distance": 3857,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 107,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 65.6,
+          "slopeRating": 117,
+          "par": 67
+        }
+      },
+      "courseRating": 63.2,
+      "slopeRating": 107
     }
   ],
   "women": {
@@ -87,12 +119,13 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.royalcountydown.org/annesley_links (precteno v prohlizeci); damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje; klub uvadi jen Slope Rating: White 94, Yellow 93, Red 110; poloha areal klubu; chybi: Course Rating (slope bez nej nejde zapsat), telefon a e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.royalcountydown.org/annesley_links (precteno v prohlizeci); damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje; klub uvadi jen Slope Rating: White 94, Yellow 93, Red 110; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30204, trat Royal Co. Down-Annesley), 2027-01-01; poloha areal klubu; chybi: e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.22327,
   "lon": -5.87583,
   "region": "County Down",
   "contact": {
-    "web": "https://www.royalcountydown.org"
+    "web": "https://www.royalcountydown.org",
+    "phone": "+44 28 4372 3314"
   }
 }

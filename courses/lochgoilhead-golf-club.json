@@ -1,0 +1,104 @@
+{
+  "id": "lochgoilhead-golf-club",
+  "name": "Lochgoilhead Golf Club",
+  "club": "Lochgoilhead Golf Club",
+  "country": "GB",
+  "region": "Argyll and Bute",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    3,
+    8,
+    5,
+    1,
+    7,
+    6,
+    9,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 60.6,
+      "slopeRating": 97,
+      "par": 62,
+      "distance": 3661,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 97,
+          "par": 62
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 59.9,
+      "slopeRating": 95,
+      "par": 60,
+      "distance": 3420,
+      "ratings": {
+        "men": {
+          "courseRating": 59.9,
+          "slopeRating": 95,
+          "par": 60
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 61.2,
+      "slopeRating": 100,
+      "par": 62,
+      "distance": 3391,
+      "ratings": {
+        "women": {
+          "courseRating": 61.2,
+          "slopeRating": 100,
+          "par": 62
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      2,
+      6,
+      3,
+      9,
+      8,
+      1,
+      4,
+      7
+    ]
+  },
+  "lat": 56.17192,
+  "lon": -4.90777,
+  "source": "manual",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2408, trat Lochgoilhead Golf Course), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "gaps": {
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

@@ -48,25 +48,61 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.1,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5386
+      "distance": 5386,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.2,
+      "slopeRating": 123,
       "par": 71,
-      "distance": 4951
+      "distance": 4951,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.1,
+      "slopeRating": 116,
       "par": 71,
-      "distance": 4633
+      "distance": 4633,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/fagersta-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/fagersta-golfklubb; normy: https://www.fagerstagk.se/banan (hodnoceni 2020-06-17, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 59.9707804,
   "lon": 15.7516102,
   "region": "Västmanland",
@@ -74,12 +110,5 @@
     "web": "https://www.fagerstagk.se",
     "phone": "+46 223 540 60",
     "email": "info@fagerstagk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

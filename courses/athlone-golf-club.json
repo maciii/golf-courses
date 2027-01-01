@@ -91,13 +91,31 @@
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 6059
+      "distance": 6059,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "courseRating": 72.2,
+      "slopeRating": 126
     },
     {
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 5908
+      "distance": 5908,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 124,
+          "par": 72
+        }
+      },
+      "courseRating": 71.5,
+      "slopeRating": 124
     },
     {
       "id": "yellow",
@@ -109,12 +127,26 @@
       "id": "red",
       "name": "Red",
       "par": 75,
-      "distance": 5122
+      "distance": 5122,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 123,
+          "par": 75
+        }
+      },
+      "courseRating": 67.6,
+      "slopeRating": 114
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://athlonegolfclub.ie/wp-content/uploads/2025/06/Athlone-Golf-Club-Score-Card-2.pdf; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://athlonegolfclub.ie/wp-content/uploads/2025/06/Athlone-Golf-Club-Score-Card-2.pdf; normy klub na webu neuvadi (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30400, trat Athlone), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.4699013,
   "lon": -7.9921762,
   "region": "Roscommon",
@@ -128,5 +160,13 @@
     "architect": "J. McAllister",
     "notes": "Na dnešním místě v Hodson Bay se hraje od roku 1938.",
     "source": "https://athlonegolfclub.ie/the-club/"
-  }
+  },
+  "photos": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Athlone_golf_club_-_geograph.org.uk_-_964872.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Athlone_golf_club_-_geograph.org.uk_-_964872.jpg",
+      "author": "Graham Horn",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
 }

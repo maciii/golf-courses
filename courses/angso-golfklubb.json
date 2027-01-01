@@ -48,37 +48,89 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.0,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6299
+      "distance": 6299,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.9,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5850
+      "distance": 5850,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.7,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5200
+      "distance": 5200,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 68.9,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 4521
+      "distance": 4521,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 63.3,
+      "slopeRating": 101,
       "par": 72,
-      "distance": 3597
+      "distance": 3597,
+      "ratings": {
+        "women": {
+          "courseRating": 63.3,
+          "slopeRating": 101
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/angso-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/angso-golfklubb; normy: http://www.angsogolf.org/ (hodnoceni 2023-05-03, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 59.5694551,
   "lon": 16.8668247,
   "region": "Västmanland",
@@ -86,12 +138,5 @@
     "web": "https://www.angsogolf.org",
     "phone": "+46 171 44 10 12",
     "email": "kansli@angsogolf.org"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

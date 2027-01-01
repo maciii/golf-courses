@@ -50,25 +50,66 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 4921
+      "distance": 4921,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 126,
+          "par": 71
+        }
+      },
+      "courseRating": 68.0,
+      "slopeRating": 126
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 4689
+      "distance": 4689,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 122,
+          "par": 71
+        }
+      },
+      "courseRating": 67.0,
+      "slopeRating": 122
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 4570
+      "distance": 4570,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 134,
+          "par": 72
+        }
+      },
+      "courseRating": 66.0,
+      "slopeRating": 119
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4188
+      "distance": 4188,
+      "ratings": {
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 128,
+          "par": 72
+        }
+      },
+      "courseRating": 69.0,
+      "slopeRating": 128
     }
   ],
   "women": {
@@ -116,17 +157,11 @@
   "lat": 57.28776,
   "lon": -3.81359,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://carrbridgegolf.co.uk/course-hole-details?HoleID=3184651 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; blue u muzu ma na karte jiny stroke index, zapsan je z white; yellow u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://carrbridgegolf.co.uk/course-hole-details?HoleID=3184651 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; blue u muzu ma na karte jiny stroke index, zapsan je z white; yellow u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2126, trat Carrbridge), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://carrbridgegolf.co.uk",
     "phone": "+44 1479 841623",
     "email": "secretary@carrbridgegolf.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

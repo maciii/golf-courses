@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 5716
+      "distance": 5716,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 127,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 135,
+          "par": 76
+        }
+      },
+      "courseRating": 71.1,
+      "slopeRating": 127
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 72,
-      "distance": 5408
+      "distance": 5408,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 123,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 130,
+          "par": 74
+        }
+      },
+      "courseRating": 69.3,
+      "slopeRating": 123
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4960
+      "distance": 4960,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 118,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 125,
+          "par": 71
+        }
+      },
+      "courseRating": 73.0,
+      "slopeRating": 125
     }
   ],
   "women": {
@@ -110,15 +152,9 @@
   "lat": 56.22266,
   "lon": -2.86727,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://charleton.co.uk/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; karta klubu (PDF, leden 2022); u cervenych tiskne soucet 5428, jamky davaji 5424; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://charleton.co.uk/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; karta klubu (PDF, leden 2022); u cervenych tiskne soucet 5428, jamky davaji 5424; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2136, trat Charleton Golf Course), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://charleton.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

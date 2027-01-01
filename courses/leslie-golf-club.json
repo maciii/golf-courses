@@ -1,0 +1,86 @@
+{
+  "id": "leslie-golf-club",
+  "name": "Leslie Golf Club",
+  "club": "Leslie Golf Club",
+  "country": "GB",
+  "region": "Fife",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    1,
+    2,
+    9,
+    8,
+    6,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.4,
+      "slopeRating": 105,
+      "par": 62,
+      "distance": 4517,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 105,
+          "par": 62
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.1,
+      "slopeRating": 110,
+      "par": 68,
+      "distance": 4181,
+      "ratings": {
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 110,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      5,
+      4,
+      3,
+      3,
+      3,
+      3,
+      4
+    ]
+  },
+  "lat": 56.20449,
+  "lon": -3.21893,
+  "source": "manual",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2393, trat Leslie), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "contact": {
+    "web": "https://www.lesliegolfclub.co.uk/",
+    "phone": "+44 1592 620040"
+  }
+}

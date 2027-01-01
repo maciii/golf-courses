@@ -182,6 +182,45 @@ export function zalozMapu(node, { onWhole, tools: position = 'topright' } = {}) 
   return api
 }
 
+/** Panel má na mobilu úchyt: tah nahoru ho zvětší, tah dolů schová seznam, klepnutí přepne. */
+export function zalozPanel(panel, grip, onResize = () => {}) {
+  let size = 1
+  const resize = (next) => {
+    size = Math.max(0, Math.min(2, next))
+    onResize(size > 0)
+    panel.classList.toggle('low', size === 0)
+    panel.classList.toggle('high', size === 2)
+  }
+  let from = null
+  grip.addEventListener('pointerdown', (event) => { from = event.clientY; grip.setPointerCapture(event.pointerId) })
+  grip.addEventListener('pointercancel', () => { from = null })
+  grip.addEventListener('pointerup', (event) => {
+    if (from === null) return
+    const by = event.clientY - from
+    from = null
+    if (Math.abs(by) < 10) resize(size === 1 ? 0 : 1)
+    else resize(size + (by < 0 ? 1 : -1))
+  })
+  return {
+    /** Schovaný seznam znovu ukáže, zvětšený nechá být. */
+    show: () => { if (size === 0) resize(1) },
+    hide: () => resize(0),
+  }
+}
+
+/** Čím víc hřišť, tím světlejší plocha. */
+export const shade = (share) => {
+  const [a, b] = [[78, 152, 98], [203, 229, 143]]
+  return `rgb(${a.map((from, i) => Math.round(from + (b[i] - from) * Math.sqrt(share))).join()})`
+}
+export const tally = (list, key) => {
+  const out = new Map()
+  for (const item of list) if (item[key]) out.set(item[key], (out.get(item[key]) ?? 0) + 1)
+  return out
+}
+/** Výřez Evropy, kterým mapa začíná. */
+export const europe = (narrow) => L.latLngBounds([[36, -11], [narrow ? 60 : 64, narrow ? 24 : 30]])
+
 /** Jména regionů: bez „Kraj“ a „kraj“, na mapě by se nevešla. */
 export const shortName = (name) => name.replace(/^Kraj | kraj$/g, '').replace('Hlavní město ', '')
 

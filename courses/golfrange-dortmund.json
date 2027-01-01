@@ -6,7 +6,7 @@
   "holeCount": 9,
   "pars": [
     4,
-    3,
+    4,
     4,
     3,
     3,
@@ -17,14 +17,39 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "par": 32
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 66,
+      "courseRating": 62.8,
+      "slopeRating": 115,
+      "distance": 4242,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 115
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 66,
+      "courseRating": 63.8,
+      "slopeRating": 112,
+      "distance": 3736,
+      "ratings": {
+        "women": {
+          "courseRating": 63.8,
+          "slopeRating": 112
+        }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/12615854 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: na přečtených stránkách klubu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/12615854 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index chybi: na přečtených stránkách klubu nejsou; barvy odpalist podle Hole19: https://www.hole19golf.com/courses/golfrange-dortmund (overeno 2027-01-01), delky a normy odtud neprevzate; normy a delky z adresare svazu: https://api-v2.golf.de/v1.0/clubs/4552 (overeno 2027-01-01); 2. jamka (217 m) je v OSM par 3, par 4 je dopocet do 33 podle svazu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 51.51527,
   "lon": 7.52811,
   "region": "Nordrhein-Westfalen",
@@ -32,10 +57,6 @@
     "web": "https://www.golfrange.de"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "not-published"

@@ -49,24 +49,61 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5946
+      "distance": 5946,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 128,
+          "par": 71
+        }
+      },
+      "courseRating": 71.3,
+      "slopeRating": 128
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 5551
+      "distance": 5551,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 135,
+          "par": 70
+        }
+      },
+      "courseRating": 69.5,
+      "slopeRating": 124
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4899
+      "distance": 4899,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 126,
+          "par": 70
+        }
+      },
+      "courseRating": 66.2,
+      "slopeRating": 118
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.sillogeparkgolfclub.com/golf-course; barvy odpalist podle ikon u jamek; damske pary a indexy, CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.sillogeparkgolfclub.com/golf-course; barvy odpalist podle ikon u jamek; damske pary a indexy, CR a SR klub neuvadi (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30433, trat Silloge Park), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.4130129,
   "lon": -6.2736466,
   "region": "Dublin",
@@ -79,10 +116,34 @@
     "founded": 1984,
     "source": "https://www.sillogeparkgolfclub.com/golf-course"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+  "photos": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silloge_Park_golf_course_in_Dublin.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Silloge_Park_golf_course_in_Dublin.jpg",
+      "author": "Harold Strong",
+      "license": "CC BY-SA 2.0"
     }
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
   }
 }

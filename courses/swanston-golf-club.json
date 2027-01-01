@@ -50,19 +50,46 @@
       "id": "white",
       "name": "White",
       "par": 69,
-      "distance": 5208
+      "distance": 5208,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 115,
+          "par": 69
+        }
+      },
+      "courseRating": 68.3,
+      "slopeRating": 115
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 67,
-      "distance": 4939
+      "distance": 4939,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 113,
+          "par": 67
+        }
+      },
+      "courseRating": 66.8,
+      "slopeRating": 113
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4763
+      "distance": 4763,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 115,
+          "par": 72
+        }
+      },
+      "courseRating": 71.0,
+      "slopeRating": 115
     }
   ],
   "women": {
@@ -110,16 +137,10 @@
   "lat": 55.89328,
   "lon": -3.21657,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://swanstongolf.co.uk/wp-content/uploads/2018/04/SGC-New-Scorecard-APR2018.pdf (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; karta je z roku 2018; yellow u muzu ma jamku 5 par 4, jamku 11 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://swanstongolf.co.uk/wp-content/uploads/2018/04/SGC-New-Scorecard-APR2018.pdf (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; karta je z roku 2018; yellow u muzu ma jamku 5 par 4, jamku 11 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2634, trat Swanston), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.swanstongolf.co.uk",
     "phone": "+44 131 445 2239"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

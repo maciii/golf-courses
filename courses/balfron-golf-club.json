@@ -25,28 +25,129 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "courseRating": 76.0,
+      "slopeRating": 136,
+      "par": 73,
+      "distance": 5670,
+      "ratings": {
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 136,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5579,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5357,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 4879,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 119,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 56.07812,
   "lon": -4.32895,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; web klubu se nepodarilo nacist.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2050, trat Balfron), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; White: zeny hraji z jine delky, proto samostatne odpaliste White Ladies; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "contact": {
       "checked": "2026-12-31",
       "reason": "unreachable"
     }
+  },
+  "strokeIndex": [
+    8,
+    2,
+    14,
+    16,
+    6,
+    18,
+    12,
+    10,
+    4,
+    1,
+    17,
+    15,
+    7,
+    9,
+    5,
+    13,
+    3,
+    11
+  ],
+  "women": {
+    "strokeIndex": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      4,
+      2,
+      9,
+      13,
+      15,
+      3,
+      17,
+      7,
+      11,
+      1,
+      5
+    ]
   }
 }

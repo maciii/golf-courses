@@ -25,27 +25,140 @@
     3,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    6,
+    13,
+    3,
+    12,
+    18,
+    1,
+    10,
+    8,
+    15,
+    5,
+    11,
+    4,
+    17,
+    9,
+    2,
+    14,
+    7,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6048,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 145,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5776,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 142,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.4,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5442,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 137,
+          "par": 74
+        }
+      }
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      4,
+      5,
+      5,
+      3,
+      5,
+      4,
+      5,
+      3,
+      4
+    ],
+    "strokeIndex": [
+      11,
+      13,
+      1,
+      5,
+      17,
+      3,
+      7,
+      9,
+      15,
+      6,
+      10,
+      2,
+      18,
+      14,
+      4,
+      8,
+      16,
+      12
+    ]
+  },
   "lat": 56.35793,
   "lon": -2.81474,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://standrews.com/golf/courses/jubilee-course (overeno 2027-01-01); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2605, trat St Andrews Jubilee), 2027-01-01; poloha OpenStreetMap contributors (ODbL); karta klubu z roku 2024, platnost norem neuvadi; normy zen z cernych a modrych karta neuvadi",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.standrews.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "history": {
+    "founded": 1897,
+    "source": "https://standrews.com/golf/courses"
   }
 }

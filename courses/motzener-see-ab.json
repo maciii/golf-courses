@@ -24,6 +24,26 @@
     4,
     4
   ],
+  "strokeIndex": [
+    17,
+    15,
+    11,
+    1,
+    13,
+    7,
+    9,
+    5,
+    3,
+    16,
+    6,
+    2,
+    18,
+    8,
+    12,
+    14,
+    10,
+    4
+  ],
   "tees": [
     {
       "id": "white",
@@ -56,11 +76,17 @@
       "name": "Blue",
       "par": 73,
       "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 132
+        },
         "women": {
           "courseRating": 77,
           "slopeRating": 133
         }
-      }
+      },
+      "courseRating": 70.9,
+      "slopeRating": 132
     },
     {
       "id": "red",
@@ -99,8 +125,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Podklad klubu: https://golfclubmotzen.de/wp-content/uploads/2025/03/Course-Handicaps-AB-Ber-GCC-Motzener-See.pdf; normy z teze karty (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 73 odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Podklad klubu: https://golfclubmotzen.de/wp-content/uploads/2025/03/Course-Handicaps-AB-Ber-GCC-Motzener-See.pdf; normy z teze karty (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 73 odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index, normy, ktere klub na webu neuvadi z karty klubu v systemu https://www.pccaddie.net/clubs/0491105/app.php?cat=scorecard (bez data a delek, overeno 2027-01-01)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 52.20569,
   "lon": 13.59681,
   "region": "Brandenburg",
@@ -108,11 +134,5 @@
     "web": "https://www.golfclubmotzen.de",
     "phone": "+49 3376950130",
     "email": "info@golfclubmotzen.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

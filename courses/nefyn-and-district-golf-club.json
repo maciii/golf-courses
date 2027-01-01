@@ -15,10 +15,10 @@
     4,
     3,
     4,
-    4,
-    4,
-    4,
     3,
+    4,
+    4,
+    4,
     4,
     4,
     5,
@@ -35,7 +35,8 @@
       "ratings": {
         "men": {
           "courseRating": 72.9,
-          "slopeRating": 123
+          "slopeRating": 123,
+          "par": 71
         }
       }
     },
@@ -49,7 +50,8 @@
       "ratings": {
         "men": {
           "courseRating": 71.9,
-          "slopeRating": 120
+          "slopeRating": 120,
+          "par": 71
         }
       }
     },
@@ -63,7 +65,8 @@
       "ratings": {
         "men": {
           "courseRating": 70.4,
-          "slopeRating": 118
+          "slopeRating": 118,
+          "par": 71
         }
       }
     },
@@ -74,16 +77,23 @@
       "slopeRating": 121,
       "distance": 5349,
       "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 114,
+          "par": 70
+        },
         "women": {
           "courseRating": 74.2,
-          "slopeRating": 121
+          "slopeRating": 121,
+          "par": 74
         }
-      }
+      },
+      "par": 74
     }
   ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par odpovida popisu jamek na webu klubu; jamky 4 (par 5) a 16 (par 4) jsou opravene podle popisu klubu (https://nefyn-golf-club.co.uk/the-front/ a /the-new/), mapa ma 4 a 3; mistrovske hriste je zluta a cervena devitka, treti devitka The Point zapsana neni; normy: https://nefyn-golf-club.co.uk/course-rating/ (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary a stroke index: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100811, trat Nefyn & District-Front/New), 2027-01-01; klub kartu po jamkach nezverejnuje; mistrovske hriste je zluta a cervena devitka, treti devitka The Point zapsana neni; normy: https://nefyn-golf-club.co.uk/course-rating/ (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 52.9408,
   "lon": -4.5732,
   "region": "Gwynedd",
@@ -91,10 +101,66 @@
     "web": "https://nefyn-golf-club.co.uk",
     "phone": "+44 1758 720966"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    10,
+    4,
+    8,
+    12,
+    18,
+    2,
+    6,
+    16,
+    14,
+    5,
+    13,
+    9,
+    17,
+    3,
+    1,
+    7,
+    11,
+    15
+  ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      4,
+      5,
+      3,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4,
+      5,
+      4,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      9,
+      7,
+      1,
+      3,
+      18,
+      15,
+      5,
+      17,
+      11,
+      8,
+      16,
+      14,
+      4,
+      13,
+      10,
+      2,
+      6,
+      12
+    ]
   }
 }

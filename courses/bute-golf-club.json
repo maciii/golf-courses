@@ -16,28 +16,98 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "medal",
+      "name": "Medal",
+      "courseRating": 64.8,
+      "slopeRating": 95,
+      "par": 68,
+      "distance": 4775,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 95,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 63.8,
+      "slopeRating": 94,
+      "par": 68,
+      "distance": 4567,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 94,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.6,
+      "slopeRating": 104,
+      "par": 70,
+      "distance": 4230,
+      "ratings": {
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 104,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "lat": 55.75849,
   "lon": -5.05825,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 34 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2103, trat Bute), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.butegolfclub.com/",
     "email": "secretary@butegolfclub.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    2,
+    3,
+    5,
+    1,
+    8,
+    4,
+    7,
+    6,
+    9
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      2,
+      1,
+      8,
+      3,
+      4,
+      9,
+      7,
+      6,
+      5
+    ]
   }
 }

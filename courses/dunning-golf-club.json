@@ -50,35 +50,70 @@
       "id": "white",
       "name": "White",
       "par": 66,
-      "distance": 4475
+      "distance": 4475,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 107,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 116,
+          "par": 66
+        }
+      },
+      "courseRating": 64.3,
+      "slopeRating": 107
     },
     {
       "id": "red",
       "name": "Red",
       "par": 66,
-      "distance": 4127
+      "distance": 4127,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 106,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 65.9,
+          "slopeRating": 112,
+          "par": 66
+        }
+      },
+      "courseRating": 65.9,
+      "slopeRating": 112
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 66,
-      "distance": 4022
+      "distance": 4022,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 105,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 111,
+          "par": 66
+        }
+      },
+      "courseRating": 62.4,
+      "slopeRating": 105
     }
   ],
   "lat": 56.31379,
   "lon": -3.59311,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.dunninggolfclub.co.uk/uploads/20250213_website scorecard.jpeg (overeno 2026-12-31); karta uvadi jen Slope Rating bez Course Ratingu (muzi 107/105/106, zeny 116/111/112 z bilych/zlutych/cervenych), proto normy nejsou zapsane; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.dunninggolfclub.co.uk/uploads/20250213_website scorecard.jpeg (overeno 2026-12-31); karta uvadi jen Slope Rating bez Course Ratingu (muzi 107/105/106, zeny 116/111/112 z bilych/zlutych/cervenych), proto normy nejsou zapsane; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2216, trat Dunning), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.dunninggolfclub.co.uk",
     "email": "secretary@dunninggolfclub.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "karta uvadi jen Slope Rating"
-    }
   }
 }

@@ -49,25 +49,61 @@
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 5914
+      "distance": 5914,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 71.7,
+      "slopeRating": 132
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 72,
-      "distance": 5818
+      "distance": 5818,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 71.2,
+      "slopeRating": 132
     },
     {
       "id": "green",
       "name": "Green",
       "par": 72,
-      "distance": 5381
+      "distance": 5381,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 125,
+          "par": 72
+        }
+      },
+      "courseRating": 68.5,
+      "slopeRating": 125
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 4824
+      "distance": 4824,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 121,
+          "par": 73
+        }
+      },
+      "courseRating": 70.9,
+      "slopeRating": 121
     }
   ],
   "women": {
@@ -113,19 +149,13 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.neathgolfclub.co.uk/course-tour; udaje ze stranek jednotlivych jamek, celkove delky klub neuvadi, jsou souctem jamek; pary a stroke index zen jsou ze sloupce cervenych odpalist (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.neathgolfclub.co.uk/course-tour; udaje ze stranek jednotlivych jamek, celkove delky klub neuvadi, jsou souctem jamek; pary a stroke index zen jsou ze sloupce cervenych odpalist (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100807), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 51.6845,
   "lon": -3.7923,
   "region": "Neath Port Talbot",
   "contact": {
     "web": "https://www.neathgolfclub.co.uk",
     "phone": "+44 1639 632759"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

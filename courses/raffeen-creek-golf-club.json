@@ -91,24 +91,81 @@
       "id": "blue",
       "name": "Blue",
       "par": 70,
-      "distance": 5005
+      "distance": 5005,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 125,
+          "par": 70
+        }
+      },
+      "courseRating": 68.3,
+      "slopeRating": 125
     },
     {
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 4811
+      "distance": 4811,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 122,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 138,
+          "par": 72
+        }
+      },
+      "courseRating": 67.3,
+      "slopeRating": 122
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.2,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 4462,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 116,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4207
+      "distance": 4207,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 114,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "courseRating": 64.3,
+      "slopeRating": 114
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://raffeencreek.ie/scorecard; osmnact jamek na devitce s ruznymi odpalisti; jednotku tabulka neuvadi, delky odpovidaji metrum podle jamek v OpenStreetMap (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://raffeencreek.ie/scorecard; osmnact jamek na devitce s ruznymi odpalisti; jednotku tabulka neuvadi, delky odpovidaji metrum podle jamek v OpenStreetMap (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30297, trat Raffeen Creek), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 51.8353762,
   "lon": -8.352406,
   "region": "Cork",
@@ -116,11 +173,5 @@
     "web": "http://raffeencreek.ie",
     "phone": "+353214378430",
     "email": "admin@raffeencreek.ie"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

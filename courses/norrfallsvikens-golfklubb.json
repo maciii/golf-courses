@@ -48,25 +48,57 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72.5,
+      "slopeRating": 128,
       "par": 73,
-      "distance": 5631
+      "distance": 5631,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 74.6,
+      "slopeRating": 125,
       "par": 73,
-      "distance": 4930
+      "distance": 4930,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 68.7,
+      "slopeRating": 112,
       "par": 73,
-      "distance": 4017
+      "distance": 4017,
+      "ratings": {
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 112
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/norrfallsvikens-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/norrfallsvikens-golfklubb; normy: https://nvgk.se/scorekort/banan/slopekalkylator/ (hodnoceni 2018-07-23, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi; klub uvadi normu i pro blue, delku tohoto odpaliste nezname (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 62.9824878,
   "lon": 18.5325377,
   "region": "Västernorrland",
@@ -74,12 +106,5 @@
     "web": "https://www.norrfallsvikensgk.com",
     "phone": "+46 613 210 85",
     "email": "norrfallsvikensgk@telia.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

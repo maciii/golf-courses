@@ -24,10 +24,71 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 128,
+      "par": 68,
+      "distance": 4857,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 128,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 132,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.8,
+      "slopeRating": 127,
+      "par": 68,
+      "distance": 4708,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 127,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 130,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.3,
+      "slopeRating": 126,
+      "par": 68,
+      "distance": 4256,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 121,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 126,
+          "par": 68
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par souhlasi s adresarem Golfshake; web klubu: https://www.llantrisantgolfclub.com/course/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100659, trat Llantrisant & Pontyclun), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; web klubu: https://www.llantrisantgolfclub.com/course/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 51.5389,
   "lon": -3.3892,
   "region": "Rhondda Cynon Taf",
@@ -40,18 +101,46 @@
     "founded": 1927,
     "source": "https://www.llantrisantgolfclub.com/course/about-us/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    13,
+    9,
+    4,
+    11,
+    2,
+    5,
+    16,
+    15,
+    18,
+    1,
+    14,
+    7,
+    10,
+    12,
+    8,
+    3,
+    17,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      6,
+      3,
+      18,
+      12,
+      10,
+      2,
+      16,
+      14,
+      8,
+      1,
+      7,
+      15,
+      13,
+      11,
+      9,
+      4,
+      17,
+      5
+    ]
   }
 }

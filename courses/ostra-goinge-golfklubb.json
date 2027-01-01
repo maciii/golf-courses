@@ -48,37 +48,93 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 5826
+      "distance": 5826,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 123,
       "par": 71,
-      "distance": 5689
+      "distance": 5689,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.1,
+      "slopeRating": 119,
       "par": 71,
-      "distance": 5220
+      "distance": 5220,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.7,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4931
+      "distance": 4931,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 121
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 66.4,
+      "slopeRating": 110,
       "par": 71,
-      "distance": 4013
+      "distance": 4013,
+      "ratings": {
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 110
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ostra-goinge-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ostra-goinge-golfklubb; normy: https://oggk.se/scorekort.php (hodnoceni 2017-05-29, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 56.2032121,
   "lon": 14.0886506,
   "region": "Skåne",
@@ -86,12 +142,5 @@
     "web": "https://www.oggk.se",
     "phone": "+46 44 600 60",
     "email": "04460060@telia.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

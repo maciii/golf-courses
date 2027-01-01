@@ -26,15 +26,94 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.4,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5833
+      "distance": 6120,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-b",
+      "name": "Blue B",
+      "courseRating": 73.1,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6058,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.9,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5819,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.9,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5446,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.8,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4945,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://castleknockgolfclub.ie/explore-the-course/; delky prevedeny z yardu; z popisu jamek, jen jedna sada delek bez uvedeni odpaliste; stroke index (krome jamky 14, index 1), CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30342, trat Castleknock), 2027-01-01; klub kartu s normami nezverejnuje; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.3656998,
   "lon": -6.3984795,
   "region": "Fingal",
@@ -42,14 +121,54 @@
     "web": "http://www.castleknockgolfclub.ie",
     "phone": "+35316408736"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+  "photos": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_at_Castleknock_Golf_Club,_Dublin_15_-_geograph.org.uk_-_1741946.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lake_at_Castleknock_Golf_Club,_Dublin_15_-_geograph.org.uk_-_1741946.jpg",
+      "author": "Dean Molyneaux",
+      "license": "CC BY-SA 2.0"
     }
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    8,
+    2,
+    18,
+    14,
+    10,
+    6,
+    12,
+    11,
+    15,
+    5,
+    13,
+    1,
+    17,
+    7,
+    3,
+    9
+  ],
+  "women": {
+    "strokeIndex": [
+      15,
+      5,
+      9,
+      1,
+      13,
+      7,
+      17,
+      3,
+      11,
+      6,
+      12,
+      18,
+      10,
+      2,
+      16,
+      8,
+      4,
+      14
+    ]
   }
 }

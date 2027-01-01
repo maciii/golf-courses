@@ -49,24 +49,66 @@
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 5697
+      "distance": 5697,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 132,
+          "par": 73
+        }
+      },
+      "courseRating": 70.6,
+      "slopeRating": 121
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 5442
+      "distance": 5442,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 129,
+          "par": 73
+        }
+      },
+      "courseRating": 69.0,
+      "slopeRating": 119
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 5197
+      "distance": 5197,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 124,
+          "par": 73
+        }
+      },
+      "courseRating": 67.8,
+      "slopeRating": 117
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.milltowngolfclub.ie/our_course; delky prevedeny z yardu; web jednotku neuvadi, podle delek jamek v OpenStreetMap jde o yardy; damsky par a index web zvlast neuvadi; cervena ma na jamkach 17 a 18 vic nez zluta, tak je to na webu; precteno v prohlizeci (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.milltowngolfclub.ie/our_course; delky prevedeny z yardu; web jednotku neuvadi, podle delek jamek v OpenStreetMap jde o yardy; damsky par a index web zvlast neuvadi; cervena ma na jamkach 17 a 18 vic nez zluta, tak je to na webu; precteno v prohlizeci (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30173, trat Milltown), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.30337,
   "lon": -6.2558374,
   "region": "Dún Laoghaire–Rathdown",
@@ -75,10 +117,46 @@
     "phone": "+35314976090",
     "email": "info@milltowngolfclub.ie"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      5,
+      5
+    ],
+    "strokeIndex": [
+      18,
+      14,
+      4,
+      12,
+      8,
+      2,
+      10,
+      6,
+      16,
+      3,
+      11,
+      17,
+      1,
+      5,
+      7,
+      15,
+      9,
+      13
+    ]
   }
 }

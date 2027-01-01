@@ -21,31 +21,140 @@
     4,
     3,
     5,
-    5,
+    4,
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5739,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.1,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5474,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66.4,
+      "slopeRating": 117,
+      "par": 67,
+      "distance": 4951,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 117,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4951,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 55.85965,
   "lon": -4.05614,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2190, trat Drumpellier), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "http://www.drumpelliergolf.co.uk/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    3,
+    13,
+    9,
+    11,
+    17,
+    1,
+    7,
+    5,
+    15,
+    10,
+    4,
+    12,
+    2,
+    14,
+    16,
+    6,
+    18,
+    8
+  ],
+  "women": {
+    "pars": [
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      9,
+      11,
+      5,
+      7,
+      17,
+      1,
+      15,
+      3,
+      13,
+      10,
+      4,
+      14,
+      2,
+      16,
+      12,
+      6,
+      18,
+      8
+    ]
   }
 }

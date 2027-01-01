@@ -30,21 +30,45 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.3,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5494,
-      "holeCount": 18
+      "distance": 5498,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.4,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 4866,
-      "holeCount": 18
+      "distance": 4796,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/asele-nya-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu 2024: https://aselegk.com/wp-content/uploads/2024/06/Scorekort-2024.pdf; normy: https://aselegk.com/wp-content/uploads/2022/06/ASELE_GK_Course_Men-4.pdf a https://aselegk.com/wp-content/uploads/2022/06/ASELE_GK_Course_Women-4.pdf (hodnoceni 2018-07-07); klub vede 18 jamek na 9 greenech, druha devitka ma jine delky a stroke indexy o 1 vyssi; delka je soucet obou kol; karta jednotku neuvadi, metry podle shody s planem v aplikaci Caddee (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 64.1551042,
   "lon": 17.2862306,
   "region": "Västerbotten",
@@ -52,12 +76,5 @@
     "web": "http://aselegk.com",
     "phone": "+46 941 666 00",
     "email": "info@aselegk.golf.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

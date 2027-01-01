@@ -26,24 +26,52 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 62.3,
+      "slopeRating": 108,
+      "par": 63,
+      "distance": 4114,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 108,
+          "par": 63
+        }
+      }
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 53.6,
-      "slopeRating": 55,
+      "courseRating": 60.9,
+      "slopeRating": 105,
       "par": 62,
-      "distance": 3789
+      "distance": 3660,
+      "ratings": {
+        "men": {
+          "courseRating": 60.9,
+          "slopeRating": 105,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.9,
+      "slopeRating": 107,
+      "par": 64,
+      "distance": 3515,
+      "ratings": {
+        "women": {
+          "courseRating": 62.9,
+          "slopeRating": 107,
+          "par": 64
+        }
+      }
     }
   ],
   "strokeIndex": [
-    7,
-    11,
-    13,
-    1,
-    5,
-    15,
-    17,
-    3,
-    9,
     8,
     12,
     14,
@@ -52,10 +80,63 @@
     16,
     18,
     4,
-    10
+    10,
+    9,
+    7,
+    13,
+    5,
+    1,
+    17,
+    11,
+    3,
+    15
   ],
   "lat": 57.715835,
   "lon": -5.683017,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "source": "manual",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2263, trat Gairloch), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "region": "Highland",
+  "women": {
+    "pars": [
+      4,
+      3,
+      3,
+      4,
+      4,
+      3,
+      3,
+      5,
+      3,
+      4,
+      3,
+      3,
+      4,
+      4,
+      3,
+      3,
+      5,
+      3
+    ],
+    "strokeIndex": [
+      10,
+      14,
+      16,
+      6,
+      4,
+      8,
+      18,
+      2,
+      12,
+      7,
+      3,
+      11,
+      9,
+      5,
+      15,
+      17,
+      1,
+      13
+    ]
+  },
+  "updatedAt": "2027-01-01T03:30:00.000Z"
 }

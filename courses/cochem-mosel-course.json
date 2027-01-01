@@ -49,18 +49,62 @@
       "id": "yellow",
       "name": "Yellow",
       "par": 72,
-      "distance": 5855
+      "distance": 5855,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 142,
+          "par": 75
+        }
+      },
+      "courseRating": 71.8,
+      "slopeRating": 134
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 129,
+          "par": 75
+        }
+      },
+      "courseRating": 69.1,
+      "slopeRating": 127
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5027
+      "distance": 5027,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 129,
+          "par": 75
+        }
+      },
+      "courseRating": 67.4,
+      "slopeRating": 119
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfcochem.eu/wp-content/uploads/2026/08/MC-Bahn-1-2.jpg; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfcochem.eu/wp-content/uploads/2026/08/MC-Bahn-1-2.jpg; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary a stroke indexy z planku jednotlivych jamek (birdiebook) klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; damske pary, normy, ktere klub na webu neuvadi z karty klubu v systemu https://www.pccaddie.net/clubs/0495536/app.php?cat=scorecard (bez data a delek, overeno 2027-01-01)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 50.11524,
   "lon": 7.16619,
   "region": "Rheinland-Pfalz",
@@ -69,10 +113,26 @@
     "phone": "+49 2675911511",
     "email": "sekretariat@golfcochem.eu"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "women": {
+    "pars": [
+      5,
+      3,
+      5,
+      4,
+      4,
+      3,
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      5,
+      4,
+      3,
+      5,
+      5
+    ]
   }
 }

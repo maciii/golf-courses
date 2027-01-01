@@ -88,27 +88,79 @@
   },
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6040,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "green",
       "name": "Green",
       "par": 72,
-      "distance": 5927
+      "distance": 5927,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "courseRating": 73.0,
+      "slopeRating": 130
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 72,
-      "distance": 5229
+      "distance": 5229,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 129,
+          "par": 73
+        }
+      },
+      "courseRating": 69.0,
+      "slopeRating": 123
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 4804
+      "distance": 4804,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 128,
+          "par": 73
+        }
+      },
+      "courseRating": 67.7,
+      "slopeRating": 118
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://mounttemplegolfclub.com/uploadedfiles/Mt.-Temple-GC-Scorecard-25.09.2020.jpg; karta z roku 2020 s rucne prepsanym panskym stroke indexem, CR a SR neuvadi (jen SSS) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://mounttemplegolfclub.com/uploadedfiles/Mt.-Temple-GC-Scorecard-25.09.2020.jpg; karta z roku 2020 s rucne prepsanym panskym stroke indexem, CR a SR neuvadi (jen SSS) (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30254, trat Mount Temple), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.4320843,
   "lon": -7.7760582,
   "region": "Westmeath",

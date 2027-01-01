@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 69,
-      "distance": 5497
+      "distance": 5497,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 124,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 128,
+          "par": 72
+        }
+      },
+      "courseRating": 69.6,
+      "slopeRating": 124
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 69,
-      "distance": 5227
+      "distance": 5227,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 122,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 125,
+          "par": 70
+        }
+      },
+      "courseRating": 68.3,
+      "slopeRating": 122
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4873
+      "distance": 4873,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 114,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 116,
+          "par": 70
+        }
+      },
+      "courseRating": 70.9,
+      "slopeRating": 116
     }
   ],
   "women": {
@@ -110,8 +152,8 @@
   "lat": 56.49785,
   "lon": -2.90618,
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.ballumbiegolf.co.uk/golfimages/scorecard.jpg; karta z roku 2010, jen se SSS; Course Rating ani Slope Rating klub na webu neuvadi (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.ballumbiegolf.co.uk/golfimages/scorecard.jpg; karta z roku 2010, jen se SSS; Course Rating ani Slope Rating klub na webu neuvadi (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2054, trat Ballumbie Castle), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "http://www.ballumbiegolf.co.uk",
     "phone": "+44 1382 730026",
@@ -120,11 +162,5 @@
   "history": {
     "founded": 2000,
     "source": "http://www.ballumbiegolf.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

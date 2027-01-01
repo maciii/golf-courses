@@ -25,28 +25,94 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 118,
+      "par": 68,
+      "distance": 5033,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 118,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4476,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 112,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 114,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 55.93263,
   "lon": -4.76095,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 68 neni s cim porovnat; web klubu se nepodarilo nacist.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2301, trat Greenock Whinhill), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "contact": {
       "checked": "2026-12-31",
       "reason": "unreachable"
     }
+  },
+  "strokeIndex": [
+    8,
+    6,
+    16,
+    12,
+    2,
+    18,
+    4,
+    10,
+    14,
+    5,
+    9,
+    15,
+    17,
+    1,
+    7,
+    11,
+    13,
+    3
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      5
+    ]
   }
 }

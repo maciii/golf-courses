@@ -6,15 +6,6 @@
   "region": "Fife",
   "holeCount": 18,
   "pars": [
-    5,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
     4,
     5,
     3,
@@ -23,29 +14,152 @@
     4,
     3,
     4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 75.6,
+      "slopeRating": 143,
+      "par": 71,
+      "distance": 6564,
+      "ratings": {
+        "men": {
+          "courseRating": 75.6,
+          "slopeRating": 143,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.1,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 6280,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5795,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "courseRating": 69.1,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5325,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 131,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.1,
+      "slopeRating": 119,
+      "par": 68,
+      "distance": 4639,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 119,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 56.31942,
   "lon": -2.8444,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); soucet paru 71 souhlasi s celkovym parem klubu (https://www.standrews.com/golf/courses/the-craigtoun-course); na webu klubu se pary, stroke index a delky jamek nepodarilo najit; celkovy par 71 porovnan s udajem v OpenStreetMap, ne s webem klubu; driv The Duke's.",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2194, trat The Craigtoun Course), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.standrews.com/golf/courses/the-craigtoun-course"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    3,
+    9,
+    17,
+    11,
+    13,
+    1,
+    15,
+    7,
+    5,
+    16,
+    4,
+    18,
+    6,
+    14,
+    10,
+    2,
+    12,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      5,
+      17,
+      9,
+      13,
+      1,
+      15,
+      7,
+      3,
+      12,
+      6,
+      14,
+      2,
+      10,
+      16,
+      4,
+      18,
+      8
+    ]
   }
 }

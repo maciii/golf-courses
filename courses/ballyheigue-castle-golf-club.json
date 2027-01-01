@@ -43,22 +43,134 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 36
+      "courseRating": 73.4,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6081,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 72.5,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5925,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 36
+      "courseRating": 71.6,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5770,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 140,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow-white",
+      "name": "Yellow/White",
+      "courseRating": 70.5,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5488,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 121,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.4,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5207,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 129,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 73.7,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4942,
+      "ratings": {
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 123,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 36
+      "courseRating": 72.4,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4678,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 116,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.ballyheiguecastlegolfclub.com/scorecard.php; devitka, karta ji vede na dve kola se stejnymi delkami; stroke index je prvni kolo prepoctene na poradi 1 az 9; karta neuvadi jednotku delek, devitka z modrych ma 3311, z bilych 3138 a z cervenych 2564 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.ballyheiguecastlegolfclub.com/scorecard.php; devitka, karta ji vede na dve kola se stejnymi delkami; stroke index je prvni kolo prepoctene na poradi 1 az 9; karta neuvadi jednotku delek, devitka z modrych ma 3311, z bilych 3138 a z cervenych 2564 (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30032, trat Ballyheigue Castle), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 52.3953598,
   "lon": -9.8406712,
   "region": "Kerry",
@@ -67,15 +179,12 @@
     "phone": "+353667133555",
     "email": "golf@ballyheiguecastlegolfclub.com"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "Karta neuvadi, zda jsou delky v yardech nebo metrech."
+  "photos": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gateway_to_Ballyheige_Castle_Golf_Course_-_geograph.org.uk_-_7671049.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gateway_to_Ballyheige_Castle_Golf_Course_-_geograph.org.uk_-_7671049.jpg",
+      "author": "Colin Park",
+      "license": "CC BY-SA 2.0"
     }
-  }
+  ]
 }

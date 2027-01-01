@@ -24,28 +24,117 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5651,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.1,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5341,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 123,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4892,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par souhlasi s adresarem Golfshake; web klubu: https://cottrellresort.com/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:27:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100323, trat Cottrell Park-Button), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; web klubu: https://cottrellresort.com/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T01:30:00.000Z",
   "lat": 51.4633,
   "lon": -3.332,
   "region": "Vale of Glamorgan",
   "contact": {
     "web": "https://cottrellresort.com/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    17,
+    18,
+    1,
+    4,
+    7,
+    9,
+    15,
+    8,
+    13,
+    3,
+    14,
+    10,
+    11,
+    6,
+    16,
+    12,
+    5,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      16,
+      18,
+      4,
+      8,
+      10,
+      12,
+      2,
+      6,
+      14,
+      7,
+      3,
+      15,
+      13,
+      5,
+      11,
+      17,
+      1,
+      9
+    ]
   }
 }

@@ -48,23 +48,62 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 62.8,
-      "slopeRating": 100,
+      "courseRating": 64.1,
+      "slopeRating": 114,
       "par": 67,
-      "distance": 4254
+      "distance": 4254,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 114,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 63.0,
+      "slopeRating": 111,
+      "par": 67,
+      "distance": 4078,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 111,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 120,
+          "par": 67
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 63.0,
-      "slopeRating": 98,
+      "courseRating": 61.3,
+      "slopeRating": 103,
       "par": 67,
-      "distance": 3658
+      "distance": 3658,
+      "ratings": {
+        "men": {
+          "courseRating": 61.3,
+          "slopeRating": 103,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 63.9,
+          "slopeRating": 108,
+          "par": 67
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.mayobridgegolf.com/course-card.html; karta 2023; chybi: pohlavi norem klub neuvadi, e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.mayobridgegolf.com/course-card.html; karta 2023; chybi: e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30171, trat Mayobridge), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.19313,
   "lon": -6.2445,
   "region": "County Down",

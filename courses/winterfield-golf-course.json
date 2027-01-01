@@ -25,28 +25,139 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.2,
+      "slopeRating": 106,
+      "par": 65,
+      "distance": 4702,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 106,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 115,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 63.8,
+      "slopeRating": 103,
+      "par": 65,
+      "distance": 4405,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 103,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 111,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.1,
+      "slopeRating": 108,
+      "par": 68,
+      "distance": 4222,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 100,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 108,
+          "par": 68
+        }
+      }
+    }
+  ],
   "lat": 56.00343,
   "lon": -2.53632,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 65 neni s cim porovnat; web klubu se nepodarilo nacist.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2700, trat Winterfield), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "contact": {
       "checked": "2026-12-31",
       "reason": "unreachable"
     }
+  },
+  "strokeIndex": [
+    3,
+    7,
+    15,
+    17,
+    12,
+    13,
+    1,
+    9,
+    5,
+    11,
+    6,
+    16,
+    4,
+    2,
+    8,
+    14,
+    10,
+    18
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      5,
+      4,
+      3,
+      3,
+      3,
+      4,
+      4,
+      3,
+      3,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      6,
+      4,
+      14,
+      12,
+      8,
+      10,
+      1,
+      18,
+      16,
+      13,
+      17,
+      7,
+      3,
+      5,
+      9,
+      11,
+      2,
+      15
+    ]
   }
 }

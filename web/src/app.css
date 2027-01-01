@@ -102,7 +102,8 @@ select{border-color:var(--edge);padding:0 10px;font-weight:600}select:disabled{c
 .stack{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 /* regiony: mapa a panel s procházením */
 .browse .search{gap:8px;padding-bottom:12px}.browse .search .note{margin-bottom:4px}.crumbs{display:flex;flex-wrap:wrap;gap:0 8px;align-items:center;font-size:15px;color:var(--muted)}.crumbs a{display:inline-flex;align-items:center;min-height:32px}
-.browse .results{min-height:0;padding-bottom:8px}.browse .results h2{font-size:21px;padding:16px 18px 4px}.browse .deals{margin:12px 12px 4px}
+.browse .results{min-height:0;padding-bottom:8px}#mista{padding-bottom:0}#mista summary{position:sticky;top:0;min-height:48px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;background:#fff;font-weight:600;cursor:pointer}#mista summary:hover{background:var(--mint)}#mista summary::-webkit-details-marker{display:none}#mista summary::after{content:'';width:9px;height:9px;margin-right:4px;border:solid var(--ink);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}#mista[open] summary{border-bottom:1px solid var(--line)}#mista[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.browse .results h2{font-size:21px;padding:16px 18px 4px}.browse .deals{margin:12px 12px 4px}
 .places li{display:flex;align-items:center;border-bottom:1px solid #E6ECE6}.places a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:4px 18px;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.3}
 .places a:hover{background:var(--mint)}.places small{flex:none;font-weight:500;font-size:15px;color:var(--muted);text-align:right}.places .bar{flex:0 0 64px;height:8px;margin-left:auto}.places .bar+small{min-width:30px}
 .places.own a{padding-left:4px}.places.own li{padding-left:10px;min-height:44px}.places .mark-n{flex:none;padding-right:16px;font-weight:600}
@@ -142,7 +143,7 @@ aside .note{overflow-wrap:anywhere}code{font:600 16px ui-monospace,Menlo,Consola
 .finder:has(.card:not([hidden])) .panel{visibility:hidden}
 .grip{display:grid;place-items:center;flex:none;height:28px;position:sticky;top:0;z-index:1;background:#fff;cursor:pointer;touch-action:none}.grip::before{content:'';width:44px;height:5px;border-radius:3px;background:var(--edge)}
 .search{padding:0 16px 14px;gap:10px}.search h1{font-size:25px}.results{flex:none;overflow:visible}
-button.grip{border:0;width:100%;padding:0}.browse .panel{max-height:56%;overflow:hidden}.browse .results{flex:0 1 auto;overflow-y:auto}.browse .panel.high{max-height:88%}.browse .panel.low .results{display:none}
+button.grip{border:0;width:100%;padding:0}.browse .panel{max-height:56%;overflow:hidden}.browse .results{flex:0 1 auto;overflow-y:auto}.browse .panel.high{max-height:88%}.browse .panel.low .results:not(#mista){display:none}
 .finder .leaflet-top.leaflet-left{left:auto;right:0}.finder .tools{margin:12px 12px 0 0!important}.finder .layers{left:auto;right:50px}.finder .leaflet-bottom{bottom:var(--dole,0px)}
 .mapbox:has(.maplogo) .card{bottom:16px}
 .card{display:flex;width:auto;right:16px}.card img{width:92px;height:auto;flex:none}.card>div{flex:1 1 0}

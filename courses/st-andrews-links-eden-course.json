@@ -25,27 +25,141 @@
     4,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    11,
+    3,
+    8,
+    17,
+    15,
+    5,
+    13,
+    9,
+    1,
+    14,
+    7,
+    16,
+    2,
+    10,
+    18,
+    6,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.6,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5614,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 126,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 135,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5313,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 122,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 131,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.2,
+      "slopeRating": 115,
+      "par": 70,
+      "distance": 4959,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 115,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 126,
+          "par": 73
+        }
+      }
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      5,
+      4,
+      3,
+      4,
+      4,
+      3,
+      5,
+      3,
+      4,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      13,
+      7,
+      3,
+      17,
+      15,
+      1,
+      11,
+      9,
+      5,
+      14,
+      4,
+      16,
+      2,
+      8,
+      18,
+      10,
+      6,
+      12
+    ]
+  },
   "lat": 56.3537,
   "lon": -2.82648,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 70 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://standrews.com/golf/courses/eden-course (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); karta klubu z roku 2024, platnost norem neuvadi",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.standrews.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "history": {
+    "founded": 1914,
+    "architect": "Harry Colt",
+    "source": "https://standrews.com/golf/courses"
   }
 }

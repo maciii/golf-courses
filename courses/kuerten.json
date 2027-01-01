@@ -49,7 +49,15 @@
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 6070
+      "distance": 6070,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 138
+        }
+      },
+      "courseRating": 72.6,
+      "slopeRating": 138
     },
     {
       "id": "yellow",
@@ -69,24 +77,63 @@
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5629
+      "distance": 5629,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 137,
+          "par": 75
+        }
+      },
+      "courseRating": 70.1,
+      "slopeRating": 126
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 5294
+      "distance": 5294,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 131,
+          "par": 75
+        }
+      },
+      "courseRating": 68.2,
+      "slopeRating": 125
     },
     {
       "id": "orange",
       "name": "Orange",
       "par": 72,
-      "distance": 4971
+      "distance": 4971,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 126,
+          "par": 75
+        }
+      },
+      "courseRating": 66.5,
+      "slopeRating": 115
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclubkuerten.de/platz/18-loch-platz/bahn-1; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary a indexy ze stranek jednotlivych jamek; jamka 5 je z modreho odpaliste par 4; norma z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4506 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclubkuerten.de/platz/18-loch-platz/bahn-1; normy klub na webu neuvadi (overeno 2026-12-31); delky, pary a indexy ze stranek jednotlivych jamek; jamka 5 je z modreho odpaliste par 4; norma z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4506 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; damske pary, normy, ktere klub na webu neuvadi z karty klubu v systemu https://www.pccaddie.net/clubs/0494506/app.php?cat=scorecard (bez data a delek, overeno 2027-01-01)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 51.06288,
   "lon": 7.28371,
   "region": "Nordrhein-Westfalen",
@@ -95,10 +142,26 @@
     "phone": "+49 22688989",
     "email": "info@gckuerten.de"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      5,
+      5,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4,
+      5,
+      3,
+      4
+    ]
   }
 }

@@ -24,25 +24,73 @@
     3,
     5
   ],
+  "strokeIndex": [
+    11,
+    17,
+    5,
+    1,
+    13,
+    7,
+    9,
+    15,
+    3,
+    6,
+    18,
+    16,
+    10,
+    12,
+    4,
+    8,
+    14,
+    2
+  ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "courseRating": 71.4,
-      "slopeRating": 126,
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.7,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5801,
+      "distance": 5756,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
+          "courseRating": 71.7,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5145,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
           "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.6,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 4887,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 131
         }
       }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/145438846 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu se nepodařilo otevřít; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4458 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Scorekarta klubu s normami 08/2022: https://golf-re.de/wp-content/uploads/2023/09/Scorekarte-Vestischer-Golfclub-verschoben.pdf (overeno 2027-01-01); modra odpaliste muzu maji par 71 (13. jamka par 4) a na karte vlastni stroke index; odpaliste Standard bez barvy zruseno (2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 51.63745,
   "lon": 7.15079,
   "region": "Nordrhein-Westfalen",
@@ -50,11 +98,5 @@
     "web": "https://www.golf-re.de/",
     "phone": "+49 236193420",
     "email": "info@golf-re.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
   }
 }

@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 66,
-      "distance": 4762
+      "distance": 4762,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 112,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 129,
+          "par": 69
+        }
+      },
+      "courseRating": 65.1,
+      "slopeRating": 112
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 4218
+      "distance": 4218,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 106,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 123,
+          "par": 68
+        }
+      },
+      "courseRating": 67.8,
+      "slopeRating": 123
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 64,
-      "distance": 4087
+      "distance": 4087,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 104,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 121,
+          "par": 66
+        }
+      },
+      "courseRating": 62.6,
+      "slopeRating": 104
     }
   ],
   "women": {
@@ -110,8 +152,8 @@
   "lat": 56.24374,
   "lon": -4.19899,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.callandergolfclub.co.uk/style/images/scorecard.jpg; Course Rating ani Slope Rating klub na webu neuvadi, jen SSS; jamka 8 z bilych a 6 ze zlutych maji dve delky, zapsana je delsi (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.callandergolfclub.co.uk/style/images/scorecard.jpg; Course Rating ani Slope Rating klub na webu neuvadi, jen SSS; jamka 8 z bilych a 6 ze zlutych maji dve delky, zapsana je delsi (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2108, trat Callander), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.callandergolfclub.co.uk",
     "phone": "+44 1877 330090",
@@ -121,11 +163,5 @@
     "architect": "Old Tom Morris",
     "notes": "Osmnáctijamkové hřiště otevřeno 20. června 1914.",
     "source": "https://www.callandergolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

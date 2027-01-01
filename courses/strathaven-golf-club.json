@@ -50,13 +50,41 @@
       "id": "black",
       "name": "Black",
       "par": 71,
-      "distance": 5721
+      "distance": 5721,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 136,
+          "par": 74
+        }
+      },
+      "courseRating": 70.6,
+      "slopeRating": 132
     },
     {
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5593
+      "distance": 5593,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 131,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 133,
+          "par": 73
+        }
+      },
+      "courseRating": 70.2,
+      "slopeRating": 131
     },
     {
       "id": "blue",
@@ -68,20 +96,48 @@
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 5416
+      "distance": 5416,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 131,
+          "par": 73
+        }
+      },
+      "courseRating": 69.1,
+      "slopeRating": 125
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 5079
+      "distance": 5079,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 122,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 127,
+          "par": 73
+        }
+      },
+      "courseRating": 72.3,
+      "slopeRating": 127
     }
   ],
   "lat": 55.69045,
   "lon": -4.06841,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.strathavengc.com/scorecards (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; pohlavi u cervenych karta neuvadi; red u muzu ma jamku 3 par 4, jamku 8 par 4, jamku 10 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.strathavengc.com/scorecards (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; pohlavi u cervenych karta neuvadi; red u muzu ma jamku 3 par 4, jamku 8 par 4, jamku 10 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2626, trat Strathaven), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.strathavengc.com",
     "phone": "+44 1357 520421",
@@ -92,5 +148,47 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
+  },
+  "women": {
+    "pars": [
+      4,
+      3,
+      5,
+      3,
+      4,
+      4,
+      3,
+      5,
+      4,
+      5,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      6,
+      14,
+      10,
+      16,
+      8,
+      2,
+      18,
+      4,
+      12,
+      1,
+      17,
+      7,
+      3,
+      13,
+      11,
+      15,
+      9,
+      5
+    ]
   }
 }

@@ -1,0 +1,66 @@
+{
+  "id": "schloss-miel",
+  "name": "Schloss Miel",
+  "club": "Golf-Club Schloss Miel",
+  "country": "DE",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6060,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Stranky jamek na webu klubu: https://schlossmiel.de/golf/golfanlage/golf-bahnen/ (overeno 2027-01-01); pary jamek 17 a 18 v podkladech chybi, jsou odvozene z delek v OpenStreetMap (asi 502 a 145 m) a z paru 72; norma a delka zlutych z adresare klubu Nemeckeho golfoveho svazu https://api-v2.golf.de/v1.0/clubs/4502; hriste z roku 1995; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "lat": 50.66438,
+  "lon": 6.91397,
+  "region": "Nordrhein-Westfalen",
+  "contact": {
+    "web": "https://schlossmiel.de",
+    "phone": "+49 222610050",
+    "email": "mail@schlossmiel.de"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "chybi normy ostatnich odpalist a damske normy"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "chybi u jamek 17 a 18, zbyvaji cisla 2 a 4"
+    }
+  }
+}

@@ -50,19 +50,61 @@
       "id": "yellow",
       "name": "Yellow",
       "par": 68,
-      "distance": 5062
+      "distance": 5062,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 117,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 68.4,
+      "slopeRating": 117
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4448
+      "distance": 4448,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 111,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 123,
+          "par": 70
+        }
+      },
+      "courseRating": 70.4,
+      "slopeRating": 123
     },
     {
       "id": "green",
       "name": "Green",
       "par": 68,
-      "distance": 3576
+      "distance": 3576,
+      "ratings": {
+        "men": {
+          "courseRating": 61.0,
+          "slopeRating": 102,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 112,
+          "par": 68
+        }
+      },
+      "courseRating": 61.0,
+      "slopeRating": 102
     }
   ],
   "women": {
@@ -110,16 +152,10 @@
   "lat": 60.16573,
   "lon": -1.22188,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.shetlandgolfclub.co.uk/course (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; web tiskne soucet 5562 ze zlutych a 4893 z cervenych, jamky davaji 5536 a 4864; cervena maji vlastni par a stroke index, zapsana jako damska; green u muzu ma jamku 5 par 3, jamku 15 par 5; green u muzu ma na karte jiny stroke index, zapsan je z yellow; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.shetlandgolfclub.co.uk/course (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; web tiskne soucet 5562 ze zlutych a 4893 z cervenych, jamky davaji 5536 a 4864; cervena maji vlastni par a stroke index, zapsana jako damska; green u muzu ma jamku 5 par 3, jamku 15 par 5; green u muzu ma na karte jiny stroke index, zapsan je z yellow; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2591, trat Shetland), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.shetlandgolfclub.co.uk",
     "email": "info@shetlandgolfclub.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

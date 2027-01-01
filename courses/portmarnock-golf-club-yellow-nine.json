@@ -31,30 +31,76 @@
       "id": "blue",
       "name": "Blue",
       "par": 37,
-      "distance": 3159
+      "distance": 3159,
+      "courseRating": 37.1,
+      "slopeRating": 139,
+      "ratings": {
+        "men": {
+          "courseRating": 37.1,
+          "slopeRating": 139,
+          "par": 37
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
       "par": 37,
-      "distance": 3070
+      "distance": 3070,
+      "courseRating": 36.7,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 36.7,
+          "slopeRating": 131,
+          "par": 37
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
       "par": 37,
-      "distance": 2963
+      "distance": 2963,
+      "courseRating": 36.1,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 36.1,
+          "slopeRating": 125,
+          "par": 37
+        },
+        "women": {
+          "courseRating": 39.7,
+          "slopeRating": 145,
+          "par": 37
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 37,
-      "distance": 2658
+      "distance": 2658,
+      "courseRating": 34.7,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 34.7,
+          "slopeRating": 118,
+          "par": 37
+        },
+        "women": {
+          "courseRating": 37.2,
+          "slopeRating": 136,
+          "par": 37
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.portmarnockgolfclub.ie/course; delky prevedeny z yardu; treti devitka klubu; stroke index 3 5 17 11 15 1 7 9 13 prepocten na poradi 1 az 9; normy klub uvadi jen pro kombinace s Red a Blue; precteno v prohlizeci (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.portmarnockgolfclub.ie/course; delky prevedeny z yardu; treti devitka klubu; stroke index 3 5 17 11 15 1 7 9 13 prepocten na poradi 1 az 9; normy klub uvadi jen pro kombinace s Red a Blue, samostatne normy devitky ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30193), 2027-01-01; precteno v prohlizeci (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:30:00.000Z",
   "lat": 53.4079,
   "lon": -6.1203,
   "region": "Fingal",
@@ -62,11 +108,5 @@
     "web": "https://www.portmarnockgolfclub.ie",
     "phone": "+35318462968",
     "email": "info@portmarnockgolfclub.ie"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

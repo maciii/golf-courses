@@ -15,10 +15,56 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 32.8,
+      "slopeRating": 113,
+      "par": 33,
+      "distance": 2378,
+      "ratings": {
+        "men": {
+          "courseRating": 32.8,
+          "slopeRating": 113,
+          "par": 33
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 31.8,
+      "slopeRating": 110,
+      "par": 33,
+      "distance": 2197,
+      "ratings": {
+        "men": {
+          "courseRating": 31.8,
+          "slopeRating": 110,
+          "par": 33
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 33.1,
+      "slopeRating": 101,
+      "par": 34,
+      "distance": 2000,
+      "ratings": {
+        "women": {
+          "courseRating": 33.1,
+          "slopeRating": 101,
+          "par": 34
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Klub pary po jamkach nezverejnuje nebo jeho web nejde precist, pary jsou z OpenStreetMap (golf=hole), neoverene klubem; celkovy par na dve kola (66) souhlasi s adresarem Golfshake; web klubu: https://www.golffbala.co.uk/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6100093, trat Bala), 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; normy a stroke index devitky (F9) podle svazu, osmnactka je bala-golf-club-18-hole-course; web klubu: https://www.golffbala.co.uk/ (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 52.9091,
   "lon": -3.615,
   "region": "Gwynedd",
@@ -26,18 +72,39 @@
     "web": "https://www.golffbala.co.uk",
     "phone": "+44 1678 520359"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    1,
+    2,
+    4,
+    3,
+    6,
+    7,
+    9,
+    5,
+    8
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4
+    ],
+    "strokeIndex": [
+      5,
+      1,
+      6,
+      3,
+      4,
+      9,
+      7,
+      2,
+      8
+    ]
   }
 }

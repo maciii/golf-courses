@@ -15,38 +15,172 @@
     4,
     4,
     3,
+    4,
     5,
     4,
-    4,
     3,
     5,
     3,
     4,
-    3,
+    4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.0,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6312,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5752,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-green",
+      "name": "Gold/Green",
+      "courseRating": 69.3,
+      "slopeRating": 124,
+      "par": 69,
+      "distance": 5366,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 124,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.4,
+      "slopeRating": 120,
+      "par": 67,
+      "distance": 5050,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 120,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 131,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "green-red",
+      "name": "Green/Red",
+      "courseRating": 65.5,
+      "slopeRating": 117,
+      "par": 67,
+      "distance": 4599,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 117,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 57.85753,
   "lon": -4.13066,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 71 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2116, trat Carnegie Club Skibo), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.carnegieclub.co.uk/",
     "phone": "+44 1862 894600"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    2,
+    6,
+    12,
+    18,
+    4,
+    16,
+    14,
+    8,
+    10,
+    1,
+    5,
+    7,
+    17,
+    9,
+    13,
+    3,
+    15,
+    11
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      5,
+      3,
+      4,
+      4,
+      3,
+      5,
+      5,
+      4,
+      3,
+      5,
+      3,
+      4,
+      3,
+      5
+    ],
+    "strokeIndex": [
+      2,
+      4,
+      14,
+      18,
+      6,
+      10,
+      16,
+      8,
+      12,
+      7,
+      1,
+      5,
+      17,
+      11,
+      13,
+      3,
+      15,
+      9
+    ]
   }
 }

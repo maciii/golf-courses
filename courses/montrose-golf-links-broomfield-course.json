@@ -30,27 +30,73 @@
       "id": "white",
       "name": "White",
       "par": 67,
-      "distance": 4363
+      "distance": 4363,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 100,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 112,
+          "par": 67
+        }
+      },
+      "courseRating": 63.1,
+      "slopeRating": 100
     }
   ],
   "lat": 56.72081,
   "lon": -2.45259,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://montrosegolflinks.com/broomfield-course/; Course Rating ani Slope Rating klub na webu neuvadi; stroke index klub na webu neuvadi; klub uvadi jen bila odpaliste; poloha je stred arealu, spolecna pro obe hriste (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://montrosegolflinks.com/broomfield-course/; Course Rating ani Slope Rating klub na webu neuvadi; stroke index klub na webu neuvadi; klub uvadi jen bila odpaliste; poloha je stred arealu, spolecna pro obe hriste (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2559, trat Montrose Broomfield), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://montrosegolflinks.com",
     "phone": "+44 1674 672932",
     "email": "generalmanager@montrosegolflinks.com"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    11,
+    3,
+    17,
+    7,
+    5,
+    13,
+    1,
+    15,
+    9,
+    12,
+    6,
+    2,
+    14,
+    18,
+    8,
+    4,
+    16,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      3,
+      17,
+      5,
+      7,
+      11,
+      1,
+      9,
+      15,
+      12,
+      6,
+      2,
+      10,
+      18,
+      4,
+      16,
+      14,
+      8
+    ]
   }
 }

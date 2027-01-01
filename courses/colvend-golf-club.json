@@ -30,19 +30,51 @@
       "id": "white",
       "name": "White",
       "par": 69,
-      "distance": 4860
+      "distance": 4860,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 119,
+          "par": 69
+        }
+      },
+      "courseRating": 67.0,
+      "slopeRating": 119
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 69,
-      "distance": 4585
+      "distance": 4585,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 116,
+          "par": 69
+        }
+      },
+      "courseRating": 65.5,
+      "slopeRating": 116
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4338
+      "distance": 4338,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 113,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 118,
+          "par": 70
+        }
+      },
+      "courseRating": 68.5,
+      "slopeRating": 118
     }
   ],
   "women": {
@@ -65,25 +97,54 @@
       3,
       4,
       4
+    ],
+    "strokeIndex": [
+      5,
+      15,
+      11,
+      17,
+      13,
+      1,
+      9,
+      3,
+      7,
+      16,
+      10,
+      4,
+      2,
+      8,
+      14,
+      12,
+      18,
+      6
     ]
   },
   "lat": 54.87824,
   "lon": -3.7384,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.colvendgolfclub.co.uk/golf/course-tour/ (overeno 2027-01-01); klub uvadi jen Slope Rating bez Course Ratingu (bila 119, zluta 116, cervena 118), proto normy nejsou zapsane; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.colvendgolfclub.co.uk/golf/course-tour/ (overeno 2027-01-01); klub uvadi jen Slope Rating bez Course Ratingu (bila 119, zluta 116, cervena 118), proto normy nejsou zapsane; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2145, trat Colvend), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.colvendgolfclub.co.uk"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "klub uvadi jen Slope Rating"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "strokeIndex": [
+    13,
+    17,
+    5,
+    9,
+    15,
+    1,
+    7,
+    3,
+    11,
+    18,
+    8,
+    4,
+    2,
+    10,
+    14,
+    12,
+    6,
+    16
+  ]
 }

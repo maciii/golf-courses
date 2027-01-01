@@ -24,10 +24,81 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 6001,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "WhIte",
+      "courseRating": 70.0,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5727,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.0,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5528,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 126,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.4,
+      "slopeRating": 115,
+      "par": 73,
+      "distance": 4973,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 109,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 115,
+          "par": 73
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org; soucet klub ani svaz neuvadi, pary neoverene (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30050, trat Cahir Park), 2027-01-01; klub kartu s normami nezverejnuje; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 52.3671384,
   "lon": -7.9285099,
   "region": "South Tipperary",
@@ -35,18 +106,66 @@
     "web": "http://www.cahirgolfclub.com",
     "phone": "+353527441474"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    6,
+    14,
+    8,
+    16,
+    12,
+    10,
+    2,
+    4,
+    18,
+    3,
+    9,
+    1,
+    13,
+    11,
+    15,
+    17,
+    5,
+    7
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      3,
+      5,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5
+    ],
+    "strokeIndex": [
+      6,
+      10,
+      16,
+      8,
+      12,
+      4,
+      14,
+      2,
+      18,
+      3,
+      9,
+      1,
+      11,
+      7,
+      13,
+      17,
+      5,
+      15
+    ]
   }
 }

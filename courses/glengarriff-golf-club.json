@@ -91,18 +91,36 @@
       "id": "white",
       "name": "White",
       "par": 66,
-      "distance": 4128
+      "distance": 4128,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 113,
+          "par": 66
+        }
+      },
+      "courseRating": 62.6,
+      "slopeRating": 113
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 3888
+      "distance": 3888,
+      "ratings": {
+        "women": {
+          "courseRating": 65.2,
+          "slopeRating": 113,
+          "par": 68
+        }
+      },
+      "courseRating": 65.2,
+      "slopeRating": 113
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://glengarriffgolfclub.com/wp-content/uploads/2026/08/Approved-Scorecard-March-2026-1.pdf; delky prevedeny z yardu; devitka hrana dvakrat; normy klub na karte neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://glengarriffgolfclub.com/wp-content/uploads/2026/08/Approved-Scorecard-March-2026-1.pdf; delky prevedeny z yardu; devitka hrana dvakrat; normy klub na karte neuvadi (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30132, trat Glengarriff), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 51.7487806,
   "lon": -9.5225278,
   "region": "Cork",
@@ -110,11 +128,5 @@
     "web": "https://www.glengarriffgolfclub.com",
     "phone": "+3532763150",
     "email": "glengarriffgolfclub@gmail.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

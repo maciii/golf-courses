@@ -50,19 +50,46 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5445
+      "distance": 5445,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 126,
+          "par": 70
+        }
+      },
+      "courseRating": 69.7,
+      "slopeRating": 126
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5145
+      "distance": 5145,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 122,
+          "par": 70
+        }
+      },
+      "courseRating": 68.3,
+      "slopeRating": 122
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 5034
+      "distance": 5034,
+      "ratings": {
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 133,
+          "par": 73
+        }
+      },
+      "courseRating": 73.1,
+      "slopeRating": 133
     }
   ],
   "women": {
@@ -110,17 +137,11 @@
   "lat": 57.37127,
   "lon": -2.08157,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.ellongolfclub.co.uk/course-hole-details?HoleID=1377534 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ellongolfclub.co.uk/course-hole-details?HoleID=1377534 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2435, trat McDonald Ellon), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.ellongolfclub.co.uk",
     "phone": "+44 1358 720576",
     "email": "admin@ellongolfclub.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

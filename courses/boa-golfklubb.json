@@ -48,31 +48,75 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.0,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5538
+      "distance": 5538,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.9,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5327
+      "distance": 5327,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.0,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 4722
+      "distance": 4722,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 69.4,
+      "slopeRating": 120,
       "par": 71,
-      "distance": 4275
+      "distance": 4275,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/boa-golfklubb-olofstrom; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/boa-golfklubb-olofstrom; normy: https://boagk.se/gaster/slope/ (hodnoceni 2016-09-14, overeno 2027-01-01); pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi; klub uvadi normu i pro white, delku tohoto odpaliste nezname (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 56.209661,
   "lon": 14.6039355,
   "region": "Blekinge",
@@ -80,12 +124,5 @@
     "web": "https://www.boagk.se",
     "phone": "+46 454 433 66",
     "email": "boaolofstromsgk@oktv.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

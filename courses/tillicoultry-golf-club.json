@@ -4,8 +4,17 @@
   "club": "Tillicoultry Golf Club",
   "country": "GB",
   "region": "Clackmannanshire",
-  "holeCount": 9,
+  "holeCount": 18,
   "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
     4,
     4,
     3,
@@ -16,28 +25,124 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.6,
+      "slopeRating": 110,
+      "par": 68,
+      "distance": 5006,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 110,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.4,
+      "slopeRating": 107,
+      "par": 68,
+      "distance": 4777,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 107,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 4590,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 123,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 56.15546,
   "lon": -3.75611,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 34 neni s cim porovnat; web klubu se nepodarilo nacist.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2652, trat Tillicoultry), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "contact": {
       "checked": "2026-12-31",
       "reason": "unreachable"
     }
+  },
+  "strokeIndex": [
+    5,
+    7,
+    9,
+    17,
+    1,
+    15,
+    13,
+    3,
+    11,
+    6,
+    8,
+    10,
+    18,
+    2,
+    14,
+    16,
+    4,
+    12
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      3,
+      7,
+      9,
+      15,
+      1,
+      17,
+      13,
+      11,
+      5,
+      4,
+      8,
+      10,
+      16,
+      2,
+      18,
+      14,
+      12,
+      6
+    ]
   }
 }

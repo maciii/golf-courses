@@ -1,0 +1,112 @@
+{
+  "id": "blairmore-and-strone-golf-club",
+  "name": "Blairmore and Strone Golf Club",
+  "club": "Blairmore and Strone Golf Club",
+  "country": "GB",
+  "region": "Argyll and Bute",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    6,
+    2,
+    5,
+    4,
+    1,
+    8,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 62.0,
+      "slopeRating": 100,
+      "par": 62,
+      "distance": 3921,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 100,
+          "par": 62
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 60.6,
+      "slopeRating": 97,
+      "par": 58,
+      "distance": 3467,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 97,
+          "par": 58
+        },
+        "women": {
+          "courseRating": 62.0,
+          "slopeRating": 98,
+          "par": 62
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 61.8,
+      "slopeRating": 98,
+      "par": 62,
+      "distance": 3413,
+      "ratings": {
+        "women": {
+          "courseRating": 61.8,
+          "slopeRating": 98,
+          "par": 62
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      3,
+      5,
+      1,
+      4,
+      9,
+      8,
+      2,
+      6
+    ]
+  },
+  "lat": 55.98964,
+  "lon": -4.90183,
+  "source": "manual",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2074, trat Blairmore & Strone), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "contact": {
+    "phone": "+44 1369 840676"
+  },
+  "gaps": {
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

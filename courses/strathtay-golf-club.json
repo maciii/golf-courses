@@ -50,26 +50,53 @@
       "id": "medal",
       "name": "Medal",
       "par": 63,
-      "distance": 3499
+      "distance": 3499,
+      "ratings": {
+        "men": {
+          "courseRating": 61.0,
+          "slopeRating": 96,
+          "par": 63
+        }
+      },
+      "courseRating": 61.0,
+      "slopeRating": 96
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 63,
-      "distance": 3292
+      "distance": 3292,
+      "ratings": {
+        "men": {
+          "courseRating": 59.9,
+          "slopeRating": 95,
+          "par": 63
+        }
+      },
+      "courseRating": 59.9,
+      "slopeRating": 95
     },
     {
       "id": "red",
       "name": "Red",
       "par": 63,
-      "distance": 3213
+      "distance": 3213,
+      "ratings": {
+        "women": {
+          "courseRating": 61.1,
+          "slopeRating": 103,
+          "par": 63
+        }
+      },
+      "courseRating": 61.1,
+      "slopeRating": 103
     }
   ],
   "lat": 56.662,
   "lon": -3.775,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.strathtaygolfclub.com/scorecard.php; Course Rating ani Slope Rating klub na webu neuvadi; soucty jamek (3827, 3600 a 3514 yardu) se lisi od souctu na karte (3826, 3601 a 3495), zapsane jsou soucty jamek (overeno 2026-12-31); delky prepocteny z yardu; poloha priblizna podle mapy na webu klubu, v OpenStreetMap hriste nenalezeno",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.strathtaygolfclub.com/scorecard.php; Course Rating ani Slope Rating klub na webu neuvadi; soucty jamek (3827, 3600 a 3514 yardu) se lisi od souctu na karte (3826, 3601 a 3495), zapsane jsou soucty jamek (overeno 2026-12-31); delky prepocteny z yardu; poloha priblizna podle mapy na webu klubu, v OpenStreetMap hriste nenalezeno; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2632, trat Strathtay), 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.strathtaygolfclub.com",
     "phone": "+44 1887 840493",
@@ -80,10 +107,26 @@
     "architect": "Captain Steuart",
     "source": "https://www.strathtaygolfclub.com/the-course.php"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "women": {
+    "strokeIndex": [
+      17,
+      3,
+      7,
+      9,
+      1,
+      11,
+      13,
+      5,
+      15,
+      14,
+      10,
+      6,
+      8,
+      2,
+      12,
+      16,
+      4,
+      18
+    ]
   }
 }

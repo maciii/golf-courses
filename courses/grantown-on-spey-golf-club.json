@@ -25,28 +25,124 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 127,
+      "par": 70,
+      "distance": 5221,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 127,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.9,
+      "slopeRating": 124,
+      "par": 69,
+      "distance": 4951,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 124,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.4,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 4824,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 57.33309,
   "lon": -3.59628,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 70 neni s cim porovnat; web klubu se nepodarilo najit; na byvale domene klubu je dnes cizi obsah.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2297, trat Grantown-on-Spey), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2026-12-31",
       "reason": "not-published"
     }
+  },
+  "strokeIndex": [
+    15,
+    2,
+    6,
+    14,
+    9,
+    5,
+    3,
+    17,
+    11,
+    8,
+    13,
+    1,
+    16,
+    4,
+    12,
+    18,
+    7,
+    10
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      15,
+      3,
+      6,
+      14,
+      8,
+      1,
+      5,
+      17,
+      11,
+      9,
+      13,
+      2,
+      12,
+      4,
+      16,
+      18,
+      7,
+      10
+    ]
   }
 }

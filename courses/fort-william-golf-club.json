@@ -50,19 +50,46 @@
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 5685
+      "distance": 5685,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 70.2,
+      "slopeRating": 132
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 68,
-      "distance": 4996
+      "distance": 4996,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 125,
+          "par": 68
+        }
+      },
+      "courseRating": 66.7,
+      "slopeRating": 125
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4435
+      "distance": 4435,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 119,
+          "par": 71
+        }
+      },
+      "courseRating": 68.5,
+      "slopeRating": 119
     }
   ],
   "women": {
@@ -110,14 +137,8 @@
   "lat": 56.83821,
   "lon": -5.05317,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://fortwilliamgolfclub.com/course-hole-details?HoleID=553272 (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); Course Rating ani Slope Rating klub na webu neuvadi; zluta maji na karte vlastni stroke index a u jamek 4, 5, 9 a 10 par 4, zapsan je stroke index z bilych; zimni odpaliste nejsou zapsana",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  },
+  "attribution": "Scorekarta klubu: https://fortwilliamgolfclub.com/course-hole-details?HoleID=553272 (overeno 2027-01-01); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2260, trat Fort William), 2027-01-01; poloha OpenStreetMap contributors (ODbL); Course Rating ani Slope Rating klub na webu neuvadi; zluta maji na karte vlastni stroke index a u jamek 4, 5, 9 a 10 par 4, zapsan je stroke index z bilych; zimni odpaliste nejsou zapsana",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://fortwilliamgolfclub.com"
   }

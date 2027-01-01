@@ -1,7 +1,8 @@
-/** Hlavní stránka: hledání, filtry, seznam a mapa se shluky. */
-import { count, current, decimal, dot, el, load, page, settings, star, t } from './spolecne.js'
+/** Hlavní stránka: mapa zemí a regionů, hledání, filtry a seznam. */
+import { count, current, decimal, dot, el, load, page, played, settings, star, t } from './spolecne.js'
 import { enabled, ratings } from './ucet.js'
-import { centre, clusterIcon, flagIcon, L, onPick, outline, pin, shluky, shortName, zalozMapu } from './mapa-zaklad.js'
+import { centre, clusterIcon, europe, flagIcon, L, onPick, outline, pin, shade, shluky, shortName, tally, zalozMapu, zalozPanel } from './mapa-zaklad.js'
+import { slug } from './slug.js'
 
 const byId = (id) => document.getElementById(id)
 const narrow = matchMedia('(max-width: 760px)')
@@ -21,7 +22,9 @@ let cards = {}
 let regions = null
 let view
 let shown = []
-let searching = false
+let filtered = false
+let sheet
+let fitLater = false
 
 const place = (course) => [course.r, country(course.c)].filter(Boolean).join(', ')
 const month = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(settings.locale, { timeZone: 'UTC', month: 'numeric', year: 'numeric' })
@@ -31,6 +34,9 @@ const deal = (course) => (course.d ? el('span', { className: 'tag' }, course.d.m
 
 const HOLES = { 9: (n) => n <= 9, 18: (n) => n > 9 && n <= 18, 27: (n) => n > 18 }
 const label = {
+  country: () => country(state.country),
+  region: () => state.region,
+  holes: () => (state.holes === '27' ? t('or_more', { n: 27 }) : count('holes', +state.holes)),
   card: () => cards[state.card],
   stars: () => t('better', { n: decimal(+state.stars) }),
   age: () => t(state.age === 'ok' ? 'age_ok' : 'age_none'),
@@ -92,11 +98,6 @@ function seznam() {
 }
 
 function moznosti() {
-  const tally = (list, key) => {
-    const out = new Map()
-    for (const item of list) if (item[key]) out.set(item[key], (out.get(item[key]) ?? 0) + 1)
-    return out
-  }
   const fill = (select, first, entries, value) => {
     select.replaceChildren(el('option', { value: '' }, first), ...entries.map(([key, text]) => el('option', { value: key }, text)))
     select.value = value
@@ -109,10 +110,21 @@ function moznosti() {
   byId('region').disabled = !state.country || own.length === 0
 }
 
-/** Seznam se ukáže, až když člověk něco hledá, nebo si o něj řekne. */
-function rozbal(open) {
-  byId('vysledky').hidden = !open
-  byId('prepnout').textContent = open ? t('list_hide') : t('show', { x: count('courses', shown.length) })
+/** Země a regiony, jejichž jméno odpovídá hledání. Vedou rovnou na svou stránku. */
+function mista() {
+  const words = plain(state.q).split(/\s+/).filter(Boolean)
+  const fits = (name) => words.every((word) => plain(name).includes(word))
+  const row = (code, region, n) => el('li', {}, el('a', { href: stranka(code, region) },
+    el('span', {}, [region, country(code)].filter(Boolean).join(', ')), el('small', {}, String(n))))
+  const found = []
+  if (words.length > 0) {
+    for (const [code, n] of tally(courses, 'c')) if (fits(country(code))) found.push([code, '', n])
+    for (const [key, n] of tally(courses, 'area')) {
+      const [code, name] = [key.slice(0, 2), key.slice(3)]
+      if (fits(name)) found.push([code, name, n])
+    }
+  }
+  byId('nalezena').replaceChildren(...found.sort((a, b) => Boolean(a[1]) - Boolean(b[1]) || b[2] - a[2]).slice(0, 5).map((item) => row(...item)))
 }
 
 function filtry() {
@@ -124,25 +136,30 @@ function filtry() {
   byId('ukaz').textContent = t('show', { x: count('courses', shown.length) })
   byId('aktivni').replaceChildren(...active.map((key) => {
     const chip = el('button', { type: 'button', ariaLabel: t('remove', { x: label[key]() }) }, label[key](), ' ×')
-    chip.addEventListener('click', () => zmen({ [key]: '' }))
+    chip.addEventListener('click', () => zmen({ [key]: '', ...(key === 'country' ? { region: '' } : {}) }, key === 'country' || key === 'region'))
     return chip
   }), ...(active.length > 0 ? [reset()] : []))
-  const filtered = Boolean(active.length > 0 || state.holes || state.q || state.country)
-  // Sbalený seznam se při dalším zpřesnění sám znovu neotevře.
-  rozbal(filtered === searching ? !byId('vysledky').hidden : filtered)
-  searching = filtered
+  // Po otevření je seznam zemí sbalený, hřiště se vypíšou až při hledání.
+  const before = filtered
+  filtered = Boolean(active.length > 0 || state.q)
+  if (filtered) sheet.show()
+  else if (before) sheet.hide()
+  byId('mista').hidden = filtered
+  byId('vysledky').hidden = !filtered
+  mista()
   byId('nadpis').textContent = filtered
-    ? [count('courses', shown.length), state.region || (state.country ? country(state.country) : '')].filter(Boolean).join(', ')
+    ? count('courses', shown.length)
     : t('h1_map', { n: courses.length })
 }
 function reset() {
   const button = el('button', { type: 'button' }, t('clear'))
-  button.addEventListener('click', () => zmen({ holes: '', card: '', age: '', stars: '' }))
+  button.addEventListener('click', zrus)
   return button
 }
+const zrus = () => zmen({ country: '', region: '', holes: '', card: '', age: '', stars: '' }, true)
 
 /* ---------- mapa ---------- */
-const layers = { pins: L.layerGroup(), regions: L.layerGroup(), names: L.layerGroup(), flag: null }
+const layers = { pins: L.layerGroup(), world: L.layerGroup(), names: L.layerGroup(), flag: null }
 
 /** Shluky se počítají pro celý výběr při daném přiblížení, posun je tedy nemění. */
 let groups = []
@@ -157,6 +174,7 @@ function vykresli() {
   const { map } = view
   const zoom = map.getZoom()
   const area = map.getBounds().pad(0.25)
+  const mine = played()
   for (const group of groups) {
     group.place ??= map.unproject(group.at, zoom)
     const visible = area.contains(group.place)
@@ -170,7 +188,7 @@ function vykresli() {
     const [first] = group.list
     const one = group.list.length === 1
     const text = one ? `${first.n}, ${count('holes', first.h)}` : count('courses', group.list.length)
-    const marker = L.marker(group.place, { icon: one ? pin(first.h) : clusterIcon(group.list), title: text, alt: text, riseOnHover: true })
+    const marker = L.marker(group.place, { icon: one ? pin(first.h, { size: mine[first.id] ? 24 : 20, played: mine[first.id] }) : clusterIcon(group.list), title: text, alt: text, riseOnHover: true })
     group.marker = marker
     onPick(marker, () => {
       if (one) return otevri(first)
@@ -195,46 +213,87 @@ function zakryto() {
   return card.hidden ? byId('panel').offsetHeight : card.offsetHeight + 24
 }
 /** Místo, které na mapě zabírá karta hřiště a ovládání. */
-function okraje() {
-  if (narrow.matches) return { paddingTopLeft: [30, 30], paddingBottomRight: [60, zakryto() + 20] }
+function okraje(edge = 30) {
+  if (narrow.matches) return { paddingTopLeft: [edge, edge], paddingBottomRight: [60, zakryto() + edge] }
   const card = !byId('karta').hidden && innerWidth > 1000
   return { paddingTopLeft: [card ? 420 : 80, 50], paddingBottomRight: [byId('panel').offsetWidth + 50, 50] }
 }
 
-async function hranice() {
-  if (!state.country && !(view.borders() && view.map.getZoom() >= 5) && !(view.isOwn() && view.map.getZoom() >= 7)) { layers.regions.clearLayers(); layers.names.clearLayers(); return }
-  regions ??= load('geo/regiony.json')
-  const all = await regions
+/** Plochy regionů jsou vidět od začátku, obarvené podle počtu hřišť ve výběru. Země bez regionů je jedna plocha. */
+let places = []
+let lines = []
+let numbers = new Map()
+let areas = new Map()
+const stranka = (code, region) => page(`regions/${code.toLowerCase()}/${region ? `${slug(region)}/` : ''}`)
+/** Zdálky je region moc malý na trefení, ukazuje se a otevírá celá země. */
+const near = () => view.map.getZoom() >= 6
+const wanted = ({ code, region }) => (region && (near() || code === state.country) ? region : '')
+/** Klepnutí otevře stránku země nebo regionu. Při hledání výběr jen zúží, jinak by se ztratil. */
+function vyberPlochu(item) {
+  const region = wanted(item)
+  if (filtered) zmen({ country: item.code, region }, true)
+  else location.href = stranka(item.code, region)
+}
+function popis(item) {
+  const region = wanted(item)
+  const n = region ? areas.get(`${item.code} ${region}`) : numbers.get(item.code)
+  return `${region || country(item.code)}: ${count('courses', n ?? 0)}`
+}
+
+function plochy(shapes) {
+  const fills = L.canvas({ pane: 'regions', padding: 0.4 })
+  const known = new Set(courses.map((course) => course.c))
+  const add = (code, region, rings, unit) => {
+    const item = { code, region, layer: L.polygon(outline(rings, unit), { renderer: fills, pane: 'regions' }) }
+    item.layer.on('click', () => vyberPlochu(item))
+    item.layer.bindTooltip(() => popis(item), { sticky: true })
+    places.push(item)
+  }
+  for (const shape of shapes) if (known.has(shape.c) && !regions[shape.c]) add(shape.c, '', shape.p, 100)
+  for (const [code, list] of Object.entries(regions)) for (const shape of list) add(code, shape.n, shape.p, 1000)
+  // Hranice zemí jdou nad regiony, aby se v nich země neztratily.
+  lines = shapes.filter((shape) => regions[shape.c]).map((shape) => L.polygon(outline(shape.p, 100), { renderer: fills, pane: 'regions', interactive: false, fill: false }))
+  for (const { layer } of places) layers.world.addLayer(layer)
+}
+
+/** Barvy se mění jen s výběrem a podkladem, posun a přiblížení plochy nepřestavují. */
+function obarvi() {
+  if (!regions) return
   const own = view.isOwn()
   const line = own ? view.colours.line : '#7A5C8A'
-  layers.regions.clearLayers()
-  layers.names.clearLayers()
-  const withCard = new Set(state.card && !state.region ? shown.filter((course) => course.r).map((course) => `${course.c} ${course.r}`) : [])
-  const bounds = view.map.getBounds().pad(0.3)
-  // Obrysy zemí jsou hrubší než regiony. Zblízka by se rozcházely, tak je regiony nahradí.
-  const close = own && view.map.getZoom() >= 7
-  for (const [code, layer] of view.countries) layer.setStyle({ weight: close && all[code] ? 0 : 1.2 })
-  hranice.renderer ??= L.canvas({ pane: 'regions', padding: 0.4 })
-  const codes = state.country && !close ? [state.country] : Object.keys(all)
-  for (const code of codes) {
-    const other = state.country && code !== state.country
-    for (const shape of all[code] ?? []) {
-      const picked = (!other && shape.n === state.region) || withCard.has(`${code} ${shape.n}`)
-      const layer = L.polygon(outline(shape.p, 1000), {
-        renderer: hranice.renderer, pane: 'regions', interactive: false, color: line, weight: view.borders() ? 1.1 : 0, opacity: 0.8,
-        fillColor: picked ? view.colours.region : state.country && !other ? view.colours.picked : view.colours.land,
-        fillOpacity: picked ? (own ? 1 : 0.45) : own ? 1 : 0,
-      })
-      if (layer.getBounds().intersects(bounds)) layers.regions.addLayer(layer)
-    }
+  const close = view.map.getZoom() >= 7
+  const top = Math.max(1, ...areas.values())
+  // Celá země se měří se zeměmi, mezi regiony by vyšla vždy nejsvětlejší.
+  const most = Math.max(1, ...numbers.values())
+  for (const { code, region, layer } of places) {
+    const n = (region ? areas.get(`${code} ${region}`) : numbers.get(code)) ?? 0
+    const picked = Boolean(region) && code === state.country && region === state.region
+    layer.options.interactive = (numbers.get(code) ?? 0) > 0 && !picked
+    layer.setStyle({
+      color: line, weight: view.borders() ? (close ? 1.1 : 0.5) : 0,
+      fillColor: picked ? view.colours.region : n > 0 ? (own ? shade(n / (region ? top : most)) : view.colours.land) : filtered ? view.colours.dim : view.colours.land,
+      fillOpacity: own ? 1 : picked ? 0.45 : 0.08,
+    })
   }
-  if (state.country) popisky(all[state.country] ?? [])
+  for (const layer of lines) layer.setStyle({ color: line, weight: 1.8 })
+  hranice()
+}
+
+/** Obrysy zemí jsou hrubší než regiony, zblízka by se rozcházely. */
+function hranice() {
+  if (!regions) return
+  const close = view.map.getZoom() >= 7
+  if (close !== hranice.close) { hranice.close = close; return obarvi() }
+  for (const layer of lines) close ? layer.remove() : layers.world.addLayer(layer)
+  for (const [code, layer] of view.countries) layer.setStyle({ weight: close && regions[code] ? 0 : 1.2 })
+  layers.names.clearLayers()
+  if (state.country) popisky(regions[state.country] ?? [])
 }
 
 /** Jména regionů jen tam, kde nepřekryjí špendlíky ani jiné jméno. */
 function popisky(shapes) {
   const { map } = view
-  const count = (shape) => courses.filter((course) => course.c === state.country && course.r === shape.n).length
+  const count = (shape) => areas.get(`${state.country} ${shape.n}`) ?? 0
   const taken = layers.pins.getLayers().map((marker) => ({ at: map.latLngToContainerPoint(marker.getLatLng()), w: marker.options.icon.options.iconSize[0] / 2, h: marker.options.icon.options.iconSize[0] / 2 }))
   for (const shape of shapes.filter(count).sort((a, b) => count(b) - count(a))) {
     const name = shortName(shape.n)
@@ -254,7 +313,7 @@ function popisky(shapes) {
 function prizpusob() {
   const located = shown.filter((course) => course.p)
   if (!state.country && !state.q && !state.card) {
-    return narrow.matches ? view.map.fitBounds([[46.3, 9], [54.6, 20]], okraje()) : view.map.setView([48.7, 17], 5.5)
+    return view.map.fitBounds(europe(narrow.matches), okraje(14))
   }
   if (located.length > 0) view.map.fitBounds(L.latLngBounds(located.map((course) => course.p)), { ...okraje(), maxZoom: 12 })
 }
@@ -310,12 +369,16 @@ function praporek(course) {
 function zmen(change, fit = false) {
   Object.assign(state, change, { limit: PAGE })
   shown = vyber()
+  numbers = tally(shown, 'c')
+  areas = tally(shown, 'area')
   if ('country' in change) moznosti()
   // Otevřená karta by jinak ukazovala hřiště, které výběru neodpovídá.
   if (state.course && !shown.some((course) => course.id === state.course)) zavri()
   filtry(); seznam(); spendliky()
-  if (fit) prizpusob()
-  hranice()
+  // Otevřené filtry na mobilu zakrývají skoro celou mapu, přiblíží se až po zavření.
+  if (fit && !byId('panel-filtru').hidden) fitLater = true
+  else if (fit) prizpusob()
+  obarvi()
   adresa()
 }
 
@@ -342,24 +405,12 @@ function ovladani() {
     byId('filtry').setAttribute('aria-expanded', String(on))
     if (on) panel.querySelector('[data-close]').focus()
     else byId('filtry').focus()
+    if (!on && fitLater) { fitLater = false; prizpusob() }
   }
   byId('filtry').addEventListener('click', () => open(true))
   for (const button of panel.querySelectorAll('[data-close]')) button.addEventListener('click', () => open(false))
-  byId('ukaz').addEventListener('click', () => rozbal(true))
-  panel.querySelector('[data-reset]').addEventListener('click', () => zmen({ holes: '', card: '', age: '', stars: '' }))
+  panel.querySelector('[data-reset]').addEventListener('click', zrus)
   panel.addEventListener('keydown', (event) => { if (event.key === 'Escape') open(false) })
-  byId('prepnout').addEventListener('click', () => rozbal(byId('vysledky').hidden))
-  // Úchyt panelu na mobilu: tah nahoru seznam ukáže, tah dolů schová, klepnutí přepne.
-  const grip = byId('uchyt')
-  let from = null
-  grip.addEventListener('pointerdown', (event) => { from = event.clientY; grip.setPointerCapture(event.pointerId) })
-  grip.addEventListener('pointercancel', () => { from = null })
-  grip.addEventListener('pointerup', (event) => {
-    if (from === null) return
-    const by = event.clientY - from
-    from = null
-    rozbal(Math.abs(by) < 10 ? byId('vysledky').hidden : by < 0)
-  })
   // Text o původu mapy, logo podkladu a nabídka podkladů zůstávají nad panelem.
   const size = new ResizeObserver(() => document.querySelector('.finder').style.setProperty('--dole', `${zakryto()}px`))
   size.observe(byId('panel'))
@@ -367,10 +418,12 @@ function ovladani() {
 }
 
 async function start() {
-  const [data, marks] = await Promise.all([load('katalog.json'), ratings()])
+  const outlines = load('geo/regiony.json')
+  const [data, marks, shapes] = await Promise.all([load('katalog.json'), ratings(), load('geo/zeme.json')])
   cards = Object.fromEntries(data.cards.map((card) => [card.id, card.nameKey ? t(card.nameKey) : card.name]))
   courses = data.courses
   for (const course of courses) course.s = marks[course.id]?.average
+  for (const course of courses) if (course.c && course.r) course.area = `${course.c} ${course.r}`
   for (const course of courses) course.search = plain([course.n, course.k, course.r, country(course.c)].filter(Boolean).join(' '))
   // Adresu může poslat kdokoli, neznámé hodnoty se zahodí.
   if (!courses.some((course) => course.c === state.country)) state.country = ''
@@ -381,20 +434,28 @@ async function start() {
   if (!['new', ...(enabled ? ['rating'] : [])].includes(state.sort)) state.sort = 'name'
   if (!enabled || !['4', '4.5'].includes(state.stars)) state.stars = ''
 
-  view = zalozMapu(byId('mapa'), { tools: 'topleft' })
-  for (const layer of [layers.regions, layers.pins, layers.names]) layer.addTo(view.map)
+  view = zalozMapu(byId('mapa'), { tools: 'topleft', onWhole: prizpusob })
+  const list = byId('mista')
+  sheet = zalozPanel(byId('panel'), byId('uchyt'), (open) => { list.open = open })
+  list.addEventListener('toggle', () => { if (!filtered) list.open ? sheet.show() : sheet.hide() })
+  sheet.hide()
+  for (const layer of [layers.world, layers.pins, layers.names]) layer.addTo(view.map)
   shown = vyber()
   moznosti()
   prizpusob()
   view.map.on('zoomend', spendliky)
   view.map.on('moveend', vykresli)
   view.map.on('moveend', hranice)
-  view.onBase(hranice)
+  view.onBase(obarvi)
   ovladani()
-  const wanted = shown.find((course) => course.id === state.course)
-  zmen({ course: wanted ? state.course : '' })
-  if (wanted) otevri(wanted, !state.country)
-  await view.ready()
+  const opened = shown.find((course) => course.id === state.course)
+  zmen({ course: opened ? state.course : '' })
+  if (opened) otevri(opened, !state.country)
+  // Regiony jsou největší soubor, na ně špendlíky ani hledání nečekají.
+  const [all] = await Promise.all([outlines, view.ready()])
+  regions = all
+  plochy(shapes)
+  obarvi()
 }
 start().catch((error) => {
   console.error(error)

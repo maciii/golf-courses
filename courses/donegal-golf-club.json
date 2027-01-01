@@ -71,36 +71,91 @@
       "id": "blue",
       "name": "Blue",
       "par": 73,
-      "distance": 6765
+      "distance": 6765,
+      "ratings": {
+        "men": {
+          "courseRating": 76.0,
+          "slopeRating": 128,
+          "par": 73
+        }
+      },
+      "courseRating": 76.0,
+      "slopeRating": 128
     },
     {
       "id": "white",
       "name": "White",
       "par": 73,
-      "distance": 6386
+      "distance": 6386,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 128,
+          "par": 73
+        }
+      },
+      "courseRating": 74.1,
+      "slopeRating": 128
     },
     {
       "id": "orange",
       "name": "Orange",
       "par": 73,
-      "distance": 6238
+      "distance": 6238,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 125,
+          "par": 73
+        }
+      },
+      "courseRating": 73.2,
+      "slopeRating": 125
     },
     {
       "id": "green",
       "name": "Green",
       "par": 73,
-      "distance": 5964
+      "distance": 5964,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 135,
+          "par": 73
+        }
+      },
+      "courseRating": 71.7,
+      "slopeRating": 123
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 5295
+      "distance": 5295,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 116,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 124,
+          "par": 73
+        }
+      },
+      "courseRating": 68.4,
+      "slopeRating": 116
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://donegalgolfclub.ie/wp-content/uploads/2026/07/Murvagh-Score-Card-METRES-2026.pdf; karta 2026, normy neuvadi; v OpenStreetMap je hriste bez nazvu, sedi poloostrov Murvagh (overeno v prohlizeci 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://donegalgolfclub.ie/wp-content/uploads/2026/07/Murvagh-Score-Card-METRES-2026.pdf; karta 2026, normy neuvadi; v OpenStreetMap je hriste bez nazvu, sedi poloostrov Murvagh (overeno v prohlizeci 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30106, trat Donegal), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.6185114,
   "lon": -8.1614773,
   "region": "Donegal",
@@ -114,5 +169,13 @@
     "architect": "Eddie Hackett, Pat Ruddy",
     "notes": "Na poloostrově Murvagh od roku 1973.",
     "source": "https://donegalgolfclub.ie/"
-  }
+  },
+  "photos": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Donegal_Golf_Club_04.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Donegal_Golf_Club_04.jpg",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
 }

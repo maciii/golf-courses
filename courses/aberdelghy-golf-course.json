@@ -49,19 +49,56 @@
       "id": "white",
       "name": "White",
       "par": 67,
-      "distance": 4449
+      "distance": 4449,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 114,
+          "par": 67
+        }
+      },
+      "courseRating": 63.4,
+      "slopeRating": 114
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 67,
-      "distance": 4340
+      "distance": 4340,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 110,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 112,
+          "par": 69
+        }
+      },
+      "courseRating": 63.0,
+      "slopeRating": 110
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 4183
+      "distance": 4258,
+      "ratings": {
+        "men": {
+          "courseRating": 62.5,
+          "slopeRating": 108,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 111,
+          "par": 69
+        }
+      },
+      "courseRating": 62.5,
+      "slopeRating": 108
     }
   ],
   "women": {
@@ -107,8 +144,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.aberdelghygolfcourse.co.uk/uploads/files/AGC_Scorecard_2021.png; karta 2021; soucet cervenych na karte je 4566, jamky davaji 4575 yardu; stranky jamek na webu maji jine poradi jamek 13 az 16 a u nekterych jiny stroke index, datum neuvadeji, plati karta; damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.aberdelghygolfcourse.co.uk/uploads/files/AGC_Scorecard_2021.png; karta 2021; soucet cervenych na karte je 4566, jamky davaji 4575 yardu; stranky jamek na webu maji jine poradi jamek 13 az 16 a u nekterych jiny stroke index, datum neuvadeji, plati karta; damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30154, trat Lambeg), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.53518,
   "lon": -6.02267,
   "region": "County Antrim",
@@ -116,11 +153,5 @@
     "web": "https://www.aberdelghygolfcourse.co.uk",
     "phone": "+44 28 9266 2738",
     "email": "aberdelghy.golfcourse@lisburncastlereagh.gov.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
