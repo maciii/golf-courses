@@ -1,0 +1,70 @@
+{
+  "id": "gyeryongdae-golf-course",
+  "name": "Gyeryongdae Golf Course",
+  "club": "Gyeryongdae Golf Course",
+  "country": "KR",
+  "region": "Chungcheongnam-do",
+  "lat": 36.31677,
+  "lon": 127.23484,
+  "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 74.1,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6512,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 71.5,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6033,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 72,
+      "distance": 5235,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "existence a pocet jamek: priloha narizeni ministerstva obrany Koreje o provozu vojenskych hrist https://www.law.go.kr/LSW/flDownload.do?flSeq=134595401 (2027-01-01); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 계룡대 체력단련장; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01 spolecneho s hristem Guryongdae",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unreachable"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "updatedAt": "2027-01-01T23:30:00.000Z"
+}
