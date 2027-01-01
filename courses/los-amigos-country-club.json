@@ -24,7 +24,71 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 68.7,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5680,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 67.5,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5386,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 71,
+      "distance": 5082,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 59.3,
+      "slopeRating": 97,
+      "par": 71,
+      "distance": 3703,
+      "ratings": {
+        "women": {
+          "courseRating": 59.3,
+          "slopeRating": 97,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     1,
@@ -49,9 +113,8 @@
   "lon": -118.161315,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f348d3af-38b8-4e90-b51c-e93f97628405, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.losamigosgc.com/",
-    "phone": "+1 482 298 4118"
+    "web": "http://www.losamigosgc.com/"
   }
 }

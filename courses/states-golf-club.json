@@ -1,0 +1,93 @@
+{
+  "id": "states-golf-club",
+  "name": "States Golf Club",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5713,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5187
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.2,
+      "slopeRating": 112,
+      "par": 74,
+      "ratings": {
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 112,
+          "par": 74
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    10,
+    5,
+    14,
+    15,
+    17,
+    1,
+    12,
+    6,
+    9,
+    11,
+    8,
+    2,
+    4,
+    13,
+    16,
+    18
+  ],
+  "lat": 42.117717,
+  "lon": -85.588411,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7a23cdb2-7fdb-4938-9b85-e718639e1231, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://statesgolfcourse.com/",
+    "phone": "+1 269 649 1931"
+  }
+}

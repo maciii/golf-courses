@@ -24,7 +24,76 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 138,
+      "par": 70,
+      "distance": 6137,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 138,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 132,
+      "par": 70,
+      "distance": 5599,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 132,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 140,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.1,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5144,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 128,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 136,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4063,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 128,
+          "par": 70
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     11,
     9,
@@ -49,9 +118,8 @@
   "lon": -78.950581,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3c125a67-6c40-4c7d-ba78-03089502e2a6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://wintergreenresort.com",
-    "phone": "+1 434 325 2200"
+    "web": "http://wintergreenresort.com"
   }
 }

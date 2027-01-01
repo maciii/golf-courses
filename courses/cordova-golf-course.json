@@ -24,7 +24,81 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "plum",
+      "name": "Plum",
+      "courseRating": 63.4,
+      "slopeRating": 96,
+      "par": 64,
+      "distance": 4494,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 96,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 103,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "par": 67,
+      "distance": 4268,
+      "ratings": {
+        "women": {
+          "courseRating": 66,
+          "slopeRating": 100,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 62.3,
+      "slopeRating": 93,
+      "par": 64,
+      "distance": 4224,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 93,
+          "par": 64
+        },
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 99,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 57.7,
+      "slopeRating": 84,
+      "par": 63,
+      "distance": 3172,
+      "ratings": {
+        "men": {
+          "courseRating": 57.7,
+          "slopeRating": 84,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 58.9,
+          "slopeRating": 92,
+          "par": 63
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     17,
@@ -49,9 +123,8 @@
   "lon": -121.347496,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7d5a58d2-12f5-4d2d-a51b-643ca457389c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.cordovagc.gov/",
-    "phone": "+1 717 529 3112"
+    "web": "http://www.cordovagc.gov/"
   }
 }

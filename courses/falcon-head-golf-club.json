@@ -24,7 +24,56 @@
     5,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 6028,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 67.9,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5255,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 124,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 71,
+      "distance": 4417,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     16,
     6,
@@ -49,7 +98,7 @@
   "lon": -85.47633,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 02adf98d-5bf4-4868-8605-60b87ab18cd8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.falconheadgc.com/",
     "phone": "+1 231 796 2613"

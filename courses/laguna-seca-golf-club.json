@@ -24,7 +24,98 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 70.2,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5693,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5498,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.9,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5229,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.9,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4818,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 3961,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 114,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 65,
+          "slopeRating": 110,
+          "par": 70
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     10,
     18,
@@ -49,9 +140,8 @@
   "lon": -121.787865,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 35a851d1-712d-4d58-9ba6-9431185085ff, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://lagunasecagolf.com/",
-    "phone": "+1 755 825 3887"
+    "web": "http://lagunasecagolf.com/"
   }
 }

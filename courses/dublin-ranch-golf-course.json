@@ -24,7 +24,78 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.2,
+      "slopeRating": 105,
+      "par": 63,
+      "distance": 3582,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 100,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 105,
+          "par": 63
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 64.6,
+      "slopeRating": 108,
+      "par": 63,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 108,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 108,
+          "par": 63
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 61.5,
+      "slopeRating": 105,
+      "par": 63,
+      "ratings": {
+        "men": {
+          "courseRating": 61.5,
+          "slopeRating": 105,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 110,
+          "par": 63
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 63,
+      "ratings": {
+        "women": {
+          "courseRating": 60.4,
+          "slopeRating": 99,
+          "par": 63
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     15,
@@ -49,7 +120,7 @@
   "lon": -121.858451,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f483b53b-febc-40fd-9008-4fa1d0ec4c3a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.dublinranchgolf.com/",
     "phone": "+1 925 556 7040"

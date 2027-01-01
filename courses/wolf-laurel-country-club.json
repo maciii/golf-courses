@@ -24,7 +24,14 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5346
+    }
+  ],
   "strokeIndex": [
     4,
     16,
@@ -49,8 +56,15 @@
   "lon": -82.504007,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 37cc7278-5a13-46e6-9ab9-3b736e5ed21e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.wolflaurelcountryclub.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

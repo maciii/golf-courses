@@ -24,7 +24,26 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 54,
+      "distance": 2291
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 54,
+      "distance": 2030
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 54,
+      "distance": 1821
+    }
+  ],
   "strokeIndex": [
     15,
     17,
@@ -49,9 +68,15 @@
   "lon": -111.702444,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4e315cc9-88d0-4fcf-b1b7-926860b0c763, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.sunoutdoors.com",
-    "phone": "+1 406 202 6125"
+    "web": "http://www.sunoutdoors.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

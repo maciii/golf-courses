@@ -24,7 +24,81 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6612,
+      "ratings": {
+        "men": {
+          "courseRating": 75,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6182,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5714,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "par": 72,
+      "distance": 5055,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.6,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4611,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     11,
     13,
@@ -49,7 +123,7 @@
   "lon": -120.12695,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d4cdd2d0-7013-4e67-8675-2ba105704c2f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://bearmtgolf.com",
     "phone": "+1 509 682 8200"

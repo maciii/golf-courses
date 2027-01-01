@@ -1,0 +1,121 @@
+{
+  "id": "lochmere-golf-club",
+  "name": "Lochmere Golf Club",
+  "country": "US",
+  "region": "North Carolina",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.8,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5150,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 4277,
+      "ratings": {
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 110,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 132,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 128,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    13,
+    11,
+    7,
+    9,
+    15,
+    1,
+    3,
+    2,
+    18,
+    16,
+    6,
+    14,
+    4,
+    12,
+    8,
+    10
+  ],
+  "lat": 35.722853,
+  "lon": -78.768552,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3ab25866-ce5c-495d-b381-cfa91ff4be4e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://lochmere.com/",
+    "phone": "+1 919 851 0611"
+  }
+}

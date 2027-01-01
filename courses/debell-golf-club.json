@@ -24,7 +24,63 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5128,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4833,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.8,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 4523,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     9,
@@ -49,9 +105,8 @@
   "lon": -118.302037,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0ed4a640-15c0-4f01-a51d-1696de4e2ed9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://www.debellgolf.com/",
-    "phone": "+1 214 748 3647"
+    "web": "https://www.debellgolf.com/"
   }
 }

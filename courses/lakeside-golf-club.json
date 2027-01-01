@@ -1,0 +1,160 @@
+{
+  "id": "lakeside-golf-club",
+  "name": "Lakeside Golf Club",
+  "country": "US",
+  "region": "California",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 73.7,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 6254,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.5,
+      "slopeRating": 127,
+      "par": 70,
+      "distance": 6032,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 127,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 142,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "courseRating": 71.7,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5880,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 125,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 70.8,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 5700,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 123,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 137,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 69.5,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5453,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 120,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 133,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 74,
+      "distance": 4797,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 126,
+          "par": 74
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    15,
+    1,
+    3,
+    17,
+    7,
+    5,
+    13,
+    8,
+    2,
+    14,
+    16,
+    4,
+    18,
+    10,
+    6,
+    12
+  ],
+  "lat": 34.144519,
+  "lon": -118.3508,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 24fbe297-584b-4ba0-b5f8-8ca3b49130b4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.lakesidegolfclub.com/"
+  }
+}

@@ -24,7 +24,67 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.9,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5983,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5690,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5453,
+      "ratings": {
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4739
+    }
+  ],
   "strokeIndex": [
     9,
     17,
@@ -49,9 +109,8 @@
   "lon": -80.683941,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9b1991f6-65d9-4923-9392-457b8639ad93, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://portroyalgolfclub.com",
-    "phone": "+1 843 681 1750"
+    "web": "http://portroyalgolfclub.com"
   }
 }

@@ -24,7 +24,38 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "crown",
+      "name": "Crown",
+      "par": 71,
+      "distance": 5925
+    },
+    {
+      "id": "iv",
+      "name": "IV",
+      "par": 71,
+      "distance": 5612
+    },
+    {
+      "id": "ii",
+      "name": "II",
+      "par": 71,
+      "distance": 5137
+    },
+    {
+      "id": "iii",
+      "name": "III",
+      "par": 71,
+      "distance": 5137
+    },
+    {
+      "id": "i",
+      "name": "I",
+      "par": 71,
+      "distance": 4573
+    }
+  ],
   "strokeIndex": [
     11,
     13,
@@ -49,8 +80,15 @@
   "lon": -75.121791,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a109c022-1893-4b67-856a-5f0e5eaed958, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.kingscreekcc.com/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

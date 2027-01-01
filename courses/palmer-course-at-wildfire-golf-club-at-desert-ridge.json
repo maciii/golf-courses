@@ -24,7 +24,103 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.7,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6533,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 70.4,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6076,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 68.1,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5541,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 64.8,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4929,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "wildfire",
+      "name": "Wildfire",
+      "courseRating": 62.2,
+      "slopeRating": 99,
+      "par": 72,
+      "distance": 4421,
+      "ratings": {
+        "men": {
+          "courseRating": 62.2,
+          "slopeRating": 99,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 107,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     11,
     3,
@@ -49,9 +145,8 @@
   "lon": -111.964049,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c2c4f0af-6376-438b-9b68-3bc97d6c0200, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://wildfiregolf.com",
-    "phone": "+1 825 202 5122"
+    "web": "http://wildfiregolf.com"
   }
 }

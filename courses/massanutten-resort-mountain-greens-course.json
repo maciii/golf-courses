@@ -24,7 +24,62 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 5891,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5566,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 142,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5128,
+      "ratings": {
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 137,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73,
+      "distance": 4431
+    }
+  ],
   "strokeIndex": [
     3,
     9,
@@ -49,7 +104,7 @@
   "lon": -78.74866,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 06ba2fd9-4a8d-4560-b25d-980ce79692ff, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://massresort.com",
     "phone": "+1 540 289 9441"

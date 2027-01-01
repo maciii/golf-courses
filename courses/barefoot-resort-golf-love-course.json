@@ -24,7 +24,63 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "courseRating": 74.9,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6444,
+      "ratings": {
+        "men": {
+          "courseRating": 74.9,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.4,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5982,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5537,
+      "ratings": {
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 5160
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4888
+    }
+  ],
   "strokeIndex": [
     13,
     7,
@@ -49,9 +105,8 @@
   "lon": -78.764162,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5b13b6ba-f045-4953-9a04-84df5917065c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.barefootgolf.com",
-    "phone": "+1 590 584 3681"
+    "web": "http://www.barefootgolf.com"
   }
 }

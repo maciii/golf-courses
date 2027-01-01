@@ -24,7 +24,35 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 71,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5914,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "par": 72,
+      "distance": 5626
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 73,
+      "distance": 4996
+    }
+  ],
   "strokeIndex": [
     10,
     14,
@@ -49,7 +77,7 @@
   "lon": -81.747101,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 81b78196-6718-48f8-8c92-6dbf24dcbb11, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.hydepark.golf/",
     "phone": "+1 904 786 5410"

@@ -24,7 +24,20 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "par": 72,
+      "distance": 5308
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "par": 72,
+      "distance": 4688
+    }
+  ],
   "strokeIndex": [
     11,
     9,
@@ -49,9 +62,16 @@
   "lon": -83.219743,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b84e1026-ce0f-4134-9fb5-374e63070f1f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://www.washakiegolfrv.com/",
     "phone": "+1 810 688 3235"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

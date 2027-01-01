@@ -1,0 +1,100 @@
+{
+  "id": "deepdale-golf-club",
+  "name": "Deepdale Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 72.7,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 6099,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 70.1,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5656,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 128,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 70,
+      "distance": 4691,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    9,
+    11,
+    3,
+    17,
+    7,
+    1,
+    15,
+    12,
+    2,
+    14,
+    16,
+    8,
+    6,
+    18,
+    10,
+    4
+  ],
+  "lat": 40.772146,
+  "lon": -73.696317,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a7ff7b0e-3383-4c36-ad72-fba015936ae9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.deepdalegolfclub.com"
+  }
+}

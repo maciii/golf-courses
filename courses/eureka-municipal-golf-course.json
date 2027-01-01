@@ -24,7 +24,63 @@
     5,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 68,
+      "slopeRating": 112,
+      "par": 70,
+      "distance": 5188,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 112,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 66.9,
+      "slopeRating": 109,
+      "par": 70,
+      "distance": 5012,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 109,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 65.9,
+      "slopeRating": 106,
+      "par": 70,
+      "distance": 4819,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 106,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 125,
+          "par": 73
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     18,
     10,
@@ -49,9 +105,8 @@
   "lon": -124.168721,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2de52a38-6729-4a9d-8780-752fa320275c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://www.eurekagolfcourse.com/",
-    "phone": "+1 254 535 2419"
+    "web": "https://www.eurekagolfcourse.com/"
   }
 }

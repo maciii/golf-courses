@@ -25,7 +25,20 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 54,
+      "distance": 1660
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 54,
+      "distance": 1632
+    }
+  ],
   "strokeIndex": [
     9,
     3,
@@ -50,9 +63,15 @@
   "lon": -116.451056,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 46b5ef86-edb7-482e-915f-9c353bacc34a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.outdoorresortpalmsprings.com/",
-    "phone": "+1 800 843 3131"
+    "web": "http://www.outdoorresortpalmsprings.com/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

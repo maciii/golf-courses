@@ -24,7 +24,213 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "medal",
+      "name": "Medal",
+      "courseRating": 75.7,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6603,
+      "ratings": {
+        "men": {
+          "courseRating": 75.7,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "medal-tournament",
+      "name": "Medal/Tournament",
+      "courseRating": 73.9,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6326,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.9,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6110,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 146,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tournament-standard",
+      "name": "Tournament/Standard",
+      "courseRating": 71.6,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5876,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 136,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "courseRating": 70.7,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5717,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "standard-middle",
+      "name": "Standard/Middle",
+      "courseRating": 69.5,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5496,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 68.5,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5310,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle-forward",
+      "name": "Middle/Forward",
+      "courseRating": 66.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4904,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 64.6,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4564,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward-friendly",
+      "name": "Forward/Friendly",
+      "courseRating": 62.9,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4156,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "friendly",
+      "name": "Friendly",
+      "courseRating": 60.2,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 3326,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 105,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     1,
@@ -49,7 +255,7 @@
   "lon": -80.428219,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c3aae2bc-100e-490c-a7ed-7c85887f82e5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.pgavillage.com/"
   }

@@ -24,7 +24,56 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5857,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.5,
+      "slopeRating": 116,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 117,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     1,
     7,
@@ -49,9 +98,8 @@
   "lon": -87.289681,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste de94ca34-12c0-493d-acce-3ab33504eb83, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.osceolagolf.com/",
-    "phone": "+1 621 355 7520"
+    "web": "http://www.osceolagolf.com/"
   }
 }

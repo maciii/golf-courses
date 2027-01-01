@@ -24,7 +24,83 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6265,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "courseRating": 69.4,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5752,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward-combo",
+      "name": "Forward Combo",
+      "courseRating": 66.9,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5309,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 65.9,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 5101,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     15,
@@ -49,9 +125,8 @@
   "lon": -112.358278,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f647058b-3060-4c4d-b982-cc6b28391189, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.wigwamgolf.com",
-    "phone": "+1 999 999 9999"
+    "web": "http://www.wigwamgolf.com"
   }
 }

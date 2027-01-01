@@ -24,7 +24,91 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "persimmon",
+      "name": "Persimmon",
+      "courseRating": 73.8,
+      "slopeRating": 149,
+      "par": 72,
+      "distance": 6133,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 149,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71,
+      "slopeRating": 145,
+      "par": 72,
+      "distance": 5725,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 5405,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 141,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.5,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 4801,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "par": 72,
+      "distance": 4138,
+      "ratings": {
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     5,
@@ -49,9 +133,8 @@
   "lon": -84.324387,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9d9c7d5d-261b-4b0d-bb77-1fb4728bb655, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.oldtoccoafarm.com/",
-    "phone": "+1 817 850 7222"
+    "web": "http://www.oldtoccoafarm.com/"
   }
 }

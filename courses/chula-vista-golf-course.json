@@ -24,7 +24,71 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.6,
+      "slopeRating": 130,
+      "par": 73,
+      "distance": 6180,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 71.5,
+      "slopeRating": 127,
+      "par": 73,
+      "distance": 5962,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 70,
+      "slopeRating": 121,
+      "par": 73,
+      "distance": 5656,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 121,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 73,
+      "distance": 4955,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 123,
+          "par": 73
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     5,
@@ -49,9 +113,8 @@
   "lon": -117.033125,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2b5b9823-c5c8-4329-8584-3782c893cc73, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://chulavistagc.com/",
-    "phone": "+1 214 748 3647"
+    "web": "https://chulavistagc.com/"
   }
 }

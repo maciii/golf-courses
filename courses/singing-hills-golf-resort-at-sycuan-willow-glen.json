@@ -24,7 +24,58 @@
     5,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6082,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5669,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 4987,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     13,
@@ -49,9 +100,8 @@
   "lon": -116.884345,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9e7014bd-261f-4b80-92d9-aced11a61bb6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://www.singinghillsgolfclub.com/",
-    "phone": "+1 800 457 5568"
+    "web": "https://www.singinghillsgolfclub.com/"
   }
 }

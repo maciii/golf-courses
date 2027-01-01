@@ -24,7 +24,59 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6218
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 75.8,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 5792,
+      "ratings": {
+        "men": {
+          "courseRating": 75.8,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 74,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 5527,
+      "ratings": {
+        "men": {
+          "courseRating": 74,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 4844,
+      "ratings": {
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     11,
     3,
@@ -49,9 +101,8 @@
   "lon": -111.30198,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 990df2d7-4946-45fa-852a-71b18e5cda8d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.bigskyresort.com",
-    "phone": "+1 800 548 4486"
+    "web": "http://www.bigskyresort.com"
   }
 }

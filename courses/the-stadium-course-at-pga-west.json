@@ -24,7 +24,163 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.8,
+      "slopeRating": 148,
+      "par": 72,
+      "distance": 6675,
+      "ratings": {
+        "men": {
+          "courseRating": 75.8,
+          "slopeRating": 148,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.1,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6162,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.3,
+          "slopeRating": 147,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 71.2,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5837,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 136,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5638,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.9,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5212,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 66.4,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4910,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.9,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 4656,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 60.7,
+      "slopeRating": 103,
+      "par": 72,
+      "distance": 3734,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 103,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.2,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     15,
@@ -49,9 +205,8 @@
   "lon": -116.258939,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a3eb4392-fa9b-465b-b5d3-faa9a0147a12, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.pgawest.com/",
-    "phone": "+1 760 564 7100"
+    "web": "http://www.pgawest.com/"
   }
 }

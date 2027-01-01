@@ -24,7 +24,20 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "par": 54,
+      "distance": 1792
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 54,
+      "distance": 1765
+    }
+  ],
   "strokeIndex": [
     17,
     15,
@@ -49,9 +62,15 @@
   "lon": -118.16931,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 551a4327-302b-4c09-ab73-96bf73d44408, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://arroyosecogc.com",
-    "phone": "+1 483 753 5229"
+    "web": "http://arroyosecogc.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

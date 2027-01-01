@@ -24,7 +24,69 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 69.2,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5690,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "resort",
+      "name": "Resort",
+      "courseRating": 67,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5229,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "courseRating": 71.6,
+      "slopeRating": 132,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     1,
@@ -49,7 +111,7 @@
   "lon": -115.292533,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 85cbe5fa-4a28-439e-bbac-b755f1b8651f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://angelpark.com"
   }

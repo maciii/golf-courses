@@ -24,7 +24,65 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.9,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6136,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.9,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5795,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.7,
+      "slopeRating": 117,
+      "par": 73,
+      "distance": 5090,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 117,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     15,
     9,
@@ -49,7 +107,7 @@
   "lon": -119.327815,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2e44a35f-28a3-43f6-a829-4d9b12d95001, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.golfbv.com/",
     "phone": "+1 661 398 9720"

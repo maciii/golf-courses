@@ -25,7 +25,43 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 56.4,
+      "slopeRating": 89,
+      "par": 60,
+      "distance": 3225,
+      "ratings": {
+        "men": {
+          "courseRating": 56.4,
+          "slopeRating": 89,
+          "par": 60
+        },
+        "women": {
+          "courseRating": 59,
+          "slopeRating": 86,
+          "par": 60
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 56.7,
+      "slopeRating": 82,
+      "par": 60,
+      "distance": 2862,
+      "ratings": {
+        "women": {
+          "courseRating": 56.7,
+          "slopeRating": 82,
+          "par": 60
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     3,
     13,
@@ -50,9 +86,8 @@
   "lon": -117.054155,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a45498c9-5b2c-4022-a528-4d4c446aafa8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://www.jcgolf.com/san-diego-golf-courses/oaks-north/",
-    "phone": "+1 760 944 1936"
+    "web": "https://www.jcgolf.com/san-diego-golf-courses/oaks-north/"
   }
 }

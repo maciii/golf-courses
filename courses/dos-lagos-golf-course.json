@@ -24,7 +24,48 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4503
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 70,
+      "distance": 4257
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 130,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 124,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 124,
+          "par": 70
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     5,
     13,
@@ -49,9 +90,8 @@
   "lon": -117.502759,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3ccb6cb6-ee2c-43f1-bfde-03eec47ce2aa, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.doslagosgolf.com/",
-    "phone": "+1 528 971 5613"
+    "web": "http://www.doslagosgolf.com/"
   }
 }

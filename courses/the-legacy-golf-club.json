@@ -24,7 +24,66 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 6351,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69.5,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5832,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.1,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 5448,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 114,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "par": 71,
+      "distance": 5003,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     10,
     6,
@@ -49,7 +108,7 @@
   "lon": -112.021447,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f496e514-8d21-41c3-a790-700e9c567978, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.golflegacyresort.com/",
     "phone": "+1 602 305 5550"

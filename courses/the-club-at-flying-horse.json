@@ -24,7 +24,38 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6692
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6290
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5854
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5442
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4693
+    }
+  ],
   "strokeIndex": [
     11,
     17,
@@ -49,8 +80,15 @@
   "lon": -104.791766,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9c7154cf-fd96-45d8-8ce0-b1b22c9051f8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "https://flyinghorseresort.com/golf"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
   }
 }

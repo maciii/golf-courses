@@ -24,7 +24,62 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5033
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies'",
+      "par": 72,
+      "distance": 4707
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.5,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 127,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 124,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     5,
@@ -49,9 +104,8 @@
   "lon": -81.817636,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ae0f8626-1ca5-4ed0-bd78-55031194e75c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "https://fortmyers.gov/eastwood",
-    "phone": "+1 621 355 7520"
+    "web": "https://fortmyers.gov/eastwood"
   }
 }

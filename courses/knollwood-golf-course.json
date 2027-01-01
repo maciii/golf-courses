@@ -24,7 +24,58 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5838,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5509,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 129,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.5,
+      "slopeRating": 127,
+      "par": 73,
+      "distance": 5185,
+      "ratings": {
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     1,
     5,
@@ -49,7 +100,7 @@
   "lon": -118.496803,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a60fb951-cf5a-4ba7-9183-9a009af8d8db, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.knollwoodgc.com/",
     "phone": "+1 818 363 8161"

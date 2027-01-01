@@ -24,7 +24,35 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.6,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6047,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "par": 72,
+      "distance": 5730
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 72,
+      "distance": 5156
+    }
+  ],
   "strokeIndex": [
     3,
     1,
@@ -49,7 +77,7 @@
   "lon": -80.473928,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9767ac1e-fa8b-428b-a727-7e0f4c56e188, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://www.redlandgolf.com/",
     "phone": "+1 305 247 8503"

@@ -1,0 +1,106 @@
+{
+  "id": "boise-ranch-golf-course",
+  "name": "Boise Ranch Golf Course",
+  "country": "US",
+  "region": "Idaho",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 70.3,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 6045,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 66.7,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 5331,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 68.5,
+      "slopeRating": 117,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    5,
+    7,
+    9,
+    15,
+    3,
+    11,
+    13,
+    18,
+    16,
+    10,
+    2,
+    14,
+    8,
+    12,
+    6,
+    4
+  ],
+  "lat": 43.542909,
+  "lon": -116.339443,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7cdec131-2982-4beb-938f-688de62ea44f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.boiseranchgc.com/"
+  }
+}

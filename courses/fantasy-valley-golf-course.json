@@ -24,7 +24,69 @@
     5,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72,
+      "slopeRating": 140,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 140,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 132,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 132,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.8,
+      "slopeRating": 124,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 124,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 125,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.4,
+      "slopeRating": 122,
+      "par": 70,
+      "ratings": {
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     9,
     7,
@@ -49,9 +111,8 @@
   "lon": -79.372496,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste fcc32cb4-7f3d-4ab0-b92b-7c255aceb07b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://wispresort.com/Fantasy-Valley/",
-    "phone": "+1 800 462 9477"
+    "web": "http://wispresort.com/Fantasy-Valley/"
   }
 }

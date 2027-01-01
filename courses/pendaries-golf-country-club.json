@@ -24,7 +24,53 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 67.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5989,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.2,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5313,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68,
+      "slopeRating": 119,
+      "par": 73,
+      "distance": 4590,
+      "ratings": {
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 119,
+          "par": 73
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     7,
     15,
@@ -49,9 +95,8 @@
   "lon": -105.411326,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3715a064-aea8-454e-a200-186eb978c1f4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.pendaries.net",
-    "phone": "+1 214 748 3647"
+    "web": "http://www.pendaries.net"
   }
 }

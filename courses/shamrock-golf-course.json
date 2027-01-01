@@ -1,0 +1,131 @@
+{
+  "id": "shamrock-golf-course",
+  "name": "Shamrock Golf Course",
+  "country": "US",
+  "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5901,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5643,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.2,
+      "slopeRating": 111,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.3,
+      "slopeRating": 114,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    9,
+    15,
+    11,
+    17,
+    7,
+    13,
+    3,
+    4,
+    2,
+    14,
+    16,
+    10,
+    12,
+    18,
+    6,
+    8
+  ],
+  "lat": 45.084083,
+  "lon": -93.534315,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7585c400-fbab-46f3-b28b-0c27b0fbd4fb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.shamrockgolfcourse.com",
+    "phone": "+1 763 478 9977"
+  }
+}

@@ -24,7 +24,53 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6011,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5741,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.4,
+      "slopeRating": 121,
+      "par": 74,
+      "distance": 5395,
+      "ratings": {
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 121,
+          "par": 74
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     17,
     9,
@@ -49,9 +95,8 @@
   "lon": -121.004746,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 36f40c83-94fc-4793-ba9f-df652bb5f1da, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
-    "web": "http://www.modestogolfcourses.com/",
-    "phone": "+1 652 897 6994"
+    "web": "http://www.modestogolfcourses.com/"
   }
 }

@@ -24,7 +24,51 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 57.1,
+      "slopeRating": 88,
+      "par": 58,
+      "distance": 3001,
+      "ratings": {
+        "men": {
+          "courseRating": 57.1,
+          "slopeRating": 88,
+          "par": 58
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 56.4,
+      "slopeRating": 86,
+      "par": 58,
+      "distance": 2749,
+      "ratings": {
+        "men": {
+          "courseRating": 56.4,
+          "slopeRating": 86,
+          "par": 58
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 58,
+      "distance": 2328,
+      "ratings": {
+        "men": {
+          "courseRating": 55.4,
+          "slopeRating": 79,
+          "par": 58
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     6,
     18,
@@ -49,7 +93,7 @@
   "lon": -121.398361,
   "source": "opengolfapi",
   "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8b89b8ac-5a14-43ac-a88d-b0a672b17c3a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T13:00:00.000Z",
   "contact": {
     "web": "http://antelopegreensgolf.com/"
   }
