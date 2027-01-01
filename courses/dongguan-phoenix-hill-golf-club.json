@@ -7,20 +7,166 @@
   "lat": 22.70348,
   "lon": 114.14708,
   "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3031
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2825
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2619
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2432
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3192
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3033
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2798
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2665
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3072
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2750
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2543
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2186
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "http://www.phgc.com.cn",
+    "phone": "+86 769 8728 0000",
+    "email": "marketing@phgc.com.cn"
+  },
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2006. Jako architekta portál uvádí: Jack Nicklaus.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=155 uvadi rezervaci jen telefonicky (2027-01-01); mistni nazev: 东莞凤凰山高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a delky: web klubu http://www.phgc.com.cn/Hole.aspx?name=A1 az C9 (overeno 2027-01-01), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=155 uvadi rezervaci jen telefonicky (2027-01-01); mistni nazev: 东莞凤凰山高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01; kontakt: web klubu http://www.phgc.com.cn (2027-01-01)",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
-    "contact": {
+    "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "web ani telefon klubu zatim nedohledan"
+      "note": "stroke index na webu klubu je u devitky C nejednoznacny (1 dvakrat, 5 chybi)"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T18:34:37.000Z"
 }

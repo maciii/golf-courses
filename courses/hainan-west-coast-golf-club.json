@@ -7,20 +7,69 @@
   "lat": 20.03609,
   "lon": 110.22558,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6702
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6197
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5659
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5122
+    }
+  ],
+  "contact": {
+    "web": "http://www.westgolf.com.cn",
+    "phone": "+86 898 6870 3093"
+  },
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2013. Jako architekta portál uvádí: Dye Designs.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=169 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 海南海口西海岸高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a delky: web klubu http://www.westgolf.com.cn/show_qdsj.asp?classcode=11&keyno=2 (overeno 2027-01-01), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=169 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 海南海口西海岸高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01; kontakt: web klubu http://www.westgolf.com.cn (2027-01-01)",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
-    "contact": {
+    "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "web ani telefon klubu zatim nedohledan"
+      "note": "karta klubu ma na prvni devitce index 6 dvakrat a 16 chybi"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T18:34:37.000Z"
 }

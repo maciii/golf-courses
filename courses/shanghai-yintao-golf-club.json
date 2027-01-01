@@ -7,18 +7,46 @@
   "lat": 31.16473,
   "lon": 121.24951,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
   "contact": {
     "phone": "+86 21 3981 1111"
   },
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 1997.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=81 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 上海银涛高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary: tabulka hriste z verejneho turnaje na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=34514 (overeno 2027-01-01), shodne uvadi Sina Golf http://sports.sina.com.cn/golf/course/sh/yintaoclub/temp/; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=81 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 上海银涛高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
+    "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "odpaliste turnaje se od karty klubu mohou lisit, delky proto neprevzaty"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T18:34:37.000Z"
 }
