@@ -51,32 +51,104 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6562
+      "courseRating": 74.6,
+      "slopeRating": 138,
+      "distance": 6562,
+      "ratings": {
+        "men": {
+          "courseRating": 74.6,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 81.0,
+          "slopeRating": 148
+        }
+      }
     },
     {
       "id": "back",
       "name": "Back",
-      "distance": 6345
+      "courseRating": 73.8,
+      "slopeRating": 136,
+      "distance": 6345,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 79.8,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 5987
+      "courseRating": 71.9,
+      "slopeRating": 132,
+      "distance": 5987,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5620
+      "courseRating": 69.8,
+      "slopeRating": 128,
+      "distance": 5620,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
-      "distance": 5011
+      "courseRating": 66.7,
+      "slopeRating": 121,
+      "distance": 5011,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4207
+      "courseRating": 63.6,
+      "slopeRating": 115,
+      "distance": 4207,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "contact": {
@@ -85,11 +157,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.susono-cc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 裾野カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

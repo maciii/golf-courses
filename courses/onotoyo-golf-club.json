@@ -31,22 +31,62 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6614
+      "courseRating": 75.3,
+      "slopeRating": 138,
+      "distance": 6614,
+      "ratings": {
+        "men": {
+          "courseRating": 75.3,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 6193
+      "courseRating": 73.2,
+      "slopeRating": 133,
+      "distance": 6193,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 79.5,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5734
+      "courseRating": 70.7,
+      "slopeRating": 129,
+      "distance": 5734,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 5167
+      "courseRating": 73.1,
+      "slopeRating": 130,
+      "distance": 5167,
+      "ratings": {
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "contact": {
@@ -55,12 +95,8 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://onotoyo-golf.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 小野東洋ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

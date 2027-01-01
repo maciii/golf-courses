@@ -51,17 +51,53 @@
     {
       "id": "black",
       "name": "Black",
-      "distance": 5929
+      "courseRating": 72.2,
+      "slopeRating": 132,
+      "distance": 5929,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 5658
+      "courseRating": 70.9,
+      "slopeRating": 129,
+      "distance": 5658,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5411
+      "courseRating": 69.6,
+      "slopeRating": 127,
+      "distance": 5411,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "gold",
@@ -85,11 +121,12 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.kutsukigolfclub.co.jp/course-info (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 朽木ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "Norma na webu klubu chybí nebo je nejasná u: Gold, Red, Pink."
     }
   }
 }

@@ -27,14 +27,25 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5636
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4935
+    }
+  ],
   "contact": {
     "phone": "+81 857-26-2331",
     "web": "http://www.tottori-golfclub.co.jp/"
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: http://www.tottori-golfclub.co.jp/facility/course (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鳥取ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
@@ -43,10 +54,6 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
     }
   }
 }

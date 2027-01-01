@@ -51,22 +51,70 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 5857
+      "courseRating": 68.0,
+      "slopeRating": 125,
+      "distance": 5857,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5500
+      "courseRating": 66.8,
+      "slopeRating": 122,
+      "distance": 5500,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5096
+      "courseRating": 65.2,
+      "slopeRating": 118,
+      "distance": 5096,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4179
+      "courseRating": 60.3,
+      "slopeRating": 109,
+      "distance": 4179,
+      "ratings": {
+        "men": {
+          "courseRating": 60.3,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 64.2,
+          "slopeRating": 110
+        }
+      }
     }
   ],
   "contact": {
@@ -75,11 +123,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://musashinogolf.com/courseguide/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 武蔵野ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

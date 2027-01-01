@@ -31,22 +31,70 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6509
+      "courseRating": 72.5,
+      "slopeRating": 130,
+      "distance": 6509,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "back",
       "name": "Back",
-      "distance": 6350
+      "courseRating": 71.8,
+      "slopeRating": 129,
+      "distance": 6350,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5985
+      "courseRating": 69.8,
+      "slopeRating": 125,
+      "distance": 5985,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4894
+      "courseRating": 64.4,
+      "slopeRating": 114,
+      "distance": 4894,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "contact": {
@@ -55,12 +103,8 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: http://www.shiromizu-gc.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 白水ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
