@@ -1,13 +1,12 @@
-/** Regiony: mapa a panel, kterým se prochází od zemí přes regiony ke hřištím. */
+/** Země a region: pokračování hlavní mapy, panelem se prochází přes regiony ke hřištím. */
 import { count, decimal, el, load, page, played, settings, star, t, togglePlayed } from './spolecne.js'
 import { enabled, onAccount, ratings } from './ucet.js'
-import { clusterIcon, L, onPick, outline, pin, shluky, zalozMapu } from './mapa-zaklad.js'
+import { clusterIcon, europe, L, onPick, outline, pin, shade, shluky, tally, zalozMapu, zalozPanel } from './mapa-zaklad.js'
 
 const { country, region, links } = settings
 const byId = (id) => document.getElementById(id)
 const narrow = matchMedia('(max-width: 760px)')
 const plain = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-const countryPage = (code) => page(`regions/${code.toLowerCase()}/`)
 
 /* ---------- panel ---------- */
 const search = byId('hledat')
@@ -22,26 +21,8 @@ search?.addEventListener('input', () => {
   byId('konec').hidden = shown > 0
 })
 
-// Úchyt na mobilu: tah nahoru panel zvětší, tah dolů schová seznam, klepnutí přepne.
 const panel = byId('panel')
-const sizes = ['low', '', 'high']
-let size = 1
-const resize = (next) => {
-  size = Math.max(0, Math.min(2, next))
-  panel.classList.toggle('low', sizes[size] === 'low')
-  panel.classList.toggle('high', sizes[size] === 'high')
-}
-let from = null
-const grip = byId('uchyt')
-grip.addEventListener('pointerdown', (event) => { from = event.clientY; grip.setPointerCapture(event.pointerId) })
-grip.addEventListener('pointercancel', () => { from = null })
-grip.addEventListener('pointerup', (event) => {
-  if (from === null) return
-  const by = event.clientY - from
-  from = null
-  if (Math.abs(by) < 10) resize(size === 1 ? 0 : 1)
-  else resize(size + (by < 0 ? 1 : -1))
-})
+zalozPanel(panel, byId('uchyt'))
 new ResizeObserver(() => document.querySelector('.finder').style.setProperty('--dole', `${narrow.matches ? panel.offsetHeight : 0}px`)).observe(panel)
 
 /** Seznam v HTML má jen odkazy, praporky a známky k nim přidá až skript. */
@@ -74,43 +55,27 @@ if (enabled && flags.length > 0) {
 }
 
 /* ---------- mapa ---------- */
-/** Čím víc hřišť, tím světlejší plocha. */
-const shade = (share) => {
-  const [a, b] = [[78, 152, 98], [203, 229, 143]]
-  return `rgb(${a.map((from, i) => Math.round(from + (b[i] - from) * Math.sqrt(share))).join()})`
-}
-const tally = (list, key) => {
-  const out = new Map()
-  for (const item of list) if (item[key]) out.set(item[key], (out.get(item[key]) ?? 0) + 1)
-  return out
-}
-
 async function mapa() {
-  const [{ courses }, shapes] = await Promise.all([load('katalog.json'), load(settings.links ? 'geo/regiony.json' : 'geo/zeme.json')])
-  const world = !links
-  const shown = courses.filter((course) => course.p && (world || ((course.c ?? '') === country && (!region || course.r === region))))
-  const numbers = world ? tally(courses, 'c') : tally(courses.filter((course) => course.c === country), 'r')
+  const [{ courses }, shapes] = await Promise.all([load('katalog.json'), load('geo/regiony.json')])
+  const shown = courses.filter((course) => course.p && (course.c ?? '') === country && (!region || course.r === region))
+  const numbers = tally(courses.filter((course) => course.c === country), 'r')
   const max = Math.max(1, ...numbers.values())
-  const names = new Intl.DisplayNames([settings.locale], { type: 'region' })
-  const areas = world
-    ? shapes.map((shape) => ({ key: shape.c, p: shape.p, unit: 100, name: numbers.has(shape.c) ? names.of(shape.c) : '', to: numbers.has(shape.c) && countryPage(shape.c) }))
-    : (shapes[country] ?? []).map((shape) => ({ key: shape.n, p: shape.p, unit: 1000, name: shape.n, to: links[shape.n] && `${countryPage(country)}${links[shape.n]}/` }))
+  const areas = (shapes[country] ?? []).map((shape) => ({ key: shape.n, p: shape.p, to: links[shape.n] && page(`regions/${country.toLowerCase()}/${links[shape.n]}/`) }))
 
   const view = zalozMapu(byId('mapa'), { tools: narrow.matches ? 'topright' : 'topleft', onWhole: () => cela() })
   const { map, colours } = view
   const renderer = L.canvas({ pane: 'regions', padding: 0.4 })
-  const layers = areas.filter((area) => area.to || !world).map((area) => {
-    const layer = L.polygon(outline(area.p, area.unit), { renderer, pane: 'regions', interactive: Boolean(area.to) && area.key !== region })
+  const layers = areas.map((area) => {
+    const layer = L.polygon(outline(area.p, 1000), { renderer, pane: 'regions', interactive: Boolean(area.to) && area.key !== region })
     if (area.to && area.key !== region) {
       layer.on('click', () => { location.href = area.to })
-      layer.bindTooltip(`${area.name}: ${count('courses', numbers.get(area.key))}`, { sticky: true })
+      layer.bindTooltip(`${area.key}: ${count('courses', numbers.get(area.key))}`, { sticky: true })
     }
     return { area, layer: layer.addTo(map) }
   })
   const target = layers.filter(({ area }) => (region ? area.key === region : area.to)).map(({ layer }) => layer)
-  const bounds = world ? L.latLngBounds([[36, -11], [narrow.matches ? 60 : 64, narrow.matches ? 24 : 30]])
-    : target.length > 0 ? L.featureGroup(target).getBounds()
-      : shown.length > 0 ? L.latLngBounds(shown.map((course) => course.p)).pad(0.2) : L.latLngBounds([[36, -11], [64, 30]])
+  const bounds = target.length > 0 ? L.featureGroup(target).getBounds()
+    : shown.length > 0 ? L.latLngBounds(shown.map((course) => course.p)).pad(0.2) : europe(narrow.matches)
   /** Celý výběr tak, aby ho nezakryl panel ani tlačítka. */
   const cela = () => map.fitBounds(bounds, {
     ...(narrow.matches ? { paddingTopLeft: [14, 14], paddingBottomRight: [60, panel.offsetHeight + 14] } : { paddingTopLeft: [76, 20], paddingBottomRight: [panel.offsetWidth + 40, 30] }),

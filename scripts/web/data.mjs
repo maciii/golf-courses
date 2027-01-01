@@ -7,6 +7,9 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { najdiRegion } from './regiony.mjs'
+import { slug } from '../../web/src/slug.js'
+
+export { slug }
 
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'))
 
@@ -16,11 +19,6 @@ export const LANGS = {
 }
 /** Kód jazyka pro Intl. Norština je bokmål, portugalština evropská. */
 export const LOCALES = { en: 'en-GB', no: 'nb-NO', pt: 'pt-PT', cs: 'cs-CZ' }
-
-export const slug = (text) =>
-  text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-    .replace(/ł/g, 'l').replace(/ø/g, 'o').replace(/ı/g, 'i').replace(/ß/g, 'ss')
-    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 const sum = (numbers) => numbers.reduce((a, b) => a + b, 0)
 

@@ -6,8 +6,8 @@
  * i na vlastním serveru. `index.json`, `course/<id>.json` a `meta.json` patří
  * aplikaci a tenhle skript na ně nesahá.
  *
- *   /                      mapa se seznamem (česky, ostatní jazyky v /en/, /de/ …)
- *   /regions/at/tirol/     země a regiony
+ *   /                      mapa, hledání a seznam zemí (česky, ostatní jazyky v /en/, /de/ …)
+ *   /regions/at/tirol/     země a regiony, samotné /regions/ vede na hlavní stránku
  *   /course/achensee/      detail hřiště, hned vedle course/achensee.json
  *   /data/                 popis dat a licence
  *   /presmerovani.json     zrušená ID hřišť a jejich platné náhrady
@@ -105,10 +105,12 @@ export function sestavWeb(root, distDir) {
       if (!page.file && !page.hidden) urls.push(path)
       pages++
     }
+    const home = `${data.config.url}/${lang === 'cs' ? '' : `${lang}/`}`
+    writeFileSync(join(distDir, lang === 'cs' ? '' : lang, 'regions', 'index.html'), odkazJinam(`../${suffix}`, home))
     for (const [old, { id: to }] of Object.entries(data.moved)) {
       const dir = join(distDir, lang === 'cs' ? '' : lang, 'course', old)
       mkdirSync(dir, { recursive: true })
-      writeFileSync(join(dir, 'index.html'), odkazJinam(`../${to}/${suffix}`, `${data.config.url}/${lang === 'cs' ? '' : `${lang}/`}course/${to}/`))
+      writeFileSync(join(dir, 'index.html'), odkazJinam(`../${to}/${suffix}`, `${home}course/${to}/`))
     }
   }
 
