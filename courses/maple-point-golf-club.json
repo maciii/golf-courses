@@ -6,38 +6,156 @@
   "region": "Yamanashi",
   "lat": 35.60208,
   "lon": 139.11086,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    17,
+    15,
+    7,
+    1,
+    11,
+    13,
+    5,
+    10,
+    4,
+    16,
+    2,
+    14,
+    6,
+    18,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "pro1",
+      "name": "Pro1",
+      "distance": 6493,
+      "courseRating": 73.3,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
+      "id": "pro2",
+      "name": "Pro2",
+      "distance": 6451,
+      "courseRating": 73.2,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 79.3,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6196,
+      "courseRating": 72.1,
+      "slopeRating": 129,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5764,
+      "courseRating": 69.9,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5275,
+      "courseRating": 67.7,
+      "slopeRating": 120,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4535,
+      "courseRating": 63.9,
+      "slopeRating": 112,
+      "ratings": {
+        "men": {
+          "courseRating": 63.9,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "http://maplepoint.jp/",
     "phone": "+81 554-63-5111"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://maplepoint.jp/ (overeno 2027-01-01); mistni nazev: メイプルポイントゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    }
-  }
+  "attribution": "Scorekarta klubu: http://maplepoint.jp/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: http://maplepoint.jp/ (overeno 2027-01-01); mistni nazev: メイプルポイントゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

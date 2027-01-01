@@ -7,33 +7,222 @@
   "lat": 36.0297,
   "lon": 139.8942,
   "holeCount": 36,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    7,
+    1,
+    13,
+    17,
+    11,
+    5,
+    16,
+    10,
+    4,
+    8,
+    2,
+    14,
+    12,
+    18,
+    6,
+    9,
+    17,
+    3,
+    13,
+    1,
+    7,
+    15,
+    11,
+    5,
+    10,
+    4,
+    16,
+    8,
+    2,
+    14,
+    12,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east-out",
+      "name": "East Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3210
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2922
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2796
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2478
+        }
+      ]
+    },
+    {
+      "id": "east-in",
+      "name": "East In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3299
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3078
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2881
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2532
+        }
+      ]
+    },
+    {
+      "id": "west-out",
+      "name": "West Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3261
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3045
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2895
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2563
+        }
+      ]
+    },
+    {
+      "id": "west-in",
+      "name": "West In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3254
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3031
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2883
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2529
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 297-35-1344",
     "web": "http://www.ohtone.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 大利根カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ohtone.co.jp/course-east/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 大利根カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "note": "Klub uvádí CR a SR jen pro dvojice devítek."
     }
   }
 }

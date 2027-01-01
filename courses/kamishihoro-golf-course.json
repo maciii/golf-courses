@@ -6,34 +6,222 @@
   "region": "Hokkaido",
   "lat": 43.25702,
   "lon": 143.22863,
+  "holeCount": 36,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    17,
+    1,
+    9,
+    13,
+    15,
+    5,
+    11,
+    6,
+    12,
+    2,
+    14,
+    18,
+    8,
+    4,
+    10,
+    16,
+    11,
+    5,
+    7,
+    15,
+    3,
+    13,
+    1,
+    17,
+    9,
+    6,
+    10,
+    18,
+    2,
+    14,
+    16,
+    4,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "prince",
+      "name": "Prince"
+    }
+  ],
+  "loops": [
+    {
+      "id": "champions-out",
+      "name": "Champions Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3059
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2888
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2718
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2297
+        }
+      ]
+    },
+    {
+      "id": "champions-in",
+      "name": "Champions In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3268
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3091
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2895
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2463
+        }
+      ]
+    },
+    {
+      "id": "masters-out",
+      "name": "Masters Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3051
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2863
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2697
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2330
+        }
+      ]
+    },
+    {
+      "id": "masters-in",
+      "name": "Masters In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2954
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2762
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2621
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2215
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.princehotels.co.jp/golf/kamishihoro/course/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 上士幌ゴルフ場; poloha https://www.openstreetmap.org/node/5544095777 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.princehotels.co.jp/golf/kamishihoro/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 上士幌ゴルフ場; poloha https://www.openstreetmap.org/node/5544095777 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "note": "Klub uvádí CR a SR jen pro dvojice devítek."
     }
   }
 }

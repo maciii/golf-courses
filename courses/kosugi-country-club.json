@@ -6,34 +6,176 @@
   "region": "Toyama",
   "lat": 36.67358,
   "lon": 137.08654,
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    7,
+    2,
+    8,
+    3,
+    5,
+    4,
+    9,
+    1,
+    5,
+    2,
+    3,
+    7,
+    9,
+    1,
+    4,
+    8,
+    6,
+    5,
+    6,
+    2,
+    9,
+    1,
+    7,
+    4,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3077
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2892
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2682
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2370
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2949
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2764
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2562
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2319
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3204
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2983
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2782
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2553
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.kosugi.cc/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 小杉カントリークラブ; poloha https://www.openstreetmap.org/way/664034782 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.kosugi.cc/course/index.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 小杉カントリークラブ; poloha https://www.openstreetmap.org/way/664034782 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

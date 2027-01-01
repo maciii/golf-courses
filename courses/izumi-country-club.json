@@ -7,33 +7,195 @@
   "lat": 35.77324,
   "lon": 140.15509,
   "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    6,
+    4,
+    3,
+    8,
+    7,
+    2,
+    1,
+    5,
+    5,
+    2,
+    9,
+    7,
+    3,
+    8,
+    1,
+    6,
+    4,
+    2,
+    9,
+    1,
+    5,
+    3,
+    8,
+    6,
+    7,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3093
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2922
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2775
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2524
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2524
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3073
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2890
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2772
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2561
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2561
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3139
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2932
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2807
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "distance": 2604
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2604
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.izumicc.com/",
     "phone": "+81 47-486-8877"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.izumicc.com/ (overeno 2027-01-01); mistni nazev: 泉カントリー倶楽部; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.izumicc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; Web klubu: https://www.izumicc.com/ (overeno 2027-01-01); mistni nazev: 泉カントリー倶楽部; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

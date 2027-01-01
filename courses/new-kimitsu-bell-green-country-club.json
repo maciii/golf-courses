@@ -7,29 +7,106 @@
   "lat": 35.25188,
   "lon": 140.01428,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "mistni nazev: 新君津ベルグリーンカントリー倶楽部; pocet jamek a poloha https://www.openstreetmap.org/way/697252278 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6242,
+      "courseRating": 71.8,
+      "slopeRating": 119,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 79.0,
+          "slopeRating": 133
+        }
+      }
     },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6062,
+      "courseRating": 70.0,
+      "slopeRating": 116,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5586,
+      "courseRating": 67.4,
+      "slopeRating": 113,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4555,
+      "courseRating": 65.4,
+      "slopeRating": 108,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://newkimitsu.com/course/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://newkimitsu.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; mistni nazev: 新君津ベルグリーンカントリー倶楽部; pocet jamek a poloha https://www.openstreetmap.org/way/697252278 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

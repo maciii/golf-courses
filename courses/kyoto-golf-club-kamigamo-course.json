@@ -6,34 +6,58 @@
   "region": "Kyoto",
   "lat": 35.06635,
   "lon": 135.75668,
-  "source": "manual",
-  "attribution": "mistni nazev: 京都ゴルフ倶楽部上賀茂コース; poloha https://www.openstreetmap.org/way/156929206 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5328
     },
-    "holeCount": {
+    {
+      "id": "green",
+      "name": "Green",
+      "distance": 5067
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 4811
+    }
+  ],
+  "contact": {
+    "web": "https://kyoto-golf.jp/kamigamo/course/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://kyoto-golf.jp/kamigamo/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 京都ゴルフ倶楽部上賀茂コース; poloha https://www.openstreetmap.org/way/156929206 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

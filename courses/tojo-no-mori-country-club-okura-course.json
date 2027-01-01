@@ -6,38 +6,152 @@
   "region": "Hyogo",
   "lat": 34.86662,
   "lon": 135.04508,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3065
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2892
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2686
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2183
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2893
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2729
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2565
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2185
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2916
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2772
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2606
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2250
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "http://www.tcc63.co.jp/",
     "phone": "+81 795-46-1301"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.tcc63.co.jp/ (overeno 2027-01-01); mistni nazev: 東条の森カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.tcc63.co.jp/course/okura (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Web klubu: http://www.tcc63.co.jp/ (overeno 2027-01-01); mistni nazev: 東条の森カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

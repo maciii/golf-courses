@@ -7,32 +7,50 @@
   "lat": 32.74481,
   "lon": 130.27357,
   "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    9,
+    3,
+    5,
+    1,
+    8,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 2757
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 2645
+    }
+  ],
   "contact": {
     "web": "http://www.unzengolf.com"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.unzengolf.com (overeno 2027-01-01); mistni nazev: 雲仙ゴルフ場; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.unzengolf.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: http://www.unzengolf.com (overeno 2027-01-01); mistni nazev: 雲仙ゴルフ場; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

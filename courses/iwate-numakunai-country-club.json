@@ -6,38 +6,222 @@
   "region": "Iwate",
   "lat": 39.97248,
   "lon": 141.18626,
+  "holeCount": 36,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    1,
+    13,
+    7,
+    17,
+    5,
+    11,
+    4,
+    16,
+    10,
+    8,
+    2,
+    14,
+    18,
+    12,
+    6,
+    9,
+    15,
+    3,
+    1,
+    13,
+    7,
+    11,
+    17,
+    5,
+    4,
+    16,
+    10,
+    14,
+    2,
+    8,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "prince",
+      "name": "Prince"
+    }
+  ],
+  "loops": [
+    {
+      "id": "south-out",
+      "name": "South Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3234
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2950
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2637
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2227
+        }
+      ]
+    },
+    {
+      "id": "south-in",
+      "name": "South In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3174
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2900
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2610
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2261
+        }
+      ]
+    },
+    {
+      "id": "north-out",
+      "name": "North Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3211
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2994
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2751
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2403
+        }
+      ]
+    },
+    {
+      "id": "north-in",
+      "name": "North In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2990
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2784
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2525
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2230
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.princehotels.co.jp/golf/numakunai/",
     "phone": "+81 195-62-5511"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.princehotels.co.jp/golf/numakunai/ (overeno 2027-01-01); Uredni seznam hrist prefektury Iwate: https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/011/202/r8_golf_syuusei.pdf (overeno 2027-01-01); mistni nazev: 岩手沼宮内カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.princehotels.co.jp/golf/numakunai/course/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://www.princehotels.co.jp/golf/numakunai/ (overeno 2027-01-01); Uredni seznam hrist prefektury Iwate: https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/011/202/r8_golf_syuusei.pdf (overeno 2027-01-01); mistni nazev: 岩手沼宮内カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

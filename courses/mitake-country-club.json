@@ -6,37 +6,115 @@
   "region": "Gifu",
   "lat": 35.44953,
   "lon": 137.18125,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "ibuki",
+      "name": "Ibuki",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2805
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2664
+        }
+      ]
+    },
+    {
+      "id": "ontake",
+      "name": "Ontake",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2680
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2539
+        }
+      ]
+    },
+    {
+      "id": "ena",
+      "name": "Ena",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2797
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2660
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 574-67-3511"
+    "phone": "+81 574-67-3511",
+    "web": "http://www.mitake-cc.com/"
   },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Gifu: https://www.pref.gifu.lg.jp/uploaded/attachment/507887.pdf (overeno 2027-01-01); mistni nazev: 美岳カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.mitake-cc.com/course/ibuki/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Uredni seznam hrist prefektury Gifu: https://www.pref.gifu.lg.jp/uploaded/attachment/507887.pdf (overeno 2027-01-01); mistni nazev: 美岳カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "note": "Indexy na kartě se opakují nebo některý chybí."
     }
   }
 }

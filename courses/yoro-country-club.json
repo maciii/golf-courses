@@ -6,38 +6,80 @@
   "region": "Gifu",
   "lat": 35.25259,
   "lon": 136.44829,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    9,
+    7,
+    1,
+    13,
+    5,
+    15,
+    11,
+    8,
+    10,
+    12,
+    6,
+    2,
+    18,
+    14,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5954
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5456
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5142
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4501
+    }
+  ],
   "contact": {
     "web": "https://rfgr.jp/yoro/",
     "phone": "+81 584-45-2330"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://rfgr.jp/yoro/ (overeno 2027-01-01); mistni nazev: 養老カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rfgr.jp/yoro/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; Web klubu: https://rfgr.jp/yoro/ (overeno 2027-01-01); mistni nazev: 養老カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

@@ -7,33 +7,79 @@
   "lat": 36.20276,
   "lon": 139.04217,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    3,
+    1,
+    7,
+    17,
+    5,
+    13,
+    9,
+    10,
+    8,
+    2,
+    14,
+    4,
+    12,
+    18,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6194
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5895
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5554
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4706
+    }
+  ],
   "contact": {
     "phone": "+81 274-23-6111",
     "web": "http://www.meilakehills-cc.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: メイレイクヒルズカントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://meilakehills.cc.jp/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: メイレイクヒルズカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

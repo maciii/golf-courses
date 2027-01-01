@@ -6,34 +6,197 @@
   "region": "Iwate",
   "lat": 39.79056,
   "lon": 140.90385,
+  "holeCount": 36,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    1,
+    13,
+    11,
+    3,
+    7,
+    17,
+    6,
+    12,
+    16,
+    8,
+    2,
+    18,
+    4,
+    10,
+    14,
+    9,
+    5,
+    17,
+    1,
+    11,
+    7,
+    3,
+    15,
+    13,
+    8,
+    4,
+    14,
+    2,
+    12,
+    18,
+    6,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "prince",
+      "name": "Prince"
+    }
+  ],
+  "loops": [
+    {
+      "id": "karamatsu-out",
+      "name": "Karamatsu Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3013
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2708
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2291
+        }
+      ]
+    },
+    {
+      "id": "karamatsu-in",
+      "name": "Karamatsu In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3246
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3035
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2558
+        }
+      ]
+    },
+    {
+      "id": "kaede-out",
+      "name": "Kaede Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3002
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2777
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2295
+        }
+      ]
+    },
+    {
+      "id": "kaede-in",
+      "name": "Kaede In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3131
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2877
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2369
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.princehotels.co.jp/golf/shizukuishi/course/"
+  },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Iwate: https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/011/202/r8_golf_syuusei.pdf (overeno 2027-01-01); mistni nazev: 雫石ゴルフ場; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.princehotels.co.jp/golf/shizukuishi/course/ (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Iwate: https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/011/202/r8_golf_syuusei.pdf (overeno 2027-01-01); mistni nazev: 雫石ゴルフ場; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

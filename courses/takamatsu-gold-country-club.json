@@ -7,33 +7,155 @@
   "lat": 34.19022,
   "lon": 133.98735,
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    5,
+    11,
+    17,
+    13,
+    1,
+    7,
+    18,
+    6,
+    12,
+    8,
+    16,
+    2,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6112,
+      "courseRating": 72.9,
+      "slopeRating": 139,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 79.5,
+          "slopeRating": 149
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5648,
+      "courseRating": 70.4,
+      "slopeRating": 132,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5325,
+      "courseRating": 69.0,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 4956,
+      "courseRating": 66.9,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4473,
+      "courseRating": 64.2,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "distance": 3896,
+      "courseRating": 61.4,
+      "slopeRating": 105,
+      "ratings": {
+        "men": {
+          "courseRating": 61.4,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 65.5,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "http://www.gold-cc.com/",
     "phone": "+81 87-878-2200"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.gold-cc.com/ (overeno 2027-01-01); mistni nazev: 高松ゴールドカントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    }
-  }
+  "attribution": "Scorekarta klubu: https://www.gold-cc.com/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: http://www.gold-cc.com/ (overeno 2027-01-01); mistni nazev: 高松ゴールドカントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

@@ -7,32 +7,83 @@
   "lat": 35.51164,
   "lon": 134.71397,
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    11,
+    1,
+    5,
+    17,
+    15,
+    7,
+    13,
+    8,
+    16,
+    18,
+    4,
+    14,
+    2,
+    12,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5916
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5669
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5413
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "distance": 5079
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4503
+    }
+  ],
   "contact": {
     "web": "https://www.ookagc.com/"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.ookagc.com/ (overeno 2027-01-01); mistni nazev: 大岡ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.ookagc.com/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://www.ookagc.com/ (overeno 2027-01-01); mistni nazev: 大岡ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

@@ -6,34 +6,176 @@
   "region": "Fukushima",
   "lat": 36.98874,
   "lon": 140.77896,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    6,
+    8,
+    2,
+    9,
+    4,
+    1,
+    7,
+    3,
+    7,
+    2,
+    9,
+    4,
+    1,
+    5,
+    8,
+    6,
+    3,
+    8,
+    2,
+    9,
+    7,
+    1,
+    5,
+    3,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3140
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2921
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2634
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2325
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3060
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2862
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2569
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2302
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3085
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2900
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2494
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2152
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://bncc.tatemono-golf.com/guide/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: バイロンネルソンカントリークラブ; poloha https://www.openstreetmap.org/way/105812055 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bncc.tatemono-golf.com/guide/ (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; mistni nazev: バイロンネルソンカントリークラブ; poloha https://www.openstreetmap.org/way/105812055 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

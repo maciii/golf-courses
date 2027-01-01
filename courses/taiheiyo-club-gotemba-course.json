@@ -6,37 +6,90 @@
   "region": "Shizuoka",
   "lat": 35.28651,
   "lon": 138.87812,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 太平洋クラブ御殿場コース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    17,
+    9,
+    7,
+    15,
+    11,
+    3,
+    1,
+    8,
+    12,
+    14,
+    16,
+    4,
+    18,
+    2,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "distance": 6700
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6311
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5979
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "distance": 5664
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5298
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4851
+    }
+  ],
   "contact": {
-    "phone": "+81 550-89-6222"
+    "phone": "+81 550-89-6222",
+    "web": "https://www.taiheiyoclub.co.jp/course/gotenba/information.html"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.taiheiyoclub.co.jp/course/gotenba/information.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 太平洋クラブ御殿場コース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

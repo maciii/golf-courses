@@ -6,38 +6,133 @@
   "region": "Hyogo",
   "lat": 35.17247,
   "lon": 135.26203,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "shakunage-out",
+      "name": "Shakunage Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3210
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2874
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2495
+        }
+      ]
+    },
+    {
+      "id": "shakunage-in",
+      "name": "Shakunage In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3150
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2798
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2442
+        }
+      ]
+    },
+    {
+      "id": "mayumi",
+      "name": "Mayumi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2821
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2657
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2334
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.nishiki-cc.co.jp/",
     "phone": "+81 79-592-0331"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.nishiki-cc.co.jp/ (overeno 2027-01-01); mistni nazev: オータニにしきカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.nishiki-cc.co.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://www.nishiki-cc.co.jp/ (overeno 2027-01-01); mistni nazev: オータニにしきカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

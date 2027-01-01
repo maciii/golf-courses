@@ -7,33 +7,151 @@
   "lat": 42.72832,
   "lon": 141.69229,
   "holeCount": 27,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "hakucho",
+      "name": "Hakucho",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3150
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2956
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2697
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2528
+        }
+      ]
+    },
+    {
+      "id": "sekirei",
+      "name": "Sekirei",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3237
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 3025
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2804
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2650
+        }
+      ]
+    },
+    {
+      "id": "oshidori",
+      "name": "Oshidori",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3175
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 3008
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2641
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2538
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "http://www.capcc27.com/",
     "phone": "+81 144-58-2011"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.capcc27.com/ (overeno 2027-01-01); mistni nazev: 千歳空港カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.capcc27.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; stroke index na webu klubu se v prvni devitce opakuje, proto chybi; Web klubu: http://www.capcc27.com/ (overeno 2027-01-01); mistni nazev: 千歳空港カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

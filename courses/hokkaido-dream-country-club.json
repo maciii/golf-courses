@@ -7,33 +7,79 @@
   "lat": 42.60426,
   "lon": 141.42574,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    9,
+    7,
+    1,
+    17,
+    15,
+    5,
+    11,
+    10,
+    6,
+    2,
+    14,
+    18,
+    12,
+    16,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6284
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5906
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5373
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4708
+    }
+  ],
   "contact": {
     "web": "https://www.hokkaido-dream.jp/",
     "phone": "+81 144-67-0311"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.hokkaido-dream.jp/ (overeno 2027-01-01); mistni nazev: 北海道ドリームカントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hokkaido-dream.jp/index.php?page=course (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://www.hokkaido-dream.jp/ (overeno 2027-01-01); mistni nazev: 北海道ドリームカントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

@@ -6,34 +6,59 @@
   "region": "Hyogo",
   "lat": 34.76928,
   "lon": 134.75182,
-  "source": "manual",
-  "attribution": "mistni nazev: 姫路シーサイドゴルフコース; poloha https://www.openstreetmap.org/way/278200388 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5832
     },
-    "holeCount": {
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5464
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4838
+    }
+  ],
+  "contact": {
+    "web": "https://himeji-seaside.co.jp/course/course01/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://himeji-seaside.co.jp (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 姫路シーサイドゴルフコース; poloha https://www.openstreetmap.org/way/278200388 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "note": "Indexy na kartě se opakují nebo některý chybí."
     }
   }
 }

@@ -6,34 +6,221 @@
   "region": "Nagano",
   "lat": 36.3126,
   "lon": 138.625,
+  "holeCount": 36,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    7,
+    13,
+    1,
+    17,
+    11,
+    5,
+    10,
+    4,
+    16,
+    2,
+    14,
+    8,
+    6,
+    18,
+    12,
+    9,
+    15,
+    3,
+    13,
+    1,
+    7,
+    5,
+    11,
+    17,
+    10,
+    16,
+    4,
+    2,
+    14,
+    8,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "prince",
+      "name": "Prince"
+    }
+  ],
+  "loops": [
+    {
+      "id": "gold-out",
+      "name": "Gold Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3431
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3185
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 3003
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2708
+        }
+      ]
+    },
+    {
+      "id": "gold-in",
+      "name": "Gold In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2809
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2533
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2410
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2148
+        }
+      ]
+    },
+    {
+      "id": "blue-out",
+      "name": "Blue Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3083
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2890
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2728
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2466
+        }
+      ]
+    },
+    {
+      "id": "blue-in",
+      "name": "Blue In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3066
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2796
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2682
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2484
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.princehotels.co.jp/golf/karu72/west/course/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 軽井沢72ゴルフ西コース; poloha https://www.openstreetmap.org/node/14138571699 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.princehotels.co.jp/golf/karu72/west/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 軽井沢72ゴルフ西コース; poloha https://www.openstreetmap.org/node/14138571699 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

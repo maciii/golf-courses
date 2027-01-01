@@ -7,32 +7,79 @@
   "lat": 35.46838,
   "lon": 132.89286,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 島根ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    3,
+    15,
+    17,
+    5,
+    9,
+    13,
+    1,
+    18,
+    16,
+    12,
+    14,
+    2,
+    6,
+    10,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6197
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5866
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5552
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5005
+    }
+  ],
   "contact": {
-    "phone": "+81 853-67-0016"
+    "phone": "+81 853-67-0016",
+    "web": "https://shimane-golf.jp/course/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://shimane-golf.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 島根ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }
