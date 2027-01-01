@@ -1,0 +1,76 @@
+{
+  "id": "victoria-golf-club",
+  "name": "Victoria Golf Club",
+  "club": "Victoria Golf Club",
+  "country": "KR",
+  "region": "Gyeonggi-do",
+  "lat": 37.17906,
+  "lon": 127.63021,
+  "holeCount": 9,
+  "par": 36,
+  "tees": [
+    {
+      "id": "t1",
+      "name": "T1",
+      "courseRating": 69.4,
+      "slopeRating": 129,
+      "distance": 5587,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 129,
+          "holeCount": 18
+        }
+      },
+      "holeCount": 18,
+      "par": 72
+    },
+    {
+      "id": "t2",
+      "name": "T2",
+      "courseRating": 67.2,
+      "slopeRating": 125,
+      "distance": 5132,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 125,
+          "holeCount": 18
+        }
+      },
+      "holeCount": 18,
+      "par": 72
+    },
+    {
+      "id": "t3",
+      "name": "T3",
+      "distance": 4329,
+      "ratings": {
+        "women": {
+          "courseRating": 66.0,
+          "slopeRating": 114,
+          "holeCount": 18
+        }
+      },
+      "holeCount": 18,
+      "par": 72
+    }
+  ],
+  "source": "manual",
+  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); delky a normy odpalist plati pro 18 jamek, dve kola; celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 빅토리아; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

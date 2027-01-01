@@ -1,0 +1,72 @@
+{
+  "id": "uni-island-golf-club",
+  "name": "Uni Island Golf Club",
+  "club": "Uni Island Golf Club",
+  "country": "KR",
+  "region": "Incheon",
+  "lat": 37.65788,
+  "lon": 126.34576,
+  "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.5,
+      "slopeRating": 148,
+      "distance": 6360,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 148
+        }
+      },
+      "par": 72
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.5,
+      "slopeRating": 139,
+      "distance": 5939,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 139
+        }
+      },
+      "par": 72
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 131,
+      "distance": 4872,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 131
+        }
+      },
+      "par": 72
+    }
+  ],
+  "source": "manual",
+  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 유니아일랜드; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

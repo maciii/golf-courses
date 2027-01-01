@@ -1,0 +1,177 @@
+{
+  "id": "anseong-golf-club",
+  "name": "Anseong Golf Club",
+  "club": "Anseong Golf Club",
+  "country": "KR",
+  "region": "Gyeonggi-do",
+  "lat": 37.03765,
+  "lon": 127.4054,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    1,
+    6,
+    2,
+    7,
+    5,
+    9,
+    8,
+    3,
+    9,
+    1,
+    7,
+    4,
+    3,
+    8,
+    2,
+    6,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.5,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6032,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5064,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
+  "loops": [
+    {
+      "id": "out",
+      "name": "Out",
+      "holeCount": 9,
+      "strokeIndex": [
+        4,
+        1,
+        6,
+        2,
+        7,
+        5,
+        9,
+        8,
+        3
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.3,
+          "slopeRating": 122,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.3,
+              "slopeRating": 122
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.2,
+          "slopeRating": 120,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.2,
+              "slopeRating": 120
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "name": "In",
+      "holeCount": 9,
+      "strokeIndex": [
+        9,
+        1,
+        7,
+        4,
+        3,
+        8,
+        2,
+        6,
+        5
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.2,
+          "slopeRating": 124,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.2,
+              "slopeRating": 124
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.9,
+          "slopeRating": 121,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.9,
+              "slopeRating": 121
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.ansungcc.co.kr/",
+    "phone": "+82 31-674-9111"
+  },
+  "source": "manual",
+  "attribution": "pary a stroke index: web klubu https://www.ansungcc.co.kr/Course/ScoreCard.aspx (2027-01-01); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 안성; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
