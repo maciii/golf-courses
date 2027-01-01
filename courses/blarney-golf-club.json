@@ -91,30 +91,76 @@
       "id": "blue",
       "name": "Blue",
       "par": 70,
-      "distance": 5790
+      "distance": 5790,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "par": 70
+        }
+      },
+      "courseRating": 71.4,
+      "slopeRating": 127
     },
     {
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5667
+      "distance": 5667,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 126,
+          "par": 70
+        }
+      },
+      "courseRating": 70.7,
+      "slopeRating": 126
     },
     {
       "id": "green",
       "name": "Green",
       "par": 70,
-      "distance": 5306
+      "distance": 5306,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 123,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "courseRating": 68.6,
+      "slopeRating": 123
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4742
+      "distance": 4742,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 114,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 123,
+          "par": 72
+        }
+      },
+      "courseRating": 66.0,
+      "slopeRating": 114
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.blarneygolfclub.ie/s/Blarney-Golf-Club_Scorecard_For-Web.pdf; delky prevedeny z yardu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.blarneygolfclub.ie/s/Blarney-Golf-Club_Scorecard_For-Web.pdf; delky prevedeny z yardu (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30044, trat Blarney), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 51.9386612,
   "lon": -8.624752,
   "region": "Cork",
@@ -129,11 +175,5 @@
       "author": "David Hawgood",
       "license": "CC BY-SA 2.0"
     }
-  ],
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  }
+  ]
 }

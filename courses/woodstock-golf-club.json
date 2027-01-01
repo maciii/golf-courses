@@ -91,36 +91,56 @@
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 5912
+      "distance": 5912,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "par": 72
+        }
+      },
+      "courseRating": 71.8,
+      "slopeRating": 133
     },
     {
       "id": "green",
       "name": "Green",
       "par": 72,
-      "distance": 5599
+      "distance": 5599,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 133,
+          "par": 72
+        }
+      },
+      "courseRating": 70.3,
+      "slopeRating": 133
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 5051
+      "distance": 5051,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 129,
+          "par": 73
+        }
+      },
+      "courseRating": 72.9,
+      "slopeRating": 129
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.woodstockgolfclub.com/wgcc/images/New%20Scorecard%202021_001.png; karta uvadi CR bez SR (bila 71.8, zelena 70.3, cervena 72.9), proto normy neukladame (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.woodstockgolfclub.com/wgcc/images/New%20Scorecard%202021_001.png; karta uvadi CR bez SR (bila 71.8, zelena 70.3, cervena 72.9), proto normy neukladame (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30259, trat Woodstock), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 52.8378829,
   "lon": -9.0265249,
   "region": "Clare",
   "contact": {
     "web": "http://woodstockgolfclub.com",
     "phone": "+353656829463"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "karta uvadi jen CR bez SR"
-    }
   }
 }
