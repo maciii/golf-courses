@@ -27,24 +27,91 @@
     5,
     4
   ],
+  "strokeIndex": [
+    11,
+    9,
+    1,
+    5,
+    15,
+    3,
+    7,
+    13,
+    17,
+    12,
+    18,
+    4,
+    8,
+    2,
+    14,
+    10,
+    6,
+    16
+  ],
   "tees": [
     {
-      "id": "gold",
-      "name": "Gold",
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 6321
+      "distance": 6250,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 5726,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 116,
+          "par": 71
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 112,
       "par": 71,
-      "distance": 5348
+      "distance": 5282,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 118,
       "par": 71,
-      "distance": 4870
+      "distance": 4803,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
     }
   ],
   "contact": {
@@ -53,18 +120,6 @@
   },
   "history": "Hřiště se otevřelo v roce 2004, dříve neslo název Caesars Golf Macau.",
   "source": "manual",
-  "attribution": "pary a delky: web klubu http://www.migmacau.com/b3/ (overeno 2027-01-01), delky prepocet z yardu, modre odpaliste vynechane kvuli dvema variantam; mistni nazev: 澳門凱撒高爾夫; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked",
-      "note": "karta je v obrazku, ktery web robotum zakazuje"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked",
-      "note": "karta je v obrazku, ktery web robotum zakazuje"
-    }
-  },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "pary, stroke index, delky a normy: karta klubu http://www.migmacau.com/static/upload/image/20240602/1717343101340727.jpg (obrazek z 2. 6. 2024 podle adresy, overeno 2027-01-01; datum norem neuvedeno, jednotka delek na karte chybi, podle stranek jamek http://www.migmacau.com/b3/ yardy), delky prepocet z yardu; mistni nazev: 澳門凱撒高爾夫; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "updatedAt": "2027-01-01T20:07:37.000Z"
 }
