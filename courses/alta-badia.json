@@ -19,17 +19,33 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 2770
+      "courseRating": 34.8,
+      "slopeRating": 129,
+      "distance": 2770,
+      "ratings": {
+        "men": {
+          "courseRating": 34.8,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 2428
+      "courseRating": 35.2,
+      "slopeRating": 133,
+      "distance": 2428,
+      "ratings": {
+        "women": {
+          "courseRating": 35.2,
+          "slopeRating": 133
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfaltabadia.it/it/percorso-golf-club-alta-badia (overeno 2026-12-31); chybi stroke index a normy, klub je na webu neuvadi; delky bez barvy, zluta a cervena podle italske zvyklosti; soucet jamek 2770, klub uvadi 2730; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfaltabadia.it/it/percorso-golf-club-alta-badia (overeno 2026-12-31); chybi stroke index, klub ho na webu neuvadi; delky bez barvy, zluta a cervena podle italske zvyklosti; soucet jamek 2770, klub uvadi 2730; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (red, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 9 Buche, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 46.53955,
   "lon": 11.88743,
   "region": "Trentino-Alto Adige",

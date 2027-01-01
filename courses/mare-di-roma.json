@@ -19,13 +19,21 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 34.8,
+      "slopeRating": 125,
       "par": 35,
-      "holeCount": 9
+      "holeCount": 9,
+      "ratings": {
+        "men": {
+          "courseRating": 34.8,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek z OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, neoverene u klubu, web klubu byl nedostupny; barva odpalist neoverena; overeno 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:30:00.000Z",
+  "attribution": "Pary jamek z OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, neoverene u klubu, web klubu byl nedostupny; barva odpalist neoverena; overeno 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 9 Buche, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 41.59894,
   "lon": 12.49646,
   "region": "Lazio",
@@ -34,10 +42,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     },

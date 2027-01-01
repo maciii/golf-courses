@@ -114,14 +114,30 @@
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 34.7,
+          "slopeRating": 132,
           "par": 35,
-          "distance": 2877
+          "distance": 2877,
+          "ratings": {
+            "men": {
+              "courseRating": 34.7,
+              "slopeRating": 132
+            }
+          }
         },
         {
           "id": "green",
           "name": "Green",
+          "courseRating": 33.4,
+          "slopeRating": 129,
           "par": 35,
-          "distance": 2617
+          "distance": 2617,
+          "ratings": {
+            "men": {
+              "courseRating": 33.4,
+              "slopeRating": 129
+            }
+          }
         },
         {
           "id": "blue",
@@ -132,14 +148,30 @@
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 35.6,
+          "slopeRating": 123,
           "par": 35,
-          "distance": 2569
+          "distance": 2569,
+          "ratings": {
+            "women": {
+              "courseRating": 35.6,
+              "slopeRating": 123
+            }
+          }
         },
         {
           "id": "orange",
           "name": "Orange",
+          "courseRating": 34.1,
+          "slopeRating": 120,
           "par": 35,
-          "distance": 2329
+          "distance": 2329,
+          "ratings": {
+            "women": {
+              "courseRating": 34.1,
+              "slopeRating": 120
+            }
+          }
         }
       ]
     },
@@ -214,33 +246,65 @@
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 34.2,
+          "slopeRating": 124,
           "par": 35,
-          "distance": 2689
+          "distance": 2689,
+          "ratings": {
+            "men": {
+              "courseRating": 34.2,
+              "slopeRating": 124
+            }
+          }
         },
         {
           "id": "green",
           "name": "Green",
+          "courseRating": 32.9,
+          "slopeRating": 118,
           "par": 35,
-          "distance": 2429
+          "distance": 2429,
+          "ratings": {
+            "men": {
+              "courseRating": 32.9,
+              "slopeRating": 118
+            }
+          }
         },
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 35.3,
+          "slopeRating": 122,
           "par": 35,
-          "distance": 2414
+          "distance": 2414,
+          "ratings": {
+            "women": {
+              "courseRating": 35.3,
+              "slopeRating": 122
+            }
+          }
         },
         {
           "id": "orange",
           "name": "Orange",
+          "courseRating": 33.9,
+          "slopeRating": 116,
           "par": 35,
-          "distance": 2178
+          "distance": 2178,
+          "ratings": {
+            "women": {
+              "courseRating": 33.9,
+              "slopeRating": 116
+            }
+          }
         }
       ]
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=112 (varianta W-BL, 9 Buche Blu, BL-R, overeno 2026-12-31); devitky Percorso Bianco, Percorso Blu, Percorso Rosso; stroke index v kazde devitce zapsan jako poradi 1-9; normy na 9 jamek; normy jsou v systemu jen pro dvojici Bianco a Blu na 18 jamek (bila 73/136, zluta 71.1/136, cervena 72.7/130); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=112 (varianta W-BL, 9 Buche Blu, BL-R, overeno 2026-12-31); devitky Percorso Bianco, Percorso Blu, Percorso Rosso; stroke index v kazde devitce zapsan jako poradi 1-9; normy na 9 jamek; normy jsou v systemu jen pro dvojici Bianco a Blu na 18 jamek (bila 73/136, zluta 71.1/136, cervena 72.7/130); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (green, orange, red, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 9 Buche Bianco, 9 buche Rosso, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 41.81578,
   "lon": 12.40882,
   "region": "Lazio",

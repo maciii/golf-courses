@@ -48,37 +48,85 @@
     {
       "id": "white",
       "name": "White",
-      "distance": 6196
+      "courseRating": 73.2,
+      "slopeRating": 138,
+      "distance": 6196,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 5801
+      "courseRating": 71.1,
+      "slopeRating": 132,
+      "distance": 5801,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
-      "distance": 4951
+      "courseRating": 67.0,
+      "slopeRating": 120,
+      "distance": 4951,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 5330
+      "courseRating": 74.5,
+      "slopeRating": 132,
+      "distance": 5330,
+      "ratings": {
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4951
+      "courseRating": 72.9,
+      "slopeRating": 130,
+      "distance": 4951,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "distance": 4503
+      "courseRating": 70.7,
+      "slopeRating": 125,
+      "distance": 4503,
+      "ratings": {
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=834 (varianta 18 Buche, overeno 2026-12-31); chybi normy, v systemu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=834 (varianta 18 Buche, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (blue, green, orange, red, white, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 46.15542,
   "lon": 9.79082,
   "region": "Lombardia",

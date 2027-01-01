@@ -62,7 +62,15 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 5388
+      "courseRating": 70.7,
+      "slopeRating": 132,
+      "distance": 5388,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "green",
@@ -81,7 +89,15 @@
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 5695
+      "courseRating": 74.2,
+      "slopeRating": 132,
+      "distance": 5695,
+      "ratings": {
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
@@ -113,8 +129,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfdesilesborromees.it/misure.htm (overeno 2026-12-31); normy klub na webu neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno ze systemu GesGolf https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=480 (CAMPIONA, 2026-12-31): normy white, green, red, orange; delky green, orange",
-  "updatedAt": "2026-12-31T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfdesilesborromees.it/misure.htm (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno ze systemu GesGolf https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=480 (CAMPIONA, 2026-12-31): normy white, green, red, orange; delky green, orange; normy (blue, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche 2023, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 45.84883,
   "lon": 8.55021,
   "region": "Piemonte",
