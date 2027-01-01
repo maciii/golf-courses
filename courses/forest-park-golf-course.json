@@ -1,0 +1,87 @@
+{
+  "id": "forest-park-golf-course",
+  "name": "Forest Park Golf Course",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 69.2,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 5535,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 67.4,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 5153,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 116,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 70,
+      "distance": 4846,
+      "ratings": {
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 40.699788,
+  "lon": -73.8639,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ff866a20-532e-4fb0-badd-c2f18cab9aad, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://golfnyc.com/forest-park-course/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

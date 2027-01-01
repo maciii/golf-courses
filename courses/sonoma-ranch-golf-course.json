@@ -1,0 +1,113 @@
+{
+  "id": "sonoma-ranch-golf-course",
+  "name": "Sonoma Ranch Golf Course",
+  "country": "US",
+  "region": "New Mexico",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 6426,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tan",
+      "name": "Tan",
+      "par": 72,
+      "distance": 5134,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "par": 72,
+      "distance": 4727,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 116,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.6,
+      "slopeRating": 113,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 32.339305,
+  "lon": -106.738376,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e1ccc358-98ab-4d0d-90f2-91075f378490, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.sonomaranchgolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

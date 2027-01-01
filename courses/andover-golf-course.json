@@ -1,0 +1,43 @@
+{
+  "id": "andover-golf-course",
+  "name": "Andover Golf Course",
+  "country": "US",
+  "region": "Ohio",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 35,
+      "distance": 2647
+    }
+  ],
+  "lat": 41.594176,
+  "lon": -80.566685,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f26ec511-fdec-4277-921d-16dd58202848, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

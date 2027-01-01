@@ -1,0 +1,78 @@
+{
+  "id": "rainbow-s-end-golf-club",
+  "name": "Rainbow S End Golf Club",
+  "country": "US",
+  "region": "Florida",
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue-18-holes",
+      "name": "Blue (18 holes)",
+      "courseRating": 66.3,
+      "slopeRating": 102,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 102,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-18-holes",
+      "name": "White (18 holes)",
+      "courseRating": 65.6,
+      "slopeRating": 100,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 100,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red-18-holes",
+      "name": "Red(18 holes)",
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 29.093773,
+  "lon": -82.444118,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ab47f7d9-1f2a-43df-9cce-543badc16523, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://rainbow-springs-club.square.site/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

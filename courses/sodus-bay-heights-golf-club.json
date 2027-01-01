@@ -1,0 +1,83 @@
+{
+  "id": "sodus-bay-heights-golf-club",
+  "name": "Sodus Bay Heights Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6110,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5775
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5560
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 5289
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 74,
+      "distance": 5002
+    }
+  ],
+  "lat": 43.250417,
+  "lon": -76.991452,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c7b2c4b6-8b25-4304-8fac-91b736f1b13a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.sodusbayheights.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

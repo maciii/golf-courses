@@ -1,0 +1,49 @@
+{
+  "id": "kenton-station-golf-course",
+  "name": "Kenton Station Golf Course",
+  "country": "US",
+  "region": "Kentucky",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "middle",
+      "name": "middle",
+      "par": 35,
+      "distance": 2428
+    },
+    {
+      "id": "forward",
+      "name": "forward",
+      "par": 35,
+      "distance": 2163
+    }
+  ],
+  "lat": 38.638014,
+  "lon": -83.82081,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste bed34d3b-259b-4e34-947c-e4dbb78ba817, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

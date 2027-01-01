@@ -1,0 +1,131 @@
+{
+  "id": "weston-golf-club",
+  "name": "Weston Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6087,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5912,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5556,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.5,
+      "slopeRating": 130,
+      "par": 73,
+      "distance": 5048,
+      "ratings": {
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 73,
+      "distance": 4802,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 125,
+          "par": 73
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    17,
+    9,
+    15,
+    11,
+    7,
+    13,
+    3,
+    16,
+    2,
+    10,
+    4,
+    6,
+    12,
+    8,
+    18,
+    14
+  ],
+  "lat": 42.36013,
+  "lon": -71.285012,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5c530be8-a2f6-4bb4-9a5c-774a78208c04, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.westongolfclub.com/",
+    "phone": "+1 781 894 2503"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "elkdale-country-club",
+  "name": "Elkdale Country Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5607,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.8,
+      "slopeRating": 115,
+      "par": 74,
+      "distance": 4988,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 110,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 115,
+          "par": 74
+        }
+      }
+    }
+  ],
+  "lat": 42.206126,
+  "lon": -78.746389,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 921e4100-74a5-4580-871f-42e661a84c1f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://elkdalecc.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

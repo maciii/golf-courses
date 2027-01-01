@@ -1,0 +1,87 @@
+{
+  "id": "park-city-golf-club",
+  "name": "Park City Golf Club",
+  "country": "US",
+  "region": "Utah",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 71.4,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6055,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 69.7,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5740,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "distance": 5015,
+      "ratings": {
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 40.661347,
+  "lon": -111.515599,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 742d37ef-db09-489a-bbe2-fb8f0f70f8c4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://parkcity.org/departments/park-city-golf-club"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "palm-valley-golf-club",
+  "name": "Palm Valley Golf Club",
+  "country": "US",
+  "region": "Florida",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 29,
+      "distance": 1052
+    }
+  ],
+  "lat": 30.10135,
+  "lon": -81.435606,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1c2b2c25-ac0a-4c43-b19b-69bab60df49d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.palmvalleygolfing.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

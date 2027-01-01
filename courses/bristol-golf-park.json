@@ -1,0 +1,52 @@
+{
+  "id": "bristol-golf-park",
+  "name": "Bristol Golf Park",
+  "country": "US",
+  "region": "Rhode Island",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 32,
+      "distance": 1168
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 32,
+      "distance": 1101
+    }
+  ],
+  "lat": 41.700596,
+  "lon": -71.270521,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 20f23b1d-4edd-46e0-9a1f-2069a635935f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://bristolgolfpark.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

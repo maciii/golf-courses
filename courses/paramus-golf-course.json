@@ -1,0 +1,114 @@
+{
+  "id": "paramus-golf-course",
+  "name": "Paramus Golf Course",
+  "country": "US",
+  "region": "New Jersey",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5769,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5411,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.5,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4449,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 106,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.5,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4191,
+      "ratings": {
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "lat": 40.946108,
+  "lon": -74.088453,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 940a3b9a-3995-4442-ad68-41ea7814cac6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.paramusgolfcourse.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

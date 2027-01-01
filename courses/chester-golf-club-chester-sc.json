@@ -1,0 +1,78 @@
+{
+  "id": "chester-golf-club-chester-sc",
+  "name": "Chester Golf Club",
+  "country": "US",
+  "region": "South Carolina",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.2,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6228,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "men-s-regular",
+      "name": "Men's Regular",
+      "par": 72,
+      "distance": 5736
+    },
+    {
+      "id": "seniors",
+      "name": "Seniors",
+      "par": 72,
+      "distance": 4948
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 72,
+      "distance": 4818
+    }
+  ],
+  "lat": 34.715445,
+  "lon": -81.139111,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4946fac1-e3e9-40b4-b604-60a580d586ea, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.playchester.com/",
+    "phone": "+1 803 581 5733"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

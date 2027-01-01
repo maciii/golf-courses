@@ -1,0 +1,59 @@
+{
+  "id": "maple-lane-golf-course",
+  "name": "Maple Lane Golf Course",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 33,
+      "distance": 2316
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 33,
+      "distance": 2246
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 33,
+      "distance": 2005
+    }
+  ],
+  "lat": 42.5428,
+  "lon": -83.011813,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d8baf9a3-6c53-427a-885a-eb1f4f720206, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.maplelanegolf.com/",
+    "phone": "+1 586 795 4000"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "surfside-golf-course",
+  "name": "Surfside Golf Course",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 2932
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2804
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2712
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2471
+    }
+  ],
+  "lat": 46.527891,
+  "lon": -124.049408,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 18464ffd-7cc2-46fc-b176-ce8c471a74c6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.surfsidegolfcourse.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

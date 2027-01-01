@@ -1,0 +1,53 @@
+{
+  "id": "somerset-golf-course",
+  "name": "Somerset Golf Course",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "par": 30,
+      "distance": 1704
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 30,
+      "distance": 1413
+    }
+  ],
+  "lat": 42.556722,
+  "lon": -83.179045,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e4bfac13-d157-42b4-bc1c-c5b3b5e5f145, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.somersetparkapartments.com/golf-course/",
+    "phone": "+1 248 643 8737"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

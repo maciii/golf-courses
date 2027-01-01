@@ -1,0 +1,61 @@
+{
+  "id": "longwood-golf-course",
+  "name": "Longwood Golf Course",
+  "country": "US",
+  "region": "Virginia",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 34,
+      "distance": 2741
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 34,
+      "distance": 2473
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 34,
+      "distance": 2206
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 34,
+      "distance": 2080
+    }
+  ],
+  "lat": 37.290105,
+  "lon": -78.38219,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 377131ea-143d-4beb-a8d8-8bd5fd23a903, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

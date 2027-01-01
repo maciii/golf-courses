@@ -1,0 +1,64 @@
+{
+  "id": "quail-run-golf-course",
+  "name": "Quail Run Golf Course",
+  "country": "US",
+  "region": "New Mexico",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    5,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 32,
+      "distance": 2217
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 32,
+      "distance": 2019
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 32,
+      "distance": 1851
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 32,
+      "distance": 1633
+    }
+  ],
+  "lat": 35.642389,
+  "lon": -105.927342,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c4c4e84a-551d-4621-8a35-e2f97188adb7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.quailrunsantafe.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

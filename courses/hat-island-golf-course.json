@@ -1,0 +1,52 @@
+{
+  "id": "hat-island-golf-course",
+  "name": "Hat Island Golf Course",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 33,
+      "distance": 2143
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 33,
+      "distance": 1740
+    }
+  ],
+  "lat": 48.013287,
+  "lon": -122.320463,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c73b1867-93a8-402f-9555-0d84bc91765d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.hatislandyachtclub.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

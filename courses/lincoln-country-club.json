@@ -1,0 +1,134 @@
+{
+  "id": "lincoln-country-club",
+  "name": "Lincoln Country Club",
+  "country": "US",
+  "region": "North Carolina",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5930,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "courseRating": 71,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5670,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5512,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.6,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5019,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.4,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4509,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 35.466958,
+  "lon": -81.222191,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d3690fdb-3937-4a0c-bd09-6a77c248514a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.golflcc.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

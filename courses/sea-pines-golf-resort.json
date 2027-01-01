@@ -1,0 +1,83 @@
+{
+  "id": "sea-pines-golf-resort",
+  "name": "Sea Pines Golf Resort",
+  "country": "US",
+  "region": "California",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue-18-hole",
+      "name": "Blue (18-hole)",
+      "par": 62,
+      "holeCount": 18,
+      "distance": 3661
+    },
+    {
+      "id": "white-18-hole",
+      "name": "White (18-hole)",
+      "par": 62,
+      "holeCount": 18,
+      "distance": 3427
+    },
+    {
+      "id": "white-red-18-hole",
+      "name": "White/Red (18-hole)",
+      "par": 62,
+      "holeCount": 18,
+      "distance": 3125,
+      "ratings": {
+        "women": {
+          "courseRating": 60.3,
+          "slopeRating": 96,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "red-18-holes",
+      "name": "Red (18 holes)",
+      "courseRating": 55,
+      "slopeRating": 79,
+      "par": 62,
+      "holeCount": 18,
+      "distance": 2824,
+      "ratings": {
+        "men": {
+          "courseRating": 55,
+          "slopeRating": 79,
+          "par": 62
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    1,
+    13,
+    15,
+    3,
+    5,
+    11,
+    7
+  ],
+  "lat": 35.313752,
+  "lon": -120.853839,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6b182b37-2119-4fcb-83cf-c27bd94ea29f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.seapinesgolfresort.com/"
+  }
+}

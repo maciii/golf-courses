@@ -1,0 +1,87 @@
+{
+  "id": "hickory-creek-golf-course",
+  "name": "Hickory Creek Golf Course",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5753,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5499,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 42.32397,
+  "lon": -83.552096,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2a65895e-95c6-47a0-b959-d2088926631c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.hickorycreekgolf.com/",
+    "phone": "+1 734 454 1850"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

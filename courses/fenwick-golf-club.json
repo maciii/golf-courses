@@ -1,0 +1,58 @@
+{
+  "id": "fenwick-golf-club",
+  "name": "Fenwick Golf Club",
+  "country": "US",
+  "region": "Connecticut",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 34,
+      "distance": 2384
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 34,
+      "distance": 2174
+    }
+  ],
+  "strokeIndex": [
+    4,
+    16,
+    14,
+    2,
+    8,
+    18,
+    10,
+    12,
+    6
+  ],
+  "lat": 41.270848,
+  "lon": -72.356005,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3af11fcf-fa4a-48ac-ba1b-e7afea8838df, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.fenwickgolfcourse.com/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

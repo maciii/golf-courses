@@ -1,0 +1,55 @@
+{
+  "id": "pondera-golf-club",
+  "name": "Pondera Golf Club",
+  "country": "US",
+  "region": "Montana",
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 3016
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2858
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2541
+    }
+  ],
+  "lat": 48.171855,
+  "lon": -111.976561,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 23606a9d-2118-494a-be61-72d117dff4e3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

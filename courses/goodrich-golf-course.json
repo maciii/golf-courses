@@ -1,0 +1,100 @@
+{
+  "id": "goodrich-golf-course",
+  "name": "Goodrich Golf Course",
+  "country": "US",
+  "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.1,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5723,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 121,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 5435,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 118,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.9,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 4641,
+      "ratings": {
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.9,
+      "slopeRating": 111,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 111,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 45.00009,
+  "lon": -93.017754,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9ea990de-adbb-4232-b1ee-8e4e2d37ddf3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

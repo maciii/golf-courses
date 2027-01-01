@@ -1,0 +1,89 @@
+{
+  "id": "alpena-golf-club",
+  "name": "Alpena Golf Club",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5906,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.8,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5443,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.8,
+      "slopeRating": 114,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 45.090526,
+  "lon": -83.469313,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste be952e1e-b2cf-4969-9007-ecd4b01c2f46, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.alpenagolfclub.com/",
+    "phone": "+1 989 354 5052"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

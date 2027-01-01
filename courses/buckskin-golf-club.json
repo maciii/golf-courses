@@ -1,0 +1,53 @@
+{
+  "id": "buckskin-golf-club",
+  "name": "Buckskin Golf Club",
+  "country": "US",
+  "region": "Washington",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "middle",
+      "name": "middle",
+      "par": 35,
+      "distance": 2318
+    },
+    {
+      "id": "forward",
+      "name": "forward",
+      "par": 35,
+      "distance": 1920
+    }
+  ],
+  "lat": 46.296897,
+  "lon": -119.31018,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 539d06b2-074e-4574-b37c-59d6c80ad6f4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.buckskingolfclub.com",
+    "phone": "+1 509 942 0888"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

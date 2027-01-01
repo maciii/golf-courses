@@ -1,0 +1,94 @@
+{
+  "id": "four-winds-golf-course",
+  "name": "Four Winds Golf Course",
+  "country": "US",
+  "region": "Virginia",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.5,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5697,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.6,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 5310,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.7,
+      "slopeRating": 107,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 100,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 107,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 38.239345,
+  "lon": -77.264691,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6242fb3b-32b1-4ac6-bd1d-a9c3bcacac0f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.clubfourwinds.com",
+    "phone": "+1 804 650 9831"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

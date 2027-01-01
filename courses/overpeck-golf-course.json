@@ -1,0 +1,108 @@
+{
+  "id": "overpeck-golf-course",
+  "name": "Overpeck Golf Course",
+  "country": "US",
+  "region": "New Jersey",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6020,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5665,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5355
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.6,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4748,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    15,
+    11,
+    3,
+    1,
+    5,
+    17,
+    9,
+    4,
+    10,
+    8,
+    12,
+    6,
+    2,
+    16,
+    14,
+    18
+  ],
+  "lat": 40.879138,
+  "lon": -73.994595,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 472d7675-e020-4ea4-aa2f-ef083116a114, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://golfbergencounty.com/overpeck_course/"
+  }
+}

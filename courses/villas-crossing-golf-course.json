@@ -1,0 +1,95 @@
+{
+  "id": "villas-crossing-golf-course",
+  "name": "Villas Crossing Golf Course",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 70,
+      "distance": 5544
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 5290,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 5066,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4572,
+      "ratings": {
+        "women": {
+          "courseRating": 68,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 40.767753,
+  "lon": -75.905396,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4d67e828-6735-4713-b960-bc1e4b0f3b7e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.villascrossing.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

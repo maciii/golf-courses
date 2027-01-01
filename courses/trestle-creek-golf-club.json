@@ -1,0 +1,59 @@
+{
+  "id": "trestle-creek-golf-club",
+  "name": "Trestle Creek Golf Club",
+  "country": "US",
+  "region": "Montana",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 2879
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2867
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 36,
+      "distance": 2553
+    }
+  ],
+  "lat": 47.287182,
+  "lon": -115.086404,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste be6b0a4e-539a-4227-a9c5-915515830319, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://trestlecreekgolf.com",
+    "phone": "+1 406 649 2680"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

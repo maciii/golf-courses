@@ -1,0 +1,52 @@
+{
+  "id": "marengo-golf-club",
+  "name": "Marengo Golf Club",
+  "country": "US",
+  "region": "Iowa",
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2569
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2454
+    }
+  ],
+  "lat": 41.764813,
+  "lon": -92.067653,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2c4d6313-4687-44f2-a0e5-2af81a8b42fe, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "phone": "+1 319 642 3508"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "overbrook-golf-club",
+  "name": "Overbrook Golf Club",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.7,
+      "slopeRating": 134,
+      "par": 70,
+      "distance": 6012,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 134,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5754,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 5289,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 123,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 126,
+      "par": 71,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "lat": 40.012028,
+  "lon": -75.373083,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e1fe4c48-b69b-4cd4-ad27-e64141da4ce3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.overbrookgolfclub.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "picatinny-golf-club",
+  "name": "Picatinny Golf Club",
+  "country": "US",
+  "region": "New Jersey",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5883,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.8,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5727,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 68,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5292,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.3,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4803,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.9,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 4518,
+      "ratings": {
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red-green",
+      "name": "Red/Green",
+      "par": 71,
+      "distance": 4207,
+      "ratings": {
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 3858,
+      "ratings": {
+        "women": {
+          "courseRating": 65.3,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "lat": 40.933615,
+  "lon": -74.569797,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 74d6bc53-f817-4597-b64f-02fa7c7a0499, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://picatinnygolf.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

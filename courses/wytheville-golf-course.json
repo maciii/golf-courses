@@ -1,0 +1,102 @@
+{
+  "id": "wytheville-golf-course",
+  "name": "Wytheville Golf Course",
+  "country": "US",
+  "region": "Virginia",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 5519,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.1,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 5173,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 110,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.9,
+      "slopeRating": 119,
+      "par": 71,
+      "ratings": {
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    7,
+    3,
+    5,
+    9,
+    13,
+    15,
+    1,
+    4,
+    6,
+    10,
+    18,
+    16,
+    8,
+    2,
+    12,
+    14
+  ],
+  "lat": 36.939095,
+  "lon": -81.107711,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 39ecc898-f2cf-41ea-81fe-0e6244884b9b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.wythevillegolfclub.com",
+    "phone": "+1 276 228 2143"
+  }
+}

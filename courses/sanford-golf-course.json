@@ -1,0 +1,99 @@
+{
+  "id": "sanford-golf-course",
+  "name": "Sanford Golf Course",
+  "country": "US",
+  "region": "North Carolina",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5764,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5396,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 4722
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "par": 71,
+      "distance": 4464
+    }
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    14,
+    6,
+    8,
+    16,
+    2,
+    12,
+    18,
+    11,
+    9,
+    3,
+    5,
+    13,
+    7,
+    15,
+    1,
+    17
+  ],
+  "lat": 35.516259,
+  "lon": -79.174168,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8b370ce2-d8b8-4034-a544-dff3939da986, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://sanfordnc.net/299/golf-course"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "inlet-golf-club",
+  "name": "Inlet Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 119,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71,
+      "slopeRating": 118,
+      "par": 70,
+      "ratings": {
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 118,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    11,
+    3,
+    10,
+    9,
+    12,
+    7,
+    17,
+    5,
+    16,
+    6,
+    2,
+    14,
+    15,
+    13,
+    1,
+    8
+  ],
+  "lat": 43.739175,
+  "lon": -74.775436,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ada677a4-519c-4a9b-b3ab-2e923b1ab49e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://inletgolfclub.com"
+  }
+}

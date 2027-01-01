@@ -1,0 +1,53 @@
+{
+  "id": "undermountain-golf-course",
+  "name": "Undermountain Golf Course",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 32,
+      "distance": 1450
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 32,
+      "distance": 1293
+    }
+  ],
+  "lat": 42.059185,
+  "lon": -73.515931,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2cf49d73-5be9-4246-b4a9-e1208fb96abc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.undermountaingolf.com/",
+    "phone": "+1 518 329 4444"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

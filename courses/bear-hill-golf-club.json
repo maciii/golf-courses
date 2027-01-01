@@ -1,0 +1,65 @@
+{
+  "id": "bear-hill-golf-club",
+  "name": "Bear Hill Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 36,
+      "distance": 2935
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 36,
+      "distance": 2815
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2561
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 36,
+      "distance": 2249
+    }
+  ],
+  "lat": 42.500486,
+  "lon": -71.096823,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ddb53608-1f2c-4bc2-8463-653e400601ec, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://bearhillgolfclub.com/",
+    "phone": "+1 781 245 4295"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

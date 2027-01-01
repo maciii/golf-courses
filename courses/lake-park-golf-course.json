@@ -1,0 +1,104 @@
+{
+  "id": "lake-park-golf-course",
+  "name": "Lake Park Golf Course",
+  "country": "US",
+  "region": "Wisconsin",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 71,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5918,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 72,
+      "distance": 5646
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "distance": 4951,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward-m",
+      "name": "Forward (M)",
+      "par": 72,
+      "distance": 4951
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 72,
+      "distance": 4855
+    }
+  ],
+  "strokeIndex": [
+    16,
+    2,
+    10,
+    6,
+    12,
+    14,
+    4,
+    8,
+    18,
+    9,
+    1,
+    7,
+    15,
+    11,
+    3,
+    17,
+    5,
+    13
+  ],
+  "lat": 43.067739,
+  "lon": -87.871673,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ebadfc1e-42a4-4ad0-a2bd-d2fc27322c7d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://milwaukeecountygolfcourses.com/lake_details/",
+    "phone": "+1 414 961 3206"
+  }
+}

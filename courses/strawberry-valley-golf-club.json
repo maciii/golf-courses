@@ -1,0 +1,64 @@
+{
+  "id": "strawberry-valley-golf-club",
+  "name": "Strawberry Valley Golf Club",
+  "country": "US",
+  "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 35,
+      "distance": 2357
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 35,
+      "distance": 2196
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2027
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 1883
+    }
+  ],
+  "lat": 42.096387,
+  "lon": -70.95258,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste bd4279cf-c4ac-4bf4-95f4-8a60169b5237, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.strawberryvalleygc.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

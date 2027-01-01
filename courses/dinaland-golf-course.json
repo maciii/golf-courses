@@ -1,0 +1,109 @@
+{
+  "id": "dinaland-golf-course",
+  "name": "Dinaland Golf Course",
+  "country": "US",
+  "region": "Utah",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.5,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6231,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5760,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5326,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.7,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4637,
+      "ratings": {
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 40.450459,
+  "lon": -109.48563,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c4914e50-4086-44a6-907f-f0c2290796ac, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.uintahrecreation.org/index.asp?Type=B_BASIC&SEC={E713FA9E-6D92-48A0-B558-AF242C77739A}"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

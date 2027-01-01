@@ -1,0 +1,52 @@
+{
+  "id": "rendezvous-meadows-golf-course",
+  "name": "Rendezvous Meadows Golf Course",
+  "country": "US",
+  "region": "Wyoming",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "par": 36,
+      "distance": 2964
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "par": 36,
+      "distance": 2524
+    }
+  ],
+  "lat": 42.860699,
+  "lon": -109.881497,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 20276fea-914f-4ead-a6dd-a4587676ecc7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.golfpinedale.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}

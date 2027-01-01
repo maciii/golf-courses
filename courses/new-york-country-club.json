@@ -1,0 +1,90 @@
+{
+  "id": "new-york-country-club",
+  "name": "New York Country Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6074,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5755,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.5,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5399,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 41.137192,
+  "lon": -74.049827,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1eb33252-7371-40b2-9b87-f1fb62622c9a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://nycountryclub.com/",
+    "phone": "+1 845 362 5800"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

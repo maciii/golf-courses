@@ -1,0 +1,99 @@
+{
+  "id": "the-creek",
+  "name": "The Creek",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 5906
+    },
+    {
+      "id": "wmga",
+      "name": "WMGA",
+      "par": 72,
+      "distance": 5312
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 126,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 126,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.4,
+      "slopeRating": 127,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 40.894956,
+  "lon": -73.59785,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5f7f0d10-a2a5-4d1d-9c2d-0376746d5975, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.creek.net",
+    "phone": "+1 516 676 1405"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "red-oaks-golf-course",
+  "name": "Red Oaks Golf Course",
+  "country": "US",
+  "region": "Michigan",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 31,
+      "distance": 2233
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 31,
+      "distance": 2063
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 31,
+      "distance": 1537
+    }
+  ],
+  "lat": 42.514544,
+  "lon": -83.099674,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5e69c5d2-9f26-482e-9226-b4dd2acbfbf7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://www.destinationoakland.com/parksandtrails/golf/redoaks/Pages/default.aspx",
+    "phone": "+1 248 541 5030"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+    }
+  }
+}
