@@ -22,30 +22,149 @@
     4,
     4,
     3,
-    5,
+    4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 75.0,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 6576,
+      "ratings": {
+        "men": {
+          "courseRating": 75.0,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.0,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6174,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 79.0,
+          "slopeRating": 144,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.1,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5785,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 139,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.3,
+      "slopeRating": 134,
+      "par": 74,
+      "distance": 5399,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 134,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "red-forward",
+      "name": "Red Forward",
+      "courseRating": 73.4,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5261,
+      "ratings": {
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 56.32314,
   "lon": -2.71914,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2248, trat Fairmont The Kittocks), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.standrewsbay.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    9,
+    13,
+    17,
+    1,
+    8,
+    18,
+    7,
+    12,
+    5,
+    14,
+    3,
+    10,
+    16,
+    6,
+    4,
+    15,
+    2,
+    11
+  ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      3,
+      5,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      3,
+      4,
+      5
+    ]
   }
 }

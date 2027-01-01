@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 67,
-      "distance": 4569
+      "distance": 4569,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 122,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 127,
+          "par": 68
+        }
+      },
+      "courseRating": 65.6,
+      "slopeRating": 122
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 67,
-      "distance": 4321
+      "distance": 4321,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 119,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 123,
+          "par": 68
+        }
+      },
+      "courseRating": 64.3,
+      "slopeRating": 119
     },
     {
       "id": "red",
       "name": "Red",
       "par": 66,
-      "distance": 4022
+      "distance": 4022,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 115,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 119,
+          "par": 67
+        }
+      },
+      "courseRating": 66.3,
+      "slopeRating": 119
     }
   ],
   "women": {
@@ -90,17 +132,11 @@
   "lat": 57.70524,
   "lon": -4.26388,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.alnessgolf.co.uk/course-hole-details?HoleID=1447365 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; white u zen ma jamku 14 par 5; yellow u zen ma jamku 14 par 5; yellow u zen ma na karte jiny stroke index, zapsan je z red; red u muzu ma jamku 5 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.alnessgolf.co.uk/course-hole-details?HoleID=1447365 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; white u zen ma jamku 14 par 5; yellow u zen ma jamku 14 par 5; yellow u zen ma na karte jiny stroke index, zapsan je z red; red u muzu ma jamku 5 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2018, trat Alness), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.alnessgolf.co.uk",
     "phone": "+44 1349 883877",
     "email": "themanager@alnessgolfclub.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

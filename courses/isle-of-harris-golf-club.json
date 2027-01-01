@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 68,
-      "distance": 4420
+      "distance": 4420,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 111,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 125,
+          "par": 68
+        }
+      },
+      "courseRating": 64.5,
+      "slopeRating": 111
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 68,
-      "distance": 4232
+      "distance": 4232,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 109,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 122,
+          "par": 68
+        }
+      },
+      "courseRating": 63.8,
+      "slopeRating": 109
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 3813
+      "distance": 3813,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 104,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 117,
+          "par": 70
+        }
+      },
+      "courseRating": 65.8,
+      "slopeRating": 117
     }
   ],
   "women": {
@@ -110,15 +152,9 @@
   "lat": 57.83066,
   "lon": -7.03693,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.harrisgolf.com/course-overview/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.harrisgolf.com/course-overview/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2338, trat Isle of Harris), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.harrisgolf.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

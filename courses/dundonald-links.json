@@ -49,13 +49,28 @@
       "name": "Front",
       "par": 72,
       "distance": 5116
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.9,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5054,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 55.58509,
   "lon": -4.65621,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://dundonaldlinks.com/golf/course-guide/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://dundonaldlinks.com/golf/course-guide/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2211, trat Dundonald Links), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.dundonaldlinks.com"
   },
@@ -69,5 +84,25 @@
       "checked": "2026-12-31",
       "reason": "not-published"
     }
-  }
+  },
+  "strokeIndex": [
+    4,
+    12,
+    6,
+    14,
+    8,
+    18,
+    16,
+    10,
+    2,
+    3,
+    17,
+    15,
+    9,
+    13,
+    11,
+    1,
+    7,
+    5
+  ]
 }

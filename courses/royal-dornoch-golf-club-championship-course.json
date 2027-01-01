@@ -30,7 +30,16 @@
       "id": "standard",
       "name": "Standard",
       "par": 70,
-      "distance": 6219
+      "distance": 6219,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 138,
+          "par": 70
+        }
+      },
+      "courseRating": 73.5,
+      "slopeRating": 138
     },
     {
       "id": "blue",
@@ -121,8 +130,8 @@
   "lat": 57.88849,
   "lon": -4.01422,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://royaldornoch.com/championship-course-2/ (overeno 2026-12-31); barvu odpalist ani stroke index stranka neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://royaldornoch.com/wp-content/uploads/2023/05/Champ-HCap-Charts.pdf (2027-01-01); delky odpalist Blue, White, Yellow, Red, Green klub neuvadi",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://royaldornoch.com/championship-course-2/ (overeno 2026-12-31); barvu odpalist ani stroke index stranka neuvadi; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2558, trat Royal Dornoch Championship), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulky klubu: https://royaldornoch.com/wp-content/uploads/2023/05/Champ-HCap-Charts.pdf (2027-01-01); delky odpalist Blue, White, Yellow, Red, Green klub neuvadi",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://royaldornoch.com",
     "phone": "+44 1862 810219",
@@ -133,5 +142,67 @@
     "architect": "Old Tom Morris",
     "notes": "V roce 1886 rozšířeno na 18 jamek.",
     "source": "https://www.royaldornoch.com/"
+  },
+  "strokeIndex": [
+    15,
+    5,
+    11,
+    3,
+    13,
+    9,
+    1,
+    7,
+    17,
+    10,
+    4,
+    18,
+    12,
+    2,
+    16,
+    8,
+    14,
+    6
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      5,
+      3,
+      5,
+      5,
+      3,
+      5,
+      4,
+      5,
+      4,
+      5
+    ],
+    "strokeIndex": [
+      15,
+      7,
+      1,
+      13,
+      3,
+      9,
+      17,
+      5,
+      11,
+      8,
+      16,
+      6,
+      14,
+      2,
+      10,
+      18,
+      4,
+      12
+    ]
   }
 }

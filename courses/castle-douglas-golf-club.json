@@ -50,35 +50,78 @@
       "id": "white",
       "name": "White",
       "par": 68,
-      "distance": 4929
+      "distance": 4929,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 119,
+          "par": 68
+        }
+      },
+      "courseRating": 66.0,
+      "slopeRating": 119
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 68,
-      "distance": 4748
+      "distance": 4748,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 118,
+          "par": 68
+        }
+      },
+      "courseRating": 65.0,
+      "slopeRating": 118
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 4588
+      "distance": 4588,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 120,
+          "par": 72
+        }
+      },
+      "courseRating": 68.8,
+      "slopeRating": 120
     }
   ],
   "lat": 54.94299,
   "lon": -3.93892,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://cdgolfclub.co.uk/course/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych dvakrat; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://cdgolfclub.co.uk/course/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych dvakrat; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2130, trat Castle Douglas), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://cdgolfclub.co.uk",
     "phone": "+44 1556 502801",
     "email": "cdgolfclub@aol.com"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "women": {
+    "pars": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      3,
+      5,
+      4
+    ]
   }
 }

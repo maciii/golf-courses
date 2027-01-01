@@ -29,47 +29,138 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 72
+      "par": 72,
+      "distance": 6624,
+      "ratings": {
+        "men": {
+          "courseRating": 76.4,
+          "slopeRating": 142,
+          "par": 72
+        }
+      },
+      "courseRating": 76.4,
+      "slopeRating": 142
     },
     {
       "id": "white",
       "name": "White",
-      "par": 72
+      "par": 72,
+      "distance": 6168,
+      "ratings": {
+        "men": {
+          "courseRating": 74.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      },
+      "courseRating": 74.2,
+      "slopeRating": 138
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 71
+      "par": 71,
+      "distance": 5670,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "par": 72
+        }
+      },
+      "courseRating": 72.0,
+      "slopeRating": 133
     },
     {
       "id": "green",
       "name": "Green",
-      "par": 72
+      "par": 72,
+      "distance": 5329,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 70.0,
+      "slopeRating": 126
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 72
+      "par": 72,
+      "distance": 4756,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 119,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 125,
+          "par": 72
+        }
+      },
+      "courseRating": 71.5,
+      "slopeRating": 125
     }
   ],
   "lat": 56.2792,
   "lon": -3.75619,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://gleneagles.com/golf/the-pga-centenary (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; zelena a cervena odpaliste zapsana jako damska; delky nejsou zapsane, jamka 1 ma na webu omylem delky z hriste King's a jamka 10 je neuplna; poloha je stred arealu; yellow u muzu ma jamku 2 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://gleneagles.com/golf/the-pga-centenary (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; zelena a cervena odpaliste zapsana jako damska; delky nejsou zapsane, jamka 1 ma na webu omylem delky z hriste King's a jamka 10 je neuplna; poloha je stred arealu; yellow u muzu ma jamku 2 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2693, trat Gleneagles PGA Centenary), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.gleneagles.com/golf",
     "phone": "+44 1764 662231"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "delky jamek 1 a 10 na webu jsou chybne"
-    }
+  "strokeIndex": [
+    13,
+    17,
+    5,
+    11,
+    1,
+    15,
+    7,
+    9,
+    3,
+    16,
+    10,
+    4,
+    2,
+    18,
+    8,
+    6,
+    14,
+    12
+  ],
+  "women": {
+    "strokeIndex": [
+      9,
+      11,
+      5,
+      17,
+      1,
+      13,
+      3,
+      15,
+      7,
+      14,
+      12,
+      6,
+      2,
+      18,
+      10,
+      8,
+      16,
+      4
+    ]
   }
 }

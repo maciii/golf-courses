@@ -50,19 +50,46 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5370
+      "distance": 5370,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 126,
+          "par": 70
+        }
+      },
+      "courseRating": 69.0,
+      "slopeRating": 126
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5143
+      "distance": 5143,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 122,
+          "par": 70
+        }
+      },
+      "courseRating": 67.8,
+      "slopeRating": 122
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4857
+      "distance": 4857,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "par": 72
+        }
+      },
+      "courseRating": 71.5,
+      "slopeRating": 127
     }
   ],
   "women": {
@@ -110,8 +137,8 @@
   "lat": 55.94908,
   "lon": -4.17075,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.kirkintillochgolfclub.com/scorecard (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.kirkintillochgolfclub.com/scorecard (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2375, trat Kirkintilloch), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.kirkintillochgolfclub.com",
     "phone": "+44 141 776 1256",
@@ -121,11 +148,5 @@
     "founded": 1895,
     "architect": "James Braid",
     "source": "https://www.kirkintillochgolfclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

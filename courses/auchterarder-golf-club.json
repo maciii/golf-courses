@@ -50,19 +50,51 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5304
+      "distance": 5304,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 120,
+          "par": 69
+        }
+      },
+      "courseRating": 67.7,
+      "slopeRating": 120
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 4898
+      "distance": 4898,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 114,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 125,
+          "par": 70
+        }
+      },
+      "courseRating": 65.7,
+      "slopeRating": 114
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4542
+      "distance": 4542,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 120,
+          "par": 70
+        }
+      },
+      "courseRating": 68.5,
+      "slopeRating": 120
     }
   ],
   "women": {
@@ -110,17 +142,11 @@
   "lat": 56.2879,
   "lon": -3.72785,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.auchterardergolf.co.uk/course/course-tour/1 (overeno 2026-12-31); udaje ze stranek jednotlivych jamek; tabulky norem klub zverejnuje jen za QR kodem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.auchterardergolf.co.uk/course/course-tour/1 (overeno 2026-12-31); udaje ze stranek jednotlivych jamek; tabulky norem klub zverejnuje jen za QR kodem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2036, trat Auchterarder), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.auchterardergolf.co.uk",
     "phone": "+44 1764 662804",
     "email": "secretary@auchterardergolf.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

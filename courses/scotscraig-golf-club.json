@@ -50,25 +50,71 @@
       "id": "black",
       "name": "Black",
       "par": 71,
-      "distance": 6125
+      "distance": 6125,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 130,
+          "par": 71
+        }
+      },
+      "courseRating": 73.4,
+      "slopeRating": 130
     },
     {
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5998
+      "distance": 5998,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 128,
+          "par": 71
+        }
+      },
+      "courseRating": 72.6,
+      "slopeRating": 128
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 5773
+      "distance": 5773,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 138,
+          "par": 73
+        }
+      },
+      "courseRating": 71.5,
+      "slopeRating": 125
     },
     {
       "id": "green",
       "name": "Green",
       "par": 72,
-      "distance": 5288
+      "distance": 5288,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 69.0,
+      "slopeRating": 119
     }
   ],
   "women": {
@@ -116,8 +162,8 @@
   "lat": 56.43863,
   "lon": -2.87527,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://scotscraiggolfingclub.com/course (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; zelena odpaliste maji vlastni par a stroke index, zapsana jako damska; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://scotscraiggolfingclub.com/course (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; zelena odpaliste maji vlastni par a stroke index, zapsana jako damska; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2572, trat Scotscraig), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://scotscraiggolfingclub.com",
     "phone": "+44 1382 552515",
@@ -128,11 +174,5 @@
     "architect": "Old Tom Morris",
     "notes": "Přestavba James Braid.",
     "source": "https://scotscraiggolfingclub.com/course"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

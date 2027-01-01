@@ -30,19 +30,61 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5937
+      "distance": 5937,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 135,
+          "par": 74
+        }
+      },
+      "courseRating": 71.5,
+      "slopeRating": 127
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 5570
+      "distance": 5570,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 130,
+          "par": 74
+        }
+      },
+      "courseRating": 69.5,
+      "slopeRating": 126
     },
     {
       "id": "red",
       "name": "Red",
       "par": 74,
-      "distance": 5129
+      "distance": 5129,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 123,
+          "par": 74
+        }
+      },
+      "courseRating": 72.6,
+      "slopeRating": 123
     }
   ],
   "women": {
@@ -65,13 +107,33 @@
       5,
       3,
       4
+    ],
+    "strokeIndex": [
+      9,
+      7,
+      1,
+      17,
+      3,
+      5,
+      11,
+      15,
+      13,
+      2,
+      6,
+      8,
+      12,
+      10,
+      4,
+      14,
+      18,
+      16
     ]
   },
   "lat": 56.3836,
   "lon": -3.82644,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://crieffgolf.co.uk/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; udaje z planku jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://crieffgolf.co.uk/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; udaje z planku jamek; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2163, trat Ferntower), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://crieffgolf.co.uk",
     "phone": "+44 1764 652909"
@@ -82,10 +144,24 @@
     "notes": "Ve 20. letech hřiště upravil James Braid, v roce 1980 John Stark.",
     "source": "https://crieffgolf.co.uk/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    15,
+    5,
+    9,
+    1,
+    17,
+    13,
+    6,
+    10,
+    2,
+    12,
+    14,
+    8,
+    4,
+    18,
+    16
+  ]
 }

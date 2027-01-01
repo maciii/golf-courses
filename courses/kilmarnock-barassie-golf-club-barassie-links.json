@@ -25,27 +25,186 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 75.4,
+      "slopeRating": 141,
+      "par": 73,
+      "distance": 6483,
+      "ratings": {
+        "men": {
+          "courseRating": 75.4,
+          "slopeRating": 141,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 74.2,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6239,
+      "ratings": {
+        "men": {
+          "courseRating": 74.2,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 81.0,
+          "slopeRating": 147,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "amateur",
+      "name": "Amateur",
+      "courseRating": 79.1,
+      "slopeRating": 138,
+      "par": 73,
+      "distance": 6072,
+      "ratings": {
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 138,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.5,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5935,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 142,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 77.0,
+      "slopeRating": 137,
+      "par": 75,
+      "distance": 5577,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 137,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.0,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 4833,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 119,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    }
+  ],
   "lat": 55.57076,
   "lon": -4.64965,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2355, trat Kilmarnock Barassie Links), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.kbgc.co.uk/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    13,
+    5,
+    3,
+    15,
+    11,
+    1,
+    7,
+    9,
+    17,
+    8,
+    4,
+    16,
+    14,
+    18,
+    2,
+    12,
+    6,
+    10
+  ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4,
+      3,
+      4,
+      5,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      9,
+      5,
+      1,
+      17,
+      15,
+      3,
+      7,
+      13,
+      11,
+      12,
+      8,
+      18,
+      2,
+      16,
+      6,
+      4,
+      14,
+      10
+    ]
   }
 }

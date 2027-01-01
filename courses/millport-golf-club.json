@@ -25,12 +25,28 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4780,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 55.76521,
   "lon": -4.93277,
   "source": "manual",
-  "attribution": "Pary z webu klubu: https://millportgolfclub.co.uk/; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); soucet paru 68 souhlasi s celkovym parem klubu; na webu klubu se stroke index a delky jamek nepodarilo najit; celkovy par zen je 72.",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary z webu klubu: https://millportgolfclub.co.uk/; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2444, trat Millport), 2027-01-01; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); soucet paru 68 souhlasi s celkovym parem klubu; na webu klubu se stroke index a delky jamek nepodarilo najit; celkovy par zen je 72.",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://millportgolfclub.co.uk/",
     "phone": "+44 1475 530306"
@@ -41,18 +57,66 @@
     "note": "Braid hřiště upravil v roce 1913.",
     "source": "https://millportgolfclub.co.uk/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    16,
+    10,
+    2,
+    12,
+    4,
+    6,
+    8,
+    18,
+    14,
+    7,
+    9,
+    15,
+    1,
+    5,
+    13,
+    17,
+    3,
+    11
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      5,
+      3,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      16,
+      2,
+      4,
+      14,
+      18,
+      10,
+      8,
+      6,
+      12,
+      1,
+      15,
+      11,
+      5,
+      3,
+      9,
+      17,
+      7,
+      13
+    ]
   }
 }

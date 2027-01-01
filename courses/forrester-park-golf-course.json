@@ -25,29 +25,153 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.9,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6152,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.8,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5771,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 138,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.5,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5481,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 135,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.5,
+      "slopeRating": 131,
+      "par": 73,
+      "distance": 5133,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 131,
+          "par": 73
+        }
+      }
+    }
+  ],
   "lat": 56.06887,
   "lon": -3.5316,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2258, trat Forrester Park), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.forresterparkresort.com/",
     "phone": "+44 1383 880505",
     "email": "enquiries@forresterparkresort.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    10,
+    12,
+    13,
+    17,
+    18,
+    11,
+    9,
+    1,
+    14,
+    15,
+    2,
+    8,
+    5,
+    3,
+    16,
+    6,
+    4,
+    7
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      5,
+      4,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      3,
+      11,
+      13,
+      17,
+      5,
+      15,
+      1,
+      7,
+      9,
+      8,
+      18,
+      4,
+      6,
+      16,
+      14,
+      2,
+      10,
+      12
+    ]
   }
 }

@@ -50,35 +50,56 @@
       "id": "white",
       "name": "White",
       "par": 68,
-      "distance": 4923
+      "distance": 4923,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 126,
+          "par": 68
+        }
+      },
+      "courseRating": 66.2,
+      "slopeRating": 126
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 68,
-      "distance": 4582
+      "distance": 4582,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 123,
+          "par": 68
+        }
+      },
+      "courseRating": 64.5,
+      "slopeRating": 123
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 4455
+      "distance": 4455,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 116,
+          "par": 68
+        }
+      },
+      "courseRating": 68.3,
+      "slopeRating": 116
     }
   ],
   "lat": 56.11105,
   "lon": -3.55882,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://salinegc.co.uk/wp-content/uploads/2020/03/score-card.gif (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://salinegc.co.uk/wp-content/uploads/2020/03/score-card.gif (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2564, trat Saline), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://salinegc.co.uk",
     "phone": "+44 1383 852591",
     "email": "salinegc@gmail.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

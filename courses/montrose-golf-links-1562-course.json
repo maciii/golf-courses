@@ -30,39 +30,133 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5899
+      "distance": 5899,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 133,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 137,
+          "par": 76
+        }
+      },
+      "courseRating": 72.1,
+      "slopeRating": 133
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5580
+      "distance": 5580,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 133,
+          "par": 74
+        }
+      },
+      "courseRating": 70.9,
+      "slopeRating": 129
     },
     {
       "id": "green",
       "name": "Green",
       "par": 73,
-      "distance": 5005
+      "distance": 5005,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 118,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 125,
+          "par": 73
+        }
+      },
+      "courseRating": 67.5,
+      "slopeRating": 118
     }
   ],
   "lat": 56.72081,
   "lon": -2.45259,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://montrosegolflinks.com/1562-course/; Course Rating ani Slope Rating klub na webu neuvadi; stroke index klub na webu neuvadi; stranka uvadi celkem 6585 yardu, soucet jamek z bilych je 6451; ze zlutych ma jamka 6 par 4, ze zelenych maji jamky 11 a 17 par 5; poloha je stred arealu, spolecna pro obe hriste (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://montrosegolflinks.com/1562-course/; Course Rating ani Slope Rating klub na webu neuvadi; stroke index klub na webu neuvadi; stranka uvadi celkem 6585 yardu, soucet jamek z bilych je 6451; ze zlutych ma jamka 6 par 4, ze zelenych maji jamky 11 a 17 par 5; poloha je stred arealu, spolecna pro obe hriste (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2559, trat Montrose 1562), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://montrosegolflinks.com",
     "phone": "+44 1674 672932",
     "email": "generalmanager@montrosegolflinks.com"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    3,
+    7,
+    13,
+    5,
+    17,
+    15,
+    9,
+    11,
+    1,
+    10,
+    2,
+    18,
+    12,
+    6,
+    16,
+    8,
+    4,
+    14
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      5,
+      4,
+      4,
+      5,
+      4,
+      5,
+      3,
+      4,
+      5,
+      5,
+      4,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      4,
+      10,
+      12,
+      2,
+      18,
+      6,
+      16,
+      14,
+      8,
+      3,
+      9,
+      15,
+      13,
+      5,
+      1,
+      7,
+      17,
+      11
+    ]
   }
 }

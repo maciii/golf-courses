@@ -25,12 +25,93 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "cawder",
+      "name": "Cawder",
+      "courseRating": 76.5,
+      "slopeRating": 136,
+      "par": 73,
+      "distance": 5743,
+      "ratings": {
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 136,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 129,
+      "par": 70,
+      "distance": 5742,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 129,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.5,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5569,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 128,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 134,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "courseRating": 73.1,
+      "slopeRating": 129,
+      "par": 73,
+      "distance": 5179,
+      "ratings": {
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 129,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.6,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5005,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 55.92729,
   "lon": -4.22905,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); soucet paru 70 souhlasi s celkovym parem klubu (https://www.cawdergolfclub.com/); na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2135, trat Cawder), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; Red: zeny hraji z jine delky, proto samostatne odpaliste Red Ladies; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.cawdergolfclub.com/",
     "phone": "+44 141 761 1281"
@@ -39,18 +120,66 @@
     "architect": "James Braid",
     "source": "https://www.cawdergolfclub.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    12,
+    4,
+    2,
+    10,
+    8,
+    16,
+    14,
+    18,
+    6,
+    5,
+    13,
+    17,
+    11,
+    1,
+    3,
+    9,
+    15,
+    7
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      3,
+      4,
+      4,
+      5,
+      5,
+      3,
+      5,
+      5,
+      3,
+      4,
+      3
+    ],
+    "strokeIndex": [
+      10,
+      14,
+      2,
+      6,
+      8,
+      16,
+      12,
+      18,
+      4,
+      5,
+      9,
+      13,
+      15,
+      1,
+      3,
+      7,
+      17,
+      11
+    ]
   }
 }

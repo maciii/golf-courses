@@ -50,19 +50,61 @@
       "id": "blue",
       "name": "Blue",
       "par": 67,
-      "distance": 4957
+      "distance": 4957,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 115,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 119,
+          "par": 71
+        }
+      },
+      "courseRating": 67.0,
+      "slopeRating": 115
     },
     {
       "id": "white",
       "name": "White",
       "par": 68,
-      "distance": 4894
+      "distance": 4894,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 113,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 117,
+          "par": 69
+        }
+      },
+      "courseRating": 66.7,
+      "slopeRating": 113
     },
     {
       "id": "red",
       "name": "Red",
       "par": 66,
-      "distance": 4716
+      "distance": 4716,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 115,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 116,
+          "par": 68
+        }
+      },
+      "courseRating": 70.4,
+      "slopeRating": 116
     }
   ],
   "women": {
@@ -110,17 +152,11 @@
   "lat": 55.62414,
   "lon": -2.80005,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.galashielsgolfclub.co.uk/course-hole-details?HoleID=1360677 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; par nekterych jamek se podle karty lisi: blue u zen, red u muzu, white u muzu, white u zen (celkovy par je u odpaliste); jiny stroke index podle karty, nezapsany: red u muzu, white u muzu; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.galashielsgolfclub.co.uk/course-hole-details?HoleID=1360677 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; par nekterych jamek se podle karty lisi: blue u zen, red u muzu, white u muzu, white u zen (celkovy par je u odpaliste); jiny stroke index podle karty, nezapsany: red u muzu, white u muzu; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2264, trat Galashiels Golf Club), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.galashielsgolfclub.co.uk",
     "phone": "+44 1896 753724",
     "email": "secretary@galashielsgolfclub.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

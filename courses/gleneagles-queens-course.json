@@ -29,17 +29,52 @@
     {
       "id": "red",
       "name": "Red",
-      "par": 74
+      "par": 74,
+      "distance": 4968,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 120,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 134,
+          "par": 74
+        }
+      },
+      "courseRating": 72.5,
+      "slopeRating": 134
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 67
+      "par": 67,
+      "distance": 5107,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 122,
+          "par": 68
+        }
+      },
+      "courseRating": 68.1,
+      "slopeRating": 122
     },
     {
       "id": "white",
       "name": "White",
-      "par": 68
+      "par": 68,
+      "distance": 5388,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 125,
+          "par": 68
+        }
+      },
+      "courseRating": 69.4,
+      "slopeRating": 125
     }
   ],
   "women": {
@@ -62,26 +97,55 @@
       4,
       3,
       4
+    ],
+    "strokeIndex": [
+      3,
+      17,
+      9,
+      1,
+      13,
+      15,
+      5,
+      7,
+      11,
+      4,
+      12,
+      14,
+      16,
+      6,
+      18,
+      2,
+      10,
+      8
     ]
   },
   "lat": 56.2792,
   "lon": -3.75619,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://gleneagles.com/golf/the-queens (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; cervena odpaliste maji vlastni par, zapsana jako damska; delky nejsou zapsane, jamka 17 ma na webu omylem udaje jamky 15; poloha je stred arealu; white u muzu ma jamku 7 par 5; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://gleneagles.com/golf/the-queens (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; cervena odpaliste maji vlastni par, zapsana jako damska; delky nejsou zapsane, jamka 17 ma na webu omylem udaje jamky 15; poloha je stred arealu; white u muzu ma jamku 7 par 5; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2693, trat Gleneagles Queen's), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.gleneagles.com/golf",
     "phone": "+44 1764 662231"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "delka jamky 17 na webu je chybna"
-    }
-  }
+  "strokeIndex": [
+    7,
+    17,
+    3,
+    9,
+    11,
+    1,
+    15,
+    13,
+    5,
+    8,
+    16,
+    2,
+    14,
+    6,
+    18,
+    10,
+    12,
+    4
+  ]
 }

@@ -25,29 +25,128 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5726,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.6,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5528,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5062,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 55.91131,
   "lon": -4.24123,
   "source": "manual",
-  "attribution": "Pary z webu klubu: https://bishopbriggsgolfclub.com/; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); pary neoverene, soucet 71 neni s cim porovnat; na webu klubu se stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary z webu klubu: https://bishopbriggsgolfclub.com/; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); pary, stroke index, odpaliste a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2070), overeno 2027-01-01; delky prepocteny z yardu",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://bishopbriggsgolfclub.com/",
     "phone": "+44 141 772 8938",
     "email": "secretary@bishopbriggsgolfclub.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    5,
+    11,
+    13,
+    1,
+    17,
+    7,
+    8,
+    18,
+    2,
+    6,
+    14,
+    12,
+    4,
+    16,
+    10
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4
+    ],
+    "strokeIndex": [
+      5,
+      17,
+      11,
+      1,
+      9,
+      15,
+      7,
+      13,
+      3,
+      8,
+      14,
+      2,
+      6,
+      18,
+      12,
+      10,
+      16,
+      4
+    ]
   }
 }

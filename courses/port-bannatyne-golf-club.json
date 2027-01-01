@@ -50,33 +50,76 @@
       "id": "white",
       "name": "White",
       "par": 68,
-      "distance": 4650
+      "distance": 4650,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 120,
+          "par": 68
+        }
+      },
+      "courseRating": 65.7,
+      "slopeRating": 120
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 68,
-      "distance": 4172
+      "distance": 4172,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 115,
+          "par": 68
+        }
+      },
+      "courseRating": 63.6,
+      "slopeRating": 115
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 3934
+      "distance": 3934,
+      "ratings": {
+        "women": {
+          "courseRating": 65.9,
+          "slopeRating": 110,
+          "par": 67
+        }
+      },
+      "courseRating": 65.9,
+      "slopeRating": 110
     }
   ],
   "lat": 55.85676,
   "lon": -5.09017,
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://portbannatynegolfclub.co.uk/wp-content/uploads/2016/04/Golf-Card-PB.jpg (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; karta je z roku 2012; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://portbannatynegolfclub.co.uk/wp-content/uploads/2016/04/Golf-Card-PB.jpg (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; karta je z roku 2012; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2517, trat Port Bannatyne), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "http://portbannatynegolfclub.co.uk"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ]
   }
 }

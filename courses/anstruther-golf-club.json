@@ -50,19 +50,46 @@
       "id": "white",
       "name": "White",
       "par": 62,
-      "distance": 4289
+      "distance": 4289,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 103,
+          "par": 62
+        }
+      },
+      "courseRating": 63.4,
+      "slopeRating": 103
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 62,
-      "distance": 4118
+      "distance": 4118,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 101,
+          "par": 62
+        }
+      },
+      "courseRating": 62.6,
+      "slopeRating": 101
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 4014
+      "distance": 4014,
+      "ratings": {
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 108,
+          "par": 68
+        }
+      },
+      "courseRating": 66.8,
+      "slopeRating": 108
     }
   ],
   "women": {
@@ -110,17 +137,11 @@
   "lat": 56.21693,
   "lon": -2.71162,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.anstruthergolf.co.uk/course-hole-details?HoleID=4241625 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.anstruthergolf.co.uk/course-hole-details?HoleID=4241625 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2026, trat Anstruther), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.anstruthergolf.co.uk",
     "phone": "+44 1333 310956",
     "email": "clubhouse@anstruthergolf.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

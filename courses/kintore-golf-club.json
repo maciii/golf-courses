@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5602
+      "distance": 5602,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 129,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 138,
+          "par": 74
+        }
+      },
+      "courseRating": 70.5,
+      "slopeRating": 129
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5064
+      "distance": 5064,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 123,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "par": 72
+        }
+      },
+      "courseRating": 67.6,
+      "slopeRating": 123
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4751
+      "distance": 4751,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 118,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 127,
+          "par": 70
+        }
+      },
+      "courseRating": 71.0,
+      "slopeRating": 127
     }
   ],
   "women": {
@@ -110,17 +152,11 @@
   "lat": 57.24316,
   "lon": -2.31434,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.kintoregolfclub.net/the-course; Course Rating ani Slope Rating klub na webu neuvadi; karta je v PDF s prehledem jamek; delka jamky 1 z cervenych je podle karty 226 yardu, popis jamky uvadi 208 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.kintoregolfclub.net/the-course; Course Rating ani Slope Rating klub na webu neuvadi; karta je v PDF s prehledem jamek; delka jamky 1 z cervenych je podle karty 226 yardu, popis jamky uvadi 208 (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2371, trat Kintore), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.kintoregolfclub.net",
     "phone": "+44 1467 632631",
     "email": "admin@kintoregolfclub.net"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
