@@ -6,38 +6,198 @@
   "region": "Kochi",
   "lat": 33.52745,
   "lon": 133.77737,
+  "holeCount": 36,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    13,
+    5,
+    15,
+    3,
+    7,
+    9,
+    1,
+    12,
+    18,
+    8,
+    14,
+    10,
+    6,
+    4,
+    2,
+    16,
+    11,
+    5,
+    9,
+    17,
+    1,
+    13,
+    7,
+    3,
+    15,
+    4,
+    18,
+    8,
+    6,
+    16,
+    12,
+    14,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "ashizuri-out",
+      "name": "Ashizuri Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3158
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2836
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2323
+        }
+      ]
+    },
+    {
+      "id": "ashizuri-in",
+      "name": "Ashizuri In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3102
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2856
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2435
+        }
+      ]
+    },
+    {
+      "id": "katsurahama",
+      "name": "Katsurahama",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3020
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2812
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2277
+        }
+      ]
+    },
+    {
+      "id": "muroto",
+      "name": "Muroto",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3040
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2802
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2284
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 887-55-2131",
     "web": "http://www.tosacc.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 土佐カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.tosacc.jp/course/course_asizuri.htm (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Shikoku Golf Union: https://sgu.gr.jp/club_summary/ (overeno 2027-01-01); mistni nazev: 土佐カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T12:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

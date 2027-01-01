@@ -7,54 +7,32 @@
   "lat": 35.30102,
   "lon": 140.17983,
   "holeCount": 18,
-  "pars": [
-    5,
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    5,
-    5,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5
-  ],
-  "tees": [
-    {
-      "id": "back",
-      "name": "Back",
-      "distance": 6437
-    },
-    {
-      "id": "regular",
-      "name": "Regular",
-      "distance": 6031
-    }
-  ],
   "contact": {
-    "phone": "+81 436-96-1111",
-    "web": "http://kamogolf.com/"
+    "phone": "+81 436-96-1111"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://kamogolf.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 加茂ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 加茂ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T12:00:00.000Z",
   "gaps": {
-    "ratings": {
+    "pars": {
       "checked": "2027-01-01",
-      "reason": "not-published"
+      "reason": "unclear",
+      "note": "Web klubu se nenašel. Dříve uvedená karta patřila stejnojmennému klubu v prefektuře Aichi."
     },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Indexy na kartě se opakují nebo některý chybí."
+      "note": "Klubový web zatím nebyl projitý."
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unreachable",
+      "note": "Web svazu JGA s normami je mimo provoz."
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "Klubový web zatím nebyl projitý."
     }
   }
 }
