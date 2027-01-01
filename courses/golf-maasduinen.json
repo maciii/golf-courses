@@ -1,0 +1,64 @@
+{
+  "id": "golf-maasduinen",
+  "name": "Golf Maasduinen",
+  "club": "Golf Maasduinen",
+  "country": "NL",
+  "region": "Limburg",
+  "holeCount": 9,
+  "par": 29,
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 53.2,
+      "slopeRating": 84,
+      "par": 58,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 53.2,
+          "slopeRating": 84
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 55.3,
+      "slopeRating": 89,
+      "par": 58,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 55.3,
+          "slopeRating": 89
+        }
+      }
+    }
+  ],
+  "lat": 51.500397,
+  "lon": 6.1763,
+  "source": "manual",
+  "attribution": "Popis klubu a tabulka norem, par 29, normy z tabulek klubu na 18 jamek: https://golfmaasduinen.nl/whs/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://golfmaasduinen.nl",
+    "phone": "+31 77 374 30 73",
+    "email": "info@golfmaasduinen.nl"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "klub uvádí jamky par 3 a par 4, ale ne která je která"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
