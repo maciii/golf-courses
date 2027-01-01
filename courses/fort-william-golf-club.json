@@ -25,28 +25,100 @@
     4,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    11,
+    5,
+    17,
+    3,
+    9,
+    15,
+    1,
+    13,
+    7,
+    8,
+    2,
+    18,
+    12,
+    4,
+    14,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5685
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 68,
+      "distance": 4996
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4435
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      5,
+      5,
+      3,
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      3,
+      5,
+      3,
+      3,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      13,
+      11,
+      17,
+      3,
+      7,
+      15,
+      1,
+      9,
+      5,
+      2,
+      8,
+      18,
+      14,
+      4,
+      10,
+      16,
+      6,
+      12
+    ]
+  },
   "lat": 56.83821,
   "lon": -5.05317,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; web klubu se nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://fortwilliamgolfclub.com/course-hole-details?HoleID=553272 (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); Course Rating ani Slope Rating klub na webu neuvadi; zluta maji na karte vlastni stroke index a u jamek 4, 5, 9 a 10 par 4, zapsan je stroke index z bilych; zimni odpaliste nejsou zapsana",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
     }
+  },
+  "contact": {
+    "web": "https://fortwilliamgolfclub.com"
   }
 }

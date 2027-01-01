@@ -1,6 +1,6 @@
 {
   "id": "archerfield-links",
-  "name": "Archerfield Links",
+  "name": "Archerfield Links - Fidra Links",
   "club": "Archerfield Links",
   "country": "GB",
   "region": "East Lothian",
@@ -25,27 +25,64 @@
     3,
     5
   ],
-  "tees": [],
+  "strokeIndex": [
+    6,
+    14,
+    18,
+    12,
+    8,
+    10,
+    2,
+    16,
+    4,
+    7,
+    15,
+    3,
+    17,
+    1,
+    5,
+    9,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6348
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6021
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5673
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5000
+    }
+  ],
   "lat": 56.05567,
   "lon": -2.79225,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit; OpenStreetMap nerozlisuje, zda jde o Fidra, nebo Dirleton; areal ma dve osmnactky.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://archerfieldgolfclub.com/golf/fidra-links (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; areal ma dve osmnactky (Fidra a Dirleton), poloha je stred arealu; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
-    "web": "https://www.archerfieldgolfclub.com/",
+    "web": "https://archerfieldgolfclub.com",
     "phone": "+44 1620 897050"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "reason": "not-published"
     }
   }
