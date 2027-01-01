@@ -26,36 +26,140 @@
   ],
   "tees": [
     {
+      "id": "black-back",
+      "name": "Black (back)",
+      "courseRating": 73.5,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6129,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "black",
       "name": "Black",
-      "courseRating": 71.9,
-      "slopeRating": 128,
+      "courseRating": 72.6,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5945
+      "distance": 5945,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5613,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 68.6,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5157,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.1,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4667,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
     3,
-    17,
-    1,
-    9,
-    15,
-    7,
     13,
-    11,
+    1,
+    17,
+    15,
     5,
-    8,
-    14,
-    12,
-    4,
-    16,
-    2,
-    18,
+    11,
+    9,
+    7,
     10,
-    6
+    14,
+    16,
+    6,
+    18,
+    2,
+    12,
+    8,
+    4
   ],
   "lat": 33.349444,
   "lon": -117.160923,
-  "source": "golfshot",
-  "attribution": "Golfshot scorecard"
+  "source": "manual",
+  "attribution": "Scorekarta klubu 2025: https://palamesa-media.nyc3.cdn.digitaloceanspaces.com/uploads/2025/04/PALA-MESA-Golf-Score-Card.pdf; delky prevedeny z yardu (overeno 2027-01-01)",
+  "women": {
+    "strokeIndex": [
+      7,
+      5,
+      1,
+      17,
+      9,
+      13,
+      15,
+      3,
+      11,
+      6,
+      12,
+      4,
+      10,
+      16,
+      2,
+      18,
+      14,
+      8
+    ]
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "region": "California",
+  "contact": {
+    "web": "https://www.palamesa.com/"
+  }
 }

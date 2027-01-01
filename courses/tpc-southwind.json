@@ -1,0 +1,166 @@
+{
+  "id": "tpc-southwind",
+  "name": "TPC Southwind",
+  "country": "US",
+  "region": "Tennessee",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "pga-tour",
+      "name": "PGA Tour",
+      "courseRating": 75.6,
+      "slopeRating": 145,
+      "par": 70,
+      "distance": 6611,
+      "ratings": {
+        "men": {
+          "courseRating": 75.6,
+          "slopeRating": 145,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 73.4,
+      "slopeRating": 140,
+      "par": 71,
+      "distance": 6170,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 140,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "mixed",
+      "name": "Mixed",
+      "courseRating": 72.3,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 5965,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 138,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "players",
+      "name": "Players",
+      "courseRating": 71.1,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 5710,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 134,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blended",
+      "name": "Blended",
+      "courseRating": 69.3,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5438,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "courseRating": 68.7,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5198,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "distance": 4658,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    11,
+    9,
+    13,
+    3,
+    7,
+    17,
+    1,
+    4,
+    18,
+    10,
+    12,
+    8,
+    14,
+    16,
+    2,
+    6
+  ],
+  "lat": 35.054585,
+  "lon": -89.779109,
+  "source": "opengolfapi",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ac63add6-0715-43a1-a201-0b910188f65b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "http://tpc.com/tpc-southwind",
+    "phone": "+1 355 634 5489"
+  }
+}
