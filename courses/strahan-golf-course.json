@@ -1,0 +1,63 @@
+{
+  "id": "strahan-golf-course",
+  "name": "Strahan Golf Course",
+  "club": "Strahan Golf Club",
+  "country": "AU",
+  "region": "Tasmania",
+  "lat": -42.14425,
+  "lon": 145.31702,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    4,
+    7,
+    1,
+    8,
+    9,
+    5,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 33.5,
+      "slopeRating": 103,
+      "par": 35,
+      "distance": 2583,
+      "ratings": {
+        "men": {
+          "courseRating": 33.5,
+          "slopeRating": 103
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2448
+    }
+  ],
+  "gaps": {
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "hřiště a provoz: adresář obce West Coast https://www.westcoast.tas.gov.au/community/our-community/community-directory/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/8f02febe-9fc0-40fb-8ac0-ec1e2e3b2ca5 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
+}
