@@ -4,30 +4,74 @@
   "club": "Grand Prix Golf Club",
   "country": "TH",
   "region": "Kanchanaburi",
-  "holeCount": 18,
   "lat": 14.36966,
-  "lon": 99.49781,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/442875496; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "lon": 99.4978,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 4, 5, 4, 3, 4, 5, 4, 5, 3, 4, 3, 4, 4, 4, 5],
+  "strokeIndex": [8, 13, 11, 15, 16, 6, 2, 18, 7, 12, 9, 3, 14, 10, 4, 5, 17, 1],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6502,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6060,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5722,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5341
+    }
+  ],
   "contact": {
-    "web": "http://www.grandprixgolfclub.com",
+    "web": "https://grandprixgolfclub.com",
     "phone": "+66 87 155 4888",
     "email": "grandprixgolfclub@gmail.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
+      "reason": "not-published",
+      "note": "norma chybí u části odpališť"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://grandprixgolfclub.com; normy Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/ (odhadované hodnoty svazu vynechány); červené odpaliště vynecháno, součet na kartě nesedí s jamkami; overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }

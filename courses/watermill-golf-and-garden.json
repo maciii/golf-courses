@@ -5,31 +5,64 @@
   "country": "TH",
   "region": "Nakhon Nayok",
   "lat": 14.2201,
-  "lon": 100.92944,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/watermill-golf-garden/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1317066816; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "lon": 100.9294,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 5, 4, 4, 3, 5, 4, 5, 3, 4, 4, 4, 4, 3, 4, 5],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6560
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5784
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5328
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.0,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4780,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
   "contact": {
-    "web": "https://www.watermillgolf.com",
+    "web": "https://www.watermillgolf.com/",
     "phone": "+66 2 549 1555"
   },
+  "history": {
+    "architect": "Dye Design",
+    "source": "https://www.watermillgolf.com/official/?r=Site/GolfCourse&lang=en"
+  },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "not-published"
+      "reason": "unclear",
+      "note": "pořadí jamek na webu klubu není úplné nebo použitelné"
     },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
+      "reason": "not-published",
+      "note": "norma chybí u části odpališť"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "web klubu 05/2022 https://www.watermillgolf.com/official/?r=Site/GolfCourse&lang=en; normy Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/watermill-golf-garden/ (odhadované hodnoty svazu vynechány); jednotku délek klub neuvádí, yardy potvrzují délky svazu; overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }

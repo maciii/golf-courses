@@ -4,31 +4,138 @@
   "club": "Pinehurst Golf & Country Club",
   "country": "TH",
   "region": "Pathum Thani",
-  "lat": 14.04742,
-  "lon": 100.59908,
-  "source": "manual",
-  "attribution": "hřiště a poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/218369082; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "lat": 14.0474,
+  "lon": 100.5991,
+  "holeCount": 27,
+  "pars": [5, 4, 4, 3, 4, 5, 4, 3, 4, 4, 3, 4, 4, 5, 4, 3, 5, 4, 5, 4, 4, 3, 4, 4, 4, 3, 5],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "brown",
+      "name": "Brown"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3145
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2939
+        },
+        {
+          "id": "brown",
+          "name": "Brown",
+          "par": 36,
+          "distance": 2654
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2420
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3051
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2838
+        },
+        {
+          "id": "brown",
+          "name": "Brown",
+          "par": 36,
+          "distance": 2620
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2355
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3144
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2915
+        },
+        {
+          "id": "brown",
+          "name": "Brown",
+          "par": 36,
+          "distance": 2584
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2331
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://pinehurst.co.th"
+  },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "not-published"
+      "reason": "unclear",
+      "note": "pořadí jamek na webu klubu není úplné nebo použitelné"
     },
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "web klubu https://pinehurst.co.th; jednotku délek klub neuvádí, přepočteno z yardů; overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }

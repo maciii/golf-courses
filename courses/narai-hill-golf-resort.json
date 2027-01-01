@@ -1,6 +1,6 @@
 {
   "id": "narai-hill-golf-resort",
-  "name": "Narai Hill Golf Resort & Country Club",
+  "name": "Narai Hill Golf Resort & Country Club - A & B",
   "club": "Narai Hill Golf Resort & Country Club",
   "country": "TH",
   "region": "Lopburi",
@@ -8,20 +8,79 @@
   "lon": 100.84957,
   "holeCount": 18,
   "pars": [4, 4, 3, 4, 5, 3, 4, 4, 5, 4, 5, 4, 4, 3, 4, 3, 5, 4],
+  "strokeIndex": [9, 8, 1, 4, 3, 7, 2, 6, 5, 6, 3, 5, 1, 7, 4, 2, 8, 9],
   "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6589,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6135,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      }
+    },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.7,
-      "slopeRating": 117,
+      "courseRating": 69.3,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5832,
+      "distance": 5732,
       "ratings": {
         "men": {
-          "courseRating": 69.7,
-          "slopeRating": 117
+          "courseRating": 69.3,
+          "slopeRating": 123
         }
       }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5056,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "strokeIndex": [9, 8, 1, 4, 3, 7, 2, 6, 5],
+      "tees": []
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "strokeIndex": [6, 3, 5, 1, 7, 4, 2, 8, 9],
+      "tees": []
     }
   ],
   "contact": {
@@ -29,14 +88,7 @@
     "phone": "+66 81 842 5311",
     "email": "rsvn.naraihill@gmail.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "pořadí jamek na kartě netvoří pro tuto trať úplnou řadu"
-    }
-  },
   "source": "manual",
-  "attribution": "Phuket Travel (rezervační agentura), https://www.khaoyaigolfcourse.com/narai-hill-golf-resort/scorecard; normy Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/ (odhadované hodnoty svazu vynechány); karta přepsaná z webu agentury, klub ani svaz ji v dosažitelné podobě nemají; overeno 2027-01-01; poloha z mapového odkazu klubu nebo svazu TGA",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "web klubu (pary a pořadí jamek) https://naraihillgolf.com/play/; délky a normy Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/ (odhadované hodnoty svazu vynechány); overeno 2027-01-01; poloha z mapového odkazu klubu nebo svazu TGA",
+  "updatedAt": "2027-01-01T13:00:00.000Z"
 }
