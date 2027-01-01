@@ -49,25 +49,61 @@
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 6589
+      "distance": 6589,
+      "ratings": {
+        "men": {
+          "courseRating": 75.9,
+          "slopeRating": 145,
+          "par": 71
+        }
+      },
+      "courseRating": 75.9,
+      "slopeRating": 145
     },
     {
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 6332
+      "distance": 6332,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 136,
+          "par": 71
+        }
+      },
+      "courseRating": 74.8,
+      "slopeRating": 136
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 6097
+      "distance": 6097,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 134,
+          "par": 71
+        }
+      },
+      "courseRating": 73.5,
+      "slopeRating": 134
     },
     {
       "id": "red",
       "name": "Red",
       "par": 76,
-      "distance": 5714
+      "distance": 5714,
+      "ratings": {
+        "women": {
+          "courseRating": 79.4,
+          "slopeRating": 151,
+          "par": 76
+        }
+      },
+      "courseRating": 79.4,
+      "slopeRating": 151
     }
   ],
   "women": {
@@ -113,12 +149,13 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.royalcountydown.org/championship_links (precteno v prohlizeci); damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje; klub uvadi jen Slope Rating: Blue 145, White 136, Yellow 134, Red 151; chybi: Course Rating (slope bez nej nejde zapsat), telefon a e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.royalcountydown.org/championship_links (precteno v prohlizeci); damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje; klub uvadi jen Slope Rating: Blue 145, White 136, Yellow 134, Red 151; chybi: e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30204, trat Royal Co. Down-Championship), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.22327,
   "lon": -5.87583,
   "region": "County Down",
   "contact": {
-    "web": "https://www.royalcountydown.org"
+    "web": "https://www.royalcountydown.org",
+    "phone": "+44 28 4372 3314"
   }
 }

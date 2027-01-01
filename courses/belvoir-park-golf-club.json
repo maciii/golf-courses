@@ -14,7 +14,7 @@
     4,
     3,
     5,
-    4,
+    5,
     3,
     4,
     4,
@@ -24,10 +24,81 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.2,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 6030,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "stroke-play",
+      "name": "Stroke Play",
+      "courseRating": 71.0,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5971,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.6,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5669,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 128,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 123,
+      "par": 73,
+      "distance": 5135,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 110,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 123,
+          "par": 73
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary OpenStreetMap contributors (ODbL), jamky way 1056314372 az 1056080073, stav 2026-12-31; soucet 70 souhlasi s brozurou Tourism NI 2021 (https://fonts.tourismni.com/pdfs/TNI_Golf_Brochure_June_2021.pdf), Golfshake uvadi 71; stroke index, delky a normy jsme na webu klubu nenasli, proto chybi (overeno 2026-12-31). Poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30427, trat Belvoir Park), 2027-01-01; klub kartu s normami nezverejnuje; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.5608,
   "lon": -5.9189,
   "region": "County Down",
@@ -39,18 +110,66 @@
     "architect": "Harry Colt",
     "source": "https://fonts.tourismni.com/pdfs/TNI_Golf_Brochure_June_2021.pdf"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    18,
+    6,
+    2,
+    8,
+    14,
+    10,
+    4,
+    16,
+    12,
+    15,
+    11,
+    1,
+    5,
+    13,
+    17,
+    7,
+    3,
+    9
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      5,
+      4,
+      4,
+      3,
+      4,
+      5,
+      3,
+      5,
+      4,
+      3,
+      5,
+      3,
+      5,
+      4
+    ],
+    "strokeIndex": [
+      17,
+      9,
+      5,
+      13,
+      7,
+      11,
+      1,
+      15,
+      3,
+      6,
+      14,
+      8,
+      2,
+      18,
+      16,
+      10,
+      4,
+      12
+    ]
   }
 }

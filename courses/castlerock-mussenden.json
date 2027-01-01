@@ -49,18 +49,56 @@
       "id": "blue",
       "name": "Blue",
       "par": 73,
-      "distance": 6200
+      "distance": 6200,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "par": 73
+        }
+      },
+      "courseRating": 73.4,
+      "slopeRating": 131
     },
     {
       "id": "white",
       "name": "White",
       "par": 73,
-      "distance": 5926
+      "distance": 5926,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 128,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 138,
+          "par": 75
+        }
+      },
+      "courseRating": 72.0,
+      "slopeRating": 128
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 75
+      "par": 75,
+      "distance": 5353,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 117,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 125,
+          "par": 75
+        }
+      },
+      "courseRating": 68.9,
+      "slopeRating": 117
     }
   ],
   "women": {
@@ -106,12 +144,13 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.castlerockgc.co.uk/mussenden_course (precteno v prohlizeci); druha karta (par 75) zapsana jako damska, web ji vyslovne neoznacuje; delku cervenych maji obe karty jinou (5854 a 5873 yardu), proto vynechana; chybi: Course Rating a Slope Rating, delka cervenych, telefon a e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.castlerockgc.co.uk/mussenden_course (precteno v prohlizeci); druha karta (par 75) zapsana jako damska, web ji vyslovne neoznacuje; delku cervenych maji obe karty jinou (5854 a 5873 yardu), proto vynechana; chybi: e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30353, trat Castlerock-Mussenden), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 55.16381,
   "lon": -6.77344,
   "region": "County Londonderry",
   "contact": {
-    "web": "https://www.castlerockgc.co.uk"
+    "web": "https://www.castlerockgc.co.uk",
+    "phone": "+44 28 7084 8314"
   }
 }

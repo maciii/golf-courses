@@ -49,19 +49,56 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5394
+      "distance": 5394,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 121,
+          "par": 71
+        }
+      },
+      "courseRating": 69.3,
+      "slopeRating": 121
     },
     {
       "id": "green",
       "name": "Green",
       "par": 71,
-      "distance": 5245
+      "distance": 5245,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 126,
+          "par": 71
+        }
+      },
+      "courseRating": 68.8,
+      "slopeRating": 119
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4869
+      "distance": 4869,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 110,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 121,
+          "par": 71
+        }
+      },
+      "courseRating": 66.6,
+      "slopeRating": 110
     }
   ],
   "women": {
@@ -87,8 +124,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.ballycastlegolfclub.com/wp-content/uploads/sites/6285/2019/02/2019-Scorecard.jpeg-e1551282150100.jpeg; karta 2019, klub uvadi jen SSS; damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ballycastlegolfclub.com/wp-content/uploads/sites/6285/2019/02/2019-Scorecard.jpeg-e1551282150100.jpeg; karta 2019, klub uvadi jen SSS; damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30397, trat Ballycastle), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 55.20307,
   "lon": -6.23556,
   "region": "County Antrim",
@@ -100,11 +137,5 @@
   "history": {
     "founded": 1890,
     "source": "https://www.ballycastlegolfclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -30,14 +30,34 @@
     {
       "id": "white",
       "name": "White",
-      "par": 34,
-      "distance": 2237
+      "courseRating": 65.4,
+      "slopeRating": 108,
+      "par": 68,
+      "distance": 4473,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 108,
+          "par": 68
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 34,
-      "distance": 2042
+      "courseRating": 67.8,
+      "slopeRating": 121,
+      "par": 68,
+      "distance": 4084,
+      "ratings": {
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 121,
+          "par": 68
+        }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -54,12 +74,13 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.castlerockgc.co.uk/bann_course (precteno v prohlizeci); damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje; devet jamek; poloha areal klubu; chybi: Course Rating a Slope Rating, telefon a e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.castlerockgc.co.uk/bann_course (precteno v prohlizeci); damsky par a stroke index prevzaty z radku cervenych odpalist, karta je vyslovne jako damske neoznacuje; devet jamek; chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30353, trat Castlerock-The Bann), 2027-01-01; odpaliste, delky a normy jsou ze svazu za 18 jamek (devitka hrana dvakrat); poloha areal klubu; chybi: e-mail klubu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 55.16381,
   "lon": -6.77344,
   "region": "County Londonderry",
   "contact": {
-    "web": "https://www.castlerockgc.co.uk"
+    "web": "https://www.castlerockgc.co.uk",
+    "phone": "+44 28 7084 8314"
   }
 }
