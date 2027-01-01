@@ -2,6 +2,8 @@
 # Stáhne poslední hotový web z GitHubu a přepne na něj. Spouští ho cron uživatele golfcourses.
 # Web se sestavuje na GitHubu (úloha balik), server ho jen rozbalí. Potřebuje curl, tar a python3.
 set -euo pipefail
+# Apache čte web pod jiným účtem.
+umask 022
 
 ROOT=${FAIRSOME_ROOT:-/srv/fairsome}
 URL=${FAIRSOME_URL:-https://github.com/maciii/golf-courses/releases/download/web}
@@ -9,11 +11,20 @@ URL=${FAIRSOME_URL:-https://github.com/maciii/golf-courses/releases/download/web
 # Pod tuhle rezervu se disk nezaplní, sdílí ho i ostatní weby na serveru.
 REZERVA_MB=${FAIRSOME_REZERVA_MB:-2000}
 ROZBALIT=$(cat <<'PYTHON'
-import os, sys, tarfile
-new, old, reserve = sys.argv[1], sys.argv[2], int(sys.argv[3]) * 1000000
+import hashlib, os, sys, tarfile
+new, old, reserve = sys.argv[1] + '/web', sys.argv[2] + '/web', int(sys.argv[3]) * 1000000
+# Staré soubory se nečtou, na pomalém disku by to trvalo hodinu. Stačí otisky z minulého vydání.
+known = {}
+try:
+    with open(sys.argv[2] + '/OTISKY') as file:
+        for line in file:
+            digest, path = line.rstrip('\n').split(' ', 1)
+            known[path] = digest
+except OSError:
+    pass
 linked = written = 0
 made = set()
-with tarfile.open(fileobj=sys.stdin.buffer, mode='r|') as tar:
+with tarfile.open(fileobj=sys.stdin.buffer, mode='r|') as tar, open(sys.argv[1] + '/OTISKY', 'w') as prints:
     for item in tar:
         tar.members = []
         if item.isdir():
@@ -22,22 +33,20 @@ with tarfile.open(fileobj=sys.stdin.buffer, mode='r|') as tar:
         if not item.isfile() or path.startswith(('/', '..')):
             sys.exit('Nečekaná položka v balíku: ' + item.name)
         body = tar.extractfile(item).read()
-        target, before = os.path.join(new, path), os.path.join(old, path)
+        digest = hashlib.blake2b(body, digest_size=16).hexdigest()
+        prints.write(f'{digest} {path}\n')
+        target = os.path.join(new, path)
         folder = os.path.dirname(target)
         if folder not in made:
             os.makedirs(folder, exist_ok=True)
             made.add(folder)
-        try:
-            same = os.path.getsize(before) == len(body)
-            if same:
-                with open(before, 'rb') as file:
-                    same = file.read() == body
-        except OSError:
-            same = False
-        if same:
-            os.link(before, target)
-            linked += 1
-            continue
+        if known.get(path) == digest:
+            try:
+                os.link(os.path.join(old, path), target)
+                linked += 1
+                continue
+            except OSError:
+                pass
         if written % 500 == 0:
             disk = os.statvfs(new)
             if disk.f_bavail * disk.f_frsize < reserve:
@@ -73,7 +82,7 @@ for d in "$ROOT"/verze/*/; do
 done
 mkdir -p "$NEW.tmp/web"
 # Soubor, který se od běžící verze nezměnil, je jen další odkaz na stejná data (hard link).
-gzip -dc "$ROOT/balik.tar.gz" | python3 -c "$ROZBALIT" "$NEW.tmp/web" "${DNES:-/nic}/web" "$REZERVA_MB" || vadny 'Balík nejde rozbalit'
+gzip -dc "$ROOT/balik.tar.gz" | python3 -c "$ROZBALIT" "$NEW.tmp" "${DNES:-/nic}" "$REZERVA_MB" || vadny 'Balík nejde rozbalit'
 
 for file in index.html index.json meta.json presmerovani.json 404.html; do
   [ -s "$NEW.tmp/web/$file" ] || vadny "V balíku chybí $file"
@@ -84,7 +93,6 @@ JE=$(pocet "$ROOT/aktualni/web" 2>/dev/null || echo 0)
 # Náhlý úbytek hřišť znamená chybu v sestavení. Úmyslný úbytek: smazat `vadny` a spustit s FAIRSOME_UBYTEK=1.
 [ $((BUDE * 10)) -ge $((JE * 9)) ] || [ -n "${FAIRSOME_UBYTEK:-}" ] || vadny "Hřišť by ubylo z $JE na $BUDE"
 echo "$SHA" > "$NEW.tmp/VERZE"
-chmod -R u=rwX,go=rX "$NEW.tmp"
 mv "$NEW.tmp" "$NEW"
 
 # Přepnutí je jeden přejmenovaný odkaz, návštěvník nikdy neuvidí rozpracovaný web.
