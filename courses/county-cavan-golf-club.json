@@ -91,24 +91,51 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5627
+      "distance": 5627,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 114,
+          "par": 70
+        }
+      },
+      "courseRating": 69.5,
+      "slopeRating": 114
     },
     {
       "id": "green",
       "name": "Green",
       "par": 70,
-      "distance": 5346
+      "distance": 5346,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 112,
+          "par": 70
+        }
+      },
+      "courseRating": 68.1,
+      "slopeRating": 112
     },
     {
       "id": "red",
       "name": "Red",
       "par": 73,
-      "distance": 4897
+      "distance": 4897,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 129,
+          "par": 73
+        }
+      },
+      "courseRating": 71.8,
+      "slopeRating": 129
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://cavangolf.ie/wp-content/uploads/2026/10/Score-Card-2026-Back.jpg; karta uvadi jen Slope: bila 114, zelena 112, cervena 129 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://cavangolf.ie/wp-content/uploads/2026/10/Score-Card-2026-Back.jpg; karta uvadi jen Slope: bila 114, zelena 112, cervena 129 (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30091, trat Co. Cavan), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.0006683,
   "lon": -7.3846853,
   "region": "Cavan",
@@ -116,11 +143,5 @@
     "web": "https://cavangolf.ie",
     "phone": "+353494331541",
     "email": "info@cavangolf.ie"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

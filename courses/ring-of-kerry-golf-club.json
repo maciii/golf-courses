@@ -24,10 +24,71 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.2,
+      "slopeRating": 127,
+      "par": 73,
+      "distance": 6143,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.2,
+      "slopeRating": 124,
+      "par": 73,
+      "distance": 5776,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.3,
+      "slopeRating": 118,
+      "par": 73,
+      "distance": 5482,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 118,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.6,
+      "slopeRating": 124,
+      "par": 73,
+      "distance": 4774,
+      "ratings": {
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 124,
+          "par": 73
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org; pary souhlasi s kartou na GolfPass (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30198, trat Ring Of Kerry), 2027-01-01; klub kartu s normami nezverejnuje; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 51.8757684,
   "lon": -9.673132,
   "region": "Kerry",
@@ -35,18 +96,46 @@
     "web": "http://www.ringofkerrygolf.com",
     "phone": "+353646642000"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    6,
+    2,
+    14,
+    10,
+    16,
+    4,
+    8,
+    18,
+    12,
+    1,
+    13,
+    5,
+    7,
+    15,
+    9,
+    17,
+    3,
+    11
+  ],
+  "women": {
+    "strokeIndex": [
+      2,
+      4,
+      18,
+      12,
+      10,
+      16,
+      8,
+      14,
+      6,
+      1,
+      13,
+      5,
+      11,
+      3,
+      9,
+      15,
+      7,
+      17
+    ]
   }
 }

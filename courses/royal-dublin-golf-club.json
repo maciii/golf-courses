@@ -46,15 +46,104 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.9,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 6330
+      "distance": 6665,
+      "ratings": {
+        "men": {
+          "courseRating": 75.9,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 6330,
+      "ratings": {
+        "men": {
+          "courseRating": 74.2,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "courseRating": 74.2,
+      "slopeRating": 132
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5932,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75.1,
+      "slopeRating": 134,
+      "par": 74,
+      "distance": 5468,
+      "ratings": {
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 134,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.6,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5039,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.6,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 3868,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 101,
+          "par": 72
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.theroyaldublingolfclub.com/hole_by_hole; delky prevedeny z yardu; web uvadi jen jednu radu delek bez barvy odpaliste; precteno v prohlizeci (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.theroyaldublingolfclub.com/hole_by_hole; delky prevedeny z yardu; web uvadi jen jednu radu delek bez barvy odpaliste; precteno v prohlizeci (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30228, trat Royal Dublin), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.3634,
   "lon": -6.1619,
   "region": "Dublin",
@@ -75,11 +164,5 @@
       "author": "Andrew F Shinie",
       "license": "CC BY-SA 2.0"
     }
-  ],
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
-  }
+  ]
 }

@@ -91,30 +91,76 @@
       "id": "white",
       "name": "White",
       "par": 69,
-      "distance": 5474
+      "distance": 5474,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "par": 69
+        }
+      },
+      "courseRating": 69.5,
+      "slopeRating": 126
     },
     {
       "id": "green",
       "name": "Green",
       "par": 69,
-      "distance": 5341
+      "distance": 5341,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 124,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 128,
+          "par": 70
+        }
+      },
+      "courseRating": 68.8,
+      "slopeRating": 124
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 69,
-      "distance": 4528
+      "distance": 4528,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 115,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 116,
+          "par": 70
+        }
+      },
+      "courseRating": 64.3,
+      "slopeRating": 115
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4936
+      "distance": 4936,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 122,
+          "par": 70
+        }
+      },
+      "courseRating": 72.3,
+      "slopeRating": 122
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://delganygolfclub.com/wp-content/uploads/2024/11/scorecard2024.jpg; desata jamka ma na karte muzsky par 5/4, ukladame 5; z webu zname jen Slope (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://delganygolfclub.com/wp-content/uploads/2024/11/scorecard2024.jpg; desata jamka ma na karte muzsky par 5/4, ukladame 5; z webu zname jen Slope (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30387, trat Delgany), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.1335098,
   "lon": -6.1033801,
   "region": "Wicklow",
@@ -122,11 +168,5 @@
     "web": "http://www.delganygolfclub.com",
     "phone": "+35312874536",
     "email": "admin@delganygolfclub.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

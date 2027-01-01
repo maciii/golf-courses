@@ -24,10 +24,81 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6086,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71.2,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5829,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5560,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4872,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org; web klubu nejde precist ani v prohlizeci, pary u klubu neoverene, soucet odpovida udaji Discover Ireland (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30286, trat Tuam), 2027-01-01; klub kartu s normami nezverejnuje; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.4938535,
   "lon": -8.8302505,
   "region": "Galway",
@@ -36,18 +107,46 @@
     "phone": "+3539328993",
     "email": "tuam.golfclub@outlook.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    8,
+    12,
+    10,
+    6,
+    14,
+    4,
+    18,
+    2,
+    16,
+    5,
+    13,
+    11,
+    1,
+    7,
+    9,
+    3,
+    17,
+    15
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      7,
+      5,
+      9,
+      15,
+      3,
+      17,
+      1,
+      13,
+      6,
+      18,
+      2,
+      4,
+      8,
+      16,
+      14,
+      10,
+      12
+    ]
   }
 }

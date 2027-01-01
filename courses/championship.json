@@ -91,7 +91,16 @@
       "id": "black",
       "name": "Black",
       "par": 71,
-      "distance": 6544
+      "distance": 6544,
+      "ratings": {
+        "men": {
+          "courseRating": 75.9,
+          "slopeRating": 135,
+          "par": 71
+        }
+      },
+      "courseRating": 75.9,
+      "slopeRating": 135
     },
     {
       "id": "white",
@@ -105,18 +114,46 @@
       "id": "gold",
       "name": "Gold",
       "par": 71,
-      "distance": 5829
+      "distance": 5829,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 142,
+          "par": 75
+        }
+      },
+      "courseRating": 71.4,
+      "slopeRating": 128
     },
     {
       "id": "green",
       "name": "Green",
       "par": 75,
-      "distance": 5411
+      "distance": 5411,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 137,
+          "par": 75
+        }
+      },
+      "courseRating": 69.8,
+      "slopeRating": 124
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://countysligogolfclub.ie/wp-content/uploads/2026/06/County-Sligo-GC-Scorecard-Colt-Championship-Course.pdf; delky prevedeny z yardu; normu karta neuvadi, u bilych zustava starsi udaj z Golfshotu bez urceni pohlavi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://countysligogolfclub.ie/wp-content/uploads/2026/06/County-Sligo-GC-Scorecard-Colt-Championship-Course.pdf; delky prevedeny z yardu; normu karta neuvadi, u bilych zustava starsi udaj z Golfshotu bez urceni pohlavi (overeno 2026-12-31); chybejici udaje doplneny ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30374, trat Co. Sligo-Rosses Point), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 54.315386,
   "lon": -8.565574,
   "region": "Sligo",

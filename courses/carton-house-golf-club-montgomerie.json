@@ -26,6 +26,36 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 75.1,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6676,
+      "ratings": {
+        "men": {
+          "courseRating": 75.1,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.0,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6237,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "green",
       "name": "Green",
       "courseRating": 70.8,
@@ -36,13 +66,39 @@
           "courseRating": 70.8,
           "slopeRating": 125,
           "par": 72
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 131,
+          "par": 72
+        }
+      },
+      "distance": 5820
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5171,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 123,
+          "par": 72
         }
       }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org; soucet odpovida paru 72, ktery uvadi klub; normy zelenych odpalist z webu klubu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org; soucet odpovida paru 72, ktery uvadi klub; normy zelenych odpalist z webu klubu (overeno 2026-12-31); pary overene a chybejici udaje doplnene ze svazu Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30333, trat Carton House-Montgomerie), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T02:00:00.000Z",
   "lat": 53.3827,
   "lon": -6.5586,
   "region": "Kildare",
@@ -50,14 +106,46 @@
     "web": "http://www.cartonhouse.com",
     "phone": "+35315052000"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    3,
+    7,
+    9,
+    5,
+    1,
+    11,
+    13,
+    17,
+    15,
+    4,
+    2,
+    10,
+    18,
+    8,
+    12,
+    6,
+    14,
+    16
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      7,
+      17,
+      5,
+      1,
+      9,
+      15,
+      11,
+      13,
+      4,
+      2,
+      16,
+      14,
+      8,
+      10,
+      6,
+      18,
+      12
+    ]
   }
 }
