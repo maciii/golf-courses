@@ -1,0 +1,80 @@
+{
+  "id": "bauru-golf-club",
+  "name": "Bauru Golf Club",
+  "club": "Bauru Golf Club",
+  "country": "BR",
+  "region": "São Paulo",
+  "holeCount": 9,
+  "par": 36,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 71.3,
+      "slopeRating": 129,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 71,
+      "slopeRating": 128,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 70.8,
+      "slopeRating": 125,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
+  "lat": -22.3415,
+  "lon": -49.2109,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://baurugolfclub.com.br/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://baurugolfclub.com.br/"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

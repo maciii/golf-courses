@@ -1,0 +1,159 @@
+{
+  "id": "lima-golf-club",
+  "name": "Lima Golf Club",
+  "club": "Lima Golf Club",
+  "country": "PE",
+  "region": "Lima",
+  "holeCount": 18,
+  "pars": [
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    11,
+    9,
+    1,
+    7,
+    17,
+    3,
+    15,
+    4,
+    10,
+    12,
+    14,
+    16,
+    2,
+    8,
+    18,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      11,
+      9,
+      13,
+      7,
+      1,
+      15,
+      5,
+      17,
+      4,
+      14,
+      8,
+      16,
+      12,
+      2,
+      6,
+      18,
+      10
+    ]
+  },
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 73.1,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 6219,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "long",
+      "name": "Long",
+      "courseRating": 71,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5849,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 68.7,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5421,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "member",
+      "name": "Member",
+      "courseRating": 66.2,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4990,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 62.8,
+      "slopeRating": 101,
+      "par": 71,
+      "distance": 4222,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 101
+        },
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "lat": -12.101,
+  "lon": -77.0448,
+  "source": "manual",
+  "attribution": "Karta peruánského svazu (turnajový systém): https://fpg.pe.plus.golf; normy a délky svazu: https://golfperu.pe/fg/tablaswhs/05ratings.pdf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://limagolfclub.org.pe",
+    "phone": "+51 1 442 6006"
+  }
+}

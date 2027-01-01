@@ -1,0 +1,103 @@
+{
+  "id": "caxanga-golf-country-club",
+  "name": "Caxangá Golf & Country Club",
+  "club": "Caxangá Golf & Country Club",
+  "country": "BR",
+  "region": "Pernambuco",
+  "par": 71,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 68.9,
+      "slopeRating": 118,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 66.5,
+      "slopeRating": 110,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "verde",
+      "name": "Verde",
+      "courseRating": 63.7,
+      "slopeRating": 103,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 103
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 68.4,
+      "slopeRating": 114,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "lat": -8.0323,
+  "lon": -34.9484,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "joinville-country-club",
+  "name": "Joinville Country Club",
+  "club": "Joinville Country Club",
+  "country": "BR",
+  "region": "Santa Catarina",
+  "par": 72,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 68.9,
+      "slopeRating": 128,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 70.7,
+      "slopeRating": 126,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 126
+        }
+      }
+    }
+  ],
+  "lat": -26.2184,
+  "lon": -48.8813,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.joinvillecountryclub.com.br/",
+    "phone": "+55 47 3407 9000",
+    "email": "secretaria@joinvillecountryclub.com.br"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

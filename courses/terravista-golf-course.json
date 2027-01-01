@@ -1,0 +1,110 @@
+{
+  "id": "terravista-golf-course",
+  "name": "Terravista Golf Course",
+  "club": "Terravista Golf Course",
+  "country": "BR",
+  "region": "Bahia",
+  "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "dourado",
+      "name": "Dourado",
+      "courseRating": 73.2,
+      "slopeRating": 141,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 68.2,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "verde",
+      "name": "Verde",
+      "courseRating": 66.9,
+      "slopeRating": 111,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 111
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 69.2,
+      "slopeRating": 118,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
+  "lat": -16.5459,
+  "lon": -39.0956,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://terravistagolf.com.br/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://terravistagolf.com.br/",
+    "phone": "+55 73 3018 4072",
+    "email": "contato@terravistagolf.com.br"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

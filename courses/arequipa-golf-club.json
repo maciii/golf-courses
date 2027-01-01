@@ -1,0 +1,84 @@
+{
+  "id": "arequipa-golf-club",
+  "name": "Arequipa Golf Club",
+  "club": "Arequipa Golf Club",
+  "country": "PE",
+  "region": "Arequipa",
+  "par": 72,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 72.8,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6383,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 142
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 72,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6180,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 138
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "rojo",
+      "name": "Rojo",
+      "courseRating": 73.7,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 5550,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 138
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "lat": -16.4523,
+  "lon": -71.5226,
+  "source": "manual",
+  "attribution": "Normy a délky svazu: https://golfperu.pe/fg/tablaswhs/08ratings.pdf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://arequipagolfclub.com",
+    "phone": "+51 54 438337",
+    "email": "administracion@arequipagolfclub.com"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "počet jamek zdroj neuvádí"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

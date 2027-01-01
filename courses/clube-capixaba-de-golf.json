@@ -1,0 +1,96 @@
+{
+  "id": "clube-capixaba-de-golf",
+  "name": "Clube Capixaba de Golf",
+  "club": "Clube Capixaba de Golf",
+  "country": "BR",
+  "region": "Espírito Santo",
+  "par": 70,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 69.7,
+      "slopeRating": 124,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 69.1,
+      "slopeRating": 116,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "amarelo",
+      "name": "Amarelo",
+      "courseRating": 65.8,
+      "slopeRating": 115,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 70.5,
+      "slopeRating": 117,
+      "par": 69,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "lat": -20.1418,
+  "lon": -40.3197,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://golfes.com.br/",
+    "phone": "+55 27 3251 1292",
+    "email": "clube@golfes.com.br"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

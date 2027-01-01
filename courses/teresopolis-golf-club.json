@@ -1,0 +1,81 @@
+{
+  "id": "teresopolis-golf-club",
+  "name": "Teresópolis Golf Club",
+  "club": "Teresópolis Golf Club",
+  "country": "BR",
+  "region": "Rio de Janeiro",
+  "par": 71,
+  "tees": [
+    {
+      "id": "preto",
+      "name": "Preto",
+      "courseRating": 70.3,
+      "slopeRating": 135,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 68.2,
+      "slopeRating": 136,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 71.5,
+      "slopeRating": 136,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 136
+        }
+      }
+    }
+  ],
+  "lat": -22.3925,
+  "lon": -42.9816,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://teresopolisgolfclub.com.br/",
+    "phone": "+55 21 2742 1691"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "robots-blocked",
+      "note": "web klubu čtení odmítá"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
