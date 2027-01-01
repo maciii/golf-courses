@@ -1,0 +1,108 @@
+{
+  "id": "muthaiga-golf-club",
+  "name": "Muthaiga Golf Club",
+  "club": "Muthaiga Golf Club",
+  "country": "KE",
+  "region": "Nairobi",
+  "lat": -1.2559,
+  "lon": 36.8445,
+  "holeCount": 18,
+  "par": 71,
+  "tees": [
+    {
+      "id": "ndovu",
+      "name": "Ndovu",
+      "par": 71,
+      "courseRating": 74.4,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "simba",
+      "name": "Simba",
+      "par": 71,
+      "courseRating": 72.6,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 135,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 79.0,
+          "slopeRating": 141,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "kifaru",
+      "name": "Kifaru",
+      "par": 71,
+      "courseRating": 69.8,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "chui",
+      "name": "Chui",
+      "par": 71,
+      "courseRating": 68.8,
+      "slopeRating": 115,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "Člen svazu Kenya Golf Union: https://kenyagolfunion.org/golf-courses/; par a normy odpališť z tabulek svazu (WHS, 2023): https://kenyagolfunion.org/whs-conversion/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "contact": {
+    "web": "https://www.muthaigagolfclub.com/",
+    "email": "info@muthaigagolfclub.com",
+    "phone": "+254 20 2368440"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "stránka klubu uvádí u jamek 4, 6 a 10 par, který neodpovídá délce, a součet nesouhlasí s parem 71"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "stránka klubu uvádí u jamek 4, 6 a 10 par, který neodpovídá délce, a součet nesouhlasí s parem 71"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

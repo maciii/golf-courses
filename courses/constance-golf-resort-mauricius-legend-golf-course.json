@@ -28,33 +28,81 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70,
+      "courseRating": 68.9,
       "slopeRating": 136,
       "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 136,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 134,
+          "par": 72
+        }
+      },
       "distance": 5654
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 67,
-      "slopeRating": 116,
+      "courseRating": 65.8,
+      "slopeRating": 115,
       "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 129,
+          "par": 72
+        }
+      },
       "distance": 4925
     },
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 73,
-      "slopeRating": 152,
+      "name": "Black",
+      "courseRating": 71.0,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 6024
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 141,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 143,
+          "par": 72
+        }
+      },
+      "distance": 6018
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70,
-      "slopeRating": 131,
+      "courseRating": 68.4,
+      "slopeRating": 121,
       "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 121,
+          "par": 72
+        }
+      },
       "distance": 4569
     }
   ],
@@ -79,5 +127,14 @@
     8
   ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "Česká golfová federace current scorecard (pary, stroke indexy a délky); normy WHS z tabulek Mauritius Golf Federation: https://mgfmu.com/courses/constance-belle-mare-legends (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "region": "Flacq",
+  "lat": -20.169,
+  "lon": 57.7626,
+  "contact": {
+    "web": "https://www.constancehotels.com/fr/experiences/golf/",
+    "email": "legend@bellemareplagehotel.com",
+    "phone": "+230 402 2600"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }
