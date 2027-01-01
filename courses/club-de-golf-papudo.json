@@ -1,0 +1,76 @@
+{
+  "id": "club-de-golf-papudo",
+  "name": "Club de Golf Papudo",
+  "club": "Club de Golf Papudo",
+  "country": "CL",
+  "region": "Valparaíso",
+  "holeCount": 18,
+  "par": 68,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 68,
+      "distance": 4510
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 68,
+      "distance": 4277
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.9,
+      "slopeRating": 112,
+      "par": 68,
+      "distance": 3947,
+      "ratings": {
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 112
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.5,
+      "slopeRating": 114,
+      "par": 68,
+      "distance": 3947,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "lat": -32.51258,
+  "lon": -71.4399553,
+  "source": "manual",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-Papudo/id:5457bfc3-5ac4-4ca9-9335-1aa10a6407ac; stejné CR 65.7 u Blue a White s různou délkou svaz nevysvětluje, normy vynechány; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.clubgolfpapudo.cl/",
+    "phone": "+56 33 279 1273",
+    "email": "clubgolfpapudo@gmail.com"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "Svaz má u dvou různě dlouhých odpališť stejné CR."
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
