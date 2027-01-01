@@ -29,71 +29,132 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73.9,
-      "slopeRating": 143,
+      "courseRating": 73.4,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6301
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 69.9,
-      "slopeRating": 138,
-      "par": 72,
-      "distance": 5603
+      "distance": 6211,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 72,
-      "slopeRating": 141,
+      "courseRating": 71.0,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5986
+      "distance": 5871,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5505,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.4,
-      "slopeRating": 135,
+      "courseRating": 67.7,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5294
+      "distance": 5235,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.1,
-      "slopeRating": 130,
+      "courseRating": 70.9,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 4953
+      "distance": 4877,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
-    15,
     17,
+    15,
     3,
-    5,
-    9,
-    13,
     7,
+    5,
+    13,
+    9,
     11,
     1,
+    12,
+    8,
     14,
     6,
-    16,
-    8,
     2,
-    12,
+    16,
     4,
     18,
     10
   ],
-  "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard; zeme a region overeny 2026-12-31; poloha (hriste) OpenStreetMap contributors (ODbL) 2026-12-31; kontakt https://fancourt.co.za/",
   "lat": -33.953098,
   "lon": 22.407873,
   "contact": {
     "web": "https://fancourt.co.za/",
-    "phone": "+27 44 804 0000"
+    "phone": "+27 44 804 0000",
+    "email": "reservations@fancourt.co.za"
   },
-  "updatedAt": "2026-12-31T19:30:00.000Z"
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://fancourt.co.za/wp-content/uploads/2026/09/Outeniqua-Scorecard.pdf (overeno 2027-01-01); Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (FANCOURT COUNTRY CLUB / FANCOURT - OUTENIQUA), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T12:00:00.000Z"
 }
