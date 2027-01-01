@@ -24,7 +24,55 @@
     4,
     4
   ],
+  "strokeIndex": [
+    3,
+    17,
+    7,
+    11,
+    15,
+    13,
+    9,
+    5,
+    1,
+    4,
+    18,
+    2,
+    14,
+    16,
+    8,
+    10,
+    12,
+    6
+  ],
   "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5938,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5269,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 132
+        }
+      }
+    },
     {
       "id": "standard",
       "name": "Standard",
@@ -32,23 +80,13 @@
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/35140402 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu zakazuje čtení roboty; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu s normami 2025: https://www.sennegolfclub.de/Spielbetrieb/scorecard (overeno 2027-01-01); odpaliste Standard je starsi udaj bez barvy, ponechane kvuli stalym ID; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 51.89323,
   "lon": 8.69671,
   "region": "Nordrhein-Westfalen",
   "contact": {
     "web": "https://www.sennegolfclub.de/",
     "phone": "+49 5207920936"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked"
-    }
   }
 }

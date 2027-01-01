@@ -48,34 +48,68 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.6,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 6101
+      "distance": 6101,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 71.4,
-      "slopeRating": 132,
+      "courseRating": 72,
+      "slopeRating": 135,
       "par": 72,
       "distance": 5860,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 132
+          "courseRating": 72,
+          "slopeRating": 135
         }
       }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 72,
-      "distance": 5460
+      "courseRating": 70.1,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5460,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5159
+      "distance": 5159,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 122,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "women": {
@@ -101,8 +135,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://gcbl.de/birdiebook; normy: https://gcbl.de/18-loch-platz (overeno 2026-12-31); klub uvadi jedinou normu 71,4/132 pro delku 5812 m, prirazena zlutemu odpalisti; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu s normami k 23. 10. 2023: https://www.gcbl.de/api/documents/file/GC_Bad_Liebenzell_18_Bahnen.pdf (overeno 2027-01-01); text na webu klubu uvadi pro muze starsi 71,4/132 pri 5812 m, plati karta; juniorska norma (par 60) neni zapsana; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 48.77553,
   "lon": 8.75401,
   "region": "Baden-Württemberg",
@@ -110,12 +144,5 @@
     "web": "https://gcbl.de",
     "phone": "+49 705293250",
     "email": "info@gcbl.de"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "chybi u odpalist: bila, modra, cervena"
-    }
   }
 }

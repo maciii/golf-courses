@@ -24,7 +24,143 @@
     4,
     5
   ],
+  "strokeIndex": [
+    9,
+    15,
+    13,
+    11,
+    3,
+    7,
+    5,
+    1,
+    17,
+    12,
+    16,
+    18,
+    10,
+    8,
+    6,
+    4,
+    14,
+    2
+  ],
   "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.2,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6509,
+      "ratings": {
+        "men": {
+          "courseRating": 74.2,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6273,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.7,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6075,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5593,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5214,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 115,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 70.3,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4847,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 110,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 56.9,
+      "slopeRating": 88,
+      "par": 58,
+      "distance": 2968,
+      "ratings": {
+        "men": {
+          "courseRating": 56.9,
+          "slopeRating": 88
+        },
+        "women": {
+          "courseRating": 59,
+          "slopeRating": 89
+        }
+      }
+    },
     {
       "id": "standard",
       "name": "Standard",
@@ -41,8 +177,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/23023896 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu odmítl automatické čtení; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/4499 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Scorekarta klubu 8/2026 i s normami: https://www.gc-westerholt.de/platz (overeno 2027-01-01); odpaliste Standard je starsi udaj bez barvy, ponechane kvuli stalym ID; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 51.59361,
   "lon": 7.08824,
   "region": "Nordrhein-Westfalen",
@@ -50,11 +186,5 @@
     "web": "https://www.gc-westerholt.de",
     "phone": "+49209165840",
     "email": "info@gc-westerholt.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
   }
 }

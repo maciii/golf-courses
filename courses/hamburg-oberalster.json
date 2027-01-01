@@ -24,7 +24,77 @@
     3,
     4
   ],
+  "strokeIndex": [
+    17,
+    1,
+    5,
+    13,
+    7,
+    15,
+    11,
+    9,
+    3,
+    14,
+    16,
+    6,
+    2,
+    8,
+    12,
+    4,
+    18,
+    10
+  ],
   "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.5,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6048,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5076,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 123,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 59.2,
+      "slopeRating": 93,
+      "par": 63,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 93
+        },
+        "women": {
+          "courseRating": 60.7,
+          "slopeRating": 97
+        }
+      }
+    },
     {
       "id": "standard",
       "name": "Standard",
@@ -32,8 +102,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/238258369 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu se nepodařilo otevřít; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu s normami: https://golfclub-oberalster.de/media/Dokumente/golfclub-oberalster-scorekarte.pdf (overeno 2027-01-01); odpaliste Standard je starsi udaj bez barvy, ponechane kvuli stalym ID; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 53.74668,
   "lon": 10.08034,
   "region": "Schleswig-Holstein",
@@ -41,15 +111,5 @@
     "web": "https://www.golfclub-oberalster.de/golfplatz",
     "phone": "+49 41095544546",
     "email": "info@golfclub-oberalster.de"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
   }
 }
