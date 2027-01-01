@@ -5,6 +5,7 @@
  *   courses/<id>.json   ->   dist/index.json
  *                            dist/course/<id>.json
  *                            dist/meta.json
+ *                            dist/bez-karty/<KÓD>.json (hřiště bez parů podle zemí)
  *                            dist/chybi.json, dist/chybi/ (co hřištím chybí)
  *                            dist/index.html a další stránky webu (web.mjs)
  *
@@ -34,12 +35,21 @@ const files = readdirSync(sourceDir)
   .filter((name) => name.endsWith('.json'))
   .sort()
 const index = []
+const bezKarty = {}
 const courses = []
 
 for (const file of files) {
   const course = JSON.parse(readFileSync(join(sourceDir, file), 'utf8'))
 
   courses.push(course)
+
+  // Aplikace bez parů hřiště nenačte, takže v jejím rejstříku být nesmí. Po
+  // doplnění parů se v něm objeví pod stejným ID.
+  if (course.pars === undefined) {
+    const { id, name, club, country, lat, lon, holeCount, par, updatedAt } = course
+    ;(bezKarty[country] ??= []).push({ id, name, ...(club && club !== name ? { club } : {}), country, lat, lon, holeCount, par, updatedAt })
+    continue
+  }
 
   // Důvody chybějících údajů patří do chybi.json, scorekarta pro aplikaci je nenese.
   const { gaps, ...scorecard } = course
@@ -73,6 +83,13 @@ for (const file of files) {
 }
 
 writeFileSync(join(distDir, 'index.json'), JSON.stringify(index))
+mkdirSync(join(distDir, 'bez-karty'))
+for (const [country, list] of Object.entries(bezKarty)) {
+  writeFileSync(join(distDir, 'bez-karty', `${country}.json`), JSON.stringify(list))
+}
+// Které země soubor mají a kolik hřišť v něm je.
+const pocty = Object.fromEntries(Object.entries(bezKarty).map(([country, list]) => [country, list.length]))
+writeFileSync(join(distDir, 'bez-karty', 'index.json'), JSON.stringify(pocty))
 writeFileSync(
   join(distDir, 'meta.json'),
   JSON.stringify(
@@ -93,6 +110,7 @@ writeFileSync(join(distDir, '_headers'), 'https://*\n  Access-Control-Allow-Orig
 
 const bytes = JSON.stringify(index).length
 console.log(`hřišť:     ${index.length}`)
+console.log(`bez karty: ${Object.values(pocty).reduce((a, b) => a + b, 0)}`)
 console.log(`rejstřík:  ${(bytes / 1024).toFixed(1)} kB`)
 
 // Web až nakonec: data pro aplikaci jsou v tu chvíli hotová a na webu nezávisí.

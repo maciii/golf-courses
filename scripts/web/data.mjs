@@ -94,8 +94,9 @@ export function nacti(root) {
           course.region ??
           exceptions[course.id] ??
           (located && course.country ? najdiRegion(regions, course.country, course.lon, course.lat) : ''),
-        par: sum(course.pars),
-        verified: course.updatedAt?.slice(0, 10) ?? '',
+        par: course.pars ? sum(course.pars) : course.par,
+        // Bez parů nebylo co ověřit, datum by lhalo.
+        verified: (course.pars && course.updatedAt?.slice(0, 10)) ?? '',
         cards: cards.filter((card) => card.courses[course.id]),
         perks: perks.filter((perk) => perk.courses.includes(course.id)),
       }
