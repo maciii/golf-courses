@@ -7,33 +7,64 @@
   "lat": 29.60915,
   "lon": 76.97651,
   "holeCount": 18,
-  "par": 69,
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
   "tees": [
     {
-      "id": "course",
-      "name": "Course",
-      "par": 69,
-      "distance": 5034
+      "id": "championship",
+      "name": "Championship",
+      "par": 70,
+      "distance": 5325
     }
   ],
-  "source": "manual",
-  "attribution": "Adresář indických hřišť gradygolf.in (ověřeno tam 21. srpna 2026): https://gradygolf.in/where-to-play/madhuban-meadows-golf-course (ověřeno 2027-01-01); současný provoz se nepodařilo ověřit; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "strokeIndex": [
+    13,
+    1,
+    3,
+    17,
+    11,
+    15,
+    7,
+    5,
+    9,
+    4,
+    16,
+    14,
+    2,
+    12,
+    18,
+    10,
+    6,
+    8
+  ],
   "contact": {
     "phone": "+91 1842380116"
   },
+  "source": "manual",
+  "attribution": "Pary, stroke index a délky podle turnajové karty PGTI (Professional Golf Tour of India), turnaj od 20. 6. 2018: https://www.pgtofindia.com/tournament/335/course (ověřeno 2027-01-01); délky v yardech sečtené a převedené na metry; klub kartu po jamkách na webu nezveřejňuje; karta je z roku 2018, klub mohl hřiště mezitím upravit; adresář gradygolf.in uvádí par 69 a 5505 yardů; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-01T21:30:00.000Z"
 }
