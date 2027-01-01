@@ -24,85 +24,110 @@
     4,
     4
   ],
+  "strokeIndex": [
+    7,
+    5,
+    15,
+    3,
+    13,
+    11,
+    9,
+    17,
+    1,
+    6,
+    14,
+    10,
+    12,
+    16,
+    2,
+    18,
+    4,
+    8
+  ],
   "tees": [
     {
       "id": "white",
       "name": "White",
       "courseRating": 72,
-      "slopeRating": 130,
+      "slopeRating": 129,
       "par": 72,
+      "distance": 6015,
       "ratings": {
         "men": {
           "courseRating": 72,
-          "slopeRating": 130
+          "slopeRating": 129
         }
-      },
-      "distance": 6000
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70.9,
-      "slopeRating": 128,
+      "courseRating": 70.3,
+      "slopeRating": 126,
       "par": 72,
+      "distance": 5699,
       "ratings": {
         "men": {
-          "courseRating": 70.9,
-          "slopeRating": 128
+          "courseRating": 70.3,
+          "slopeRating": 126
         }
-      },
-      "distance": 5803
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 69.3,
-      "slopeRating": 128,
+      "courseRating": 68.9,
+      "slopeRating": 124,
       "par": 72,
+      "distance": 5463,
       "ratings": {
         "men": {
-          "courseRating": 69.3,
-          "slopeRating": 128
+          "courseRating": 68.9,
+          "slopeRating": 124
         },
         "women": {
-          "courseRating": 75.4,
-          "slopeRating": 129
+          "courseRating": 74.7,
+          "slopeRating": 128
         }
-      },
-      "distance": 5523
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 75.4,
-      "slopeRating": 129,
+      "courseRating": 72,
+      "slopeRating": 123,
       "par": 72,
+      "distance": 5017,
       "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 113,
+          "par": 70
+        },
         "women": {
-          "courseRating": 75.4,
-          "slopeRating": 129
+          "courseRating": 72,
+          "slopeRating": 123
         }
-      },
-      "distance": 5207
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "courseRating": 70.1,
-      "slopeRating": 124,
+      "courseRating": 69.6,
+      "slopeRating": 118,
       "par": 72,
+      "distance": 4659,
       "ratings": {
         "women": {
-          "courseRating": 70.1,
-          "slopeRating": 124
+          "courseRating": 69.6,
+          "slopeRating": 118
         }
-      },
-      "distance": 4736
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Podklad klubu: https://www.aachener-golfclub.de/platz/platzuebersicht.html; normy: https://www.aachener-golfclub.de/platz/personal-scorecard.html (overeno 2026-12-31); pary ze stranek jamek na webu klubu, celkove delky a normy ze stranky Persoenliche Scorekarte; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu s normami k 30. 4. 2026: https://www.aachener-golfclub.de/fileadmin/content/Dokumente/20260504_Scorekarte.pdf (overeno 2027-01-01); klub zalozen 1927, hriste 1928, architekt Harry S. Colt; juniorska norma 56,5/90 a 58,6/89 (par 57) neni zapsana; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "lat": 50.78264,
   "lon": 6.0249,
   "region": "Nordrhein-Westfalen",
@@ -110,11 +135,5 @@
     "web": "https://www.aachener-golfclub.de",
     "phone": "+49 24112501",
     "email": "info@aachener-golfclub.de"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
