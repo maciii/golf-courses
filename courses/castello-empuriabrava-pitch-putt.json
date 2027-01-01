@@ -5,31 +5,74 @@
   "country": "ES",
   "region": "Cataluña",
   "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    18,
+    12,
+    1,
+    6,
+    9,
+    3,
+    2,
+    7,
+    14,
+    11,
+    13,
+    15,
+    16,
+    5,
+    17,
+    8,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 54,
+      "distance": 1531
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 54,
+      "distance": 1191
+    }
+  ],
   "source": "manual",
-  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta klubu v PDF z https://golfcastello.com/ (ověřeno 2027-01-01); pary karta neuvádí, trojky plynou z pravidel pitch and putt; žlutá je trasa CAT, červená rozestavení EPPA se stroke indexem 13 2 18 3 1 7 14 15 16 8 17 11 12 5 6 9 10 4; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T14:00:00.000Z",
   "lat": 42.2494,
   "lon": 3.07155,
   "contact": {
     "web": "https://golfcastello.com/",
-    "phone": "+34 972 15 62 10"
+    "phone": "+34 972 15 62 10",
+    "email": "golfcastello@gmail.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
+      "reason": "not-published"
     }
   }
 }
