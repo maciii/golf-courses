@@ -107,7 +107,7 @@ function mapa(ctx) {
 <div class="active" id="aktivni"></div>
 </div>
 <noscript><p class="pad">${esc(t('js_off'))}</p></noscript>
-<div class="results" id="mista"><ul class="places">${countries.map((item) => radek(href(countryPath(item.code)), l.country(item.code), item.courses.length)).join('')}</ul></div>
+<details class="results" id="mista"><summary>${esc(l.count('n_countries', countries.filter((item) => item.code).length))}</summary><ul class="places">${countries.map((item) => radek(href(countryPath(item.code)), l.country(item.code), item.courses.length)).join('')}</ul></details>
 <div class="results" id="vysledky" hidden>
 <ul class="places" id="nalezena"></ul>
 <div class="sort"><span id="bezpolohy"></span><label>${esc(t('sort'))} <select id="razeni"><option value="name">${esc(t('sort_name'))}</option><option value="new">${esc(t('sort_new'))}</option>${ctx.config.ucet ? `<option value="rating">${esc(t('sort_rating'))}</option>` : ''}</select></label></div>
