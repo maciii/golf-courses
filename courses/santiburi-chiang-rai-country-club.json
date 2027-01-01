@@ -7,14 +7,62 @@
   "holeCount": 18,
   "lat": 19.84394,
   "lon": 99.89809,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/santiburi-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/4279305; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "http://www.santiburi.com/chiangrai/",
     "phone": "+66 53 662 821",
     "email": "cr_golfreservation@santiburi.com"
   },
+  "par": 72,
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6370
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.9,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5793,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.5,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5318,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.7,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4667,
+      "ratings": {
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
@@ -26,8 +74,11 @@
     },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
+      "reason": "not-published",
+      "note": "svaz má u části odpališť jen odhad"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/santiburi-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/4279305; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/santiburi-chiang-rai-country-club; overeno 2027-01-01",
+  "updatedAt": "2027-01-01T22:30:00.000Z"
 }
