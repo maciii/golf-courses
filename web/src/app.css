@@ -94,6 +94,7 @@ select{border-color:var(--edge);padding:0 10px;font-weight:600}select:disabled{c
 .light .name span{color:#3A3A3A;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fff}
 /* Logo podkladu nesmí text o původu dat překrýt. */
 .leaflet-bottom.leaflet-right{max-width:calc(100% - 136px)}
+.still canvas.leaflet-interactive{cursor:grab}
 .maplogo{display:block;margin:0 0 8px 12px!important}.maplogo img{display:block;height:32px}.maplogo b{font:500 18px/1 Roboto,Arial,sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 3px #000}
 
 /* textové stránky */

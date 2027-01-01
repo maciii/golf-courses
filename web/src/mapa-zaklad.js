@@ -71,7 +71,7 @@ export function zalozMapu(node, { onWhole, tools: position = 'topright' } = {}) 
   map.createPane('regions').style.zIndex = 300
   map.createPane('names').style.zIndex = 550
 
-  const state = { base: '', layer: null, land: null, listeners: [], logo: null, countries: new Map() }
+  const state = { base: '', layer: null, land: null, listeners: [], logo: null, countries: [] }
   const api = { map, countries: state.countries, colours: OWN, isOwn: () => state.base === 'own', onBase: (fn) => state.listeners.push(fn) }
 
   async function setBase(id) {
@@ -93,7 +93,7 @@ export function zalozMapu(node, { onWhole, tools: position = 'topright' } = {}) 
               const layer = L.polygon(outline(country.p, 100), {
                 pane: 'land', renderer, interactive: false, color: OWN.line, weight: 1.2, fillColor: OWN.land, fillOpacity: 1,
               })
-              state.countries.set(country.c, layer)
+              state.countries.push([country.c, layer])
               return layer
             }),
             { attribution: `${t('outlines')}: ${NATURAL}` },
