@@ -46,8 +46,13 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "white",
+      "name": "White",
+      "par": 72
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
       "courseRating": 71.0,
       "slopeRating": 127,
       "par": 72,
@@ -58,11 +63,21 @@
           "slopeRating": 127
         }
       }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/38449309 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/6620; stroke index: https://www.golfclubrheinmain.de/wp-content/uploads/2025/06/Vorgaben-Verteilung.pdf (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:51:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/38449309 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/6620; stroke index: https://www.golfclubrheinmain.de/wp-content/uploads/2025/06/Vorgaben-Verteilung.pdf (overeno 2026-12-31); barvy odpalist podle Hole19: https://www.hole19golf.com/courses/golfclub-rheinblick (overeno 2027-01-01), delky a normy odtud neprevzate; norma svazu prirazena k odpalisti Yellow podle delky; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 50.07747,
   "lon": 8.1627,
   "region": "Hessen",
@@ -70,5 +85,11 @@
     "web": "https://www.golfclubrheinmain.de",
     "phone": "+496111842416",
     "email": "info@golfclubrheinmain.de"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
   }
 }

@@ -46,6 +46,11 @@
   ],
   "tees": [
     {
+      "id": "white",
+      "name": "White",
+      "par": 72
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
       "courseRating": 71.8,
@@ -60,6 +65,11 @@
       }
     },
     {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72
+    },
+    {
       "id": "red",
       "name": "Red",
       "courseRating": 74,
@@ -72,21 +82,22 @@
           "slopeRating": 132
         }
       }
-    },
-    {
-      "id": "standard",
-      "name": "Standard",
-      "par": 72
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu s normami 2025: https://www.sennegolfclub.de/Spielbetrieb/scorecard (overeno 2027-01-01); odpaliste Standard je starsi udaj bez barvy, ponechane kvuli stalym ID; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu s normami 2025: https://www.sennegolfclub.de/Spielbetrieb/scorecard (overeno 2027-01-01); odpaliste Standard bez barvy zruseno, barvy blue, white podle Hole19: https://www.hole19golf.com/courses/senne-golfclub-gut-welschof (2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 51.89323,
   "lon": 8.69671,
   "region": "Nordrhein-Westfalen",
   "contact": {
     "web": "https://www.sennegolfclub.de/",
     "phone": "+49 5207920936"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
   }
 }

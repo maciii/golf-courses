@@ -46,15 +46,28 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "yellow",
+      "name": "Yellow",
       "par": 72,
-      "distance": 6411
+      "courseRating": 72.5,
+      "slopeRating": 124,
+      "distance": 6040,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-loewenhof.de/plaetze; normy klub na webu neuvadi (overeno 2026-12-31); nazvy odpalist klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-loewenhof.de/plaetze; klub normy na webu neuvadi (overeno 2026-12-31); nazvy odpalist klub neuvadi; barvy odpalist podle Hole19: https://www.hole19golf.com/courses/sommerfeld-golf-friedberg-golfpark-am-lowenhof-sud (overeno 2027-01-01), delky a normy odtud neprevzate; normy a delky z adresare svazu: https://api-v2.golf.de/v1.0/clubs/6637 (overeno 2027-01-01); pary na webu klubu se lisi od Hole19, plati web klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 50.32422,
   "lon": 8.70608,
   "region": "Hessen",

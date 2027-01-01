@@ -26,14 +26,38 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
+      "id": "white",
+      "name": "White",
+      "par": 72
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "courseRating": 72.6,
+      "slopeRating": 131,
+      "distance": 6091,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72
+    },
+    {
+      "id": "red",
+      "name": "Red",
       "par": 72
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/1326323 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; kombinace dvou devitek z 27 jamek A, B, C; stroke index, normy a delky chybi: na přečtených stránkách klubu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/relation/1326323 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; kombinace dvou devitek z 27 jamek A, B, C; stroke index chybi: na přečtených stránkách klubu nejsou; barvy odpalist podle Hole19: https://www.hole19golf.com/courses/golf-club-hetzenhof (overeno 2027-01-01), delky a normy odtud neprevzate; normy a delky z adresare svazu: https://api-v2.golf.de/v1.0/clubs/7712 (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 48.78021,
   "lon": 9.69068,
   "region": "Baden-Württemberg",

@@ -26,23 +26,24 @@
   ],
   "tees": [
     {
-      "id": "standard",
-      "name": "Standard",
-      "courseRating": 72.5,
-      "slopeRating": 136,
-      "par": 73,
-      "distance": 6107,
-      "ratings": {
-        "men": {
-          "courseRating": 72.5,
-          "slopeRating": 136
-        }
-      }
+      "id": "white",
+      "name": "White",
+      "par": 73
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 73
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24708211 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a ostatni odpaliste chybi: web klubu odmítl automatické čtení; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/2307 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T23:44:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/24708211 (overeno 2026-12-31); soucet paru souhlasi s udajem svazu; stroke index a normy ostatnich odpalist chybi: web klubu odmítl automatické čtení; norma a delka z adresare klubu Nemeckeho golfoveho svazu: https://api-v2.golf.de/v1.0/clubs/2307 (overeno 2026-12-31); barvy odpalist podle Hole19: https://www.hole19golf.com/courses/golfclub-gut-haseldorf (overeno 2027-01-01), delky a normy odtud neprevzate; norma svazu 72.5/136 (par 73, 6107 m) nejde jiste priradit k barve, proto neni u odpaliste; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T10:56:00.000Z",
   "lat": 53.66359,
   "lon": 9.63164,
   "region": "Schleswig-Holstein",
@@ -54,6 +55,10 @@
   "gaps": {
     "strokeIndex": {
       "checked": "2026-12-31",
+      "reason": "unreachable"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
       "reason": "unreachable"
     }
   }
