@@ -28,14 +28,22 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.6,
+      "slopeRating": 136,
       "par": 72,
       "distance": 6210,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 136
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek z OpenStreetMap contributors (ODbL), neoverene u klubu, soucet 72 odpovida klubu; delka z webu klubu https://parmagolf.it/en/?p=1354, barva odpaliste neuvedena; overeno 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:30:00.000Z",
+  "attribution": "Pary jamek z OpenStreetMap contributors (ODbL), neoverene u klubu, soucet 72 odpovida klubu; delka z webu klubu https://parmagolf.it/en/?p=1354, barva odpaliste neuvedena; overeno 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (white) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 44.67769,
   "lon": 10.53428,
   "region": "Emilia-Romagna",
@@ -49,10 +57,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     }
