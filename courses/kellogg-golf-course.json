@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71.9,
-      "slopeRating": 129,
+      "courseRating": 72.1,
+      "slopeRating": 132,
       "par": 72,
       "distance": 6195,
       "ratings": {
         "men": {
-          "courseRating": 71.9,
-          "slopeRating": 129,
+          "courseRating": 72.1,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 139,
           "par": 72
         }
       }
@@ -43,14 +48,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.2,
-      "slopeRating": 125,
+      "courseRating": 70.4,
+      "slopeRating": 128,
       "par": 72,
       "distance": 5851,
       "ratings": {
         "men": {
-          "courseRating": 70.2,
-          "slopeRating": 125,
+          "courseRating": 70.4,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 135,
           "par": 72
         }
       }
@@ -58,14 +68,42 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 66.2,
+      "slopeRating": 118,
       "par": 72,
-      "distance": 5004
+      "distance": 5004,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 65.5,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4855
+      "distance": 4855,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -91,8 +129,8 @@
   "lat": 40.781859,
   "lon": -89.645518,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 03aec5d3-5c81-4fe1-ac53-0605ee7b6209, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 03aec5d3-5c81-4fe1-ac53-0605ee7b6209, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.ppdgolf.org/kellogg/",
     "phone": "+1 309 691 0293"

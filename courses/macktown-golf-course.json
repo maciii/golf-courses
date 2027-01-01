@@ -24,10 +24,81 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.6,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 5263,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 116,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "arrow",
+      "name": "Arrow",
+      "courseRating": 67.5,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5181,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "feather",
+      "name": "Feather",
+      "courseRating": 64.9,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4668,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.4,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4668,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 117,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 42.446609,
   "lon": -89.087041,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/116786493, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/116786493, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01); normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

@@ -26,16 +26,64 @@
   ],
   "tees": [
     {
-      "id": "men",
-      "name": "Men",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 121,
       "par": 70,
-      "distance": 5359
+      "distance": 5677,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 121,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 128,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "men",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 5359,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 116,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 123,
+          "par": 70
+        }
+      }
     },
     {
       "id": "women",
-      "name": "Women",
+      "name": "Red",
+      "courseRating": 64.7,
+      "slopeRating": 105,
       "par": 70,
-      "distance": 4659
+      "distance": 4659,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 105,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 114,
+          "par": 70
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -61,13 +109,6 @@
   "lat": 21.279961,
   "lon": -157.820101,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c5ceb489-f2b2-4a3c-be79-508bda1a0311, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T17:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  }
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c5ceb489-f2b2-4a3c-be79-508bda1a0311, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 08-Oct-2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

@@ -28,29 +28,29 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.1,
+      "courseRating": 72.8,
       "slopeRating": 137,
       "par": 71,
       "distance": 6167,
       "ratings": {
         "men": {
-          "courseRating": 73.1,
+          "courseRating": 72.8,
           "slopeRating": 137,
           "par": 71
         }
       }
     },
     {
-      "id": "combo",
-      "name": "Combo",
-      "courseRating": 72.3,
-      "slopeRating": 136,
+      "id": "blue-white-combo",
+      "name": "Blue/White Combo",
+      "courseRating": 72.1,
+      "slopeRating": 135,
       "par": 71,
-      "distance": 5975,
+      "distance": 6036,
       "ratings": {
         "men": {
-          "courseRating": 72.3,
-          "slopeRating": 136,
+          "courseRating": 72.1,
+          "slopeRating": 135,
           "par": 71
         }
       }
@@ -58,14 +58,34 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71,
+      "courseRating": 70.8,
       "slopeRating": 133,
       "par": 71,
       "distance": 5763,
       "ratings": {
         "men": {
-          "courseRating": 71,
+          "courseRating": 70.8,
           "slopeRating": 133,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 139,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 69.4,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5489,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 130,
           "par": 71
         }
       }
@@ -73,14 +93,49 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 68.2,
+      "courseRating": 68.0,
       "slopeRating": 127,
       "par": 71,
       "distance": 5194,
       "ratings": {
         "men": {
-          "courseRating": 68.2,
+          "courseRating": 68.0,
           "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 70.0,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 4714,
+      "ratings": {
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold-red-combo",
+      "name": "Gold/Red Combo",
+      "courseRating": 65.5,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4695,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 121,
           "par": 71
         }
       }
@@ -88,12 +143,19 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 64.0,
+      "slopeRating": 120,
       "par": 71,
-      "distance": 4354,
+      "distance": 4398,
       "ratings": {
         "men": {
-          "courseRating": 64.3,
-          "slopeRating": 119,
+          "courseRating": 64.0,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 122,
           "par": 71
         }
       }
@@ -122,8 +184,8 @@
   "lat": 40.093477,
   "lon": -75.269849,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6e82aaf6-9437-446a-91b5-42a81cbd069b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6e82aaf6-9437-446a-91b5-42a81cbd069b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=40, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.greenvalleycc.org"
   }

@@ -26,52 +26,94 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.3,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6448,
+      "ratings": {
+        "men": {
+          "courseRating": 75.3,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 74.4,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6265,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.4,
-      "slopeRating": 136,
+      "courseRating": 72.9,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6243,
+      "distance": 5973,
       "ratings": {
         "men": {
-          "courseRating": 73.4,
-          "slopeRating": 136,
+          "courseRating": 72.9,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 143,
           "par": 72
         }
       }
-    },
-    {
-      "id": "member",
-      "name": "Member",
-      "courseRating": 72.4,
-      "slopeRating": 134,
-      "par": 72,
-      "distance": 6046,
-      "ratings": {
-        "men": {
-          "courseRating": 72.4,
-          "slopeRating": 134,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "par": 72,
-      "distance": 5917
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 70.8,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5522
+      "distance": 5541,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "gold",
-      "name": "Gold",
+      "id": "maroon",
+      "name": "Maroon",
+      "courseRating": 67.1,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 5056
+      "distance": 4796,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -97,8 +139,8 @@
   "lat": 42.065439,
   "lon": -87.737942,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9ad0eb12-e2f9-4645-908a-59db2f0f7bbb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9ad0eb12-e2f9-4645-908a-59db2f0f7bbb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.westmorelandcc.org/",
     "phone": "+1 847 251 4600"

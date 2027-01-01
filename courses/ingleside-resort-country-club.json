@@ -26,16 +26,21 @@
   ],
   "tees": [
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 70.2,
-      "slopeRating": 123,
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.4,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5857,
+      "distance": 5784,
       "ratings": {
         "men": {
-          "courseRating": 70.2,
-          "slopeRating": 123,
+          "courseRating": 70.4,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -43,14 +48,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.8,
-      "slopeRating": 120,
+      "courseRating": 69.1,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 5587,
+      "distance": 5493,
       "ratings": {
         "men": {
-          "courseRating": 68.8,
-          "slopeRating": 120,
+          "courseRating": 69.1,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.4,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 4756,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 115,
           "par": 72
         }
       }
@@ -58,14 +88,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.4,
-      "slopeRating": 114,
+      "courseRating": 62.4,
+      "slopeRating": 101,
       "par": 72,
-      "distance": 4867,
+      "distance": 3982,
       "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 101,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.4,
-          "slopeRating": 114,
+          "courseRating": 65.2,
+          "slopeRating": 106,
           "par": 72
         }
       }
@@ -94,8 +129,8 @@
   "lat": 38.186794,
   "lon": -79.033896,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8992bbbc-a3f0-4cde-aa29-4eb5b3408e32, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8992bbbc-a3f0-4cde-aa29-4eb5b3408e32, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11862 (norma platná od January 1, 2026), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.inglesideresort.net"
   }

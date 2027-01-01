@@ -18,40 +18,101 @@
   "tees": [
     {
       "id": "black",
-      "name": "Black",
-      "par": 35,
-      "distance": 2479
+      "name": "Black/Black",
+      "courseRating": 67.2,
+      "slopeRating": 117,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4958,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 117,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "blue",
-      "name": "Blue",
-      "par": 35,
-      "distance": 2335
+      "name": "Blue/Blue",
+      "courseRating": 66.0,
+      "slopeRating": 112,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4671,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 112,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
-      "name": "White",
-      "par": 35,
-      "distance": 2194
+      "name": "White/White",
+      "courseRating": 64.2,
+      "slopeRating": 110,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4387,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 110,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "gold",
-      "name": "Gold",
-      "par": 35,
-      "distance": 1953
+      "name": "Gold/Gold",
+      "courseRating": 62.4,
+      "slopeRating": 104,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 3906,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 104,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 65.0,
+          "slopeRating": 115,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "red",
-      "name": "Red",
-      "par": 35,
-      "distance": 1693
+      "name": "Red/Red",
+      "courseRating": 62.8,
+      "slopeRating": 108,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 3387,
+      "ratings": {
+        "women": {
+          "courseRating": 62.8,
+          "slopeRating": 108,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "lat": 37.223779,
   "lon": -80.397486,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2418a22b-2f34-40bf-8cbe-f33c7ee0cdd6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2418a22b-2f34-40bf-8cbe-f33c7ee0cdd6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/12043 (norma platná od April 11, 2018), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.golfthehill.com"
   },
@@ -60,11 +121,6 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
     }
   }
 }

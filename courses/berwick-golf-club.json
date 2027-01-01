@@ -26,16 +26,41 @@
   ],
   "tees": [
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 71.3,
-      "slopeRating": 129,
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.4,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 5915,
+      "distance": 5962,
       "ratings": {
         "men": {
-          "courseRating": 71.3,
-          "slopeRating": 129,
+          "courseRating": 71.4,
+          "slopeRating": 134,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 138,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5846,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 137,
           "par": 71
         }
       }
@@ -43,14 +68,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.6,
-      "slopeRating": 124,
+      "courseRating": 70.1,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5668,
+      "distance": 5684,
       "ratings": {
         "men": {
-          "courseRating": 69.6,
-          "slopeRating": 124,
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.4,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5060,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 127,
           "par": 71
         }
       }
@@ -58,14 +108,19 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 64.7,
-      "slopeRating": 111,
+      "courseRating": 64.4,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4680,
+      "distance": 4657,
       "ratings": {
         "men": {
-          "courseRating": 64.7,
-          "slopeRating": 111,
+          "courseRating": 64.4,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 121,
           "par": 71
         }
       }
@@ -73,14 +128,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 69.4,
+      "courseRating": 63.0,
       "slopeRating": 118,
       "par": 71,
-      "distance": 4534,
+      "distance": 4366,
       "ratings": {
-        "women": {
-          "courseRating": 69.4,
+        "men": {
+          "courseRating": 63.0,
           "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 115,
           "par": 71
         }
       }
@@ -109,8 +169,8 @@
   "lat": 41.06554,
   "lon": -76.262596,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 63de4eb1-000b-4941-845e-bd8dd187e7e2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 63de4eb1-000b-4941-845e-bd8dd187e7e2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=14, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://berwickgolfclub.com",
     "phone": "+1 570 752 6691"

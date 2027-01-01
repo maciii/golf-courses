@@ -19,26 +19,93 @@
     {
       "id": "back",
       "name": "Back",
-      "par": 36,
-      "distance": 3222
+      "courseRating": 75.5,
+      "slopeRating": 148,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 6399,
+      "ratings": {
+        "men": {
+          "courseRating": 75.5,
+          "slopeRating": 148,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "member",
       "name": "Member",
-      "par": 36,
-      "distance": 3012
+      "courseRating": 73.7,
+      "slopeRating": 143,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5999,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 143,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 153,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "par": 36,
-      "distance": 2894
+      "courseRating": 70.3,
+      "slopeRating": 139,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5372,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 139,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "forward-front",
+      "name": "Forward / Front",
+      "courseRating": 68.2,
+      "slopeRating": 134,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4955,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 134,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "forward",
       "name": "Forward",
-      "par": 36,
-      "distance": 2260
+      "courseRating": 64.6,
+      "slopeRating": 125,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4228,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 125,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -55,13 +122,6 @@
   "lat": 41.815857,
   "lon": -86.713598,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a25e0aaf-36e8-4997-8c81-88874171d0f5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  }
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a25e0aaf-36e8-4997-8c81-88874171d0f5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

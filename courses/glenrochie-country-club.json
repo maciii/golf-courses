@@ -28,14 +28,14 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.5,
-      "slopeRating": 138,
+      "courseRating": 73.2,
+      "slopeRating": 132,
       "par": 72,
       "distance": 6268,
       "ratings": {
         "men": {
-          "courseRating": 73.5,
-          "slopeRating": 138,
+          "courseRating": 73.2,
+          "slopeRating": 132,
           "par": 72
         }
       }
@@ -43,13 +43,38 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.9,
-      "slopeRating": 131,
+      "courseRating": 70.7,
+      "slopeRating": 127,
       "par": 72,
       "distance": 5754,
       "ratings": {
         "men": {
-          "courseRating": 70.9,
+          "courseRating": 70.7,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "courseRating": 68.8,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5435,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.1,
           "slopeRating": 131,
           "par": 72
         }
@@ -58,14 +83,62 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 67.8,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5188
+      "distance": 5188,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
     },
     {
       "id": "ladies",
-      "name": "Ladies",
+      "name": "Red",
+      "courseRating": 64.8,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4626
+      "distance": 4626,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 61.2,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 3802,
+      "ratings": {
+        "men": {
+          "courseRating": 61.2,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.3,
+          "slopeRating": 107,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -91,8 +164,8 @@
   "lat": 36.695721,
   "lon": -81.954961,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 569d6d6b-ddb3-4244-85bf-b1b37a3884dc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 569d6d6b-ddb3-4244-85bf-b1b37a3884dc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11823 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.glenrochiecountryclub.com"
   }

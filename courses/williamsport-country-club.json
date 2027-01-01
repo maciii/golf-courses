@@ -26,16 +26,41 @@
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
-      "courseRating": 71.9,
-      "slopeRating": 131,
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 132,
       "par": 71,
-      "distance": 5934,
+      "distance": 6046,
       "ratings": {
         "men": {
-          "courseRating": 71.9,
-          "slopeRating": 131,
+          "courseRating": 72.3,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 79.0,
+          "slopeRating": 140,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.9,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5766,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 130,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 137,
           "par": 71
         }
       }
@@ -43,14 +68,79 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.1,
-      "slopeRating": 127,
+      "courseRating": 70.5,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5678,
+      "distance": 5688,
       "ratings": {
         "men": {
-          "courseRating": 70.1,
+          "courseRating": 70.5,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 68.7,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5379,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
           "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.9,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5048,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 123,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 66.0,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4860,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 125,
           "par": 71
         }
       }
@@ -58,15 +148,60 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.1,
-      "slopeRating": 121,
-      "par": 73,
-      "distance": 5009,
+      "courseRating": 64.9,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4647,
       "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 119,
+          "par": 71
+        },
         "women": {
-          "courseRating": 71.1,
-          "slopeRating": 121,
-          "par": 73
+          "courseRating": 70.4,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red-green",
+      "name": "Red/Green",
+      "courseRating": 63.1,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4249,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 62.0,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4019,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 115,
+          "par": 71
         }
       }
     }
@@ -74,8 +209,8 @@
   "lat": 41.252132,
   "lon": -76.947445,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste bd6e8191-e1e2-4ead-82ff-19eb3c056a23, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste bd6e8191-e1e2-4ead-82ff-19eb3c056a23, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=315, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://wcc1909.com",
     "phone": "+1 570 323 3709"

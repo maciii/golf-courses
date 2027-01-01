@@ -24,12 +24,128 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.2,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 6080,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black-white",
+      "name": "Black/White",
+      "courseRating": 72.3,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5896,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 133,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.6,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5769,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 131,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 69.2,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5341,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.0,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5149,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.7,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4503,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 42.305073,
   "lon": -89.071034,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/70462489, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/70462489, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01); normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.rockfordcc.com/"
   }

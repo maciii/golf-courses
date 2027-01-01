@@ -26,45 +26,97 @@
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
-      "courseRating": 70.8,
-      "slopeRating": 124,
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6000,
+      "distance": 5976,
       "ratings": {
         "men": {
-          "courseRating": 70.8,
-          "slopeRating": 124,
+          "courseRating": 72.1,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 71.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5869,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 130,
           "par": 72
         }
       }
     },
     {
       "id": "middle",
-      "name": "Middle",
-      "courseRating": 69.8,
-      "slopeRating": 121,
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5666,
+      "distance": 5654,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
-          "slopeRating": 121,
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 131,
           "par": 72
         }
       }
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "par": 73,
-      "distance": 4936,
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 67.8,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5116,
       "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 121,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.3,
+          "courseRating": 72.6,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.1,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4774,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
           "slopeRating": 117,
-          "par": 73
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 120,
+          "par": 72
         }
       }
     }
@@ -92,8 +144,8 @@
   "lat": 42.270326,
   "lon": -88.244463,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4ab777c2-d235-420c-847a-9274aed1cdf8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4ab777c2-d235-420c-847a-9274aed1cdf8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.prairieisle.com/",
     "phone": "+1 815 356 0202"

@@ -19,14 +19,48 @@
     {
       "id": "white",
       "name": "White",
-      "par": 34,
-      "distance": 2102
+      "courseRating": 62.1,
+      "slopeRating": 97,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 4228,
+      "ratings": {
+        "men": {
+          "courseRating": 62.1,
+          "slopeRating": 97,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 106,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 34,
-      "distance": 1768
+      "courseRating": 58.8,
+      "slopeRating": 89,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 3513,
+      "ratings": {
+        "men": {
+          "courseRating": 58.8,
+          "slopeRating": 89,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 62.5,
+          "slopeRating": 97,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -43,17 +77,10 @@
   "lat": 39.792291,
   "lon": -89.683914,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 84d8760b-2fa9-4338-b2d2-6d1a61461903, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 84d8760b-2fa9-4338-b2d2-6d1a61461903, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.springfieldparkdistrictgolf.org/pasfield_golf_course/",
     "phone": "+1 217 698 6049"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

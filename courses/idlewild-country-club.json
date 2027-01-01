@@ -28,13 +28,58 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 72.4,
-      "slopeRating": 137,
+      "courseRating": 73.1,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 6161,
+      "distance": 6236,
       "ratings": {
         "men": {
-          "courseRating": 72.4,
+          "courseRating": 73.1,
+          "slopeRating": 141,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 145,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.5,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5928,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black-silver",
+      "name": "Black/Silver",
+      "courseRating": 69.6,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5596,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.7,
           "slopeRating": 137,
           "par": 72
         }
@@ -43,26 +88,89 @@
     {
       "id": "silver",
       "name": "Silver",
+      "courseRating": 68.4,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5261,
+      "distance": 5329,
       "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 130,
+          "par": 72
+        },
         "women": {
-          "courseRating": 73.7,
+          "courseRating": 74.1,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-silver-long",
+      "name": "White/Silver Long",
+      "courseRating": 67.3,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5107,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
           "slopeRating": 131,
           "par": 72
         }
       }
     },
     {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 70.9,
-      "slopeRating": 133,
+      "id": "white-sliver-short",
+      "name": "White/Sliver Short",
+      "courseRating": 66.1,
+      "slopeRating": 124,
       "par": 72,
+      "distance": 4874,
       "ratings": {
         "men": {
-          "courseRating": 70.9,
-          "slopeRating": 133,
+          "courseRating": 66.1,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-silver-short",
+      "name": "White/Silver Short",
+      "courseRating": 71.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 4874,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.0,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4662,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 125,
           "par": 72
         }
       }
@@ -91,8 +199,8 @@
   "lat": 41.542456,
   "lon": -87.660009,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f327e314-caef-4d20-8285-07e6fa0c9903, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f327e314-caef-4d20-8285-07e6fa0c9903, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.idlewildcountryclub.com/"
   }

@@ -29,13 +29,13 @@
       "id": "gold",
       "name": "Gold",
       "courseRating": 74.3,
-      "slopeRating": 139,
+      "slopeRating": 142,
       "par": 72,
       "distance": 6496,
       "ratings": {
         "men": {
           "courseRating": 74.3,
-          "slopeRating": 139,
+          "slopeRating": 142,
           "par": 72
         }
       }
@@ -44,13 +44,13 @@
       "id": "blue",
       "name": "Blue",
       "courseRating": 72.8,
-      "slopeRating": 135,
+      "slopeRating": 138,
       "par": 72,
       "distance": 6197,
       "ratings": {
         "men": {
           "courseRating": 72.8,
-          "slopeRating": 135,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -59,13 +59,38 @@
       "id": "white",
       "name": "White",
       "courseRating": 71.4,
-      "slopeRating": 132,
+      "slopeRating": 135,
       "par": 72,
       "distance": 5925,
       "ratings": {
         "men": {
           "courseRating": 71.4,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-silver",
+      "name": "White/Silver",
+      "courseRating": 70.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5654,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
           "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -74,18 +99,48 @@
       "id": "silver",
       "name": "Silver",
       "courseRating": 68.6,
-      "slopeRating": 125,
+      "slopeRating": 129,
       "par": 72,
       "distance": 5375,
       "ratings": {
         "men": {
           "courseRating": 68.6,
-          "slopeRating": 125,
+          "slopeRating": 129,
           "par": 72
         },
         "women": {
           "courseRating": 74.2,
-          "slopeRating": 130,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver-green",
+      "name": "Silver / Green",
+      "courseRating": 65.9,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4868,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-silver",
+      "name": "Green/Silver",
+      "courseRating": 71.0,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 4854,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 127,
           "par": 72
         }
       }
@@ -93,12 +148,19 @@
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 64.4,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4509,
+      "distance": 4522,
       "ratings": {
-        "women": {
-          "courseRating": 68.9,
+        "men": {
+          "courseRating": 64.4,
           "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 123,
           "par": 72
         }
       }
@@ -127,8 +189,8 @@
   "lat": 41.660021,
   "lon": -88.153167,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0dc67377-4b5e-43ed-89bd-05f032e53436, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0dc67377-4b5e-43ed-89bd-05f032e53436, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.bolingbrookgolfclub.com/"
   }

@@ -26,22 +26,84 @@
   ],
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 6280
+      "distance": 6175,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 135,
+          "par": 73
+        }
+      }
     },
     {
-      "id": "middle",
-      "name": "Middle",
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.9,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5863
+      "distance": 5889,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 132,
+          "par": 73
+        }
+      }
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "par": 73,
-      "distance": 5189
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.1,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5001,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.6,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4909,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -67,17 +129,10 @@
   "lat": 21.315959,
   "lon": -157.937307,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0fdeb4bb-0526-4fa8-a8a0-8cdb634a3158, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0fdeb4bb-0526-4fa8-a8a0-8cdb634a3158, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 08-Jan-2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.greatlifehawaii.com/programs/9e969ce8-a173-425b-8af6-22bfb36903b1",
     "phone": "+1 808 449 2304"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

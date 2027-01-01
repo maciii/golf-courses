@@ -28,14 +28,14 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 72.5,
-      "slopeRating": 124,
+      "courseRating": 72.7,
+      "slopeRating": 128,
       "par": 72,
       "distance": 6340,
       "ratings": {
         "men": {
-          "courseRating": 72.5,
-          "slopeRating": 124,
+          "courseRating": 72.7,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -43,14 +43,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71.7,
-      "slopeRating": 122,
+      "courseRating": 71.9,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 6192,
+      "distance": 6177,
       "ratings": {
         "men": {
-          "courseRating": 71.7,
-          "slopeRating": 122,
+          "courseRating": 71.9,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 135,
           "par": 72
         }
       }
@@ -59,28 +64,38 @@
       "id": "white",
       "name": "White",
       "courseRating": 70.4,
-      "slopeRating": 119,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5934,
+      "distance": 5894,
       "ratings": {
         "men": {
           "courseRating": 70.4,
-          "slopeRating": 119,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 132,
           "par": 72
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 72.7,
-      "slopeRating": 122,
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.8,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 5350,
+      "distance": 5144,
       "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 113,
+          "par": 72
+        },
         "women": {
-          "courseRating": 72.7,
-          "slopeRating": 122,
+          "courseRating": 71.9,
+          "slopeRating": 123,
           "par": 72
         }
       }
@@ -109,8 +124,8 @@
   "lat": 42.073187,
   "lon": -88.085258,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3af6540f-03a2-43b1-b438-7e001b578cd9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3af6540f-03a2-43b1-b438-7e001b578cd9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://highlandwoods.forestpreservegolf.com/",
     "phone": "+1 847 359 5850"

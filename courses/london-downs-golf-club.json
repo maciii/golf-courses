@@ -28,14 +28,14 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.9,
-      "slopeRating": 140,
+      "courseRating": 74.0,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 6344,
+      "distance": 6414,
       "ratings": {
         "men": {
-          "courseRating": 73.9,
-          "slopeRating": 140,
+          "courseRating": 74.0,
+          "slopeRating": 139,
           "par": 72
         }
       }
@@ -44,13 +44,18 @@
       "id": "white",
       "name": "White",
       "courseRating": 71.1,
-      "slopeRating": 134,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5834,
+      "distance": 5839,
       "ratings": {
         "men": {
           "courseRating": 71.1,
-          "slopeRating": 134,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -58,19 +63,19 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 67.6,
-      "slopeRating": 126,
+      "courseRating": 67.8,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5166,
+      "distance": 5167,
       "ratings": {
         "men": {
-          "courseRating": 67.6,
-          "slopeRating": 126,
+          "courseRating": 67.8,
+          "slopeRating": 125,
           "par": 72
         },
         "women": {
-          "courseRating": 72.7,
-          "slopeRating": 129,
+          "courseRating": 72.5,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -78,14 +83,39 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.8,
-      "slopeRating": 121,
+      "courseRating": 64.5,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4540,
+      "distance": 4530,
       "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 115,
+          "par": 72
+        },
         "women": {
-          "courseRating": 68.8,
-          "slopeRating": 121,
+          "courseRating": 68.6,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "executive",
+      "name": "Executive",
+      "courseRating": 59.9,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 3292,
+      "ratings": {
+        "men": {
+          "courseRating": 59.9,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 61.1,
+          "slopeRating": 106,
           "par": 72
         }
       }
@@ -114,8 +144,8 @@
   "lat": 37.295209,
   "lon": -79.307729,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e8ebc6ba-0be1-4f3b-849d-6e419c51307b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e8ebc6ba-0be1-4f3b-849d-6e419c51307b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11893 (norma platná od January 1, 2018), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://londondowns.com",
     "phone": "+1 434 525 4653"

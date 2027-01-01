@@ -17,10 +17,61 @@
   ],
   "tees": [
     {
+      "id": "blue-white",
+      "name": "Blue / White",
+      "courseRating": 63.8,
+      "slopeRating": 115,
+      "par": 64,
+      "holeCount": 18,
+      "distance": 4365,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 115,
+          "par": 64,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "par": 66,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.7,
+      "slopeRating": 116,
+      "par": 66,
+      "holeCount": 18,
+      "distance": 4128,
+      "ratings": {
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 116,
+          "par": 66,
+          "holeCount": 18
+        }
+      }
+    },
+    {
       "id": "white",
-      "name": "White",
-      "par": 32,
-      "distance": 2057
+      "name": "Forward",
+      "courseRating": 62.6,
+      "slopeRating": 112,
+      "par": 64,
+      "holeCount": 18,
+      "distance": 4123,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 112,
+          "par": 64,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -37,17 +88,10 @@
   "lat": 40.468741,
   "lon": -88.974897,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 93be5fbe-7ea6-4234-a4da-deea19091621, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 93be5fbe-7ea6-4234-a4da-deea19091621, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://lakesideblm.com/",
     "phone": "+1 309 827 5402"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

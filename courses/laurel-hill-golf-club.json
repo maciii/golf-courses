@@ -26,16 +26,31 @@
   ],
   "tees": [
     {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 74.4,
+      "slopeRating": 143,
+      "par": 71,
+      "distance": 6494,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 143,
+          "par": 71
+        }
+      }
+    },
+    {
       "id": "black",
       "name": "Black",
-      "courseRating": 74.6,
-      "slopeRating": 145,
+      "courseRating": 74.0,
+      "slopeRating": 141,
       "par": 71,
       "distance": 6410,
       "ratings": {
         "men": {
-          "courseRating": 74.6,
-          "slopeRating": 145,
+          "courseRating": 74.0,
+          "slopeRating": 141,
           "par": 71
         }
       }
@@ -44,13 +59,13 @@
       "id": "blue",
       "name": "Blue",
       "courseRating": 72.8,
-      "slopeRating": 142,
+      "slopeRating": 139,
       "par": 71,
       "distance": 6154,
       "ratings": {
         "men": {
           "courseRating": 72.8,
-          "slopeRating": 142,
+          "slopeRating": 139,
           "par": 71
         }
       }
@@ -58,14 +73,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.4,
-      "slopeRating": 139,
+      "courseRating": 71.1,
+      "slopeRating": 133,
       "par": 71,
       "distance": 5839,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 139,
+          "courseRating": 71.1,
+          "slopeRating": 133,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 138,
           "par": 71
         }
       }
@@ -73,19 +93,39 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 70.1,
-      "slopeRating": 133,
+      "courseRating": 69.3,
+      "slopeRating": 128,
       "par": 71,
       "distance": 5506,
       "ratings": {
         "men": {
-          "courseRating": 70.1,
-          "slopeRating": 133,
+          "courseRating": 69.3,
+          "slopeRating": 128,
           "par": 71
         },
         "women": {
-          "courseRating": 75.7,
-          "slopeRating": 140,
+          "courseRating": 75.3,
+          "slopeRating": 134,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 67.7,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5197,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 131,
           "par": 71
         }
       }
@@ -93,19 +133,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.1,
-      "slopeRating": 129,
+      "courseRating": 64.9,
+      "slopeRating": 109,
       "par": 71,
       "distance": 4585,
       "ratings": {
         "men": {
-          "courseRating": 67.6,
-          "slopeRating": 118,
+          "courseRating": 64.9,
+          "slopeRating": 109,
           "par": 71
         },
         "women": {
-          "courseRating": 70.1,
-          "slopeRating": 129,
+          "courseRating": 69.6,
+          "slopeRating": 123,
           "par": 71
         }
       }
@@ -134,8 +174,8 @@
   "lat": 38.71573,
   "lon": -77.246485,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6b370520-fba4-4d1f-8d87-782a7c02821e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6b370520-fba4-4d1f-8d87-782a7c02821e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11889 (norma platná od May 20, 2024), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.fairfaxcounty.gov/parks/golf/laurel-hill",
     "phone": "+1 703 493 8849"

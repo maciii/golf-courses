@@ -26,8 +26,8 @@
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
+      "id": "tournament",
+      "name": "Tournament",
       "courseRating": 74.2,
       "slopeRating": 136,
       "par": 72,
@@ -41,8 +41,23 @@
       }
     },
     {
-      "id": "tournament",
-      "name": "Tournament",
+      "id": "championship-2",
+      "name": "Championship",
+      "courseRating": 81.4,
+      "slopeRating": 155,
+      "par": 77,
+      "distance": 6321,
+      "ratings": {
+        "women": {
+          "courseRating": 81.4,
+          "slopeRating": 155,
+          "par": 77
+        }
+      }
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
       "courseRating": 72.6,
       "slopeRating": 131,
       "par": 72,
@@ -56,16 +71,59 @@
       }
     },
     {
+      "id": "tournament-2",
+      "name": "Tournament",
+      "courseRating": 79.2,
+      "slopeRating": 148,
+      "par": 72,
+      "distance": 6016,
+      "ratings": {
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 148,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "middle",
       "name": "Middle",
+      "courseRating": 69.8,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5539
+      "distance": 5539,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
     },
     {
       "id": "forward",
       "name": "Forward",
+      "courseRating": 66.5,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4853
+      "distance": 4853,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -91,8 +149,8 @@
   "lat": 19.941237,
   "lon": -155.866051,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a34382cf-7e0c-4cc4-868e-3ed8c8d8e2cf, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a34382cf-7e0c-4cc4-868e-3ed8c8d8e2cf, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 13-Jan-2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.maunalanigolf.com/"
   }

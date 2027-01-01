@@ -26,95 +26,127 @@
   ],
   "tees": [
     {
-      "id": "orange",
-      "name": "Orange",
-      "courseRating": 79.5,
-      "slopeRating": 147,
-      "par": 73,
-      "distance": 6204,
+      "id": "alison",
+      "name": "Alison",
+      "courseRating": 75.0,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6554,
+      "ratings": {
+        "men": {
+          "courseRating": 75.0,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "member",
+      "name": "Member",
+      "courseRating": 73.5,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6252,
       "ratings": {
         "men": {
           "courseRating": 73.5,
-          "slopeRating": 134,
+          "slopeRating": 135,
           "par": 72
-        },
-        "women": {
-          "courseRating": 79.5,
-          "slopeRating": 147,
-          "par": 73
         }
       }
     },
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 71.2,
-      "slopeRating": 128,
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.1,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5805,
+      "distance": 6005,
       "ratings": {
         "men": {
-          "courseRating": 71.2,
-          "slopeRating": 128,
+          "courseRating": 72.1,
+          "slopeRating": 133,
           "par": 72
-        },
-        "women": {
-          "courseRating": 77.1,
-          "slopeRating": 142,
-          "par": 73
         }
       }
     },
     {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 66.8,
-      "slopeRating": 117,
+      "id": "north-shore",
+      "name": "North Shore",
+      "courseRating": 72.0,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 4954,
+      "distance": 5958,
       "ratings": {
         "men": {
-          "courseRating": 66.8,
-          "slopeRating": 117,
-          "par": 72
-        },
-        "women": {
-          "courseRating": 72,
+          "courseRating": 72.0,
           "slopeRating": 131,
-          "par": 73
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 143,
+          "par": 72
         }
       }
     },
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 74.9,
-      "slopeRating": 137,
+      "courseRating": 70.9,
+      "slopeRating": 128,
       "par": 72,
+      "distance": 5737,
       "ratings": {
         "men": {
-          "courseRating": 74.9,
-          "slopeRating": 137,
+          "courseRating": 70.9,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 140,
           "par": 72
         }
       }
     },
     {
-      "id": "white",
-      "name": "White",
-      "courseRating": 68.7,
-      "slopeRating": 121,
+      "id": "black-green",
+      "name": "Black/Green",
+      "courseRating": 68.4,
+      "slopeRating": 122,
       "par": 72,
+      "distance": 5231,
       "ratings": {
         "men": {
-          "courseRating": 68.7,
-          "slopeRating": 121,
+          "courseRating": 68.4,
+          "slopeRating": 122,
           "par": 72
         },
         "women": {
-          "courseRating": 74,
-          "slopeRating": 135,
-          "par": 73
+          "courseRating": 73.9,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.9,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4930,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 130,
+          "par": 72
         }
       }
     }
@@ -122,6 +154,6 @@
   "lat": 42.075452,
   "lon": -87.7884,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/24722150, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01); odpaliště OpenGolfAPI (https://opengolfapi.org, ODbL 1.0)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/24722150, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01); odpaliště OpenGolfAPI (https://opengolfapi.org, ODbL 1.0); normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

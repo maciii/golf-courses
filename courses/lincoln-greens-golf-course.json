@@ -28,27 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.7,
-      "slopeRating": 127,
+      "courseRating": 72.1,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 6281,
+      "distance": 6218,
       "ratings": {
         "men": {
-          "courseRating": 72.7,
-          "slopeRating": 127,
+          "courseRating": 72.1,
+          "slopeRating": 124,
           "par": 72
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "par": 72,
-      "distance": 4889,
-      "ratings": {
-        "men": {
-          "courseRating": 69.5,
-          "slopeRating": 118,
+        },
+        "women": {
+          "courseRating": 78.1,
+          "slopeRating": 135,
           "par": 72
         }
       }
@@ -56,13 +48,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.5,
-      "slopeRating": 124,
+      "courseRating": 70.1,
+      "slopeRating": 119,
       "par": 72,
+      "distance": 5828,
       "ratings": {
         "men": {
-          "courseRating": 71.5,
-          "slopeRating": 124,
+          "courseRating": 70.1,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-grey",
+      "name": "White/Grey",
+      "courseRating": 68.0,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5422,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 126,
           "par": 72
         }
       }
@@ -70,13 +88,39 @@
     {
       "id": "grey",
       "name": "Grey",
-      "courseRating": 67,
-      "slopeRating": 114,
+      "courseRating": 66.8,
+      "slopeRating": 111,
       "par": 72,
+      "distance": 5165,
       "ratings": {
         "men": {
-          "courseRating": 67,
-          "slopeRating": 114,
+          "courseRating": 66.8,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.7,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4941,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 119,
           "par": 72
         }
       }
@@ -105,8 +149,8 @@
   "lat": 39.747625,
   "lon": -89.592138,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8baf4af1-d25c-4aaa-ba2d-00e1f2537bae, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8baf4af1-d25c-4aaa-ba2d-00e1f2537bae, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.springfieldparkdistrictgolf.org/lincoln_greens_golf_course/",
     "phone": "+1 217 786 4111"

@@ -26,47 +26,122 @@
   ],
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
-      "courseRating": 70,
-      "slopeRating": 121,
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5843,
+      "distance": 5816,
       "ratings": {
         "men": {
-          "courseRating": 70,
-          "slopeRating": 121,
+          "courseRating": 71.2,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 138,
           "par": 71
         }
       }
     },
     {
-      "id": "middle",
-      "name": "Middle",
-      "courseRating": 68.2,
-      "slopeRating": 118,
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5431,
+      "distance": 5453,
       "ratings": {
         "men": {
-          "courseRating": 68.2,
-          "slopeRating": 118,
+          "courseRating": 69.3,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 133,
           "par": 71
         }
       }
     },
     {
-      "id": "ladies",
-      "name": "Ladies",
-      "courseRating": 66.7,
-      "slopeRating": 107,
-      "par": 72,
-      "distance": 4241,
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.9,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4996,
       "ratings": {
         "men": {
-          "courseRating": 66.7,
-          "slopeRating": 107,
-          "par": 72
+          "courseRating": 66.9,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.6,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4324,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.0,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4145,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 112,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 60.2,
+      "slopeRating": 103,
+      "par": 71,
+      "distance": 3392,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 103,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 62.0,
+          "slopeRating": 105,
+          "par": 71
         }
       }
     }
@@ -94,8 +169,8 @@
   "lat": 37.381499,
   "lon": -79.274467,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4cb57b2e-f793-4dbe-8797-38049d893aaf, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4cb57b2e-f793-4dbe-8797-38049d893aaf, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11776 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.colonialhillsgolf.com",
     "phone": "+1 434 525 3954"

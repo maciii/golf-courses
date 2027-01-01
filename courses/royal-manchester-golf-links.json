@@ -28,14 +28,29 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.7,
-      "slopeRating": 127,
+      "courseRating": 73.8,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 6366,
+      "distance": 6365,
       "ratings": {
         "men": {
-          "courseRating": 73.7,
-          "slopeRating": 127,
+          "courseRating": 73.8,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "hybrid-bl-wh",
+      "name": "Hybrid BL / WH",
+      "courseRating": 72.4,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6075,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 132,
           "par": 72
         }
       }
@@ -43,14 +58,14 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.6,
-      "slopeRating": 120,
+      "courseRating": 71.0,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5827,
+      "distance": 5799,
       "ratings": {
         "men": {
-          "courseRating": 70.6,
-          "slopeRating": 120,
+          "courseRating": 71.0,
+          "slopeRating": 129,
           "par": 72
         }
       }
@@ -58,14 +73,37 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 67.4,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5083
+      "distance": 5079,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     },
     {
       "id": "forward",
-      "name": "Forward",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4643
+      "distance": 4637,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -91,8 +129,8 @@
   "lat": 40.084336,
   "lon": -76.702185,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 325797c7-86e7-4d21-bfa7-398eec507ef6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 325797c7-86e7-4d21-bfa7-398eec507ef6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=1141, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://royalmanchestergolflinks.com/",
     "phone": "+1 717 268 0490"

@@ -6,8 +6,8 @@
   "lat": 36.861124,
   "lon": -75.999514,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://cavaliergyc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3532257, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://cavaliergyc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3532257, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11764 (norma platná od January 1, 2018), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://cavaliergyc.com/"
   },
@@ -17,25 +17,134 @@
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 69,
+  "holeCount": 18,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.7,
+      "slopeRating": 136,
+      "par": 69,
+      "distance": 5690,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 136,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "black-gold",
+      "name": "Black/Gold",
+      "courseRating": 70.6,
+      "slopeRating": 133,
+      "par": 69,
+      "distance": 5465,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 133,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.8,
+      "slopeRating": 131,
+      "par": 69,
+      "distance": 5317,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 131,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "gold-silver",
+      "name": "Gold/Silver",
+      "courseRating": 68.9,
+      "slopeRating": 129,
+      "par": 69,
+      "distance": 5154,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 129,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 68.0,
+      "slopeRating": 127,
+      "par": 69,
+      "distance": 4947,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 127,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "silver-copper",
+      "name": "Silver/Copper",
+      "courseRating": 67.1,
+      "slopeRating": 124,
+      "par": 69,
+      "distance": 4785,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 124,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "courseRating": 66.0,
+      "slopeRating": 121,
+      "par": 69,
+      "distance": 4542,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 121,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "copper-emerald",
+      "name": "Copper/Emerald",
+      "courseRating": 63.6,
+      "slopeRating": 115,
+      "par": 69,
+      "distance": 4022,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 115,
+          "par": 69
+        }
+      }
+    }
+  ]
 }

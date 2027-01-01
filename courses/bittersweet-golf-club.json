@@ -27,30 +27,60 @@
   "tees": [
     {
       "id": "black",
-      "name": "Black",
+      "name": "Gold",
       "courseRating": 73.3,
-      "slopeRating": 135,
+      "slopeRating": 137,
       "par": 72,
       "distance": 6173,
       "ratings": {
         "men": {
           "courseRating": 73.3,
-          "slopeRating": 135,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.5,
+          "slopeRating": 143,
           "par": 72
         }
       }
     },
     {
       "id": "blue",
-      "name": "Blue",
+      "name": "Green",
       "courseRating": 71.4,
-      "slopeRating": 131,
+      "slopeRating": 133,
       "par": 72,
       "distance": 5802,
       "ratings": {
         "men": {
           "courseRating": 71.4,
-          "slopeRating": 131,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-white",
+      "name": "Green/White",
+      "courseRating": 69.7,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5425,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 133,
           "par": 72
         }
       }
@@ -58,34 +88,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 67.8,
-      "slopeRating": 122,
+      "courseRating": 68.0,
+      "slopeRating": 120,
       "par": 72,
       "distance": 5083,
       "ratings": {
         "men": {
-          "courseRating": 67.8,
-          "slopeRating": 122,
+          "courseRating": 68.0,
+          "slopeRating": 120,
           "par": 72
         },
         "women": {
-          "courseRating": 72.8,
-          "slopeRating": 128,
+          "courseRating": 73.0,
+          "slopeRating": 129,
           "par": 72
         }
       }
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 70,
-      "slopeRating": 121,
+      "name": "Orange",
+      "courseRating": 65.2,
+      "slopeRating": 113,
       "par": 72,
       "distance": 4528,
       "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 113,
+          "par": 72
+        },
         "women": {
-          "courseRating": 70,
-          "slopeRating": 121,
+          "courseRating": 69.8,
+          "slopeRating": 122,
           "par": 72
         }
       }
@@ -114,8 +149,8 @@
   "lat": 42.372283,
   "lon": -87.982441,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 665121da-1d03-44c3-95f5-70d8337f446e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 665121da-1d03-44c3-95f5-70d8337f446e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.bittersweetgolf.com/",
     "phone": "+1 847 855 9031"

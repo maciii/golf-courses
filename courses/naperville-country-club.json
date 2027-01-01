@@ -28,14 +28,19 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 72.8,
-      "slopeRating": 142,
+      "courseRating": 73.0,
+      "slopeRating": 143,
       "par": 72,
       "distance": 6208,
       "ratings": {
         "men": {
-          "courseRating": 72.8,
-          "slopeRating": 142,
+          "courseRating": 73.0,
+          "slopeRating": 143,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.8,
+          "slopeRating": 149,
           "par": 72
         }
       }
@@ -43,14 +48,14 @@
     {
       "id": "combo-a",
       "name": "Combo A",
-      "courseRating": 71.7,
-      "slopeRating": 139,
+      "courseRating": 72.2,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 5978,
+      "distance": 5997,
       "ratings": {
         "men": {
-          "courseRating": 71.7,
-          "slopeRating": 139,
+          "courseRating": 72.2,
+          "slopeRating": 141,
           "par": 72
         }
       }
@@ -58,14 +63,34 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71,
-      "slopeRating": 138,
+      "courseRating": 71.3,
+      "slopeRating": 139,
       "par": 72,
       "distance": 5845,
       "ratings": {
         "men": {
-          "courseRating": 71,
-          "slopeRating": 138,
+          "courseRating": 71.3,
+          "slopeRating": 139,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 70.2,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5667,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 136,
           "par": 72
         }
       }
@@ -73,14 +98,19 @@
     {
       "id": "combo-b",
       "name": "Combo B",
-      "courseRating": 69.4,
-      "slopeRating": 134,
+      "courseRating": 69.8,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5517,
+      "distance": 5503,
       "ratings": {
         "men": {
-          "courseRating": 69.4,
-          "slopeRating": 134,
+          "courseRating": 69.8,
+          "slopeRating": 136,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 140,
           "par": 72
         }
       }
@@ -88,34 +118,19 @@
     {
       "id": "silver",
       "name": "Silver",
-      "courseRating": 69,
-      "slopeRating": 133,
+      "courseRating": 69.2,
+      "slopeRating": 134,
       "par": 72,
       "distance": 5432,
       "ratings": {
         "men": {
-          "courseRating": 69,
-          "slopeRating": 133,
+          "courseRating": 69.2,
+          "slopeRating": 134,
           "par": 72
         },
         "women": {
           "courseRating": 74.9,
-          "slopeRating": 137,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 71,
-      "slopeRating": 129,
-      "par": 72,
-      "distance": 4805,
-      "ratings": {
-        "women": {
-          "courseRating": 71,
-          "slopeRating": 129,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -123,11 +138,58 @@
     {
       "id": "combo-c",
       "name": "Combo C",
+      "courseRating": 67.4,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 4453,
+      "distance": 5063,
       "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 130,
+          "par": 72
+        },
         "women": {
-          "courseRating": 68.9,
+          "courseRating": 72.9,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4757,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "combo-d",
+      "name": "Combo D",
+      "courseRating": 64.1,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4405,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.8,
           "slopeRating": 125,
           "par": 72
         }
@@ -136,12 +198,19 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 62.5,
+      "slopeRating": 118,
       "par": 72,
       "distance": 4094,
       "ratings": {
+        "men": {
+          "courseRating": 62.5,
+          "slopeRating": 118,
+          "par": 72
+        },
         "women": {
-          "courseRating": 66.7,
-          "slopeRating": 120,
+          "courseRating": 66.8,
+          "slopeRating": 121,
           "par": 72
         }
       }
@@ -170,6 +239,6 @@
   "lat": 41.779379,
   "lon": -88.123975,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ea33659a-cb39-4f71-9998-5d4915165378, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ea33659a-cb39-4f71-9998-5d4915165378, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

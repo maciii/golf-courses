@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.6,
-      "slopeRating": 121,
+      "courseRating": 72.0,
+      "slopeRating": 130,
       "par": 72,
       "distance": 6168,
       "ratings": {
         "men": {
-          "courseRating": 72.6,
-          "slopeRating": 121,
+          "courseRating": 72.0,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 136,
           "par": 72
         }
       }
@@ -43,27 +48,62 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5652
+      "distance": 5652,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.2,
+      "slopeRating": 121,
       "par": 72,
       "distance": 5394,
       "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 121,
+          "par": 72
+        },
         "women": {
-          "courseRating": 73.6,
-          "slopeRating": 122,
+          "courseRating": 73.4,
+          "slopeRating": 126,
           "par": 72
         }
       }
     },
     {
       "id": "ladies",
-      "name": "Ladies",
+      "name": "Red",
+      "courseRating": 66.3,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 5018
+      "distance": 5018,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -89,8 +129,8 @@
   "lat": 39.41782,
   "lon": -88.355366,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6d88e004-5793-4ba0-8794-49eac845da3b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6d88e004-5793-4ba0-8794-49eac845da3b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://meadowviewgolf.com/",
     "phone": "+1 217 258 7888"

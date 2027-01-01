@@ -25,7 +25,73 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5936,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5583,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.9,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5293,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.3,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4960,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     8,
     16,
@@ -49,16 +115,9 @@
   "lat": 41.001685,
   "lon": -75.119472,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e71934f7-1e41-472c-b204-9157def0e9b8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e71934f7-1e41-472c-b204-9157def0e9b8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=202, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://shawneeinn.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Záznam v OpenGolfAPI už není dostupný"
-    }
   }
 }

@@ -28,14 +28,14 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.2,
-      "slopeRating": 132,
+      "courseRating": 72.9,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 6140,
+      "distance": 6174,
       "ratings": {
         "men": {
-          "courseRating": 73.2,
-          "slopeRating": 132,
+          "courseRating": 72.9,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -43,14 +43,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.7,
-      "slopeRating": 128,
+      "courseRating": 71.5,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5823,
+      "distance": 5875,
       "ratings": {
         "men": {
-          "courseRating": 71.7,
-          "slopeRating": 128,
+          "courseRating": 71.5,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -58,14 +63,34 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 68.5,
-      "slopeRating": 117,
+      "courseRating": 68.6,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5168,
+      "distance": 5221,
       "ratings": {
         "men": {
-          "courseRating": 68.5,
-          "slopeRating": 117,
+          "courseRating": 68.6,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.1,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4647,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 116,
           "par": 72
         }
       }
@@ -73,14 +98,29 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.2,
-      "slopeRating": 120,
+      "courseRating": 69.2,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 4725,
+      "distance": 4553,
       "ratings": {
         "women": {
-          "courseRating": 70.2,
-          "slopeRating": 120,
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 66.2,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4059,
+      "ratings": {
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 114,
           "par": 72
         }
       }
@@ -109,8 +149,8 @@
   "lat": 36.671131,
   "lon": -79.43288,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8b110485-9db7-48dc-bb3c-b6f5418724f6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8b110485-9db7-48dc-bb3c-b6f5418724f6, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11990 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.tuscaroracountryclub.net"
   }

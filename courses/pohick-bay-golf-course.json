@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73,
-      "slopeRating": 132,
+      "courseRating": 72.3,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5857,
+      "distance": 5939,
       "ratings": {
         "men": {
-          "courseRating": 73,
-          "slopeRating": 132,
+          "courseRating": 72.3,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 136,
           "par": 72
         }
       }
@@ -43,18 +48,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.7,
-      "slopeRating": 127,
+      "courseRating": 70.2,
+      "slopeRating": 129,
       "par": 72,
+      "distance": 5517,
       "ratings": {
         "men": {
-          "courseRating": 69.7,
-          "slopeRating": 127,
+          "courseRating": 70.2,
+          "slopeRating": 129,
           "par": 72
         },
         "women": {
-          "courseRating": 74.2,
-          "slopeRating": 131,
+          "courseRating": 76.1,
+          "slopeRating": 132,
           "par": 72
         }
       }
@@ -62,18 +68,39 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 65.7,
-      "slopeRating": 113,
+      "courseRating": 66.4,
+      "slopeRating": 114,
       "par": 72,
+      "distance": 4687,
       "ratings": {
         "men": {
-          "courseRating": 65.7,
-          "slopeRating": 113,
+          "courseRating": 66.4,
+          "slopeRating": 114,
           "par": 72
         },
         "women": {
-          "courseRating": 68.9,
-          "slopeRating": 121,
+          "courseRating": 71.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.2,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4188,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 118,
           "par": 72
         }
       }
@@ -102,8 +129,8 @@
   "lat": 38.68098,
   "lon": -77.19892,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ce096b70-0ec5-4ac3-bcbb-5953f9ab77ec, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ce096b70-0ec5-4ac3-bcbb-5953f9ab77ec, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11933 (norma platná od January 1, 2024), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.pohickbaygolf.com",
     "phone": "+1 703 352 5900"

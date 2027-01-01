@@ -26,16 +26,16 @@
   ],
   "tees": [
     {
-      "id": "edge",
-      "name": "Edge",
-      "courseRating": 73.8,
-      "slopeRating": 131,
+      "id": "burgundy",
+      "name": "Burgundy",
+      "courseRating": 74.5,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6371,
+      "distance": 6349,
       "ratings": {
         "men": {
-          "courseRating": 73.8,
-          "slopeRating": 131,
+          "courseRating": 74.5,
+          "slopeRating": 133,
           "par": 72
         }
       }
@@ -43,14 +43,14 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71,
-      "slopeRating": 127,
+      "courseRating": 72.1,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5890,
+      "distance": 5868,
       "ratings": {
         "men": {
-          "courseRating": 71,
-          "slopeRating": 127,
+          "courseRating": 72.1,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -58,34 +58,79 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.3,
-      "slopeRating": 119,
+      "courseRating": 69.6,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5406,
+      "distance": 5366,
       "ratings": {
         "men": {
-          "courseRating": 68.3,
-          "slopeRating": 119,
+          "courseRating": 69.6,
+          "slopeRating": 121,
           "par": 72
         },
         "women": {
-          "courseRating": 74.2,
-          "slopeRating": 128,
+          "courseRating": 74.1,
+          "slopeRating": 129,
           "par": 72
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 70.9,
-      "slopeRating": 121,
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.6,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 4926,
+      "distance": 4991,
       "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 117,
+          "par": 72
+        },
         "women": {
-          "courseRating": 70.9,
-          "slopeRating": 121,
+          "courseRating": 71.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.2,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4893,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-yellow",
+      "name": "Green/Yellow",
+      "courseRating": 65.0,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4525,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 118,
           "par": 72
         }
       }
@@ -93,12 +138,19 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 62.9,
+      "slopeRating": 105,
       "par": 72,
-      "distance": 3995,
+      "distance": 3982,
       "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 105,
+          "par": 72
+        },
         "women": {
-          "courseRating": 64.7,
-          "slopeRating": 109,
+          "courseRating": 65.3,
+          "slopeRating": 111,
           "par": 72
         }
       }
@@ -127,8 +179,8 @@
   "lat": 37.020594,
   "lon": -79.61849,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3169d7fa-64f5-4bf2-a22b-8062a3a52b04, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3169d7fa-64f5-4bf2-a22b-8062a3a52b04, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/12002 (norma platná od January 1, 2018), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.thewatersedgecc.com",
     "phone": "+1 540 576 1556"

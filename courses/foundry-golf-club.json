@@ -26,31 +26,81 @@
   ],
   "tees": [
     {
+      "id": "the-loop-blue",
+      "name": "The Loop - Blue",
+      "courseRating": 75.8,
+      "slopeRating": 151,
+      "par": 74,
+      "distance": 6686,
+      "ratings": {
+        "men": {
+          "courseRating": 75.8,
+          "slopeRating": 151,
+          "par": 74
+        }
+      }
+    },
+    {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 74.1,
-      "slopeRating": 137,
+      "courseRating": 74.5,
+      "slopeRating": 144,
       "par": 72,
       "distance": 6310,
       "ratings": {
         "men": {
-          "courseRating": 74.1,
-          "slopeRating": 137,
+          "courseRating": 74.5,
+          "slopeRating": 144,
           "par": 72
+        }
+      }
+    },
+    {
+      "id": "the-loop-green",
+      "name": "The Loop - Green",
+      "courseRating": 74.0,
+      "slopeRating": 141,
+      "par": 74,
+      "distance": 6256,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 141,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "the-loop-white",
+      "name": "The Loop - White",
+      "courseRating": 72.4,
+      "slopeRating": 139,
+      "par": 74,
+      "distance": 5916,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 139,
+          "par": 74
         }
       }
     },
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 72,
-      "slopeRating": 132,
+      "courseRating": 72.2,
+      "slopeRating": 137,
       "par": 72,
       "distance": 5884,
       "ratings": {
         "men": {
-          "courseRating": 72,
-          "slopeRating": 132,
+          "courseRating": 72.2,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 143,
           "par": 72
         }
       }
@@ -58,14 +108,89 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.4,
-      "slopeRating": 128,
+      "courseRating": 70.9,
+      "slopeRating": 135,
       "par": 72,
       "distance": 5574,
       "ratings": {
         "men": {
-          "courseRating": 70.4,
-          "slopeRating": 128,
+          "courseRating": 70.9,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "the-loop-black",
+      "name": "The Loop - Black",
+      "courseRating": 68.6,
+      "slopeRating": 127,
+      "par": 74,
+      "distance": 5137,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 127,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "white-black",
+      "name": "White/Black",
+      "courseRating": 68.5,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5027,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "the-loop-gold",
+      "name": "The Loop - Gold",
+      "courseRating": 73.2,
+      "slopeRating": 133,
+      "par": 74,
+      "distance": 4899,
+      "ratings": {
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 133,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 67.2,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4733,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 129,
           "par": 72
         }
       }
@@ -73,8 +198,22 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 65.5,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4456
+      "distance": 4456,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -100,8 +239,8 @@
   "lat": 37.592599,
   "lon": -77.830549,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 76b7b4f2-bf3f-42b1-9ecd-3111581ddf9e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 76b7b4f2-bf3f-42b1-9ecd-3111581ddf9e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11816 (norma platná od January 1, 2024), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.foundrygolfclub.com",
     "phone": "+1 804 598 9898"

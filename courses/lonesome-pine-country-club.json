@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70.1,
-      "slopeRating": 123,
+      "courseRating": 69.2,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5269,
+      "distance": 5345,
       "ratings": {
         "men": {
-          "courseRating": 70.1,
-          "slopeRating": 123,
+          "courseRating": 69.2,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 139,
           "par": 71
         }
       }
@@ -43,14 +48,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.2,
-      "slopeRating": 118,
+      "courseRating": 67.1,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 4929,
+      "distance": 4957,
       "ratings": {
         "men": {
-          "courseRating": 68.2,
-          "slopeRating": 118,
+          "courseRating": 67.1,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 65.2,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4594,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 122,
           "par": 71
         }
       }
@@ -58,14 +88,42 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 63.0,
+      "slopeRating": 115,
       "par": 71,
-      "distance": 3977
+      "distance": 4045,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 62.2,
+      "slopeRating": 113,
       "par": 71,
-      "distance": 3823
+      "distance": 3862,
+      "ratings": {
+        "men": {
+          "courseRating": 62.2,
+          "slopeRating": 113,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 65.2,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -91,8 +149,8 @@
   "lat": 36.885396,
   "lon": -82.67882,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste aed18444-42b2-481a-9626-f5a3ed217c95, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste aed18444-42b2-481a-9626-f5a3ed217c95, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11894 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.lonesomepinecc.com",
     "phone": "+1 276 523 0739"

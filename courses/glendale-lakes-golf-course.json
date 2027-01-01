@@ -26,16 +26,21 @@
   ],
   "tees": [
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 70.2,
-      "slopeRating": 124,
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69.8,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 5656,
+      "distance": 5610,
       "ratings": {
         "men": {
-          "courseRating": 70.2,
-          "slopeRating": 124,
+          "courseRating": 69.8,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 132,
           "par": 71
         }
       }
@@ -43,34 +48,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69,
-      "slopeRating": 121,
+      "courseRating": 68.5,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 5393,
+      "distance": 5357,
       "ratings": {
         "men": {
-          "courseRating": 69,
-          "slopeRating": 121,
+          "courseRating": 68.5,
+          "slopeRating": 122,
           "par": 71
         },
         "women": {
-          "courseRating": 74.3,
-          "slopeRating": 131,
+          "courseRating": 74.0,
+          "slopeRating": 130,
           "par": 71
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 68.7,
-      "slopeRating": 120,
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.9,
+      "slopeRating": 111,
       "par": 71,
-      "distance": 4526,
+      "distance": 4429,
       "ratings": {
+        "men": {
+          "courseRating": 63.9,
+          "slopeRating": 111,
+          "par": 71
+        },
         "women": {
-          "courseRating": 68.7,
-          "slopeRating": 120,
+          "courseRating": 68.4,
+          "slopeRating": 118,
           "par": 71
         }
       }
@@ -99,8 +109,8 @@
   "lat": 41.91201,
   "lon": -88.095683,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 74ea4117-de33-4940-8d1b-d7a85c4877c0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 74ea4117-de33-4940-8d1b-d7a85c4877c0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.glendalelakes.com/"
   }

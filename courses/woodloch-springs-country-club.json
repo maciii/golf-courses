@@ -28,14 +28,14 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 72,
-      "slopeRating": 139,
+      "courseRating": 72.0,
+      "slopeRating": 136,
       "par": 72,
       "distance": 6016,
       "ratings": {
         "men": {
-          "courseRating": 72,
-          "slopeRating": 139,
+          "courseRating": 72.0,
+          "slopeRating": 136,
           "par": 72
         }
       }
@@ -43,14 +43,34 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 70,
-      "slopeRating": 130,
+      "courseRating": 70.1,
+      "slopeRating": 129,
       "par": 72,
       "distance": 5553,
       "ratings": {
         "men": {
-          "courseRating": 70,
-          "slopeRating": 130,
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.6,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5233,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 131,
           "par": 72
         }
       }
@@ -58,41 +78,80 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 63.3,
-      "slopeRating": 110,
+      "courseRating": 64.3,
+      "slopeRating": 117,
       "par": 72,
       "distance": 4338,
       "ratings": {
         "men": {
-          "courseRating": 63.3,
-          "slopeRating": 110,
+          "courseRating": 64.3,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 119,
           "par": 72
         }
       }
     },
     {
       "id": "pga-family-gold",
-      "name": "PGA Family-Gold",
-      "par": 72,
-      "distance": 3222
+      "name": "PGA Family Tees-Gold",
+      "courseRating": 59.6,
+      "slopeRating": 108,
+      "par": 73,
+      "distance": 3222,
+      "ratings": {
+        "men": {
+          "courseRating": 59.6,
+          "slopeRating": 108,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "pga-family-tee-gold",
+      "name": "PGA Family Tee-Gold",
+      "courseRating": 60.5,
+      "slopeRating": 103,
+      "par": 73,
+      "distance": 3222,
+      "ratings": {
+        "women": {
+          "courseRating": 60.5,
+          "slopeRating": 103,
+          "par": 73
+        }
+      }
     },
     {
       "id": "pga-family-blue",
-      "name": "PGA Family-Blue",
-      "par": 72,
-      "distance": 1926
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 66.9,
-      "slopeRating": 125,
-      "par": 72,
+      "name": "PGA Family Tees-Blue",
+      "courseRating": 50.7,
+      "slopeRating": 88,
+      "par": 73,
+      "distance": 1926,
       "ratings": {
         "men": {
-          "courseRating": 66.9,
-          "slopeRating": 125,
-          "par": 72
+          "courseRating": 50.7,
+          "slopeRating": 88,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "pga-family-tee-blue",
+      "name": "PGA Family Tee-Blue",
+      "courseRating": 52.0,
+      "slopeRating": 85,
+      "par": 73,
+      "distance": 1926,
+      "ratings": {
+        "women": {
+          "courseRating": 52.0,
+          "slopeRating": 85,
+          "par": 73
         }
       }
     }
@@ -120,8 +179,8 @@
   "lat": 41.492475,
   "lon": -75.109242,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3811802f-1071-4751-a361-ac5f6326f42a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3811802f-1071-4751-a361-ac5f6326f42a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=198, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://woodloch.com"
   }

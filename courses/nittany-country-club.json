@@ -7,8 +7,8 @@
   "lat": 40.926738,
   "lon": -77.649021,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://nittanycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/895570004, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://nittanycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/895570004, 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=844, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://nittanycountryclub.com/"
   },
@@ -22,16 +22,60 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 36,
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "courseRating": 69.3,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5499,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 119,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "senior-mens",
+      "name": "Senior Mens",
+      "courseRating": 65.1,
+      "slopeRating": 110,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4658,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 110,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "womens",
+      "name": "Womens",
+      "courseRating": 70.1,
+      "slopeRating": 115,
+      "par": 75,
+      "holeCount": 18,
+      "distance": 4658,
+      "ratings": {
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 115,
+          "par": 75,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
 }

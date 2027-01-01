@@ -31,7 +31,7 @@
       "courseRating": 70.4,
       "slopeRating": 133,
       "par": 71,
-      "distance": 5562,
+      "distance": 5536,
       "ratings": {
         "men": {
           "courseRating": 70.4,
@@ -43,20 +43,35 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69,
+      "courseRating": 69.0,
       "slopeRating": 130,
       "par": 71,
-      "distance": 5309,
+      "distance": 5237,
       "ratings": {
         "men": {
-          "courseRating": 69,
+          "courseRating": 69.0,
           "slopeRating": 130,
           "par": 71
         },
         "women": {
           "courseRating": 73.9,
           "slopeRating": 136,
-          "par": 72
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 68.1,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5056,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 128,
+          "par": 71
         }
       }
     },
@@ -66,7 +81,7 @@
       "courseRating": 67.4,
       "slopeRating": 127,
       "par": 71,
-      "distance": 4939,
+      "distance": 4916,
       "ratings": {
         "men": {
           "courseRating": 67.4,
@@ -76,22 +91,27 @@
         "women": {
           "courseRating": 71.8,
           "slopeRating": 133,
-          "par": 72
+          "par": 71
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 69.2,
-      "slopeRating": 126,
-      "par": 72,
-      "distance": 4533,
+      "courseRating": 65.2,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4480,
       "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 122,
+          "par": 71
+        },
         "women": {
           "courseRating": 69.2,
           "slopeRating": 126,
-          "par": 72
+          "par": 71
         }
       }
     }
@@ -119,8 +139,8 @@
   "lat": 38.609549,
   "lon": -77.333194,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3fc8a483-c8d6-4ce0-8122-b4976fded5a9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3fc8a483-c8d6-4ce0-8122-b4976fded5a9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11911 (norma platná od January 1, 2018), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.montclaircc.org/"
   }

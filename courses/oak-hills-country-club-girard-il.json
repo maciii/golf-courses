@@ -7,8 +7,8 @@
   "lat": 41.649537,
   "lon": -87.810462,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.oakhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3149451, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.oakhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3149451, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.oakhills.com/"
   },
@@ -22,16 +22,78 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
     }
-  }
+  },
+  "par": 34,
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 65.6,
+      "slopeRating": 119,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 4607,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 119,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 126,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 64.4,
+      "slopeRating": 116,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 4369,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 116,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 124,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 62.4,
+      "slopeRating": 109,
+      "par": 68,
+      "holeCount": 18,
+      "distance": 3934,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 109,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 117,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
 }

@@ -43,14 +43,34 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72,
+      "courseRating": 72.0,
       "slopeRating": 125,
       "par": 72,
       "distance": 6138,
       "ratings": {
         "men": {
-          "courseRating": 72,
+          "courseRating": 72.0,
           "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5870,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 121,
           "par": 72
         }
       }
@@ -67,6 +87,11 @@
           "courseRating": 69.5,
           "slopeRating": 118,
           "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 128,
+          "par": 72
         }
       }
     },
@@ -81,6 +106,11 @@
         "men": {
           "courseRating": 67.1,
           "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 122,
           "par": 72
         }
       }
@@ -124,8 +154,8 @@
   "lat": 39.805622,
   "lon": -88.963699,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5d76c969-0d5f-4040-a734-66a4945055b5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5d76c969-0d5f-4040-a734-66a4945055b5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.decatur-parks.org/golf/red-tail-run-signature-golf-club-by-raymond-floyd/",
     "phone": "+1 217 422 2211"

@@ -28,14 +28,14 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73.1,
-      "slopeRating": 135,
+      "courseRating": 73.4,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 6360,
+      "distance": 6340,
       "ratings": {
         "men": {
-          "courseRating": 73.1,
-          "slopeRating": 135,
+          "courseRating": 73.4,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -43,29 +43,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71.3,
-      "slopeRating": 130,
+      "courseRating": 71.4,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5971,
+      "distance": 5983,
       "ratings": {
         "men": {
-          "courseRating": 71.3,
-          "slopeRating": 130,
+          "courseRating": 71.4,
+          "slopeRating": 133,
           "par": 72
-        }
-      }
-    },
-    {
-      "id": "member",
-      "name": "Member",
-      "courseRating": 70.7,
-      "slopeRating": 128,
-      "par": 72,
-      "distance": 5803,
-      "ratings": {
-        "men": {
-          "courseRating": 70.7,
-          "slopeRating": 128,
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -73,54 +63,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.8,
-      "slopeRating": 126,
+      "courseRating": 69.3,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5621,
+      "distance": 5591,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
-          "slopeRating": 126,
+          "courseRating": 69.3,
+          "slopeRating": 129,
           "par": 72
         },
         "women": {
-          "courseRating": 75.3,
-          "slopeRating": 134,
+          "courseRating": 75.2,
+          "slopeRating": 133,
           "par": 72
         }
       }
     },
     {
-      "id": "senior-member",
-      "name": "Senior/Member",
-      "courseRating": 68,
-      "slopeRating": 122,
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 66.1,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 5312,
+      "distance": 4936,
       "ratings": {
         "men": {
-          "courseRating": 68,
-          "slopeRating": 122,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "green-gold",
-      "name": "Green/Gold",
-      "courseRating": 64.7,
-      "slopeRating": 114,
-      "par": 72,
-      "distance": 4663,
-      "ratings": {
-        "men": {
-          "courseRating": 64.7,
-          "slopeRating": 114,
+          "courseRating": 66.1,
+          "slopeRating": 117,
           "par": 72
         },
         "women": {
-          "courseRating": 69.2,
-          "slopeRating": 121,
+          "courseRating": 71.2,
+          "slopeRating": 125,
           "par": 72
         }
       }
@@ -128,18 +103,39 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 65.5,
-      "slopeRating": 116,
+      "courseRating": 64.1,
+      "slopeRating": 109,
       "par": 72,
+      "distance": 4558,
       "ratings": {
         "men": {
-          "courseRating": 65.5,
-          "slopeRating": 116,
+          "courseRating": 64.1,
+          "slopeRating": 109,
           "par": 72
         },
         "women": {
-          "courseRating": 70.2,
-          "slopeRating": 123,
+          "courseRating": 68.8,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 61.0,
+      "slopeRating": 102,
+      "par": 72,
+      "distance": 3796,
+      "ratings": {
+        "men": {
+          "courseRating": 61.0,
+          "slopeRating": 102,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.0,
+          "slopeRating": 111,
           "par": 72
         }
       }
@@ -168,8 +164,8 @@
   "lat": 37.646519,
   "lon": -77.707091,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c190ae70-b60d-496d-b6ff-404fdf765b2b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c190ae70-b60d-496d-b6ff-404fdf765b2b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11845 (norma platná od January 1, 2026), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.hermitagecountryclub.com"
   }

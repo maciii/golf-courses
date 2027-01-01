@@ -28,14 +28,14 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 74.6,
-      "slopeRating": 144,
+      "courseRating": 74.8,
+      "slopeRating": 147,
       "par": 72,
       "distance": 6502,
       "ratings": {
         "men": {
-          "courseRating": 74.6,
-          "slopeRating": 144,
+          "courseRating": 74.8,
+          "slopeRating": 147,
           "par": 72
         }
       }
@@ -43,14 +43,19 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 72.5,
-      "slopeRating": 139,
+      "courseRating": 72.8,
+      "slopeRating": 142,
       "par": 72,
-      "distance": 6123,
+      "distance": 6116,
       "ratings": {
         "men": {
-          "courseRating": 72.5,
-          "slopeRating": 139,
+          "courseRating": 72.8,
+          "slopeRating": 142,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 144,
           "par": 72
         }
       }
@@ -58,18 +63,18 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.7,
-      "slopeRating": 135,
+      "courseRating": 71.0,
+      "slopeRating": 137,
       "par": 72,
       "distance": 5766,
       "ratings": {
         "men": {
-          "courseRating": 70.7,
-          "slopeRating": 135,
+          "courseRating": 71.0,
+          "slopeRating": 137,
           "par": 72
         },
         "women": {
-          "courseRating": 77,
+          "courseRating": 77.1,
           "slopeRating": 141,
           "par": 72
         }
@@ -78,18 +83,18 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 68.5,
-      "slopeRating": 130,
+      "courseRating": 68.8,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5320,
+      "distance": 5334,
       "ratings": {
         "men": {
-          "courseRating": 68.5,
-          "slopeRating": 130,
+          "courseRating": 68.8,
+          "slopeRating": 131,
           "par": 72
         },
         "women": {
-          "courseRating": 74.3,
+          "courseRating": 74.5,
           "slopeRating": 135,
           "par": 72
         }
@@ -98,9 +103,16 @@
     {
       "id": "burgundy",
       "name": "Burgundy",
+      "courseRating": 66.1,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 4812,
+      "distance": 4788,
       "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 125,
+          "par": 72
+        },
         "women": {
           "courseRating": 71.2,
           "slopeRating": 128,
@@ -132,6 +144,6 @@
   "lat": 41.766165,
   "lon": -88.07931,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d9449680-6a77-4d2a-af78-e26da0df017a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d9449680-6a77-4d2a-af78-e26da0df017a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

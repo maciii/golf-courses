@@ -19,14 +19,94 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2249
+      "courseRating": 64.6,
+      "slopeRating": 107,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4497,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 107,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 116,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2093
+      "courseRating": 63.4,
+      "slopeRating": 104,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4186,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 104,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 112,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.0,
+      "slopeRating": 102,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 3756,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 102,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 105,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.2,
+      "slopeRating": 97,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 3398,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 97,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 101,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -43,17 +123,10 @@
   "lat": 38.82645,
   "lon": -77.165405,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3bfc87a0-ced9-4780-9000-2cb05394e9cc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3bfc87a0-ced9-4780-9000-2cb05394e9cc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11930 (norma platná od January 1, 2021), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.fairfaxcounty.gov/parks/golf/pinecrest",
     "phone": "+1 703 941 1061"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

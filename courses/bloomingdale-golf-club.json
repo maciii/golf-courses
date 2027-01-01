@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70.2,
-      "slopeRating": 123,
+      "courseRating": 69.8,
+      "slopeRating": 122,
       "par": 71,
       "distance": 5662,
       "ratings": {
         "men": {
-          "courseRating": 70.2,
-          "slopeRating": 123,
+          "courseRating": 69.8,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 131,
           "par": 71
         }
       }
@@ -43,19 +48,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.7,
-      "slopeRating": 119,
+      "courseRating": 68.2,
+      "slopeRating": 118,
       "par": 71,
       "distance": 5340,
       "ratings": {
         "men": {
-          "courseRating": 68.7,
-          "slopeRating": 119,
+          "courseRating": 68.2,
+          "slopeRating": 118,
           "par": 71
         },
         "women": {
-          "courseRating": 73.6,
-          "slopeRating": 128,
+          "courseRating": 73.5,
+          "slopeRating": 127,
           "par": 71
         }
       }
@@ -63,28 +68,22 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 64.8,
-      "slopeRating": 110,
+      "courseRating": 64.4,
+      "slopeRating": 109,
       "par": 71,
       "distance": 4578,
       "ratings": {
         "men": {
-          "courseRating": 64.8,
-          "slopeRating": 110,
+          "courseRating": 64.4,
+          "slopeRating": 109,
           "par": 71
         },
         "women": {
-          "courseRating": 69,
-          "slopeRating": 118,
+          "courseRating": 68.8,
+          "slopeRating": 117,
           "par": 71
         }
       }
-    },
-    {
-      "id": "family",
-      "name": "Family",
-      "par": 71,
-      "distance": 2115
     }
   ],
   "strokeIndex": [
@@ -110,8 +109,8 @@
   "lat": 41.951087,
   "lon": -88.058191,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 783014ca-d0ef-4bdf-a02c-ae79ce5b933b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 783014ca-d0ef-4bdf-a02c-ae79ce5b933b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.bloomingdalegc.com/"
   }

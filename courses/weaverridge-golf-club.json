@@ -26,41 +26,81 @@
   ],
   "tees": [
     {
-      "id": "green",
-      "name": "Green",
-      "par": 72,
-      "distance": 5496
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "par": 72,
-      "distance": 5017
-    },
-    {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 73.1,
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.0,
       "slopeRating": 140,
       "par": 72,
+      "distance": 6287,
       "ratings": {
         "men": {
-          "courseRating": 73.1,
+          "courseRating": 73.0,
           "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 80.1,
+          "slopeRating": 146,
           "par": 72
         }
       }
     },
     {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 70.6,
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.2,
       "slopeRating": 134,
       "par": 72,
+      "distance": 5742,
       "ratings": {
         "men": {
-          "courseRating": 70.6,
+          "courseRating": 70.2,
           "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.7,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5430,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.4,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4976,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 129,
           "par": 72
         }
       }
@@ -68,11 +108,19 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 63.9,
+      "slopeRating": 118,
       "par": 72,
+      "distance": 4472,
       "ratings": {
         "men": {
-          "courseRating": 68.8,
-          "slopeRating": 120,
+          "courseRating": 63.9,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 122,
           "par": 72
         }
       }
@@ -101,8 +149,8 @@
   "lat": 40.747894,
   "lon": -89.658772,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d8e545af-7fcf-4e28-aa75-2c9130f5d18c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d8e545af-7fcf-4e28-aa75-2c9130f5d18c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.weaverridge.com/"
   }

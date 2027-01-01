@@ -28,29 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 69.8,
-      "slopeRating": 126,
+      "courseRating": 71.1,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 5857,
+      "distance": 5939,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
-          "slopeRating": 126,
+          "courseRating": 71.1,
+          "slopeRating": 131,
           "par": 71
-        }
-      }
-    },
-    {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 65.2,
-      "slopeRating": 116,
-      "par": 71,
-      "distance": 4776,
-      "ratings": {
-        "men": {
-          "courseRating": 65.2,
-          "slopeRating": 116,
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 137,
           "par": 71
         }
       }
@@ -58,13 +48,59 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.3,
-      "slopeRating": 123,
+      "courseRating": 68.5,
+      "slopeRating": 126,
       "par": 71,
+      "distance": 5413,
       "ratings": {
         "men": {
-          "courseRating": 68.3,
-          "slopeRating": 123,
+          "courseRating": 68.5,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.1,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4727,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red-gold",
+      "name": "Red/Gold",
+      "courseRating": 64.1,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4506,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 120,
           "par": 71
         }
       }
@@ -72,14 +108,20 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.6,
-      "slopeRating": 114,
-      "par": 72,
+      "courseRating": 63.6,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4423,
       "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 116,
+          "par": 71
+        },
         "women": {
-          "courseRating": 68.6,
-          "slopeRating": 114,
-          "par": 72
+          "courseRating": 67.9,
+          "slopeRating": 118,
+          "par": 71
         }
       }
     }
@@ -107,8 +149,8 @@
   "lat": 40.104924,
   "lon": -77.047559,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 174f713b-4a58-4dc9-ae82-9e2ab7dd967e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 174f713b-4a58-4dc9-ae82-9e2ab7dd967e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=460, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.rangeendgolfclub.com"
   }

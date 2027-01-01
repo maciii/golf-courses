@@ -19,33 +19,152 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 36,
-      "distance": 3027
+      "courseRating": 70.6,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5817,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 119,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 131,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.9,
+      "slopeRating": 118,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5681,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 118,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 130,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 2876
+      "courseRating": 69.2,
+      "slopeRating": 117,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5545,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 128,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 68.0,
+      "slopeRating": 115,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5301,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 115,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "par": 36,
-      "distance": 2579
+      "courseRating": 66.8,
+      "slopeRating": 112,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5057,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 112,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 122,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red-gold",
+      "name": "Red/Gold",
+      "courseRating": 70.4,
+      "slopeRating": 121,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4948,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 121,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 36,
-      "distance": 2533
+      "courseRating": 69.8,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4839,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 119,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "lat": 37.350225,
   "lon": -79.269827,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b3b34d1c-799b-43e2-aecc-bd240e95051a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b3b34d1c-799b-43e2-aecc-bd240e95051a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11934 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://poplarforestgolfcourse.com"
   },
@@ -54,11 +173,6 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
     }
   }
 }

@@ -27,14 +27,14 @@
   "tees": [
     {
       "id": "tour",
-      "name": "Tour",
-      "courseRating": 77,
+      "name": "Tournament",
+      "courseRating": 77.0,
       "slopeRating": 144,
       "par": 73,
       "distance": 6946,
       "ratings": {
         "men": {
-          "courseRating": 77,
+          "courseRating": 77.0,
           "slopeRating": 144,
           "par": 73
         }
@@ -57,16 +57,31 @@
     },
     {
       "id": "combo-championship-regular",
-      "name": "Combo Championship/Regular",
-      "courseRating": 74,
+      "name": "Championship/R",
+      "courseRating": 74.0,
       "slopeRating": 137,
       "par": 73,
       "distance": 6344,
       "ratings": {
         "men": {
-          "courseRating": 74,
+          "courseRating": 74.0,
           "slopeRating": 137,
           "par": 73
+        }
+      }
+    },
+    {
+      "id": "regular-2",
+      "name": "Regular",
+      "courseRating": 80.0,
+      "slopeRating": 146,
+      "par": 74,
+      "distance": 6228,
+      "ratings": {
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 146,
+          "par": 74
         }
       }
     },
@@ -82,17 +97,12 @@
           "courseRating": 72.8,
           "slopeRating": 134,
           "par": 73
-        },
-        "women": {
-          "courseRating": 80,
-          "slopeRating": 146,
-          "par": 74
         }
       }
     },
     {
       "id": "combo-regular-resort",
-      "name": "Combo Regular/Resort",
+      "name": "Regular/Resort",
       "courseRating": 71.6,
       "slopeRating": 130,
       "par": 73,
@@ -113,13 +123,13 @@
     {
       "id": "resort",
       "name": "Resort",
-      "courseRating": 70,
+      "courseRating": 70.0,
       "slopeRating": 127,
       "par": 73,
       "distance": 5557,
       "ratings": {
         "men": {
-          "courseRating": 70,
+          "courseRating": 70.0,
           "slopeRating": 127,
           "par": 73
         },
@@ -132,7 +142,9 @@
     },
     {
       "id": "combo-resort-forward",
-      "name": "Combo Resort/Forward",
+      "name": "Forward/Resort",
+      "courseRating": 72.5,
+      "slopeRating": 129,
       "par": 74,
       "distance": 5069,
       "ratings": {
@@ -187,8 +199,8 @@
   "lat": 21.003756,
   "lon": -156.640561,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 75c130e2-f436-4947-875d-adeed7887319, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 75c130e2-f436-4947-875d-adeed7887319, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 11-Jan-2020), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.golfatkapalua.com/"
   }

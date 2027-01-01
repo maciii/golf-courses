@@ -28,37 +28,69 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 74.5,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6626
+      "distance": 6626,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6104
+      "distance": 6104,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5626
+      "distance": 5626,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 146,
+          "par": 72
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 68.4,
-      "slopeRating": 123,
+      "courseRating": 67.7,
+      "slopeRating": 116,
       "par": 72,
       "distance": 5233,
       "ratings": {
         "men": {
-          "courseRating": 68.4,
-          "slopeRating": 123,
+          "courseRating": 67.7,
+          "slopeRating": 116,
           "par": 72
         },
         "women": {
-          "courseRating": 74.4,
-          "slopeRating": 141,
+          "courseRating": 73.1,
+          "slopeRating": 139,
           "par": 72
         }
       }
@@ -66,23 +98,17 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.5,
-      "slopeRating": 137,
+      "courseRating": 71.2,
+      "slopeRating": 129,
       "par": 72,
       "distance": 4908,
       "ratings": {
         "women": {
-          "courseRating": 72.5,
-          "slopeRating": 137,
+          "courseRating": 71.2,
+          "slopeRating": 129,
           "par": 72
         }
       }
-    },
-    {
-      "id": "silver",
-      "name": "Silver",
-      "par": 72,
-      "distance": 3895
     }
   ],
   "strokeIndex": [
@@ -108,8 +134,8 @@
   "lat": 37.245357,
   "lon": -78.40655,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 39f32f47-3061-4820-aaa8-b1a12156646e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 39f32f47-3061-4820-aaa8-b1a12156646e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11900 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.golfthemanor.com",
     "phone": "+1 434 392 2244"

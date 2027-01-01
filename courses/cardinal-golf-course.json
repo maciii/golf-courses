@@ -26,16 +26,64 @@
   ],
   "tees": [
     {
-      "id": "middle",
-      "name": "middle",
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.6,
+      "slopeRating": 110,
       "par": 72,
-      "distance": 5394
+      "distance": 5486,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "forward",
-      "name": "forward",
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.6,
+      "slopeRating": 102,
       "par": 72,
-      "distance": 4798
+      "distance": 4961,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 102,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.8,
+      "slopeRating": 97,
+      "par": 72,
+      "distance": 4577,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 97,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 107,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -61,15 +109,8 @@
   "lat": 39.143029,
   "lon": -88.640528,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7ebbf58d-45e5-4eff-9d18-0a689d68680b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  },
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7ebbf58d-45e5-4eff-9d18-0a689d68680b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://cardinalgolfcourse.com/"
   }

@@ -19,26 +19,71 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 31,
-      "distance": 1788
+      "courseRating": 60.4,
+      "slopeRating": 102,
+      "par": 62,
+      "holeCount": 18,
+      "distance": 3513,
+      "ratings": {
+        "men": {
+          "courseRating": 60.4,
+          "slopeRating": 102,
+          "par": 62,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 62.0,
+          "slopeRating": 110,
+          "par": 62,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 31,
-      "distance": 1646
+      "courseRating": 59.2,
+      "slopeRating": 100,
+      "par": 60,
+      "holeCount": 18,
+      "distance": 3279,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 100,
+          "par": 60,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 60.6,
+          "slopeRating": 107,
+          "par": 62,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "par": 31,
-      "distance": 1436
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "par": 31,
-      "distance": 888
+      "courseRating": 57.0,
+      "slopeRating": 94,
+      "par": 58,
+      "holeCount": 18,
+      "distance": 2776,
+      "ratings": {
+        "men": {
+          "courseRating": 57.0,
+          "slopeRating": 94,
+          "par": 58,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 57.8,
+          "slopeRating": 101,
+          "par": 60,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -55,15 +100,8 @@
   "lat": 42.09345,
   "lon": -87.829098,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3e674a51-ab07-44bb-8f2b-162495393f8c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  },
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3e674a51-ab07-44bb-8f2b-162495393f8c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://glenviewparks.org/golf/"
   }

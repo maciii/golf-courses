@@ -28,19 +28,39 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 72.8,
-      "slopeRating": 137,
+      "courseRating": 73.4,
+      "slopeRating": 140,
       "par": 71,
-      "distance": 6232,
+      "distance": 6249,
       "ratings": {
         "men": {
-          "courseRating": 72.8,
-          "slopeRating": 137,
+          "courseRating": 73.4,
+          "slopeRating": 140,
           "par": 71
         },
         "women": {
-          "courseRating": 79.1,
-          "slopeRating": 142,
+          "courseRating": 80.0,
+          "slopeRating": 149,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-black",
+      "name": "Gold/Black",
+      "courseRating": 72.4,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 6055,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 138,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 146,
           "par": 72
         }
       }
@@ -48,19 +68,39 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 71,
-      "slopeRating": 133,
+      "courseRating": 71.7,
+      "slopeRating": 136,
       "par": 71,
-      "distance": 5872,
+      "distance": 5891,
       "ratings": {
         "men": {
-          "courseRating": 71,
-          "slopeRating": 133,
+          "courseRating": 71.7,
+          "slopeRating": 136,
           "par": 71
         },
         "women": {
-          "courseRating": 77.1,
-          "slopeRating": 138,
+          "courseRating": 77.6,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black-silver",
+      "name": "Black/Silver",
+      "courseRating": 70.2,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 5674,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 134,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 142,
           "par": 72
         }
       }
@@ -68,19 +108,39 @@
     {
       "id": "silver",
       "name": "Silver",
-      "courseRating": 69.3,
-      "slopeRating": 130,
+      "courseRating": 69.5,
+      "slopeRating": 132,
       "par": 71,
-      "distance": 5528,
+      "distance": 5503,
       "ratings": {
         "men": {
-          "courseRating": 69.3,
+          "courseRating": 69.5,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver-blue",
+      "name": "Silver/Blue",
+      "courseRating": 68.9,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5361,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
           "slopeRating": 130,
           "par": 71
         },
         "women": {
-          "courseRating": 75.1,
-          "slopeRating": 133,
+          "courseRating": 74.4,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -88,19 +148,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 67.9,
-      "slopeRating": 124,
+      "courseRating": 68.2,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5234,
+      "distance": 5194,
       "ratings": {
         "men": {
-          "courseRating": 67.9,
-          "slopeRating": 124,
+          "courseRating": 68.2,
+          "slopeRating": 126,
           "par": 71
         },
         "women": {
-          "courseRating": 73.2,
-          "slopeRating": 129,
+          "courseRating": 73.5,
+          "slopeRating": 135,
           "par": 72
         }
       }
@@ -108,19 +168,59 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 65.3,
-      "slopeRating": 119,
+      "courseRating": 65.7,
+      "slopeRating": 120,
       "par": 71,
-      "distance": 4737,
+      "distance": 4702,
       "ratings": {
         "men": {
-          "courseRating": 65.3,
-          "slopeRating": 119,
+          "courseRating": 65.7,
+          "slopeRating": 120,
           "par": 71
         },
         "women": {
-          "courseRating": 70.1,
-          "slopeRating": 122,
+          "courseRating": 70.5,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "family-gold",
+      "name": "Family Gold",
+      "courseRating": 61.7,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 3847,
+      "ratings": {
+        "men": {
+          "courseRating": 61.7,
+          "slopeRating": 113,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 65.0,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "family-blue",
+      "name": "Family Blue",
+      "courseRating": 58.8,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 2975,
+      "ratings": {
+        "men": {
+          "courseRating": 58.8,
+          "slopeRating": 106,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 59.5,
+          "slopeRating": 104,
           "par": 72
         }
       }
@@ -149,8 +249,8 @@
   "lat": 38.888974,
   "lon": -77.398795,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3b9e17f9-cdef-43c2-994e-6100fc391a19, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3b9e17f9-cdef-43c2-994e-6100fc391a19, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11863 (norma platná od January 1, 2023), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.internationalcc.com",
     "phone": "+1 703 968 7990"

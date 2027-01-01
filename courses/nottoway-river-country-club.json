@@ -7,8 +7,8 @@
   "lat": 37.046544,
   "lon": -78.036954,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.nottowayrivercountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1192239562, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.nottowayrivercountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1192239562, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11916 (norma platná od January 1, 2019), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.nottowayrivercountryclub.com/"
   },
@@ -22,16 +22,77 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 36,
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 68.9,
+      "slopeRating": 123,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5560,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 123,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold-gold",
+      "name": "Gold/Gold",
+      "courseRating": 66.4,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5066,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 119,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "green-green",
+      "name": "Green/Green",
+      "courseRating": 62.6,
+      "slopeRating": 108,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4270,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 108,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red-red",
+      "name": "Red/Red",
+      "courseRating": 65.2,
+      "slopeRating": 111,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4016,
+      "ratings": {
+        "women": {
+          "courseRating": 65.2,
+          "slopeRating": 111,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
 }

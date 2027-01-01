@@ -7,8 +7,8 @@
   "lat": 39.759666,
   "lon": -76.726768,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://bonaircc.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://bonaircc.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=259, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://bonaircc.com/",
     "phone": "+1 717 235 2091"
@@ -23,16 +23,89 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
     }
-  }
+  },
+  "par": 71,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 6007,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 134,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 140,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5651,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "courseRating": 66.9,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5149,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.3,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4609,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    }
+  ]
 }

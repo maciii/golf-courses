@@ -28,14 +28,19 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73.6,
-      "slopeRating": 136,
+      "courseRating": 73.5,
+      "slopeRating": 134,
       "par": 72,
       "distance": 6275,
       "ratings": {
         "men": {
-          "courseRating": 73.6,
-          "slopeRating": 136,
+          "courseRating": 73.5,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.7,
+          "slopeRating": 142,
           "par": 72
         }
       }
@@ -43,14 +48,19 @@
     {
       "id": "purple",
       "name": "Purple",
-      "courseRating": 71.7,
-      "slopeRating": 132,
+      "courseRating": 71.6,
+      "slopeRating": 130,
       "par": 72,
       "distance": 5897,
       "ratings": {
         "men": {
-          "courseRating": 71.7,
-          "slopeRating": 132,
+          "courseRating": 71.6,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -58,29 +68,39 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 69.9,
-      "slopeRating": 128,
+      "courseRating": 69.8,
+      "slopeRating": 126,
       "par": 72,
       "distance": 5536,
       "ratings": {
         "men": {
-          "courseRating": 69.9,
-          "slopeRating": 128,
+          "courseRating": 69.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 134,
           "par": 72
         }
       }
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 66.2,
-      "slopeRating": 116,
-      "par": 72,
+      "name": "Silver",
+      "courseRating": 65.3,
+      "slopeRating": 115,
+      "par": 71,
       "distance": 4635,
       "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 115,
+          "par": 71
+        },
         "women": {
-          "courseRating": 66.2,
-          "slopeRating": 116,
+          "courseRating": 69.7,
+          "slopeRating": 122,
           "par": 72
         }
       }
@@ -109,6 +129,6 @@
   "lat": 40.487429,
   "lon": -90.682439,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8aeaf7c7-a9b8-4107-900c-a1f139020055, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8aeaf7c7-a9b8-4107-900c-a1f139020055, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

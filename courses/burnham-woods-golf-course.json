@@ -28,20 +28,39 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5860
+      "distance": 5895,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.5,
-      "slopeRating": 110,
+      "courseRating": 70.1,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5716,
+      "distance": 5699,
       "ratings": {
         "men": {
-          "courseRating": 69.5,
-          "slopeRating": 110,
+          "courseRating": 70.1,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 127,
           "par": 72
         }
       }
@@ -49,15 +68,20 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 73.4,
-      "slopeRating": 116,
-      "par": 78,
-      "distance": 5472,
+      "courseRating": 66.1,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4882,
       "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 110,
+          "par": 72
+        },
         "women": {
-          "courseRating": 73.4,
+          "courseRating": 71.5,
           "slopeRating": 116,
-          "par": 78
+          "par": 72
         }
       }
     }
@@ -85,8 +109,8 @@
   "lat": 41.636171,
   "lon": -87.532854,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4ffcc025-f1ee-4d3f-afa2-96b773e2dc27, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4ffcc025-f1ee-4d3f-afa2-96b773e2dc27, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://burnhamwoods.forestpreservegolf.com/"
   }

@@ -31,7 +31,7 @@
       "courseRating": 74.8,
       "slopeRating": 136,
       "par": 72,
-      "distance": 6504,
+      "distance": 6558,
       "ratings": {
         "men": {
           "courseRating": 74.8,
@@ -41,16 +41,46 @@
       }
     },
     {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 72.8,
-      "slopeRating": 131,
+      "id": "black-gold",
+      "name": "Black / Gold",
+      "courseRating": 73.4,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6088,
+      "distance": 6296,
       "ratings": {
         "men": {
-          "courseRating": 72.8,
-          "slopeRating": 131,
+          "courseRating": 73.4,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.5,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6103,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold / Blue",
+      "courseRating": 71.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5888,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -58,13 +88,38 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70.5,
-      "slopeRating": 126,
+      "courseRating": 70.2,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5630,
+      "distance": 5645,
       "ratings": {
         "men": {
-          "courseRating": 70.5,
+          "courseRating": 70.2,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue / White",
+      "courseRating": 69.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5430,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
           "slopeRating": 126,
           "par": 72
         }
@@ -73,12 +128,19 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67.9,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5165,
+      "distance": 5178,
       "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 120,
+          "par": 72
+        },
         "women": {
           "courseRating": 73.1,
-          "slopeRating": 128,
+          "slopeRating": 123,
           "par": 72
         }
       }
@@ -86,8 +148,22 @@
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 65.4,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4662
+      "distance": 4671,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -113,8 +189,8 @@
   "lat": 42.573026,
   "lon": -87.984887,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f1945151-b61b-41df-ab6f-7d92f85a6c69, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f1945151-b61b-41df-ab6f-7d92f85a6c69, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.strawberrycreekclub.com",
     "phone": "+1 262 857 8400"

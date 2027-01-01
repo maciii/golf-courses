@@ -27,15 +27,15 @@
   "tees": [
     {
       "id": "tip-of-the-horn",
-      "name": "Tip of the Horn",
-      "courseRating": 77.2,
-      "slopeRating": 151,
+      "name": "Black",
+      "courseRating": 77.1,
+      "slopeRating": 148,
       "par": 72,
       "distance": 6698,
       "ratings": {
         "men": {
-          "courseRating": 77.2,
-          "slopeRating": 151,
+          "courseRating": 77.1,
+          "slopeRating": 148,
           "par": 72
         }
       }
@@ -59,25 +59,37 @@
       "id": "white",
       "name": "White",
       "courseRating": 73.7,
-      "slopeRating": 141,
+      "slopeRating": 140,
       "par": 72,
       "distance": 6017,
       "ratings": {
         "men": {
           "courseRating": 73.7,
-          "slopeRating": 141,
+          "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 150,
           "par": 72
         }
       }
     },
     {
       "id": "green",
-      "name": "Green",
+      "name": "Gold",
+      "courseRating": 71.9,
+      "slopeRating": 135,
       "par": 72,
       "distance": 5656,
       "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 135,
+          "par": 72
+        },
         "women": {
-          "courseRating": 77.7,
+          "courseRating": 77.4,
           "slopeRating": 145,
           "par": 72
         }
@@ -86,8 +98,22 @@
     {
       "id": "greenhorn",
       "name": "Greenhorn",
+      "courseRating": 67.3,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 4733
+      "distance": 4733,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -113,8 +139,8 @@
   "lat": 42.303547,
   "lon": -88.408832,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2a863171-7ce1-47a0-9421-893da95d6817, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2a863171-7ce1-47a0-9421-893da95d6817, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.bullvalleygolfclub.com/"
   }

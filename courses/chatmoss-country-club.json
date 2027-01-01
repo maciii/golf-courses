@@ -29,13 +29,13 @@
       "id": "blue",
       "name": "Blue",
       "courseRating": 74.2,
-      "slopeRating": 138,
+      "slopeRating": 143,
       "par": 72,
       "distance": 6294,
       "ratings": {
         "men": {
           "courseRating": 74.2,
-          "slopeRating": 138,
+          "slopeRating": 143,
           "par": 72
         }
       }
@@ -43,14 +43,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.2,
-      "slopeRating": 134,
+      "courseRating": 72.1,
+      "slopeRating": 138,
       "par": 72,
       "distance": 5876,
       "ratings": {
         "men": {
-          "courseRating": 72.2,
-          "slopeRating": 134,
+          "courseRating": 72.1,
+          "slopeRating": 138,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 70.6,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5594,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -58,35 +83,60 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 69,
-      "slopeRating": 126,
+      "courseRating": 68.9,
+      "slopeRating": 134,
       "par": 72,
       "distance": 5269,
       "ratings": {
         "men": {
-          "courseRating": 69,
-          "slopeRating": 126,
+          "courseRating": 68.9,
+          "slopeRating": 134,
           "par": 72
         },
         "women": {
-          "courseRating": 74.1,
-          "slopeRating": 134,
-          "par": 73
+          "courseRating": 74.6,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 67.2,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 4956,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 129,
+          "par": 72
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.6,
-      "slopeRating": 131,
-      "par": 73,
-      "distance": 4914,
+      "courseRating": 64.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4380,
       "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 123,
+          "par": 72
+        },
         "women": {
-          "courseRating": 72.6,
-          "slopeRating": 131,
-          "par": 73
+          "courseRating": 69.2,
+          "slopeRating": 122,
+          "par": 72
         }
       }
     }
@@ -114,8 +164,8 @@
   "lat": 36.666806,
   "lon": -79.808012,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a091f7b7-7ef6-4545-9c0f-2f6585e71b08, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a091f7b7-7ef6-4545-9c0f-2f6585e71b08, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11770 (norma platná od January 1, 2019), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.chatmosscc.org"
   }

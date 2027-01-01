@@ -7,8 +7,8 @@
   "lat": 41.615763,
   "lon": -88.048204,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.lockportgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295949954, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.lockportgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295949954, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.lockportgolf.com/",
     "phone": "+1 815 838 8692"
@@ -23,16 +23,101 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 33,
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.6,
+      "slopeRating": 113,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5627,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 113,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 127,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.8,
+      "slopeRating": 106,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5071,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 106,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 120,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.2,
+      "slopeRating": 100,
+      "par": 66,
+      "holeCount": 18,
+      "distance": 4519,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 100,
+          "par": 66,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 113,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 61.6,
+      "slopeRating": 92,
+      "par": 66,
+      "holeCount": 18,
+      "distance": 3786,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 92,
+          "par": 66,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 63.6,
+          "slopeRating": 103,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
 }

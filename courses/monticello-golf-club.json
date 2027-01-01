@@ -7,8 +7,8 @@
   "lat": 40.02317,
   "lon": -88.584577,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://monticellogolfclub.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/264547232, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://monticellogolfclub.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/264547232, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://monticellogolfclub.org/",
     "phone": "+1 217 762 2831"
@@ -23,16 +23,101 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 36,
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 67.9,
+      "slopeRating": 115,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5398,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 115,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 124,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "courseRating": 66.1,
+      "slopeRating": 110,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4989,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 110,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 120,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "green-black",
+      "name": "Green/Black",
+      "courseRating": 64.2,
+      "slopeRating": 105,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4644,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 105,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 114,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 62.3,
+      "slopeRating": 101,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4219,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 101,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 109,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
 }
