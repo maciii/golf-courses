@@ -6,17 +6,44 @@
   "region": "Western Australia",
   "lat": -31.93924,
   "lon": 116.02085,
-  "holeCount": 27,
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2679
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2473
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2227
+    }
+  ],
   "contact": {
     "web": "https://hillviewgolfcourse.com.au/",
     "phone": "+61 8 9454 5554",
     "email": "proshop@hillviewgolfcourse.com.au"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -24,13 +51,9 @@
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/6c172122-808f-4f93-b5d5-7268a8c4bf9a (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

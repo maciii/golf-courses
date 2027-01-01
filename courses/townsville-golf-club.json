@@ -6,33 +6,88 @@
   "region": "Queensland",
   "lat": -19.29704,
   "lon": 146.80403,
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    8,
+    7,
+    18,
+    11,
+    15,
+    3,
+    12,
+    4,
+    14,
+    6,
+    5,
+    2,
+    13,
+    16,
+    17,
+    10,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5850,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5473
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 4906
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 71,
+      "distance": 4710
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: seznam sportovních klubů vlády Queenslandu https://www.qld.gov.au/recreation/sports/funding/playon/find-provider; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: seznam sportovních klubů vlády Queenslandu https://www.qld.gov.au/recreation/sports/funding/playon/find-provider; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/18275781-a4ae-4f4d-af53-b9882ebee892 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

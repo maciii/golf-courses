@@ -7,23 +7,87 @@
   "lat": -26.58223,
   "lon": 151.81747,
   "holeCount": 18,
-  "pars": [5, 4, 4, 3, 5, 4, 4, 4, 3, 4, 4, 4, 4, 3, 4, 4, 4, 4],
-  "strokeIndex": [14, 9, 8, 2, 12, 5, 15, 18, 6, 10, 3, 1, 16, 13, 17, 4, 11, 7],
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    9,
+    8,
+    2,
+    12,
+    5,
+    15,
+    18,
+    6,
+    10,
+    3,
+    1,
+    16,
+    13,
+    17,
+    4,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 5738,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5472
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.0,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4977,
+      "ratings": {
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://kingaroygolfclub.com.au/",
     "phone": "+61 7 4162 1720"
   },
-  "gaps": {
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "pary a stroke index web klubu, popis jamek https://kingaroygolfclub.com.au/course-tour/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary a stroke index web klubu, popis jamek https://kingaroygolfclub.com.au/course-tour/; délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/9d41e5fa-27a1-409c-8306-52446085c147 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

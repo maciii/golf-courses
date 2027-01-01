@@ -6,24 +6,38 @@
   "region": "Queensland",
   "lat": -25.58835,
   "lon": 151.30855,
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    3,
+    3,
+    5,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 34,
+      "distance": 2997
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 34,
+      "distance": 2704
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
@@ -33,6 +47,6 @@
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: článek o obci na Wikipedii https://en.wikipedia.org/wiki/Mundubbera,_Queensland; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: článek o obci na Wikipedii https://en.wikipedia.org/wiki/Mundubbera,_Queensland; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/3083349c-7a97-4005-b7e4-d05d45a92ce0 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

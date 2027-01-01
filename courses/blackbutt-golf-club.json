@@ -6,32 +6,55 @@
   "region": "Queensland",
   "lat": -26.86492,
   "lon": 152.10108,
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    7,
+    1,
+    5,
+    3,
+    4,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 35.0,
+      "slopeRating": 110,
+      "par": 35,
+      "distance": 2861,
+      "ratings": {
+        "men": {
+          "courseRating": 35.0,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 35,
+      "distance": 2631
+    }
+  ],
   "contact": {
     "phone": "+61 7 4163 0180"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: přehled hřišť turistického webu South Burnett https://visitsouthburnett.com.au/things-to-see-and-do-in-the-south-burnett/golf-courses/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: přehled hřišť turistického webu South Burnett https://visitsouthburnett.com.au/things-to-see-and-do-in-the-south-burnett/golf-courses/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/788d61f8-1f01-4d07-84e4-c2d9c146bae0 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

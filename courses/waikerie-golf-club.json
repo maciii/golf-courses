@@ -6,34 +6,119 @@
   "region": "South Australia",
   "lat": -34.15688,
   "lon": 139.89427,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    7,
+    17,
+    15,
+    5,
+    13,
+    3,
+    11,
+    9,
+    14,
+    16,
+    4,
+    18,
+    2,
+    6,
+    12,
+    8,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      4,
+      8,
+      11,
+      1,
+      16,
+      17,
+      6,
+      15,
+      7,
+      10,
+      5,
+      12,
+      18,
+      9,
+      2,
+      14,
+      13,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 6064,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5822,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.6,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5264,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 115
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://waikeriegolf.com.au/",
     "phone": "+61 8 8541 9072",
     "email": "info@waikeriegolf.com.au"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://waikeriegolf.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://waikeriegolf.com.au/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/845e156b-861c-41f6-8b85-d0d5b018425b (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

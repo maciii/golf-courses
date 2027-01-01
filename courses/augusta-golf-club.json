@@ -7,28 +7,80 @@
   "lat": -34.29585,
   "lon": 115.09649,
   "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    18,
+    12,
+    14,
+    2,
+    10,
+    8,
+    4,
+    16,
+    6,
+    9,
+    11,
+    3,
+    13,
+    1,
+    15,
+    7,
+    5,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 6384,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.0,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5506,
+      "ratings": {
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 115
+        }
+      }
+    }
+  ],
   "contact": {
     "phone": "+61 8 9758 1432"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/a66be735-bac2-409d-a786-03dd45107ba2 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

@@ -6,6 +6,83 @@
   "region": "Queensland",
   "lat": -19.98523,
   "lon": 148.23807,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    9,
+    6,
+    1,
+    4,
+    5,
+    7,
+    3,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      8,
+      7,
+      1,
+      3,
+      4,
+      6,
+      2,
+      9
+    ],
+    "pars": [
+      5,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 34.5,
+      "slopeRating": 103,
+      "par": 35,
+      "distance": 2894,
+      "ratings": {
+        "men": {
+          "courseRating": 34.5,
+          "slopeRating": 103
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 35.0,
+      "slopeRating": 108,
+      "par": 35,
+      "distance": 2402,
+      "ratings": {
+        "women": {
+          "courseRating": 35.0,
+          "slopeRating": 108
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://bowengolfclub.com.au/"
   },
@@ -13,29 +90,7 @@
     "founded": 1928,
     "source": "https://bowengolfclub.com.au/"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://bowengolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://bowengolfclub.com.au/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/ba8066d5-ef10-42d8-8ec9-73585fef55b0 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

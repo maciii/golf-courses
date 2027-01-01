@@ -6,33 +6,71 @@
   "region": "Queensland",
   "lat": -27.51625,
   "lon": 152.99715,
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    2,
+    7,
+    1,
+    8,
+    3,
+    6,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      4,
+      7,
+      3,
+      9,
+      5,
+      6,
+      2,
+      8,
+      1
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 35.0,
+      "slopeRating": 115,
+      "par": 36,
+      "distance": 3292,
+      "ratings": {
+        "men": {
+          "courseRating": 35.0,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2969
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: seznam sportovních klubů vlády Queenslandu https://www.qld.gov.au/recreation/sports/funding/playon/find-provider; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: seznam sportovních klubů vlády Queenslandu https://www.qld.gov.au/recreation/sports/funding/playon/find-provider; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/0cae9b47-0b99-4fb8-a02b-8b775b817e2e (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

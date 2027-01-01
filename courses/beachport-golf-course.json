@@ -6,34 +6,70 @@
   "region": "South Australia",
   "lat": -37.47774,
   "lon": 140.01439,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    1,
+    2,
+    5,
+    7,
+    4,
+    3,
+    9
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      7,
+      2,
+      1,
+      4,
+      9,
+      5,
+      6,
+      8
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2711
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 36.0,
+      "slopeRating": 115,
+      "par": 35,
+      "distance": 2551,
+      "ratings": {
+        "women": {
+          "courseRating": 36.0,
+          "slopeRating": 115
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://beachportgolfclub.com/",
     "phone": "+61 8 8735 8105",
     "email": "beachportgolfclub@gmail.com"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://beachportgolfclub.com/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://beachportgolfclub.com/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/1c6c75f8-3121-4a98-9ea3-9f3484e906bc (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

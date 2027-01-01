@@ -6,33 +6,90 @@
   "region": "Tasmania",
   "lat": -41.46236,
   "lon": 147.16709,
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    5,
+    15,
+    9,
+    1,
+    7,
+    11,
+    13,
+    8,
+    2,
+    6,
+    10,
+    4,
+    16,
+    12,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6013,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5808,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5247
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: seznam partnerských klubů Blackwood Golf Club https://www.blackwoodgolf.com.au/reciprocal-clubs-club-advantage/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: seznam partnerských klubů Blackwood Golf Club https://www.blackwoodgolf.com.au/reciprocal-clubs-club-advantage/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/57bc998e-a036-4500-8b05-fde7070e31de (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

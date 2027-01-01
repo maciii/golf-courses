@@ -6,32 +6,90 @@
   "region": "Queensland",
   "lat": -26.44248,
   "lon": 152.99312,
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    4,
+    6,
+    2,
+    8,
+    9,
+    3,
+    7,
+    1
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      3,
+      4,
+      2,
+      6,
+      9,
+      8,
+      7,
+      1
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 34.0,
+      "slopeRating": 112,
+      "par": 36,
+      "distance": 2851,
+      "ratings": {
+        "men": {
+          "courseRating": 34.0,
+          "slopeRating": 112
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 34.0,
+      "slopeRating": 109,
+      "par": 36,
+      "distance": 2502,
+      "ratings": {
+        "men": {
+          "courseRating": 34.0,
+          "slopeRating": 109
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 34.0,
+      "slopeRating": 109,
+      "par": 36,
+      "distance": 2478,
+      "ratings": {
+        "women": {
+          "courseRating": 34.0,
+          "slopeRating": 109
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://noosavalleycountryclub.com.au/"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://noosavalleycountryclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://noosavalleycountryclub.com.au/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/2cc33b13-2c91-4f7a-8435-0018306ff6bc (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

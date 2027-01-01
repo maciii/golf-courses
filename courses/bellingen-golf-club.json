@@ -7,7 +7,68 @@
   "lat": -30.45149,
   "lon": 152.90476,
   "holeCount": 18,
-  "pars": [4, 4, 3, 5, 4, 3, 3, 4, 5, 4, 4, 3, 5, 4, 3, 3, 4, 5],
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    17,
+    9,
+    13,
+    15,
+    5,
+    2,
+    3,
+    6,
+    12,
+    18,
+    10,
+    16,
+    14,
+    8,
+    1,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      10,
+      12,
+      16,
+      4,
+      8,
+      14,
+      18,
+      6,
+      2,
+      7,
+      13,
+      17,
+      5,
+      9,
+      11,
+      15,
+      3,
+      1
+    ]
+  },
   "tees": [
     {
       "id": "white",
@@ -19,7 +80,15 @@
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4956
+      "distance": 4956,
+      "courseRating": 70.0,
+      "slopeRating": 118,
+      "ratings": {
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "contact": {
@@ -27,17 +96,7 @@
     "phone": "+61 2 6655 1312",
     "email": "hello@bellingengolfclub.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/bellingen-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/bellingen-golf-club/; stroke index a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/d25eb794-8fbf-4446-b5b6-145089ab1908 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }
