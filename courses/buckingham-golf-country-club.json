@@ -1,0 +1,59 @@
+{
+  "id": "buckingham-golf-country-club",
+  "name": "Buckingham Golf & Country Club",
+  "country": "US",
+  "region": "California",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "mens-18-hole",
+      "name": "Mens (18-hole)",
+      "courseRating": 69.2,
+      "slopeRating": 121,
+      "par": 75,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "ladies-18-hole",
+      "name": "Ladies (18-hole)",
+      "courseRating": 73,
+      "slopeRating": 120,
+      "par": 75,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 120,
+          "par": 75
+        }
+      }
+    }
+  ],
+  "lat": 39.001608,
+  "lon": -122.755983,
+  "source": "manual",
+  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/305268497, 2027-01-01, klubem neověřeno; web klubu https://buckingham-club.edan.io/ (2027-01-01); odpaliště OpenGolfAPI (https://opengolfapi.org, ODbL 1.0)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://buckingham-club.edan.io/",
+    "phone": "+1 707 279 4863"
+  }
+}
