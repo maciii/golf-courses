@@ -1,0 +1,163 @@
+{
+  "id": "perth-golf-course",
+  "name": "Perth Golf Course",
+  "country": "CA",
+  "region": "Ontario",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    2,
+    18,
+    13,
+    10,
+    4,
+    8,
+    16,
+    5,
+    7,
+    6,
+    14,
+    1,
+    11,
+    17,
+    15,
+    3,
+    9
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      5,
+      15,
+      16,
+      11,
+      1,
+      3,
+      17,
+      9,
+      8,
+      7,
+      6,
+      4,
+      12,
+      18,
+      10,
+      2,
+      14
+    ]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.5,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 6126,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5753,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.5,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5393,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "courseRating": 70.1,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4772,
+      "ratings": {
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 108,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "lat": 44.89815,
+  "lon": -76.266787,
+  "source": "manual",
+  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/perth-golf-course-en/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "contact": {
+    "web": "http://www.perthgolf.com/"
+  },
+  "gaps": {
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "svaz uvadi neuplne nebo nemozne delky"
+    }
+  }
+}
