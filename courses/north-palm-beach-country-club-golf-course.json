@@ -3,114 +3,39 @@
   "name": "North Palm Beach Country Club Golf Course",
   "country": "US",
   "region": "Florida",
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    3,
-    5
-  ],
-  "tees": [
-    {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 74.2,
-      "slopeRating": 135,
-      "par": 71,
-      "distance": 6466
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 70.8,
-      "slopeRating": 128,
-      "par": 71,
-      "distance": 5820
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 69.0,
-      "slopeRating": 125,
-      "par": 71,
-      "distance": 5424
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 65.1,
-      "slopeRating": 113,
-      "par": 71,
-      "distance": 4831,
-      "ratings": {
-        "men": {
-          "courseRating": 65.1,
-          "slopeRating": 113,
-          "par": 71
-        },
-        "women": {
-          "courseRating": 69.9,
-          "slopeRating": 122,
-          "par": 71
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 65.9,
-      "slopeRating": 118,
-      "par": 71,
-      "distance": 4095,
-      "ratings": {
-        "women": {
-          "courseRating": 65.9,
-          "slopeRating": 118,
-          "par": 71
-        }
-      }
-    }
-  ],
-  "strokeIndex": [
-    6,
-    12,
-    10,
-    2,
-    18,
-    14,
-    16,
-    8,
-    4,
-    17,
-    13,
-    11,
-    7,
-    3,
-    15,
-    1,
-    5,
-    9
-  ],
   "lat": 26.827575,
   "lon": -80.063574,
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.village-npb.org/ImageRepository/Document?documentID=9328 (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu http://www.village-npb.org/1077/Country-Club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/166553895, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu http://www.village-npb.org/1077/Country-Club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/166553895, 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "http://www.village-npb.org/1077/Country-Club"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
   }
 }

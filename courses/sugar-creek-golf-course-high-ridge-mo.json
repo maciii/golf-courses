@@ -3,37 +3,56 @@
   "name": "Sugar Creek Golf Course",
   "country": "US",
   "region": "Missouri",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5575
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.5,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4916
+    }
+  ],
   "lat": 38.476002,
   "lon": -90.509144,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.sugarcreekgolfcourse.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.sugarcreekgolfcourse.com/wp-content/uploads/sites/7849/2022/03/scorecard3.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.sugarcreekgolfcourse.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
   "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.sugarcreekgolfcourse.com/",
     "phone": "+1 636 677 4070"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena nebo nečitelná"

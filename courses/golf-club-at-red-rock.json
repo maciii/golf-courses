@@ -3,40 +3,84 @@
   "name": "Golf Club at Red Rock",
   "country": "US",
   "region": "South Dakota",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 73.6,
+      "slopeRating": 146,
+      "par": 72,
+      "distance": 6265
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 144,
+      "par": 72,
+      "distance": 5990
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "par": 72,
+      "distance": 4706
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4486
+    }
+  ],
+  "strokeIndex": [
+    16,
+    8,
+    4,
+    10,
+    14,
+    2,
+    18,
+    6,
+    12,
+    5,
+    11,
+    17,
+    7,
+    1,
+    13,
+    15,
+    9,
+    3
+  ],
   "lat": 44.019684,
   "lon": -103.302239,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu South Dakota Golf Association https://www.sdga.org/golf_course/golf-club-at-red-rock/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21942713, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclubatredrock.com/media/attachments/2024/02/13/2024-scorecard.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu South Dakota Golf Association https://www.sdga.org/golf_course/golf-club-at-red-rock/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21942713, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.golfclubatredrock.com/",
     "phone": "+1 605 718 4710"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

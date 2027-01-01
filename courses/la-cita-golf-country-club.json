@@ -3,37 +3,99 @@
   "name": "La Cita Golf & Country Club",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6048
+    },
+    {
+      "id": "blend",
+      "name": "Blend",
+      "courseRating": 70.6,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5770
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5566
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4999,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4253,
+      "ratings": {
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 28.578908,
   "lon": -80.81176,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.lacitacc.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.lacitacc.com/wp-content/uploads/sites/8170/2021/04/scorecard-2.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.lacitacc.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
   "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.lacitacc.com/",
     "phone": "+1 321 383 2582"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena nebo nečitelná"

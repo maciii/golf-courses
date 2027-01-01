@@ -3,36 +3,86 @@
   "name": "Pine Meadows Golf Complex",
   "country": "US",
   "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.6,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5838
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.2,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5520
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.5,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5243
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.2,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 4443
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.1,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4041,
+      "ratings": {
+        "women": {
+          "courseRating": 64.1,
+          "slopeRating": 109,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 40.40819,
   "lon": -76.427481,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=178 (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://pinemeadowsgolf.com/wp-content/uploads/sites/228/2026/02/Pine-Ridge-Scorecard.webp (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=178 (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.pinemeadowsgolf.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena"

@@ -24,11 +24,86 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.7,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6307
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5809
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5529,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.2,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4958,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    13,
+    11,
+    9,
+    7,
+    3,
+    17,
+    1,
+    18,
+    10,
+    16,
+    12,
+    14,
+    8,
+    4,
+    6,
+    2
+  ],
   "lat": 43.758254,
   "lon": -121.49572,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/355573237, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "attribution": "Scorekarta klubu: https://golfquailrun.com/wp-content/uploads/sites/192/2023/01/Quailrun-Scorecard-jpeg.webp (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/355573237, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
   "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://golfquailrun.com/"

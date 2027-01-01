@@ -3,37 +3,124 @@
   "name": "Waterchase Golf Club",
   "country": "US",
   "region": "Texas",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.7,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6546
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.1,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6293
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5859
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5366,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.6,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4844,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.2,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4366,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 32.769328,
   "lon": -97.155969,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/28382130, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://waterchasegc.com/wp-content/uploads/2026/07/score-card-2014.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/28382130, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.waterchasegc.com/",
     "phone": "+1 817 861 4653"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena"

@@ -40,32 +40,19 @@
       "distance": 4434
     }
   ],
-  "strokeIndex": [
-    2,
-    6,
-    8,
-    10,
-    12,
-    16,
-    14,
-    4,
-    18,
-    11,
-    5,
-    17,
-    7,
-    1,
-    3,
-    13,
-    15,
-    9
-  ],
   "lat": 40.250553,
   "lon": -75.364851,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://mainlandgolf.com/wp-content/uploads/2026/03/scorecard_dec_2025.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://mainlandgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20817887, 2027-01-01",
+  "attribution": "Scorekarta klubu: https://mainlandgolf.com/wp-content/uploads/2026/03/scorecard_dec_2025.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://mainlandgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20817887, 2027-01-01",
   "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://mainlandgolf.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
   }
 }

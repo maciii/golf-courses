@@ -3,56 +3,36 @@
   "name": "Shoshone Country Club",
   "country": "US",
   "region": "Idaho",
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4
-  ],
-  "tees": [
-    {
-      "id": "blue-white",
-      "name": "Blue/White",
-      "par": 72,
-      "distance": 5725
-    },
-    {
-      "id": "red-forward",
-      "name": "Red/Forward",
-      "par": 72,
-      "distance": 5072
-    }
-  ],
   "lat": 47.525638,
   "lon": -116.063885,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://shoshonegolf.com/wp-content/uploads/2025/05/score-card-back-1024x776.webp (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://shoshonegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/271032790, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://shoshonegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/271032790, 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://shoshonegolf.com/"
   },
   "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
+    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     },
     "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

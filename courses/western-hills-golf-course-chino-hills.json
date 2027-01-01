@@ -3,60 +3,37 @@
   "name": "Western Hills Golf Course (Chino Hills)",
   "country": "US",
   "region": "California",
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    5,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
-    3,
-    5
-  ],
-  "tees": [
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 73.4,
-      "slopeRating": 127,
-      "par": 72,
-      "distance": 6486
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "par": 72,
-      "distance": 5986
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "par": 72,
-      "distance": 4732
-    }
-  ],
   "lat": 33.966024,
   "lon": -117.767762,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfwhcc.com/wp-content/uploads/2016/05/scorecard_21.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golfwhcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/236298745, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://golfwhcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/236298745, 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://golfwhcc.com/",
     "phone": "+1 714 528 6400"
   },
   "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
+    },
     "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

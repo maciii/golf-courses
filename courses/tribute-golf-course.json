@@ -3,94 +3,36 @@
   "name": "Tribute Golf Course",
   "country": "US",
   "region": "Wisconsin",
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    4,
-    4,
-    5,
-    4,
-    3,
-    5,
-    3,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
-    4,
-    4
-  ],
-  "tees": [
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 69.6,
-      "slopeRating": 127,
-      "par": 72,
-      "distance": 5639,
-      "ratings": {
-        "men": {
-          "courseRating": 69.6,
-          "slopeRating": 127,
-          "par": 72
-        },
-        "women": {
-          "courseRating": 75.8,
-          "slopeRating": 134,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 66.4,
-      "slopeRating": 116,
-      "par": 72,
-      "distance": 4961,
-      "ratings": {
-        "men": {
-          "courseRating": 66.4,
-          "slopeRating": 116,
-          "par": 72
-        },
-        "women": {
-          "courseRating": 71.6,
-          "slopeRating": 123,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 68.7,
-      "slopeRating": 116,
-      "par": 72,
-      "distance": 4527,
-      "ratings": {
-        "women": {
-          "courseRating": 68.7,
-          "slopeRating": 116,
-          "par": 72
-        }
-      }
-    }
-  ],
   "lat": 44.990263,
   "lon": -89.610003,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfinwausau.com/images/pictures/scorecard-trapp-river.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfinwausau.com/tribute/course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/45277222, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.golfinwausau.com/tribute/course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/45277222, 2027-01-01",
+  "updatedAt": "2027-01-01T21:00:00.000Z",
   "contact": {
     "web": "https://www.golfinwausau.com/tribute/course"
   },
   "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
+    },
     "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

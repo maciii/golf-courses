@@ -3,37 +3,84 @@
   "name": "Borger Country Club",
   "country": "US",
   "region": "Texas",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 72,
+      "distance": 6104
+    },
+    {
+      "id": "s",
+      "name": "S",
+      "par": 72,
+      "distance": 5813
+    },
+    {
+      "id": "seniors",
+      "name": "Seniors",
+      "par": 72,
+      "distance": 4586
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 72,
+      "distance": 4307
+    }
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    8,
+    18,
+    2,
+    10,
+    14,
+    12,
+    16,
+    15,
+    7,
+    11,
+    13,
+    3,
+    17,
+    5,
+    9,
+    1
+  ],
   "lat": 35.639639,
   "lon": -101.451104,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.borger-countryclub.com/golf/ (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.borger-countryclub.com/",
     "phone": "+1 806 273 2231"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena"

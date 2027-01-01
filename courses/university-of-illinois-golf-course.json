@@ -3,56 +3,37 @@
   "name": "University of Illinois Golf Course",
   "country": "US",
   "region": "Illinois",
-  "holeCount": 18,
-  "pars": [
-    5,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    5,
-    3,
-    4,
-    5,
-    4,
-    3,
-    5
-  ],
-  "tees": [
-    {
-      "id": "champ",
-      "name": "Champ",
-      "courseRating": 70.2,
-      "slopeRating": 115,
-      "par": 72,
-      "distance": 5924
-    },
-    {
-      "id": "regular",
-      "name": "Regular",
-      "courseRating": 69.4,
-      "slopeRating": 113,
-      "par": 72,
-      "distance": 5766
-    }
-  ],
   "lat": 40.046992,
   "lon": -88.261925,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.uofigolf.com/wp-content/uploads/sites/7314/2019/03/scorecard2_1024x508.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.uofigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10235110, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.uofigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10235110, 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.uofigolf.com/",
     "phone": "+1 217 359 5613"
   },
   "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
+    },
     "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

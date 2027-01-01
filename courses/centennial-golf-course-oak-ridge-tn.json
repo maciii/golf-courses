@@ -3,40 +3,87 @@
   "name": "Centennial Golf Course",
   "country": "US",
   "region": "Tennessee",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 6025
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 66.8,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4994
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4368,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 112,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    2,
+    14,
+    18,
+    8,
+    6,
+    10,
+    16,
+    12,
+    4,
+    11,
+    7,
+    13,
+    15,
+    9,
+    1,
+    17,
+    3,
+    5
+  ],
   "lat": 36.011126,
   "lon": -84.177687,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Tennessee Golf Association https://tngolf.org/courses (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13708126, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.centennial.golf/course-stats/ (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Tennessee Golf Association https://tngolf.org/courses (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13708126, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.centennial.golf/",
     "phone": "+1 865 425 5353"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

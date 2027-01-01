@@ -4,31 +4,95 @@
   "country": "US",
   "region": "Colorado",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6587
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.5,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6009
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.0,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5408,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.9,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4674,
+      "ratings": {
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "ranch",
+      "name": "Ranch",
+      "par": 72,
+      "distance": 3642
+    }
+  ],
   "lat": 39.392541,
   "lon": -107.209636,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://i0.wp.com/rvrgolf.com/wp-content/uploads/2025/06/2024-score-card-2.png?fit=1024%2C427&ssl=1 (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.rvrgolf.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena"

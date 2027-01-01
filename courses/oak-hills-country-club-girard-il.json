@@ -4,27 +4,17 @@
   "country": "US",
   "region": "Illinois",
   "holeCount": 9,
-  "lat": 41.649537,
-  "lon": -87.810462,
-  "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.oakhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3149451, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
-  "contact": {
-    "web": "https://www.oakhills.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
-  },
-  "par": 34,
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
   "tees": [
     {
       "id": "back",
@@ -95,5 +85,24 @@
         }
       }
     }
-  ]
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    5,
+    1,
+    4,
+    7,
+    9,
+    8,
+    3
+  ],
+  "lat": 41.649537,
+  "lon": -87.810462,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.oakhills.com/wp-content/uploads/sites/7842/2020/02/course_scorecard.jpg (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.oakhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3149451, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.oakhills.com/"
+  }
 }

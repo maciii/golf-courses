@@ -3,60 +3,37 @@
   "name": "Madison Country Club",
   "country": "US",
   "region": "Ohio",
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    5,
-    3,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4
-  ],
-  "tees": [
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 70.7,
-      "slopeRating": 126,
-      "par": 71,
-      "distance": 5619
-    },
-    {
-      "id": "gold",
-      "name": "Gold",
-      "par": 71,
-      "distance": 4963
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "par": 71,
-      "distance": 4835
-    }
-  ],
   "lat": 41.81855,
   "lon": -81.06808,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.madisoncountryclub.com/wp-content/uploads/sites/8896/2023/06/Madison-Scorecard.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.madisoncountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/384589538, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.madisoncountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/384589538, 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.madisoncountryclub.com/",
     "phone": "+1 440 428 2888"
   },
   "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
+    },
     "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

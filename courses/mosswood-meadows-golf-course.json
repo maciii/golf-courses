@@ -4,31 +4,64 @@
   "country": "US",
   "region": "Missouri",
   "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 3027
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2862
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 36,
+      "distance": 2581
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2377
+    }
+  ],
+  "strokeIndex": [
+    4,
+    3,
+    7,
+    5,
+    2,
+    6,
+    8,
+    9,
+    1
+  ],
   "lat": 39.6545,
   "lon": -91.756856,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Missouri Golf Association https://www.mogolf.org/member-clubs/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5416215, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.mosswoodgolf.com/wp-content/uploads/2019/08/Scorecard.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Missouri Golf Association https://www.mogolf.org/member-clubs/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5416215, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.mosswoodgolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "karta klubu zatím nenalezena"

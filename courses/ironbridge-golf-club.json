@@ -4,34 +4,110 @@
   "country": "US",
   "region": "Colorado",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.3,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6497
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 71.2,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6148
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.7,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5036,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.6,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4521,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    16,
+    18,
+    2,
+    10,
+    12,
+    6,
+    14,
+    15,
+    9,
+    13,
+    17,
+    3,
+    1,
+    11,
+    5,
+    7
+  ],
   "lat": 39.468875,
   "lon": -107.27899,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1551789360, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://ironbridgeclub.com/wp-content/uploads/2024/01/2024-Ironbridge-Scorecard-PDF-1-scaled.jpg (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1551789360, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.ironbridgeclub.com"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }
