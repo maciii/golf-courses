@@ -19,26 +19,45 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2595
+      "courseRating": 67.4,
+      "slopeRating": 119,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5190
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2387
+      "courseRating": 66.2,
+      "slopeRating": 113,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4773
     },
     {
       "id": "gold",
       "name": "Gold",
-      "par": 35,
-      "distance": 2193
+      "courseRating": 63.4,
+      "slopeRating": 105,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4385
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2010
+      "courseRating": 65.8,
+      "slopeRating": 108,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4020,
+      "ratings": {
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 108,
+          "par": 70
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -55,13 +74,9 @@
   "lat": 41.69851,
   "lon": -87.803415,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2fe35e31-21b7-4511-9aae-a414aa4a51a5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "attribution": "Scorekarta klubu: https://www.paloshillsgolfclub.com/scorecard/ (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2fe35e31-21b7-4511-9aae-a414aa4a51a5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.paloshillsgolfclub.com/"
   }
 }

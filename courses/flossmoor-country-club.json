@@ -28,14 +28,29 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 75.5,
+      "courseRating": 75.8,
       "slopeRating": 144,
       "par": 72,
       "distance": 6525,
       "ratings": {
         "men": {
-          "courseRating": 75.5,
+          "courseRating": 75.8,
           "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-2",
+      "name": "Blue",
+      "courseRating": 80.9,
+      "slopeRating": 149,
+      "par": 72,
+      "distance": 6340,
+      "ratings": {
+        "women": {
+          "courseRating": 80.9,
+          "slopeRating": 149,
           "par": 72
         }
       }
@@ -43,13 +58,13 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.7,
+      "courseRating": 74.0,
       "slopeRating": 138,
       "par": 72,
       "distance": 6185,
       "ratings": {
         "men": {
-          "courseRating": 73.7,
+          "courseRating": 74.0,
           "slopeRating": 138,
           "par": 72
         }
@@ -58,14 +73,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.2,
+      "courseRating": 72.5,
       "slopeRating": 134,
       "par": 72,
       "distance": 5886,
       "ratings": {
         "men": {
-          "courseRating": 72.2,
+          "courseRating": 72.5,
           "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 144,
           "par": 72
         }
       }
@@ -73,30 +93,35 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 70.6,
+      "courseRating": 70.9,
       "slopeRating": 130,
       "par": 72,
       "distance": 5589,
       "ratings": {
         "men": {
-          "courseRating": 70.6,
+          "courseRating": 70.9,
           "slopeRating": 130,
           "par": 72
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 140,
+          "par": 73
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.9,
+      "courseRating": 73.0,
       "slopeRating": 133,
-      "par": 74,
+      "par": 73,
       "distance": 5032,
       "ratings": {
         "women": {
-          "courseRating": 72.9,
+          "courseRating": 73.0,
           "slopeRating": 133,
-          "par": 74
+          "par": 73
         }
       }
     }
@@ -124,6 +149,9 @@
   "lat": 41.535232,
   "lon": -87.670893,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0c4a9af6-a196-4338-aea0-164e570130ae, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0c4a9af6-a196-4338-aea0-164e570130ae, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://flossmoorgolfclub.com/"
+  }
 }

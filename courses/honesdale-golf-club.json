@@ -19,8 +19,70 @@
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2455
+      "courseRating": 67.3,
+      "slopeRating": 121,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5017,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 121,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.6,
+      "slopeRating": 119,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4868,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 119,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.1,
+      "slopeRating": 125,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4558,
+      "ratings": {
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 125,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "blended-womens",
+      "name": "Blended (Womens)",
+      "courseRating": 68.3,
+      "slopeRating": 119,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4262,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -37,17 +99,10 @@
   "lat": 41.581164,
   "lon": -75.268191,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 96fe59d3-e1a3-4e9d-abdf-f3d6f7e2b74a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 96fe59d3-e1a3-4e9d-abdf-f3d6f7e2b74a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=437, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.honesdalegolfclub.com",
     "phone": "+1 570 253 5616"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

@@ -24,12 +24,58 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6270
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5822
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.0,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5406
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4909,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 4424
+    }
+  ],
   "lat": 33.600624,
   "lon": -79.041659,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4854547, 2027-01-01, klubem neověřeno; web klubu https://internationalclubgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://internationalclubgolf.com/wp-content/uploads/2026/05/International-Club-Scorecard-1.webp (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4854547, 2027-01-01, klubem neověřeno; web klubu https://internationalclubgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://internationalclubgolf.com/",
     "phone": "+1 843 651 9995"

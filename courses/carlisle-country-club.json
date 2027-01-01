@@ -28,14 +28,29 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71.2,
-      "slopeRating": 123,
+      "courseRating": 70.6,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 5852,
+      "distance": 5801,
       "ratings": {
         "men": {
-          "courseRating": 71.2,
-          "slopeRating": 123,
+          "courseRating": 70.6,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.9,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5640,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 125,
           "par": 71
         }
       }
@@ -43,14 +58,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.6,
-      "slopeRating": 121,
+      "courseRating": 69.2,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 5539,
+      "distance": 5509,
       "ratings": {
         "men": {
-          "courseRating": 69.6,
+          "courseRating": 69.2,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 67.4,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5145,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
           "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 126,
           "par": 71
         }
       }
@@ -58,19 +98,34 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 66.3,
-      "slopeRating": 112,
+      "courseRating": 66.5,
+      "slopeRating": 119,
       "par": 71,
-      "distance": 4927,
+      "distance": 4973,
       "ratings": {
         "men": {
-          "courseRating": 66.3,
-          "slopeRating": 112,
+          "courseRating": 66.5,
+          "slopeRating": 119,
           "par": 71
         },
         "women": {
-          "courseRating": 71.2,
-          "slopeRating": 118,
+          "courseRating": 71.4,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 70.2,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4778,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 122,
           "par": 71
         }
       }
@@ -78,15 +133,20 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 69.1,
-      "slopeRating": 113,
-      "par": 73,
-      "distance": 4602,
+      "courseRating": 64.6,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4589,
       "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 115,
+          "par": 71
+        },
         "women": {
-          "courseRating": 69.1,
-          "slopeRating": 113,
-          "par": 73
+          "courseRating": 69.0,
+          "slopeRating": 120,
+          "par": 72
         }
       }
     }
@@ -114,8 +174,8 @@
   "lat": 40.239082,
   "lon": -77.131354,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2ceacf65-a4af-4186-9335-536d1c87fc75, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2ceacf65-a4af-4186-9335-536d1c87fc75, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=414, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.carlislecountryclub.org",
     "phone": "+1 717 243 6100"

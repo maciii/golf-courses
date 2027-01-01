@@ -31,11 +31,16 @@
       "courseRating": 72.5,
       "slopeRating": 134,
       "par": 72,
-      "distance": 6325,
+      "distance": 6084,
       "ratings": {
         "men": {
           "courseRating": 72.5,
           "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 141,
           "par": 72
         }
       }
@@ -46,11 +51,16 @@
       "courseRating": 70.3,
       "slopeRating": 129,
       "par": 72,
-      "distance": 5799,
+      "distance": 5647,
       "ratings": {
         "men": {
           "courseRating": 70.3,
           "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 135,
           "par": 72
         }
       }
@@ -61,7 +71,7 @@
       "courseRating": 67.1,
       "slopeRating": 120,
       "par": 72,
-      "distance": 5291,
+      "distance": 5018,
       "ratings": {
         "men": {
           "courseRating": 67.1,
@@ -79,18 +89,38 @@
       "id": "green",
       "name": "Green",
       "courseRating": 64.7,
-      "slopeRating": 113,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 4682,
+      "distance": 4542,
       "ratings": {
         "men": {
           "courseRating": 64.7,
-          "slopeRating": 113,
+          "slopeRating": 114,
           "par": 72
         },
         "women": {
           "courseRating": 69.3,
           "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 59.7,
+      "slopeRating": 102,
+      "par": 72,
+      "distance": 3701,
+      "ratings": {
+        "men": {
+          "courseRating": 59.7,
+          "slopeRating": 102,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 63.9,
+          "slopeRating": 109,
           "par": 72
         }
       }
@@ -119,6 +149,9 @@
   "lat": 41.521307,
   "lon": -87.952358,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e8262b99-4de1-43c5-9b11-3856c3e57a79, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e8262b99-4de1-43c5-9b11-3856c3e57a79, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://golfsanctuary.com/"
+  }
 }

@@ -4,32 +4,78 @@
   "country": "US",
   "region": "Illinois",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6062
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.9,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5497
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.7,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5046
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.0,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4943,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 39.877647,
   "lon": -89.623627,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.railgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295758026, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.railgolf.com/images/pictures/scorecard.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.railgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295758026, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.railgolf.com/",
     "phone": "+1 217 525 0365"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

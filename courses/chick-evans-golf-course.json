@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 67.2,
-      "slopeRating": 122,
+      "courseRating": 67.4,
+      "slopeRating": 111,
       "par": 71,
-      "distance": 5144,
+      "distance": 5152,
       "ratings": {
         "men": {
-          "courseRating": 67.2,
-          "slopeRating": 122,
+          "courseRating": 67.4,
+          "slopeRating": 111,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 118,
           "par": 71
         }
       }
@@ -43,19 +48,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 66,
-      "slopeRating": 109,
+      "courseRating": 66.2,
+      "slopeRating": 108,
       "par": 71,
-      "distance": 4904,
+      "distance": 4924,
       "ratings": {
         "men": {
-          "courseRating": 66,
-          "slopeRating": 109,
+          "courseRating": 66.2,
+          "slopeRating": 108,
           "par": 71
         },
         "women": {
-          "courseRating": 71.1,
-          "slopeRating": 116,
+          "courseRating": 71.0,
+          "slopeRating": 115,
           "par": 71
         }
       }
@@ -63,13 +68,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 67.8,
-      "slopeRating": 109,
+      "courseRating": 64.0,
+      "slopeRating": 103,
       "par": 71,
+      "distance": 4496,
       "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 103,
+          "par": 71
+        },
         "women": {
-          "courseRating": 67.8,
-          "slopeRating": 109,
+          "courseRating": 68.4,
+          "slopeRating": 110,
           "par": 71
         }
       }
@@ -98,6 +109,6 @@
   "lat": 42.052036,
   "lon": -87.776016,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 56b9d6cf-a4d0-41ca-8365-bc43e7f5efb8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 56b9d6cf-a4d0-41ca-8365-bc43e7f5efb8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

@@ -26,46 +26,131 @@
   ],
   "tees": [
     {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 74.4,
-      "slopeRating": 144,
+      "id": "gold-fazio",
+      "name": "Gold (Fazio)",
+      "courseRating": 73.5,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 6402,
+      "distance": 6431,
       "ratings": {
         "men": {
-          "courseRating": 74.4,
-          "slopeRating": 144,
+          "courseRating": 73.5,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold/Blue",
+      "courseRating": 72.3,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6184,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 135,
           "par": 72
         }
       }
     },
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 71,
-      "slopeRating": 130,
+      "name": "Blue (Member)",
+      "courseRating": 71.1,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5929,
+      "distance": 5943,
       "ratings": {
         "men": {
-          "courseRating": 71,
-          "slopeRating": 130,
+          "courseRating": 71.1,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5693,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 140,
           "par": 72
         }
       }
     },
     {
       "id": "white",
-      "name": "White",
-      "courseRating": 69.4,
-      "slopeRating": 130,
+      "name": "White (Langan)",
+      "courseRating": 68.7,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5440,
+      "distance": 5455,
       "ratings": {
         "men": {
-          "courseRating": 69.4,
-          "slopeRating": 130,
+          "courseRating": 68.7,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 67.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5121,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-cozzens",
+      "name": "Green (Cozzens)",
+      "courseRating": 65.6,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4846,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 125,
           "par": 72
         }
       }
@@ -73,13 +158,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.1,
-      "slopeRating": 124,
+      "courseRating": 64.1,
+      "slopeRating": 111,
       "par": 72,
+      "distance": 4590,
       "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 111,
+          "par": 72
+        },
         "women": {
-          "courseRating": 70.1,
-          "slopeRating": 124,
+          "courseRating": 68.8,
+          "slopeRating": 121,
           "par": 72
         }
       }
@@ -108,8 +199,8 @@
   "lat": 38.823204,
   "lon": -77.621541,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste cec48181-59bd-4737-927a-012969f66000, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste cec48181-59bd-4737-927a-012969f66000, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11929 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.piedmontclub.com",
     "phone": "+1 703 753 5922"

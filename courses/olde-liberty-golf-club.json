@@ -4,32 +4,86 @@
   "country": "US",
   "region": "North Carolina",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.4,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6584
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6216
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5842
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5229
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.3,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4627,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 36.077549,
   "lon": -78.514217,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.oldelibertygolfnc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6427901, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.oldelibertygolfnc.com/wp-content/uploads/sites/7803/2024/02/Olde-Liberty-Scorecard.png?w=1024 (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.oldelibertygolfnc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6427901, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.oldelibertygolfnc.com/",
     "phone": "+1 919 554 4690"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

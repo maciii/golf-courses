@@ -28,27 +28,45 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 141,
       "par": 72,
       "distance": 6227
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 132,
       "par": 72,
       "distance": 5693
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5162
+      "distance": 5162,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 42.534368,
   "lon": -71.407957,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.butterbrookgc.com/golf/scorecard-a-hole-description (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/215333121, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.butterbrookgc.com/golf/scorecard-a-hole-description (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://www.butterbrookgc.com/golf/scorecard-a-hole-description (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/215333121, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.butterbrookgc.com/"
   }

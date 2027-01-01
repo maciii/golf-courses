@@ -26,30 +26,31 @@
   ],
   "tees": [
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 73.2,
-      "slopeRating": 136,
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.3,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6126,
+      "distance": 6340,
       "ratings": {
         "men": {
-          "courseRating": 73.2,
-          "slopeRating": 136,
+          "courseRating": 73.3,
+          "slopeRating": 140,
           "par": 72
         }
       }
     },
     {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 74.3,
-      "slopeRating": 139,
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 136,
       "par": 72,
+      "distance": 6199,
       "ratings": {
         "men": {
-          "courseRating": 74.3,
-          "slopeRating": 139,
+          "courseRating": 72.6,
+          "slopeRating": 136,
           "par": 72
         }
       }
@@ -57,47 +58,100 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.4,
+      "courseRating": 71.2,
       "slopeRating": 131,
       "par": 72,
+      "distance": 5840,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
+          "courseRating": 71.2,
           "slopeRating": 131,
           "par": 72
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 142,
+          "par": 74
         }
       }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 68,
-      "slopeRating": 123,
-      "par": 71,
+      "courseRating": 69.0,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5404,
       "ratings": {
         "men": {
-          "courseRating": 68,
-          "slopeRating": 123,
+          "courseRating": 69.0,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 137,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.7,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4685,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 112,
           "par": 71
         },
         "women": {
-          "courseRating": 72.8,
-          "slopeRating": 133,
-          "par": 72
+          "courseRating": 69.7,
+          "slopeRating": 125,
+          "par": 73
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 67.5,
-      "slopeRating": 115,
-      "par": 72,
+      "courseRating": 62.6,
+      "slopeRating": 107,
+      "par": 68,
+      "distance": 4321,
       "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 107,
+          "par": 68
+        },
         "women": {
-          "courseRating": 67.5,
-          "slopeRating": 115,
-          "par": 72
+          "courseRating": 67.1,
+          "slopeRating": 116,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "executive",
+      "name": "Executive",
+      "courseRating": 58.0,
+      "slopeRating": 96,
+      "par": 68,
+      "distance": 3101,
+      "ratings": {
+        "men": {
+          "courseRating": 58.0,
+          "slopeRating": 96,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 60.2,
+          "slopeRating": 101,
+          "par": 68
         }
       }
     }
@@ -125,8 +179,8 @@
   "lat": 37.39976,
   "lon": -79.319996,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 09b2449a-ec44-4313-b6a8-5f3cc25ddb1f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 09b2449a-ec44-4313-b6a8-5f3cc25ddb1f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11864 (norma platná od January 1, 2026), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://ivyhillgc.com",
     "phone": "+1 434 525 2680"

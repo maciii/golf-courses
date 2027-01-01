@@ -28,32 +28,79 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.3,
+      "slopeRating": 129,
       "par": 68,
-      "distance": 4852
+      "distance": 4852,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 129,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 131,
+          "par": 68
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 65.4,
+      "slopeRating": 128,
       "par": 68,
-      "distance": 4677
+      "distance": 4677,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 128,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 130,
+          "par": 68
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 64.3,
+      "slopeRating": 125,
       "par": 68,
-      "distance": 4420
+      "distance": 4420,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 125,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 126,
+          "par": 68
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 63,
-      "slopeRating": 111,
+      "courseRating": 62.6,
+      "slopeRating": 120,
       "par": 68,
       "distance": 3852,
       "ratings": {
         "men": {
-          "courseRating": 63,
-          "slopeRating": 111,
+          "courseRating": 62.6,
+          "slopeRating": 120,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 65.1,
+          "slopeRating": 118,
           "par": 68
         }
       }
@@ -82,8 +129,8 @@
   "lat": 39.996229,
   "lon": -75.222683,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5d204962-24b0-4be7-a062-dae9726012ef, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5d204962-24b0-4be7-a062-dae9726012ef, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=7, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://balagolfclub.com",
     "phone": "+1 215 473 8504"

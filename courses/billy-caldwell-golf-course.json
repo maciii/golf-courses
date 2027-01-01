@@ -19,20 +19,36 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2842
+      "courseRating": 69.6,
+      "slopeRating": 115,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5684
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2689
+      "courseRating": 68.0,
+      "slopeRating": 112,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5379
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2402
+      "courseRating": 70.2,
+      "slopeRating": 110,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4804,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 110,
+          "par": 70
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -49,17 +65,10 @@
   "lat": 41.988323,
   "lon": -87.757267,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3f3e33b7-ff08-42f4-a08e-a9d3fc4ed278, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://billycaldwell.forestpreservegolf.com/wp-content/uploads/sites/9714/2025/09/5cede5c7-f862-4087-92b6-3c20fb4b3459.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3f3e33b7-ff08-42f4-a08e-a9d3fc4ed278, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://billycaldwell.forestpreservegolf.com/",
     "phone": "+1 773 792 1930"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

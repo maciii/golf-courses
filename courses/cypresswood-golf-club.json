@@ -3,37 +3,76 @@
   "name": "Cypresswood Golf Club",
   "country": "US",
   "region": "Texas",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.6,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6602
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6070
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 66.7,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4975,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 30.037932,
   "lon": -95.330782,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.cypresswood.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/192975264, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cypresswood.com/media/widgetkit/scorecard-tradition-913a613f81ba7e7d7f28301c6f263bc6.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.cypresswood.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/192975264, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.cypresswood.com/",
     "phone": "+1 281 821 6300"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

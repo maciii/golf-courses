@@ -3,37 +3,92 @@
   "name": "Rolling Hills Country Club",
   "country": "US",
   "region": "Indiana",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6150
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.9,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5817
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.4,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5463
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 67.8,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5135
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 65.7,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4758,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 38.00716,
   "lon": -87.371495,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.rollinghillsindiana.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295447998, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.rollinghillsindiana.com/files/RHCC_Scorecard.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.rollinghillsindiana.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295447998, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.rollinghillsindiana.com/",
     "phone": "+1 812 925 3336"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

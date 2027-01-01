@@ -6,9 +6,9 @@
   "holeCount": 18,
   "pars": [
     4,
-    4,
-    3,
     5,
+    3,
+    4,
     4,
     4,
     5,
@@ -24,12 +24,87 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 76.1,
+      "slopeRating": 151,
+      "par": 72,
+      "distance": 6613
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6127
+    },
+    {
+      "id": "member",
+      "name": "Member",
+      "par": 72,
+      "distance": 5778
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5427,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "courseRating": 68.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5165
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4522
+    }
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    11,
+    3,
+    15,
+    1,
+    17,
+    7,
+    6,
+    18,
+    14,
+    12,
+    2,
+    16,
+    8,
+    4,
+    10
+  ],
   "lat": 44.803157,
   "lon": -85.486786,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20020921, 2027-01-01, klubem neověřeno; web klubu https://www.lochenheath.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/446329_d04b9646854b44439adc80769db0bff0~mv2.png/v1/fill/w_887,h_580,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/2024%20Scorecard.png (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); předchozí údaje: Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20020921, 2027-01-01, klubem neověřeno; web klubu https://www.lochenheath.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.lochenheath.com/",
     "phone": "+1 231 938 9800"

@@ -24,12 +24,58 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 5992
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5696
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5283
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.5,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 4966,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 3716
+    }
+  ],
   "lat": 42.478475,
   "lon": -73.138582,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/260173039, 2027-01-01, klubem neověřeno; web klubu https://wahconahcc.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://wahconahcc.com/wp-content/uploads/sites/63/2022/05/Wahconah-Country-Club-Scorecard-2022.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/260173039, 2027-01-01, klubem neověřeno; web klubu https://wahconahcc.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://wahconahcc.com/"
   }

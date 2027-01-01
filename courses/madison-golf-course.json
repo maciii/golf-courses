@@ -28,35 +28,52 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 65.4,
+      "slopeRating": 108,
       "par": 69,
-      "distance": 5007
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "par": 69,
-      "distance": 4876
-    },
-    {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 62.8,
-      "slopeRating": 90,
-      "par": 69,
-      "distance": 4639,
+      "distance": 5007,
       "ratings": {
         "men": {
-          "courseRating": 62.8,
-          "slopeRating": 90,
+          "courseRating": 65.4,
+          "slopeRating": 108,
           "par": 69
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.7,
+      "slopeRating": 106,
       "par": 69,
-      "distance": 4639
+      "distance": 4876,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 106,
+          "par": 69
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Red/Gold",
+      "courseRating": 63.5,
+      "slopeRating": 103,
+      "par": 69,
+      "distance": 4639,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 103,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 107,
+          "par": 69
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -82,8 +99,8 @@
   "lat": 40.685136,
   "lon": -89.634936,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 594f99b9-3b46-4798-8181-b9b7b8247a6b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 594f99b9-3b46-4798-8181-b9b7b8247a6b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://ppdgolf.org/madison/",
     "phone": "+1 309 673 7161"

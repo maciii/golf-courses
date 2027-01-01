@@ -28,14 +28,19 @@
     {
       "id": "midnight",
       "name": "Midnight",
-      "courseRating": 71.9,
-      "slopeRating": 128,
+      "courseRating": 72.1,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 6044,
+      "distance": 6062,
       "ratings": {
         "men": {
-          "courseRating": 71.9,
-          "slopeRating": 128,
+          "courseRating": 72.1,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.1,
+          "slopeRating": 140,
           "par": 72
         }
       }
@@ -43,14 +48,19 @@
     {
       "id": "burnt-red",
       "name": "Burnt Red",
-      "courseRating": 69.5,
-      "slopeRating": 122,
+      "courseRating": 69.4,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5558,
+      "distance": 5528,
       "ratings": {
         "men": {
-          "courseRating": 69.5,
-          "slopeRating": 122,
+          "courseRating": 69.4,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 132,
           "par": 72
         }
       }
@@ -58,12 +68,19 @@
     {
       "id": "hunter-green",
       "name": "Hunter Green",
+      "courseRating": 67.4,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5164,
+      "distance": 5125,
       "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 121,
+          "par": 72
+        },
         "women": {
           "courseRating": 72.4,
-          "slopeRating": 124,
+          "slopeRating": 127,
           "par": 72
         }
       }
@@ -71,8 +88,22 @@
     {
       "id": "natural",
       "name": "Natural",
+      "courseRating": 64.8,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4649
+      "distance": 4612,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -98,6 +129,6 @@
   "lat": 42.156512,
   "lon": -87.92535,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c61fe029-17c7-46e8-acc4-b1776ef67f40, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c61fe029-17c7-46e8-acc4-b1776ef67f40, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

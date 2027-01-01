@@ -24,12 +24,42 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5561
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.5,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4857
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.2,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4266,
+      "ratings": {
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 42.697316,
   "lon": -84.455005,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294441753, 2027-01-01, klubem neověřeno; web klubu https://www.collegefields.net/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.collegefields.net/images/College-Fields-Golf-Club_Course-Scorecard_April-2024-College-Fields-Golf-Club-Course-Scorecard_April-2024-CFGC-2024-NEW-Golf-Course-Scorecard-Back-Side.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294441753, 2027-01-01, klubem neověřeno; web klubu https://www.collegefields.net/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.collegefields.net/",
     "phone": "+1 517 332 8100"

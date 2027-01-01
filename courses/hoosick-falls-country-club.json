@@ -4,33 +4,47 @@
   "country": "US",
   "region": "New York",
   "holeCount": 9,
-  "par": 34,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "par": 34,
+      "distance": 2549
+    },
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "par": 34,
+      "distance": 1842
+    }
+  ],
   "lat": 42.895543,
   "lon": -73.343112,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://hoosickgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/134390396, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://hoosickgolf.com/course-rates/ (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://hoosickgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/134390396, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://hoosickgolf.com/",
     "phone": "+1 518 686 4210"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

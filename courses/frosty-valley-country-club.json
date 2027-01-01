@@ -7,8 +7,8 @@
   "lat": 40.97202,
   "lon": -76.573556,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://frosty-valley.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/267338268, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://frosty-valley.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/267338268, 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=157, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://frosty-valley.com/",
     "phone": "+1 570 275 4000"
@@ -23,16 +23,124 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 72,
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 72.8,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6105,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 71.3,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5838,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.0,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5571,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.7,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4887,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65.7,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4679,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 124,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "family-tee",
+      "name": "Family Tee",
+      "courseRating": 55.6,
+      "slopeRating": 95,
+      "par": 56,
+      "distance": 2481,
+      "ratings": {
+        "men": {
+          "courseRating": 55.6,
+          "slopeRating": 95,
+          "par": 56
+        },
+        "women": {
+          "courseRating": 58.4,
+          "slopeRating": 99,
+          "par": 58
+        }
+      }
+    }
+  ]
 }

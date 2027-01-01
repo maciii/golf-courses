@@ -26,10 +26,26 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.5,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5549
+    },
+    {
       "id": "blue-tees",
       "name": "Blue Tees",
       "par": 72,
       "distance": 5549
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.0,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5239
     },
     {
       "id": "white-tees",
@@ -38,10 +54,33 @@
       "distance": 5239
     },
     {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.4,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4705
+    },
+    {
       "id": "gold-tees",
       "name": "Gold Tees",
       "par": 72,
       "distance": 4705
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.6,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4468,
+      "ratings": {
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red-tees",
@@ -73,8 +112,8 @@
   "lat": 28.13344,
   "lon": -82.763675,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://tarponspringsgc.com/golf/scorecard/ (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/204575230, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://tarponspringsgc.com/golf/scorecard/ (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://tarponspringsgc.com/golf/scorecard/ (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/204575230, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://tarponspringsgc.com/",
     "phone": "+1 727 934 5191"

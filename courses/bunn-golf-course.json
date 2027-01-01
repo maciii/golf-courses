@@ -28,29 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70,
-      "slopeRating": 120,
+      "courseRating": 69.7,
+      "slopeRating": 122,
       "par": 72,
       "distance": 5758,
       "ratings": {
         "men": {
-          "courseRating": 70,
-          "slopeRating": 120,
+          "courseRating": 69.7,
+          "slopeRating": 122,
           "par": 72
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 69.6,
-      "slopeRating": 116,
-      "par": 72,
-      "distance": 4784,
-      "ratings": {
+        },
         "women": {
-          "courseRating": 69.6,
-          "slopeRating": 116,
+          "courseRating": 75.9,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -58,13 +48,59 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69,
-      "slopeRating": 118,
+      "courseRating": 68.8,
+      "slopeRating": 120,
       "par": 72,
+      "distance": 5572,
       "ratings": {
         "men": {
-          "courseRating": 69,
-          "slopeRating": 118,
+          "courseRating": 68.8,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 67.0,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5114,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.8,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4784,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 124,
           "par": 72
         }
       }
@@ -93,8 +129,8 @@
   "lat": 39.770831,
   "lon": -89.634948,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 017dc4b9-b187-4ba9-8fc4-685bd36d1aff, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 017dc4b9-b187-4ba9-8fc4-685bd36d1aff, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.springfieldparkdistrictgolf.org/bunn_golf_course/",
     "phone": "+1 217 522 2633"

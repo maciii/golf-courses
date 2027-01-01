@@ -28,26 +28,65 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 128,
       "par": 72,
       "distance": 6018
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5555
+      "distance": 5627,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 66.7,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 5157
+      "distance": 5157,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 66.1,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 4974
+      "distance": 4974,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
     },
     {
       "id": "green",
@@ -79,8 +118,8 @@
   "lat": 33.675763,
   "lon": -112.380451,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://suncitywest.com/wp-content/uploads/2023/11/trail-ridge-scorecard.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/170942746, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://suncitywest.com/wp-content/uploads/2023/11/trail-ridge-scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://suncitywest.com/wp-content/uploads/2023/11/trail-ridge-scorecard.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/170942746, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://suncitywest.com/trailridgegolfcourse/",
     "phone": "+1 623 544 6022"

@@ -28,14 +28,19 @@
     {
       "id": "championship",
       "name": "Championship",
-      "courseRating": 73.3,
-      "slopeRating": 139,
+      "courseRating": 73.5,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6188,
+      "distance": 6164,
       "ratings": {
         "men": {
-          "courseRating": 73.3,
-          "slopeRating": 139,
+          "courseRating": 73.5,
+          "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 80.1,
+          "slopeRating": 143,
           "par": 72
         }
       }
@@ -43,14 +48,19 @@
     {
       "id": "member",
       "name": "Member",
-      "courseRating": 71.8,
+      "courseRating": 72.0,
       "slopeRating": 136,
       "par": 72,
-      "distance": 5874,
+      "distance": 5869,
       "ratings": {
         "men": {
-          "courseRating": 71.8,
+          "courseRating": 72.0,
           "slopeRating": 136,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 139,
           "par": 72
         }
       }
@@ -58,41 +68,58 @@
     {
       "id": "intermediate",
       "name": "Intermediate",
-      "courseRating": 70.9,
-      "slopeRating": 134,
+      "courseRating": 70.8,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5679,
+      "distance": 5636,
       "ratings": {
         "men": {
-          "courseRating": 70.9,
-          "slopeRating": 134,
+          "courseRating": 70.8,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 136,
           "par": 72
         }
       }
     },
     {
-      "id": "men-s-forward",
-      "name": "Men's Forward",
-      "courseRating": 68.6,
-      "slopeRating": 128,
+      "id": "mens-forward",
+      "name": "Mens Forward",
+      "courseRating": 68.4,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5197,
+      "distance": 5151,
       "ratings": {
         "men": {
-          "courseRating": 68.6,
-          "slopeRating": 128,
+          "courseRating": 68.4,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 130,
           "par": 72
         }
       }
     },
     {
       "id": "forward",
-      "name": "Forward",
+      "name": "Ladies Forward",
+      "courseRating": 67.9,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5059,
+      "distance": 5053,
       "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 125,
+          "par": 72
+        },
         "women": {
-          "courseRating": 72.8,
+          "courseRating": 73.0,
           "slopeRating": 129,
           "par": 72
         }
@@ -122,6 +149,6 @@
   "lat": 42.115938,
   "lon": -88.081934,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 796f2b32-3a55-44f7-a2d9-a1424e728c5e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 796f2b32-3a55-44f7-a2d9-a1424e728c5e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

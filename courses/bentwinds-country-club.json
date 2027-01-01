@@ -24,12 +24,121 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6190
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5854,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5517,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.0,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4976,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.5,
+      "slopeRating": 104,
+      "par": 72,
+      "distance": 4485,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 104,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "courseRating": 60.2,
+      "slopeRating": 100,
+      "par": 72,
+      "distance": 3405,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 100,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 62.2,
+          "slopeRating": 102,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 35.624906,
   "lon": -78.768227,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17848227, 2027-01-01, klubem neověřeno; web klubu https://www.bentwinds.org/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bentwinds.org/files/Bentwinds%20SC17v3.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17848227, 2027-01-01, klubem neověřeno; web klubu https://www.bentwinds.org/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.bentwinds.org/",
     "phone": "+1 919 552 5656"

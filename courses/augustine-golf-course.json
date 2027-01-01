@@ -3,36 +3,67 @@
   "name": "Augustine Golf Course",
   "country": "US",
   "region": "Virginia",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 145,
+      "par": 71,
+      "distance": 6149
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 141,
+      "par": 71,
+      "distance": 5769
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5368
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4473
+    }
+  ],
   "lat": 38.442549,
   "lon": -77.475937,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfaugustine.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/51846893, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfaugustine.com/images/pictures/Scorecard_6.11.25-2.png (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfaugustine.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/51846893, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.golfaugustine.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

@@ -28,8 +28,10 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 125,
       "par": 70,
-      "distance": 5954
+      "distance": 5967
     },
     {
       "id": "white",
@@ -40,14 +42,43 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 66.6,
+      "slopeRating": 113,
       "par": 70,
-      "distance": 4983
+      "distance": 5033,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 113,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.7,
+      "slopeRating": 117,
       "par": 70,
-      "distance": 4941
+      "distance": 4983,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 117,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 70,
+      "distance": 3560
     }
   ],
   "strokeIndex": [
@@ -73,17 +104,10 @@
   "lat": 41.030785,
   "lon": -80.699789,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1cf72087-3665-46bd-b802-ab3366d74f9a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.millcreekmetroparks.org/wp-content/uploads/2019/01/MC-South-Scorecard-2019.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1cf72087-3665-46bd-b802-ab3366d74f9a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.millcreekmetroparks.com",
     "phone": "+1 330 740 7112"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

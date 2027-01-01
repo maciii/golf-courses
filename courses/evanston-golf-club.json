@@ -26,85 +26,162 @@
   ],
   "tees": [
     {
-      "id": "black",
-      "name": "Black",
-      "courseRating": 73.2,
-      "slopeRating": 135,
+      "id": "one",
+      "name": "ONE",
+      "courseRating": 72.9,
+      "slopeRating": 136,
       "par": 70,
-      "distance": 6212,
+      "distance": 6270,
       "ratings": {
         "men": {
-          "courseRating": 73.2,
-          "slopeRating": 135,
-          "par": 70
-        }
-      }
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 72.2,
-      "slopeRating": 133,
-      "par": 70,
-      "distance": 6023,
-      "ratings": {
-        "men": {
-          "courseRating": 72.2,
-          "slopeRating": 133,
+          "courseRating": 72.9,
+          "slopeRating": 136,
           "par": 70
         },
         "women": {
-          "courseRating": 78.4,
-          "slopeRating": 142,
-          "par": 76
+          "courseRating": 79.3,
+          "slopeRating": 146,
+          "par": 70
         }
       }
     },
     {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 70.8,
-      "slopeRating": 129,
+      "id": "combo-i",
+      "name": "Combo I",
+      "courseRating": 71.9,
+      "slopeRating": 134,
       "par": 70,
-      "distance": 5732,
+      "distance": 6060,
       "ratings": {
         "men": {
-          "courseRating": 70.8,
+          "courseRating": 71.9,
+          "slopeRating": 134,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 144,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "two",
+      "name": "TWO",
+      "courseRating": 71.1,
+      "slopeRating": 132,
+      "par": 70,
+      "distance": 5859,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 132,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 141,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "combo-ii",
+      "name": "Combo II",
+      "courseRating": 69.3,
+      "slopeRating": 129,
+      "par": 70,
+      "distance": 5602,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
           "slopeRating": 129,
           "par": 70
         },
         "women": {
-          "courseRating": 76.6,
-          "slopeRating": 138,
-          "par": 76
+          "courseRating": 75.3,
+          "slopeRating": 137,
+          "par": 70
         }
       }
     },
     {
-      "id": "silver",
-      "name": "Silver",
+      "id": "three",
+      "name": "THREE",
       "courseRating": 68.3,
-      "slopeRating": 123,
+      "slopeRating": 125,
       "par": 70,
-      "distance": 5218,
+      "distance": 5257,
       "ratings": {
         "men": {
           "courseRating": 68.3,
-          "slopeRating": 123,
+          "slopeRating": 125,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 134,
           "par": 70
         }
       }
     },
     {
-      "id": "white",
-      "name": "White",
-      "par": 76,
-      "distance": 5038,
+      "id": "combo-iii",
+      "name": "Combo III",
+      "courseRating": 66.1,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 4929,
       "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 121,
+          "par": 70
+        },
         "women": {
-          "courseRating": 72.4,
+          "courseRating": 71.1,
           "slopeRating": 129,
-          "par": 76
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "four",
+      "name": "FOUR",
+      "courseRating": 65.1,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 4651,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 118,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "the-short",
+      "name": "The Short",
+      "courseRating": 59.8,
+      "slopeRating": 105,
+      "par": 70,
+      "distance": 3587,
+      "ratings": {
+        "men": {
+          "courseRating": 59.8,
+          "slopeRating": 105,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 63.0,
+          "slopeRating": 113,
+          "par": 70
         }
       }
     }
@@ -132,6 +209,6 @@
   "lat": 42.03737,
   "lon": -87.740276,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9dc5d368-f28a-4b7a-87dc-89bec99d8824, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9dc5d368-f28a-4b7a-87dc-89bec99d8824, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

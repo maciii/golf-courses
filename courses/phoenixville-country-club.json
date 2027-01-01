@@ -17,36 +17,69 @@
   ],
   "tees": [
     {
-      "id": "men-s",
-      "name": "Men's",
-      "par": 35,
-      "distance": 2590
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 68.7,
+      "slopeRating": 132,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5082,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 132,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 134,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
-      "id": "women-s",
-      "name": "Women's",
-      "par": 35,
-      "distance": 2396
+      "id": "front",
+      "name": "Front",
+      "courseRating": 66.8,
+      "slopeRating": 128,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4703,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 128,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 129,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     }
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    5,
+    7,
+    1,
+    11,
+    17,
+    9,
+    3
   ],
   "lat": 40.098904,
   "lon": -75.486257,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dbe92b08-4817-4f9f-8f00-88f0c1c63752, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.phoenixvillecc.com/getattachment/Golf/Scorecard_-_Phoenixville_Country_Club.pdf.aspx (SI, strojově přečteno a ověřeno součty 2027-01-01); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dbe92b08-4817-4f9f-8f00-88f0c1c63752, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=89, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.phoenixvillecc.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

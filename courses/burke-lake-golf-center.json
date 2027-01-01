@@ -28,20 +28,62 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 54.7,
+      "slopeRating": 82,
       "par": 54,
-      "distance": 2570
+      "distance": 2546,
+      "ratings": {
+        "men": {
+          "courseRating": 54.7,
+          "slopeRating": 82,
+          "par": 54
+        },
+        "women": {
+          "courseRating": 57.0,
+          "slopeRating": 83,
+          "par": 54
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 53.5,
+      "slopeRating": 80,
       "par": 54,
-      "distance": 2343
+      "distance": 2276,
+      "ratings": {
+        "men": {
+          "courseRating": 53.5,
+          "slopeRating": 80,
+          "par": 54
+        },
+        "women": {
+          "courseRating": 55.8,
+          "slopeRating": 81,
+          "par": 54
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 52.5,
+      "slopeRating": 75,
       "par": 54,
-      "distance": 2017
+      "distance": 2016,
+      "ratings": {
+        "men": {
+          "courseRating": 52.5,
+          "slopeRating": 75,
+          "par": 54
+        },
+        "women": {
+          "courseRating": 54.7,
+          "slopeRating": 79,
+          "par": 54
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -67,17 +109,10 @@
   "lat": 38.765188,
   "lon": -77.309926,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c14a31f0-f65b-4525-80b9-3fa4ba08cfba, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c14a31f0-f65b-4525-80b9-3fa4ba08cfba, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/55979 (norma platná od February 12, 2024), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.fairfaxcounty.gov/parks/golf/burke-lake",
     "phone": "+1 703 323 1641"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

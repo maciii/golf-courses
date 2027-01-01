@@ -26,10 +26,40 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.5,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5812,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
       "id": "championship",
       "name": "championship",
       "par": 71,
       "distance": 5720
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.8,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5520,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
     },
     {
       "id": "middle",
@@ -38,10 +68,40 @@
       "distance": 5520
     },
     {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.7,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4892,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 106,
+          "par": 71
+        }
+      }
+    },
+    {
       "id": "forward",
       "name": "forward",
       "par": 71,
       "distance": 4851
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.7,
+      "slopeRating": 108,
+      "par": 71,
+      "distance": 4506,
+      "ratings": {
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 108,
+          "par": 71
+        }
+      }
     },
     {
       "id": "other",
@@ -73,13 +133,9 @@
   "lat": 36.386275,
   "lon": -82.980536,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste fb6b3bf1-5624-425d-bfcd-c542fb940729, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "attribution": "Scorekarta klubu: https://mcdonaldhillsgc.com/course-info/ (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste fb6b3bf1-5624-425d-bfcd-c542fb940729, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://mcdonaldhillsgc.com/"
   }
 }

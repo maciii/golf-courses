@@ -3,40 +3,76 @@
   "name": "Green Hills Golf Course",
   "country": "US",
   "region": "Virginia",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.9,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5111,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 123,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    6,
+    10,
+    2,
+    16,
+    12,
+    8,
+    4,
+    7,
+    11,
+    3,
+    13,
+    15,
+    1,
+    5,
+    9,
+    17
+  ],
   "lat": 38.324594,
   "lon": -78.402845,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://greenehillsclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12576727, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://greenehillsclub.com/wp-content/uploads/sites/320/2023/12/the-greene-hillls-golf-swim-club-stanardsville-va-course-scorecard.pdf (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://greenehillsclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12576727, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://greenehillsclub.com/",
     "phone": "+1 434 985 7328"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

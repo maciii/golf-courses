@@ -26,16 +26,31 @@
   ],
   "tees": [
     {
+      "id": "mount",
+      "name": "Mount",
+      "courseRating": 72.9,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6332,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72,
-      "slopeRating": 131,
+      "courseRating": 72.0,
+      "slopeRating": 130,
       "par": 72,
       "distance": 6031,
       "ratings": {
         "men": {
-          "courseRating": 72,
-          "slopeRating": 131,
+          "courseRating": 72.0,
+          "slopeRating": 130,
           "par": 72
         }
       }
@@ -43,58 +58,29 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.6,
+      "courseRating": 70.9,
       "slopeRating": 128,
       "par": 72,
       "distance": 5800,
       "ratings": {
         "men": {
-          "courseRating": 70.6,
+          "courseRating": 70.9,
           "slopeRating": 128,
           "par": 72
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 71.3,
-      "slopeRating": 120,
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 69.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 4981,
-      "ratings": {
-        "women": {
-          "courseRating": 71.3,
-          "slopeRating": 120,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "orange",
-      "name": "Orange",
-      "courseRating": 68.9,
-      "slopeRating": 115,
-      "par": 72,
-      "distance": 4492,
-      "ratings": {
-        "women": {
-          "courseRating": 68.9,
-          "slopeRating": 115,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 68.8,
-      "slopeRating": 124,
-      "par": 72,
+      "distance": 5536,
       "ratings": {
         "men": {
-          "courseRating": 68.8,
-          "slopeRating": 124,
+          "courseRating": 69.3,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -102,13 +88,79 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 66.9,
-      "slopeRating": 121,
+      "courseRating": 67.5,
+      "slopeRating": 122,
       "par": 72,
+      "distance": 5179,
       "ratings": {
         "men": {
-          "courseRating": 66.9,
-          "slopeRating": 121,
+          "courseRating": 67.5,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.0,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4880,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-red",
+      "name": "Green/Red",
+      "courseRating": 63.5,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4358,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 61.8,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 3915,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.1,
+          "slopeRating": 106,
           "par": 72
         }
       }
@@ -137,8 +189,8 @@
   "lat": 39.760304,
   "lon": -77.526013,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7f8a63b2-15a9-4737-9915-addf68b0d313, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7f8a63b2-15a9-4737-9915-addf68b0d313, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=190, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.waynesborocc.com",
     "phone": "+1 717 762 8401"

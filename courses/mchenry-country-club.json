@@ -27,15 +27,20 @@
   "tees": [
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 72.5,
-      "slopeRating": 134,
+      "name": "Black",
+      "courseRating": 72.8,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 6068,
+      "distance": 6070,
       "ratings": {
         "men": {
-          "courseRating": 72.5,
-          "slopeRating": 134,
+          "courseRating": 72.8,
+          "slopeRating": 131,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 140,
           "par": 71
         }
       }
@@ -43,14 +48,29 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.4,
-      "slopeRating": 131,
+      "courseRating": 71.8,
+      "slopeRating": 128,
       "par": 71,
       "distance": 5849,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 131,
+          "courseRating": 71.8,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 76.9,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 5718,
+      "ratings": {
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 135,
           "par": 71
         }
       }
@@ -58,14 +78,14 @@
     {
       "id": "combo",
       "name": "Combo",
-      "courseRating": 69.8,
-      "slopeRating": 127,
+      "courseRating": 70.1,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 5543,
+      "distance": 5517,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
-          "slopeRating": 127,
+          "courseRating": 70.1,
+          "slopeRating": 125,
           "par": 71
         }
       }
@@ -73,32 +93,29 @@
     {
       "id": "founders",
       "name": "Founders",
-      "courseRating": 68.5,
-      "slopeRating": 124,
+      "courseRating": 74.9,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 5280,
+      "distance": 5388,
       "ratings": {
-        "men": {
-          "courseRating": 68.5,
-          "slopeRating": 124,
-          "par": 71
-        },
         "women": {
-          "courseRating": 74,
-          "slopeRating": 129,
+          "courseRating": 74.9,
+          "slopeRating": 131,
           "par": 71
         }
       }
     },
     {
-      "id": "forward",
-      "name": "Forward",
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.8,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 5089,
+      "distance": 5245,
       "ratings": {
-        "women": {
-          "courseRating": 72.8,
-          "slopeRating": 127,
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 121,
           "par": 71
         }
       }
@@ -106,11 +123,29 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 67.5,
+      "slopeRating": 119,
       "par": 71,
+      "distance": 5042,
       "ratings": {
         "men": {
-          "courseRating": 73.2,
-          "slopeRating": 128,
+          "courseRating": 67.5,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 72.8,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5042,
+      "ratings": {
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 127,
           "par": 71
         }
       }
@@ -139,8 +174,8 @@
   "lat": 42.336652,
   "lon": -88.261153,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e03306b8-9378-4b9d-ba1c-19a718d9d2b3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e03306b8-9378-4b9d-ba1c-19a718d9d2b3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.mchenrycc.net/",
     "phone": "+1 815 385 3435"

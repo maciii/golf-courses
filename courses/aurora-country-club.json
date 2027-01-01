@@ -27,20 +27,49 @@
   "tees": [
     {
       "id": "black",
-      "name": "Black",
+      "name": "Tips",
+      "courseRating": 73.8,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 6218
+      "distance": 6204,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 73.1,
-      "slopeRating": 138,
+      "courseRating": 73.4,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6096,
+      "distance": 6116,
       "ratings": {
         "men": {
-          "courseRating": 73.1,
+          "courseRating": 73.4,
+          "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "members",
+      "name": "Members",
+      "courseRating": 72.6,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 5974,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
           "slopeRating": 138,
           "par": 72
         }
@@ -49,14 +78,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.4,
-      "slopeRating": 134,
+      "courseRating": 71.6,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5836,
+      "distance": 5759,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 134,
+          "courseRating": 71.6,
+          "slopeRating": 136,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 142,
           "par": 72
         }
       }
@@ -64,18 +98,39 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 69.5,
-      "slopeRating": 129,
+      "courseRating": 69.7,
+      "slopeRating": 131,
       "par": 72,
+      "distance": 5398,
       "ratings": {
         "men": {
-          "courseRating": 69.5,
+          "courseRating": 69.7,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-red",
+      "name": "Green/Red",
+      "courseRating": 68.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5199,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
           "slopeRating": 129,
           "par": 72
         },
         "women": {
-          "courseRating": 74.9,
-          "slopeRating": 135,
+          "courseRating": 74.1,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -83,13 +138,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.2,
-      "slopeRating": 129,
+      "courseRating": 67.3,
+      "slopeRating": 125,
       "par": 72,
+      "distance": 4908,
       "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 125,
+          "par": 72
+        },
         "women": {
-          "courseRating": 72.2,
-          "slopeRating": 129,
+          "courseRating": 72.6,
+          "slopeRating": 131,
           "par": 72
         }
       }
@@ -118,6 +179,9 @@
   "lat": 41.748744,
   "lon": -88.354234,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 60e02f30-0885-4a2e-ab71-79943526174a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 60e02f30-0885-4a2e-ab71-79943526174a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.auroracc.com/"
+  }
 }

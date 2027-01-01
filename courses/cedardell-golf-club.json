@@ -17,60 +17,99 @@
   ],
   "tees": [
     {
-      "id": "blue-18-hole",
-      "name": "Blue (18-hole)",
-      "courseRating": 69.4,
-      "slopeRating": 127,
-      "par": 70,
-      "holeCount": 18,
-      "ratings": {
-        "men": {
-          "courseRating": 69.4,
-          "slopeRating": 127,
-          "par": 70
-        }
-      }
-    },
-    {
-      "id": "white-blue-18-hole",
-      "name": "White/Blue (18-hole)",
-      "courseRating": 69,
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.6,
       "slopeRating": 126,
       "par": 70,
       "holeCount": 18,
-      "ratings": {
-        "men": {
-          "courseRating": 69,
-          "slopeRating": 126,
-          "par": 70
-        }
-      }
-    },
-    {
-      "id": "white-18-hole",
-      "name": "White (18-hole)",
-      "courseRating": 68.6,
-      "slopeRating": 125,
-      "par": 70,
-      "holeCount": 18,
+      "distance": 5507,
       "ratings": {
         "men": {
           "courseRating": 68.6,
-          "slopeRating": 125,
-          "par": 70
+          "slopeRating": 126,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 127,
+          "par": 72,
+          "holeCount": 18
         }
       }
     },
     {
-      "id": "red-18-hole",
-      "name": "Red (18-hole)",
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 68.2,
+      "slopeRating": 125,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5447,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 125,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.0,
+      "slopeRating": 124,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5382,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 124,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 125,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.6,
+      "slopeRating": 119,
       "par": 72,
       "holeCount": 18,
+      "distance": 4892,
       "ratings": {
         "women": {
-          "courseRating": 71,
+          "courseRating": 70.6,
           "slopeRating": 119,
-          "par": 72
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.4,
+      "slopeRating": 118,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4879,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 118,
+          "par": 72,
+          "holeCount": 18
         }
       }
     }
@@ -89,8 +128,8 @@
   "lat": 41.650377,
   "lon": -88.530513,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 108abfa6-d4d4-4b2b-a075-23c28b669cb3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 108abfa6-d4d4-4b2b-a075-23c28b669cb3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.cedardellgolf.com/",
     "phone": "+1 630 552 3242"

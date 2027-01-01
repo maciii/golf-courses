@@ -26,38 +26,100 @@
   ],
   "tees": [
     {
-      "id": "tournament",
-      "name": "Tournament",
-      "par": 72,
-      "distance": 6286
-    },
-    {
       "id": "championship",
       "name": "Championship",
+      "courseRating": 73.7,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 5975
+      "distance": 6271,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 138,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 81.0,
+          "slopeRating": 155,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "resort",
-      "name": "Resort",
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.3,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5513
+      "distance": 5921,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 154,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 69.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5280,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "composite",
+      "name": "Composite",
+      "courseRating": 67.1,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4808,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     },
     {
       "id": "forward",
       "name": "Forward",
-      "courseRating": 64.4,
-      "slopeRating": 117,
+      "courseRating": 64.8,
+      "slopeRating": 111,
       "par": 72,
-      "distance": 4633,
+      "distance": 4340,
       "ratings": {
         "men": {
-          "courseRating": 64.4,
-          "slopeRating": 117,
+          "courseRating": 64.8,
+          "slopeRating": 111,
           "par": 72
         },
         "women": {
-          "courseRating": 68.9,
+          "courseRating": 69.1,
           "slopeRating": 117,
           "par": 72
         }
@@ -87,8 +149,8 @@
   "lat": 20.002219,
   "lon": -155.811229,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1fc2fd0a-2dd3-475c-aab5-79f51f8f632d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1fc2fd0a-2dd3-475c-aab5-79f51f8f632d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 03-Feb-2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.maunakearesort.com/golf/hapuna-golf-course"
   }

@@ -3,37 +3,54 @@
   "name": "Gardner Golf Course",
   "country": "US",
   "region": "Kansas",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2607
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2235
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 36,
+      "distance": 1814
+    }
+  ],
   "lat": 38.844204,
   "lon": -94.932395,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.gardnerksgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/151986478, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gardnerksgolf.com/wp-content/uploads/sites/7978/2020/07/Gardner-Golf-Course-Scorecard-By-Bench-Craft-Company-1.jpg?w=959 (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.gardnerksgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/151986478, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.gardnerksgolf.com/",
     "phone": "+1 913 856 8858"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta má index pro dvě kola po devíti"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

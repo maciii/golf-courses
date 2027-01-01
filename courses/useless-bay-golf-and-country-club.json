@@ -24,13 +24,75 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5891,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5634,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.4,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5116,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 48.001951,
   "lon": -122.481842,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/163978222, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.uselessbaygolf.com/files/Useless%20Bay%203.20.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/163978222, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
+    "web": "https://www.uselessbaygolf.com/",
     "phone": "+1 360 321 5960"
   }
 }

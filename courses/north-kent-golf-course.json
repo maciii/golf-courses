@@ -4,32 +4,74 @@
   "country": "US",
   "region": "Michigan",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5791
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5306
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 5075
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4574
+    },
+    {
+      "id": "kids",
+      "name": "Kids",
+      "par": 70,
+      "distance": 3456
+    }
+  ],
   "lat": 43.167336,
   "lon": -85.505334,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.northkentgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293594758, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://i0.wp.com/ofc.jcr.mybluehost.me/website_d7025e50/wp-content/uploads/2016/03/nkScoreCard.jpg?w=730&ssl=1 (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.northkentgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293594758, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.northkentgolf.com/",
     "phone": "+1 616 866 2659"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

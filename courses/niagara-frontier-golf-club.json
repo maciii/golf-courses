@@ -1,0 +1,83 @@
+{
+  "id": "niagara-frontier-golf-club",
+  "name": "Niagara Frontier Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5987
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.9,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5649
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.6,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4994
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.5,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4690,
+      "ratings": {
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "lat": 43.266206,
+  "lon": -79.001318,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://niagarafrontiergolfclub.com/wp-content/uploads/2020/03/NFGC-Scorecard-2019-page-002.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://niagarafrontiergolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/139557151, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://niagarafrontiergolfclub.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}

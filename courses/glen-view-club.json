@@ -28,14 +28,29 @@
     {
       "id": "mach",
       "name": "Mach",
-      "courseRating": 74,
-      "slopeRating": 142,
+      "courseRating": 73.4,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 6353,
+      "distance": 6367,
       "ratings": {
         "men": {
-          "courseRating": 74,
-          "slopeRating": 142,
+          "courseRating": 73.4,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "mach-lang",
+      "name": "Mach/Lang",
+      "courseRating": 72.5,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6189,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -43,14 +58,34 @@
     {
       "id": "lang",
       "name": "Lang",
-      "courseRating": 71.9,
-      "slopeRating": 138,
+      "courseRating": 71.5,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5989,
+      "distance": 5980,
       "ratings": {
         "men": {
-          "courseRating": 71.9,
-          "slopeRating": 138,
+          "courseRating": 71.5,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "lang-laigh",
+      "name": "Lang/Laigh",
+      "courseRating": 69.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5656,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 131,
           "par": 72
         }
       }
@@ -58,33 +93,70 @@
     {
       "id": "laigh",
       "name": "Laigh",
-      "courseRating": 69.3,
-      "slopeRating": 131,
+      "courseRating": 68.6,
+      "slopeRating": 128,
       "par": 72,
+      "distance": 5397,
       "ratings": {
         "men": {
-          "courseRating": 69.3,
-          "slopeRating": 131,
+          "courseRating": 68.6,
+          "slopeRating": 128,
           "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 134,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "laigh-glen",
+      "name": "Laigh/Glen",
+      "courseRating": 73.6,
+      "slopeRating": 131,
+      "par": 73,
+      "distance": 5204,
+      "ratings": {
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 131,
+          "par": 73
         }
       }
     },
     {
       "id": "glen",
       "name": "Glen",
-      "courseRating": 65.9,
-      "slopeRating": 122,
+      "courseRating": 66.4,
+      "slopeRating": 123,
       "par": 72,
+      "distance": 4962,
       "ratings": {
         "men": {
-          "courseRating": 65.9,
-          "slopeRating": 122,
+          "courseRating": 66.4,
+          "slopeRating": 123,
           "par": 72
         },
         "women": {
-          "courseRating": 74.1,
-          "slopeRating": 138,
-          "par": 72
+          "courseRating": 72.2,
+          "slopeRating": 128,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "courseRating": 70.6,
+      "slopeRating": 125,
+      "par": 73,
+      "distance": 4720,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 125,
+          "par": 73
         }
       }
     }
@@ -112,6 +184,9 @@
   "lat": 42.058959,
   "lon": -87.78278,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste da8f1b34-9695-49ba-b298-99917b3117ee, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste da8f1b34-9695-49ba-b298-99917b3117ee, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.glenviewclub.com/"
+  }
 }

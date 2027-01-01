@@ -6,8 +6,8 @@
   "lat": 38.470657,
   "lon": -77.37276,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://aquiagolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13805080, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://aquiagolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13805080, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11722 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://aquiagolf.com/",
     "phone": "+1 540 659 4478"
@@ -18,25 +18,106 @@
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 35,
+  "holeCount": 9,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.4,
+      "slopeRating": 119,
+      "par": 71,
+      "holeCount": 18,
+      "distance": 5301,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "par": 71,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 124,
+          "par": 71,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.7,
+      "slopeRating": 114,
+      "par": 71,
+      "holeCount": 18,
+      "distance": 4996,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 114,
+          "par": 71,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 120,
+          "par": 71,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "courseRating": 63.4,
+      "slopeRating": 109,
+      "par": 71,
+      "holeCount": 18,
+      "distance": 4294,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 109,
+          "par": 71,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 113,
+          "par": 71,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.8,
+      "slopeRating": 107,
+      "par": 71,
+      "holeCount": 18,
+      "distance": 4161,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 107,
+          "par": 71,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 110,
+          "par": 71,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
 }

@@ -28,13 +28,28 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 75.4,
-      "slopeRating": 147,
+      "courseRating": 75.9,
+      "slopeRating": 148,
       "par": 72,
       "distance": 6549,
       "ratings": {
         "men": {
-          "courseRating": 75.4,
+          "courseRating": 75.9,
+          "slopeRating": 148,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "b-g-combo",
+      "name": "B/G Combo",
+      "courseRating": 75.2,
+      "slopeRating": 147,
+      "par": 72,
+      "distance": 6411,
+      "ratings": {
+        "men": {
+          "courseRating": 75.2,
           "slopeRating": 147,
           "par": 72
         }
@@ -43,14 +58,34 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 74,
-      "slopeRating": 143,
+      "courseRating": 74.5,
+      "slopeRating": 145,
       "par": 72,
       "distance": 6276,
       "ratings": {
         "men": {
-          "courseRating": 74,
-          "slopeRating": 143,
+          "courseRating": 74.5,
+          "slopeRating": 145,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 80.5,
+          "slopeRating": 152,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf",
+      "courseRating": 73.6,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6041,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 142,
           "par": 72
         }
       }
@@ -58,14 +93,39 @@
     {
       "id": "silver",
       "name": "Silver",
-      "courseRating": 71.8,
-      "slopeRating": 138,
+      "courseRating": 72.6,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 5838,
+      "distance": 5881,
       "ratings": {
         "men": {
-          "courseRating": 71.8,
-          "slopeRating": 138,
+          "courseRating": 72.6,
+          "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 147,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "s-b-combo",
+      "name": "S/B Combo",
+      "courseRating": 71.5,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5665,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 146,
           "par": 72
         }
       }
@@ -73,19 +133,39 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 69.8,
-      "slopeRating": 133,
+      "courseRating": 70.4,
+      "slopeRating": 135,
       "par": 72,
       "distance": 5437,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
-          "slopeRating": 133,
+          "courseRating": 70.4,
+          "slopeRating": 135,
           "par": 72
         },
         "women": {
-          "courseRating": 75.4,
-          "slopeRating": 143,
+          "courseRating": 76.0,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-red",
+      "name": "Blue/Red",
+      "courseRating": 68.7,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5087,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -93,14 +173,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.3,
-      "slopeRating": 134,
+      "courseRating": 67.0,
+      "slopeRating": 127,
       "par": 72,
       "distance": 4756,
       "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 127,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.3,
-          "slopeRating": 134,
+          "courseRating": 71.8,
+          "slopeRating": 133,
           "par": 72
         }
       }
@@ -129,8 +214,8 @@
   "lat": 42.222684,
   "lon": -88.122892,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d88a77aa-0ad0-47b6-b7a9-3c1b160426c1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d88a77aa-0ad0-47b6-b7a9-3c1b160426c1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.wynstone.org/",
     "phone": "+1 847 304 2800"

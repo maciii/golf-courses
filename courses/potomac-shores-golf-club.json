@@ -28,31 +28,54 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 74.5,
+      "slopeRating": 145,
       "par": 72,
-      "distance": 6419
+      "distance": 6419,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 71.5,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 5811
+      "distance": 5811,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 139,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 146,
+          "par": 72
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
       "courseRating": 68.9,
-      "slopeRating": 132,
+      "slopeRating": 131,
       "par": 72,
       "distance": 5294,
       "ratings": {
         "men": {
           "courseRating": 68.9,
-          "slopeRating": 132,
+          "slopeRating": 131,
           "par": 72
         },
         "women": {
-          "courseRating": 75.2,
-          "slopeRating": 143,
+          "courseRating": 74.9,
+          "slopeRating": 141,
           "par": 72
         }
       }
@@ -60,19 +83,19 @@
     {
       "id": "jade",
       "name": "Jade",
-      "courseRating": 65.2,
-      "slopeRating": 126,
+      "courseRating": 65.1,
+      "slopeRating": 124,
       "par": 72,
       "distance": 4517,
       "ratings": {
         "men": {
-          "courseRating": 65.2,
-          "slopeRating": 126,
+          "courseRating": 65.1,
+          "slopeRating": 124,
           "par": 72
         },
         "women": {
-          "courseRating": 70.4,
-          "slopeRating": 133,
+          "courseRating": 70.1,
+          "slopeRating": 131,
           "par": 72
         }
       }
@@ -101,8 +124,8 @@
   "lat": 38.576792,
   "lon": -77.280502,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d9535a78-7e78-45a9-af44-22c9c8ab8f6d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d9535a78-7e78-45a9-af44-22c9c8ab8f6d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11936 (norma platná od July 8, 2019), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.potomacshoresgolfclub.com"
   }

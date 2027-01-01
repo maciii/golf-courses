@@ -17,16 +17,50 @@
   ],
   "tees": [
     {
-      "id": "white",
-      "name": "White",
-      "par": 35,
-      "distance": 2720
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 70.6,
+      "slopeRating": 132,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5457,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 132,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 140,
+          "par": 74,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "red",
-      "name": "Red",
-      "par": 35,
-      "distance": 2524
+      "name": "Silver/Gold",
+      "courseRating": 68.6,
+      "slopeRating": 127,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5047,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 127,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 135,
+          "par": 74,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -43,13 +77,9 @@
   "lat": 42.310688,
   "lon": -88.400061,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste afd85206-7451-4849-8b0f-601663891333, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste afd85206-7451-4849-8b0f-601663891333, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://woodstockcountryclub.com/"
   }
 }

@@ -37,20 +37,30 @@
           "courseRating": 76.8,
           "slopeRating": 143,
           "par": 72
+        },
+        "women": {
+          "courseRating": 84.5,
+          "slopeRating": 155,
+          "par": 72
         }
       }
     },
     {
       "id": "tournament",
       "name": "Tournament",
-      "courseRating": 74,
+      "courseRating": 74.0,
       "slopeRating": 140,
       "par": 72,
       "distance": 6223,
       "ratings": {
         "men": {
-          "courseRating": 74,
+          "courseRating": 74.0,
           "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 81.1,
+          "slopeRating": 152,
           "par": 72
         }
       }
@@ -81,7 +91,7 @@
       "courseRating": 69.3,
       "slopeRating": 127,
       "par": 72,
-      "distance": 5331,
+      "distance": 5338,
       "ratings": {
         "men": {
           "courseRating": 69.3,
@@ -96,25 +106,12 @@
       }
     },
     {
-      "id": "forward-composite",
-      "name": "Forward/Composite",
-      "par": 72,
-      "distance": 4680,
-      "ratings": {
-        "women": {
-          "courseRating": 71.2,
-          "slopeRating": 128,
-          "par": 72
-        }
-      }
-    },
-    {
       "id": "forward",
       "name": "Forward",
       "courseRating": 66.1,
       "slopeRating": 118,
       "par": 72,
-      "distance": 4646,
+      "distance": 4665,
       "ratings": {
         "men": {
           "courseRating": 66.1,
@@ -152,8 +149,8 @@
   "lat": 20.003787,
   "lon": -155.821399,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 98f90a19-4d0e-498a-b942-f5fcd6d85dea, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 98f90a19-4d0e-498a-b942-f5fcd6d85dea, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 27-Dec-2024), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://maunakeabeachhotel.com/golf/"
   }

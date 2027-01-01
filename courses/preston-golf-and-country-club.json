@@ -24,7 +24,82 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 68.9,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5780
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.1,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5502,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 64.6,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 5031,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 106,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.7,
+      "slopeRating": 101,
+      "par": 71,
+      "distance": 4571,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 101,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "junior",
+      "name": "Junior",
+      "par": 71,
+      "distance": 3348
+    }
+  ],
   "strokeIndex": [
     18,
     14,
@@ -48,8 +123,8 @@
   "lat": 42.11507,
   "lon": -111.865339,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://prestonidahogolf.com/score-card-2/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13790854, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://prestonidahogolf.com/score-card-2/ (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://prestonidahogolf.com/score-card-2/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13790854, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://prestonidahogolf.com/",
     "phone": "+1 208 852 2408"

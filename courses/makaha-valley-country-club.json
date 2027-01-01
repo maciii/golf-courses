@@ -28,6 +28,8 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 130,
       "par": 71,
       "distance": 5724
     },
@@ -46,8 +48,17 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4947
+      "distance": 4947,
+      "ratings": {
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,17 +84,10 @@
   "lat": 21.475408,
   "lon": -158.197747,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9a335b6e-f7d2-4677-9e2e-3541e991c179, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.makahavalleycc.com/wp-content/uploads/2020/06/ScoreCard.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9a335b6e-f7d2-4677-9e2e-3541e991c179, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.makahavalleycc.com/",
     "phone": "+1 808 695 7111"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

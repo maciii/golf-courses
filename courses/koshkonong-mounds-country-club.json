@@ -4,32 +4,67 @@
   "country": "US",
   "region": "Wisconsin",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "canvas",
+      "name": "Canvas",
+      "courseRating": 72.5,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5897
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "courseRating": 66.0,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4565,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 111,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 42.871536,
   "lon": -88.906847,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.kmccgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/30921046, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.kmccgolf.com/images/KMCC_2024_Scorecard_ArtisanGraham_Sponsor.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.kmccgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/30921046, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.kmccgolf.com/",
     "phone": "+1 920 563 2823"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

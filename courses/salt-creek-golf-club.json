@@ -1,0 +1,71 @@
+{
+  "id": "salt-creek-golf-club",
+  "name": "Salt Creek Golf Club",
+  "country": "US",
+  "region": "Illinois",
+  "holeCount": 18,
+  "par": 63,
+  "lat": 41.986989,
+  "lon": -87.995982,
+  "source": "manual",
+  "attribution": "Hřiště podle webu klubu https://www.saltcreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/195920264, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.saltcreekgolfclub.com/",
+    "phone": "+1 630 773 0184"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  },
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 59.2,
+      "slopeRating": 93,
+      "par": 63,
+      "distance": 3586,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 93,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 61.6,
+          "slopeRating": 97,
+          "par": 63
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 57.8,
+      "slopeRating": 90,
+      "par": 63,
+      "distance": 3302,
+      "ratings": {
+        "men": {
+          "courseRating": 57.8,
+          "slopeRating": 90,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 59.9,
+          "slopeRating": 93,
+          "par": 63
+        }
+      }
+    }
+  ]
+}

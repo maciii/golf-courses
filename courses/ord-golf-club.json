@@ -1,0 +1,77 @@
+{
+  "id": "ord-golf-club",
+  "name": "Ord Golf Club",
+  "country": "US",
+  "region": "Nebraska",
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 63.7,
+      "slopeRating": 105,
+      "par": 66,
+      "distance": 4577,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 62.9,
+      "slopeRating": 102,
+      "par": 66,
+      "distance": 4270,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 102,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.5,
+      "slopeRating": 110,
+      "par": 66,
+      "distance": 3989,
+      "ratings": {
+        "women": {
+          "courseRating": 65.5,
+          "slopeRating": 110,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "lat": 41.608637,
+  "lon": -98.941746,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.ordgolfclub.com/wp-content/uploads/sites/8791/2023/04/scorecard.png (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Nebraska Golf Association https://www.nebgolf.org/course-directory/ord-golf-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/319357975, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "http://www.ordgolfclub.com/",
+    "phone": "+1 308 728 3970"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "karta má index pro dvě kola po devíti"
+    }
+  }
+}

@@ -28,14 +28,29 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 74.2,
+      "courseRating": 74.6,
       "slopeRating": 142,
       "par": 72,
       "distance": 6444,
       "ratings": {
         "men": {
-          "courseRating": 74.2,
+          "courseRating": 74.6,
           "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-black",
+      "name": "Gold / Black",
+      "courseRating": 73.6,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6254,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 139,
           "par": 72
         }
       }
@@ -43,14 +58,34 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 72.2,
+      "courseRating": 72.6,
       "slopeRating": 137,
       "par": 72,
       "distance": 6051,
       "ratings": {
         "men": {
-          "courseRating": 72.2,
+          "courseRating": 72.6,
           "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-gold",
+      "name": "Green / Gold",
+      "courseRating": 71.2,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5763,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -58,19 +93,39 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 69.9,
+      "courseRating": 70.3,
       "slopeRating": 132,
       "par": 72,
       "distance": 5580,
       "ratings": {
         "men": {
-          "courseRating": 69.9,
+          "courseRating": 70.3,
           "slopeRating": 132,
           "par": 72
         },
         "women": {
-          "courseRating": 75.3,
+          "courseRating": 75.6,
           "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue / Green",
+      "courseRating": 68.6,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5310,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -79,17 +134,17 @@
       "id": "blue",
       "name": "Blue",
       "courseRating": 67.5,
-      "slopeRating": 126,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5088,
       "ratings": {
         "men": {
           "courseRating": 67.5,
-          "slopeRating": 126,
+          "slopeRating": 124,
           "par": 72
         },
         "women": {
-          "courseRating": 72.3,
+          "courseRating": 72.6,
           "slopeRating": 131,
           "par": 72
         }
@@ -98,11 +153,18 @@
     {
       "id": "silver",
       "name": "Silver",
+      "courseRating": 65.0,
+      "slopeRating": 116,
       "par": 72,
       "distance": 4609,
       "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 116,
+          "par": 72
+        },
         "women": {
-          "courseRating": 69.4,
+          "courseRating": 69.7,
           "slopeRating": 125,
           "par": 72
         }
@@ -132,6 +194,9 @@
   "lat": 42.232478,
   "lon": -88.226149,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d2916c0e-c1c4-4cef-b22f-abf3d06a3975, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d2916c0e-c1c4-4cef-b22f-abf3d06a3975, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.foxfordhillsgolfclub.com/"
+  }
 }

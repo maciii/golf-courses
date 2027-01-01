@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70.6,
-      "slopeRating": 128,
+      "courseRating": 70.7,
+      "slopeRating": 130,
       "par": 71,
-      "distance": 5829,
+      "distance": 5843,
       "ratings": {
         "men": {
-          "courseRating": 70.6,
-          "slopeRating": 128,
+          "courseRating": 70.7,
+          "slopeRating": 130,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 133,
           "par": 71
         }
       }
@@ -43,14 +48,59 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.8,
-      "slopeRating": 126,
+      "courseRating": 69.7,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 5664,
+      "distance": 5646,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
+          "courseRating": 69.7,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 68.0,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5308,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.1,
           "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.6,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5020,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 123,
           "par": 71
         }
       }
@@ -58,30 +108,40 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 66,
-      "slopeRating": 117,
+      "courseRating": 64.4,
+      "slopeRating": 114,
       "par": 71,
-      "distance": 4903,
+      "distance": 4577,
       "ratings": {
         "men": {
-          "courseRating": 66,
+          "courseRating": 64.4,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.3,
           "slopeRating": 117,
           "par": 71
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 70.2,
-      "slopeRating": 118,
-      "par": 73,
-      "distance": 4834,
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 60.5,
+      "slopeRating": 104,
+      "par": 71,
+      "distance": 3781,
       "ratings": {
+        "men": {
+          "courseRating": 60.5,
+          "slopeRating": 104,
+          "par": 71
+        },
         "women": {
-          "courseRating": 70.2,
-          "slopeRating": 118,
-          "par": 73
+          "courseRating": 63.5,
+          "slopeRating": 107,
+          "par": 71
         }
       }
     }
@@ -109,8 +169,8 @@
   "lat": 39.803993,
   "lon": -88.98988,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 61e6ca81-b9fe-44e2-9422-324e0c034521, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 61e6ca81-b9fe-44e2-9422-324e0c034521, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.southsidecountryclub.com/",
     "phone": "+1 217 423 7789"

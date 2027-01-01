@@ -4,32 +4,119 @@
   "country": "US",
   "region": "Florida",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 68.2,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5488,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 125,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 135,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.0,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5232,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 122,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 130,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.5,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4957,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 117,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 126,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.5,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4513,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 114,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 28.510424,
   "lon": -81.296322,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.venturaccorlando.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2079073, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.venturaccorlando.com/wp-content/uploads/sites/2841/2023/07/Scorecard2.png?w=1024 (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.venturaccorlando.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2079073, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.venturaccorlando.com/",
     "phone": "+1 407 277 2640"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

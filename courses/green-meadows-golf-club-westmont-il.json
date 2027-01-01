@@ -19,8 +19,48 @@
     {
       "id": "white",
       "name": "White",
-      "par": 30,
-      "distance": 1726
+      "courseRating": 58.6,
+      "slopeRating": 99,
+      "par": 60,
+      "holeCount": 18,
+      "distance": 3471,
+      "ratings": {
+        "men": {
+          "courseRating": 58.6,
+          "slopeRating": 99,
+          "par": 60,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 60.6,
+          "slopeRating": 101,
+          "par": 60,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 55.6,
+      "slopeRating": 91,
+      "par": 60,
+      "holeCount": 18,
+      "distance": 2674,
+      "ratings": {
+        "men": {
+          "courseRating": 55.6,
+          "slopeRating": 91,
+          "par": 60,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 57.4,
+          "slopeRating": 94,
+          "par": 60,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -37,13 +77,6 @@
   "lat": 41.768357,
   "lon": -87.981666,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dc4af9df-9b7e-4f0a-8476-c55134feb0c8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  }
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dc4af9df-9b7e-4f0a-8476-c55134feb0c8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

@@ -24,12 +24,67 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.9,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6011
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.8,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5421,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 4998
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.5,
+      "slopeRating": 103,
+      "par": 71,
+      "distance": 4233,
+      "ratings": {
+        "men": {
+          "courseRating": 62.5,
+          "slopeRating": 103,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 114,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 42.719192,
   "lon": -83.972984,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294393528, 2027-01-01, klubem neověřeno; web klubu https://www.golfhuntersridge.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfhuntersridge.com/wp-content/uploads/sites/8381/2021/12/scorecard.png (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294393528, 2027-01-01, klubem neověřeno; web klubu https://www.golfhuntersridge.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.golfhuntersridge.com/",
     "phone": "+1 517 545 4653"

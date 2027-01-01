@@ -19,20 +19,41 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 35.6,
+      "slopeRating": 129,
       "par": 36,
       "distance": 2956
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 34.8,
+      "slopeRating": 125,
       "par": 36,
       "distance": 2799
     },
     {
-      "id": "red",
-      "name": "Red",
+      "id": "green",
+      "name": "Green",
+      "courseRating": 33.0,
+      "slopeRating": 116,
       "par": 36,
       "distance": 2439
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 35.5,
+      "slopeRating": 121,
+      "par": 36,
+      "distance": 2439,
+      "ratings": {
+        "women": {
+          "courseRating": 35.5,
+          "slopeRating": 121,
+          "par": 36
+        }
+      }
     },
     {
       "id": "junior",
@@ -55,13 +76,9 @@
   "lat": 41.666491,
   "lon": -87.697452,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2d45c59f-975f-4c2f-bbad-1db9b1581e25, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "attribution": "Scorekarta klubu: https://www.fountainhillsgolfcourse.com/scorecard/ (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2d45c59f-975f-4c2f-bbad-1db9b1581e25, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.fountainhillsgolfcourse.com/"
   }
 }

@@ -19,20 +19,82 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2773
+      "courseRating": 68.8,
+      "slopeRating": 115,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5426,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 115,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 125,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2557
+      "courseRating": 67.8,
+      "slopeRating": 113,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5243,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 113,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 123,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.4,
+      "slopeRating": 103,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4376,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 103,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2168
+      "courseRating": 67.0,
+      "slopeRating": 110,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4316,
+      "ratings": {
+        "women": {
+          "courseRating": 67.0,
+          "slopeRating": 110,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -49,17 +111,10 @@
   "lat": 42.435624,
   "lon": -88.762105,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8869a8e3-66a8-4744-8f22-856cf4541200, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8869a8e3-66a8-4744-8f22-856cf4541200, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.beavercreekgolfil.com/",
     "phone": "+1 815 569 2427"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

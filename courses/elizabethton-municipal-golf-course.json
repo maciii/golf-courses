@@ -4,36 +4,79 @@
   "country": "US",
   "region": "Tennessee",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5859
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5430
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4987
+    }
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    15,
+    9,
+    3,
+    5,
+    11,
+    17,
+    13,
+    18,
+    2,
+    14,
+    6,
+    4,
+    10,
+    12,
+    16,
+    8
+  ],
   "lat": 36.321208,
   "lon": -82.266396,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://elizabethton.golf/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/778704605, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://elizabethton.golf/wp-content/uploads/2026/03/ScoreCard.jpg (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://elizabethton.golf/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/778704605, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://elizabethton.golf/",
     "phone": "+1 423 542 8051"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -23,10 +23,36 @@
       "distance": 2593
     },
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 34.1,
+      "slopeRating": 122,
+      "par": 34,
+      "distance": 2515,
+      "ratings": {
+        "men": {
+          "courseRating": 34.1,
+          "slopeRating": 122,
+          "par": 34
+        },
+        "women": {
+          "courseRating": 36.2,
+          "slopeRating": 126,
+          "par": 34
+        }
+      }
+    },
+    {
       "id": "red",
       "name": "Red",
       "par": 34,
-      "distance": 2091
+      "distance": 2112
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 34,
+      "distance": 1447
     }
   ],
   "strokeIndex": [
@@ -43,17 +69,10 @@
   "lat": 42.218385,
   "lon": -87.968051,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 99ebb7ed-c194-4b8f-a078-890c30e2d2a1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://vernonhillsgolf.com/wp-content/uploads/sites/27/2021/01/Scorecard1.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 99ebb7ed-c194-4b8f-a078-890c30e2d2a1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://vernonhillsgolf.com/",
     "phone": "+1 847 680 9310"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

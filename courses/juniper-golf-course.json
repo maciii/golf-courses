@@ -24,10 +24,82 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6571
+    },
+    {
+      "id": "black-green",
+      "name": "Black/Green",
+      "courseRating": 72.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6317
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6084
+    },
+    {
+      "id": "green-white",
+      "name": "Green/White",
+      "courseRating": 69.6,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5831
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 72.4,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5350,
+      "ratings": {
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.9,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5029,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4548
+    }
+  ],
   "lat": 44.229433,
   "lon": -121.195608,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/533468821, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://www.playjuniper.com/images/documents/scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/533468821, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.playjuniper.com/"
+  }
 }

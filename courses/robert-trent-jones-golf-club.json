@@ -28,14 +28,14 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 75.8,
-      "slopeRating": 145,
+      "courseRating": 76.8,
+      "slopeRating": 149,
       "par": 72,
-      "distance": 6789,
+      "distance": 6833,
       "ratings": {
         "men": {
-          "courseRating": 75.8,
-          "slopeRating": 145,
+          "courseRating": 76.8,
+          "slopeRating": 149,
           "par": 72
         }
       }
@@ -43,14 +43,29 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 74,
-      "slopeRating": 141,
+      "courseRating": 74.7,
+      "slopeRating": 144,
       "par": 72,
-      "distance": 6410,
+      "distance": 6426,
       "ratings": {
         "men": {
-          "courseRating": 74,
-          "slopeRating": 141,
+          "courseRating": 74.7,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-blue",
+      "name": "Green/Blue",
+      "courseRating": 73.9,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6254,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 143,
           "par": 72
         }
       }
@@ -58,14 +73,29 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.2,
-      "slopeRating": 136,
+      "courseRating": 72.9,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6058,
+      "distance": 6051,
       "ratings": {
         "men": {
-          "courseRating": 72.2,
-          "slopeRating": 136,
+          "courseRating": 72.9,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 72.0,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5846,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -73,33 +103,58 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.6,
-      "slopeRating": 131,
+      "courseRating": 70.8,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5642,
+      "distance": 5634,
       "ratings": {
         "men": {
-          "courseRating": 70.6,
-          "slopeRating": 131,
+          "courseRating": 70.8,
+          "slopeRating": 135,
           "par": 72
         },
         "women": {
-          "courseRating": 76.8,
-          "slopeRating": 139,
+          "courseRating": 76.6,
+          "slopeRating": 141,
           "par": 72
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 73.6,
+      "id": "white-black",
+      "name": "White/Black",
+      "courseRating": 68.9,
       "slopeRating": 132,
       "par": 72,
-      "distance": 5093,
+      "distance": 5275,
       "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 132,
+          "par": 72
+        },
         "women": {
-          "courseRating": 73.6,
+          "courseRating": 74.5,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 67.9,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5032,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.0,
           "slopeRating": 132,
           "par": 72
         }
@@ -129,8 +184,8 @@
   "lat": 38.779288,
   "lon": -77.63415,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d0299235-4601-4b82-abc7-bd4785d0d692, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d0299235-4601-4b82-abc7-bd4785d0d692, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11959 (norma platná od September 1, 2023), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.rtjgc.com",
     "phone": "+1 703 754 4050"

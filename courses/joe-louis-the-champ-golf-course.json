@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71.4,
-      "slopeRating": 124,
+      "courseRating": 72.1,
+      "slopeRating": 128,
       "par": 72,
       "distance": 6165,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 124,
+          "courseRating": 72.1,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -43,29 +48,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.4,
-      "slopeRating": 119,
+      "courseRating": 70.2,
+      "slopeRating": 123,
       "par": 72,
       "distance": 5777,
       "ratings": {
         "men": {
-          "courseRating": 69.4,
-          "slopeRating": 119,
+          "courseRating": 70.2,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 133,
           "par": 72
         }
       }
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 68.6,
-      "slopeRating": 115,
+      "name": "Green",
+      "courseRating": 65.1,
+      "slopeRating": 110,
       "par": 72,
       "distance": 4745,
       "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 110,
+          "par": 72
+        },
         "women": {
-          "courseRating": 68.6,
-          "slopeRating": 115,
+          "courseRating": 69.7,
+          "slopeRating": 120,
           "par": 72
         }
       }
@@ -94,8 +109,8 @@
   "lat": 41.653007,
   "lon": -87.650779,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6f38e7ee-7039-4c1b-b588-af1e8dcb2b2d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6f38e7ee-7039-4c1b-b588-af1e8dcb2b2d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://joelouis.forestpreservegolf.com/"
   }

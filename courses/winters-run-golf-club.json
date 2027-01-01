@@ -4,35 +4,135 @@
   "country": "US",
   "region": "Maryland",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5760,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "courseRating": 67.9,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5373,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.8,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4945,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 63.9,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4572,
+      "ratings": {
+        "men": {
+          "courseRating": 63.9,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    17,
+    15,
+    1,
+    5,
+    9,
+    7,
+    13,
+    3,
+    11,
+    2,
+    10,
+    16,
+    18,
+    6,
+    12,
+    14,
+    8,
+    4
+  ],
   "lat": 39.524737,
   "lon": -76.380747,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.wintersrun.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/298203497, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.wintersrun.com/wp-content/uploads/sites/9745/2025/09/imgi_2_wrgcscorecard1_orig.png (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.wintersrun.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/298203497, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.wintersrun.com/",
     "phone": "+1 410 879 1200"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

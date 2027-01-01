@@ -4,34 +4,89 @@
   "country": "US",
   "region": "Washington",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 5395,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.3,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4813,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    7,
+    9,
+    11,
+    15,
+    1,
+    17,
+    3,
+    2,
+    14,
+    10,
+    18,
+    8,
+    6,
+    4,
+    12,
+    16
+  ],
   "lat": 48.924235,
   "lon": -122.647076,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfatgrandview.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/548388214, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfatgrandview.com/course/ (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfatgrandview.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/548388214, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.golfatgrandview.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

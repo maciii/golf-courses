@@ -15,7 +15,32 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 29.5,
+      "slopeRating": 91,
+      "par": 31,
+      "distance": 1747
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 28.9,
+      "slopeRating": 89,
+      "par": 31,
+      "distance": 1583
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 28.3,
+      "slopeRating": 88,
+      "par": 31,
+      "distance": 1372
+    }
+  ],
   "strokeIndex": [
     15,
     3,
@@ -30,16 +55,9 @@
   "lat": 37.980091,
   "lon": -122.062272,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 48b04085-f835-4b78-aa82-851848663740, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.skylinksgolf.com/wp-content/uploads/sites/9481/2024/10/Skylinks-at-Buchanan-1.9-2.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 48b04085-f835-4b78-aa82-851848663740, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.skylinksgolf.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

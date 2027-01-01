@@ -46,7 +46,7 @@
       "courseRating": 71.7,
       "slopeRating": 135,
       "par": 72,
-      "distance": 6019,
+      "distance": 5969,
       "ratings": {
         "men": {
           "courseRating": 71.7,
@@ -58,14 +58,19 @@
     {
       "id": "member",
       "name": "Member",
-      "courseRating": 69.4,
-      "slopeRating": 127,
+      "courseRating": 69.5,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5497,
+      "distance": 5511,
       "ratings": {
         "men": {
-          "courseRating": 69.4,
-          "slopeRating": 127,
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 132,
           "par": 72
         }
       }
@@ -82,20 +87,10 @@
           "courseRating": 65.4,
           "slopeRating": 114,
           "par": 72
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 68.7,
-      "slopeRating": 116,
-      "par": 72,
-      "distance": 4392,
-      "ratings": {
+        },
         "women": {
-          "courseRating": 68.7,
-          "slopeRating": 116,
+          "courseRating": 70.2,
+          "slopeRating": 122,
           "par": 72
         }
       }
@@ -111,6 +106,11 @@
         "men": {
           "courseRating": 63.9,
           "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 118,
           "par": 72
         }
       }
@@ -139,8 +139,8 @@
   "lat": 19.819304,
   "lon": -155.842526,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 55767103-a7dc-43bd-b4e0-9ec141144fd2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 55767103-a7dc-43bd-b4e0-9ec141144fd2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 13-Jan-2020), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.makanigolfclub.com/"
   }

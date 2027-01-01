@@ -7,8 +7,8 @@
   "lat": 36.892218,
   "lon": -76.046773,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://arcisgolf.com/clubs/broad-bay-country-club/home (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/49062314, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://arcisgolf.com/clubs/broad-bay-country-club/home (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/49062314, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11752 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://arcisgolf.com/clubs/broad-bay-country-club/home",
     "phone": "+1 757 496 9090"
@@ -23,16 +23,144 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 70,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.1,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5208,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 124,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 67.2,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5051,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 121,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.2,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4855,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 117,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 64.8,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4601,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 113,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.6,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4588,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red-gold",
+      "name": "Red/Gold",
+      "courseRating": 64.0,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 4451,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 111,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.4,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 4338,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 111,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    }
+  ]
 }

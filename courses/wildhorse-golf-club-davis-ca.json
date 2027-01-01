@@ -24,12 +24,132 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 72.5,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6244
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5793
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.4,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5411
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 67.1,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5116,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.7,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4798,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 64.2,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4498,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.8,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4174,
+      "ratings": {
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    1,
+    7,
+    3,
+    17,
+    11,
+    5,
+    13,
+    18,
+    16,
+    10,
+    8,
+    14,
+    4,
+    12,
+    6,
+    2
+  ],
   "lat": 38.569677,
   "lon": -121.721939,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3570886, 2027-01-01, klubem neověřeno; web klubu https://www.wildhorsegolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.wildhorsegolfclub.com/images/2023_scorecard.pdf (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3570886, 2027-01-01, klubem neověřeno; web klubu https://www.wildhorsegolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.wildhorsegolfclub.com/",
     "phone": "+1 530 753 4900"

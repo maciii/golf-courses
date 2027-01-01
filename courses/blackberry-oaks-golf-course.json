@@ -29,13 +29,18 @@
       "id": "blue",
       "name": "Blue",
       "courseRating": 71.3,
-      "slopeRating": 134,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5856,
+      "distance": 5823,
       "ratings": {
         "men": {
           "courseRating": 71.3,
-          "slopeRating": 134,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 136,
           "par": 72
         }
       }
@@ -44,13 +49,38 @@
       "id": "white",
       "name": "White",
       "courseRating": 69.6,
-      "slopeRating": 130,
+      "slopeRating": 128,
       "par": 72,
       "distance": 5489,
       "ratings": {
         "men": {
           "courseRating": 69.6,
-          "slopeRating": 130,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.1,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5038,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -58,14 +88,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.4,
-      "slopeRating": 128,
+      "courseRating": 66.1,
+      "slopeRating": 119,
       "par": 72,
       "distance": 4841,
       "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 119,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.4,
-          "slopeRating": 128,
+          "courseRating": 71.1,
+          "slopeRating": 126,
           "par": 72
         }
       }
@@ -94,6 +129,9 @@
   "lat": 41.686139,
   "lon": -88.413198,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5404ae2c-676a-44d0-a40b-7ee7fb6b3984, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 5404ae2c-676a-44d0-a40b-7ee7fb6b3984, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "http://blackberryoaks.com/"
+  }
 }

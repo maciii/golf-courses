@@ -4,33 +4,119 @@
   "country": "US",
   "region": "Florida",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "par": 72,
+      "distance": 6186
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5866
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5489,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5083,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.4,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4760,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 72,
+      "distance": 3181
+    }
+  ],
   "lat": 30.262642,
   "lon": -81.461111,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://windsorparke.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/1799321, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://windsorparke.com/_astro/scorecard.iq12nKG5_Z1T5tAF.webp (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://windsorparke.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/1799321, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://windsorparke.com/",
     "phone": "+1 904 223 4653"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

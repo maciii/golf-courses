@@ -17,16 +17,119 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 124,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5688,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 124,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 139,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 69.5,
+      "slopeRating": 123,
+      "par": 71,
+      "holeCount": 18,
+      "distance": 5466,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 123,
+          "par": 71,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 136,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 2688
+      "courseRating": 68.0,
+      "slopeRating": 121,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5245,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 121,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 133,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "red",
+      "name": "Gold",
+      "courseRating": 64.6,
+      "slopeRating": 119,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4669,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 119,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 123,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red-2",
       "name": "Red",
-      "par": 36,
-      "distance": 2334
+      "courseRating": 64.2,
+      "slopeRating": 115,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4567,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 115,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -43,13 +146,6 @@
   "lat": 36.950683,
   "lon": -78.103853,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 83c0083f-423c-4941-a8ee-01309904fc90, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  }
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 83c0083f-423c-4941-a8ee-01309904fc90, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11898 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

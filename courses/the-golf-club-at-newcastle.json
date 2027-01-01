@@ -3,36 +3,71 @@
   "name": "The Golf Club at Newcastle",
   "country": "US",
   "region": "Washington",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 72,
+      "distance": 5975
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "par": 72,
+      "distance": 5496
+    }
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    5,
+    17,
+    9,
+    13,
+    1,
+    15,
+    7,
+    14,
+    4,
+    12,
+    2,
+    6,
+    8,
+    18,
+    16,
+    10
+  ],
   "lat": 47.533987,
   "lon": -122.142013,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://newcastlegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/54453779, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://newcastlegolf.com/wp-content/uploads/2021/01/NC-Scorecard-CoalCreek-19.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://newcastlegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/54453779, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://newcastlegolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

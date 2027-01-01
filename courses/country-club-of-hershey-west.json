@@ -27,86 +27,126 @@
   ],
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
-      "courseRating": 72.9,
-      "slopeRating": 135,
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.7,
+      "slopeRating": 139,
       "par": 73,
-      "distance": 6273,
+      "distance": 6245,
       "ratings": {
         "men": {
-          "courseRating": 72.9,
-          "slopeRating": 135,
+          "courseRating": 72.7,
+          "slopeRating": 139,
           "par": 73
         }
       }
     },
     {
       "id": "back-middle",
-      "name": "Back/Middle",
-      "courseRating": 72,
-      "slopeRating": 135,
+      "name": "Blue/White",
+      "courseRating": 71.7,
+      "slopeRating": 138,
       "par": 73,
-      "distance": 6064,
+      "distance": 6061,
       "ratings": {
         "men": {
-          "courseRating": 72,
-          "slopeRating": 135,
+          "courseRating": 71.7,
+          "slopeRating": 138,
           "par": 73
         }
       }
     },
     {
       "id": "middle",
-      "name": "Middle",
-      "courseRating": 71.4,
-      "slopeRating": 133,
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 136,
       "par": 73,
-      "distance": 5925,
+      "distance": 5920,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 133,
+          "courseRating": 71.0,
+          "slopeRating": 136,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 139,
           "par": 73
         }
       }
     },
     {
-      "id": "middle-forward",
-      "name": "Middle/Forward",
-      "courseRating": 66.9,
-      "slopeRating": 119,
+      "id": "white-yellow",
+      "name": "White/Yellow",
+      "courseRating": 66.4,
+      "slopeRating": 124,
       "par": 73,
-      "distance": 5032,
+      "distance": 4967,
       "ratings": {
         "men": {
-          "courseRating": 66.9,
-          "slopeRating": 119,
+          "courseRating": 66.4,
+          "slopeRating": 124,
           "par": 73
         },
         "women": {
-          "courseRating": 71.9,
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 65.5,
+      "slopeRating": 120,
+      "par": 73,
+      "distance": 4767,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 120,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 70.8,
           "slopeRating": 125,
           "par": 73
         }
       }
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "courseRating": 65.7,
-      "slopeRating": 114,
+      "id": "yellow-silver",
+      "name": "Yellow/Silver",
+      "courseRating": 64.3,
+      "slopeRating": 110,
       "par": 73,
-      "distance": 4824,
+      "distance": 3726,
+      "ratings": {
+        "women": {
+          "courseRating": 64.3,
+          "slopeRating": 110,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 60.0,
+      "slopeRating": 108,
+      "par": 73,
+      "distance": 3501,
       "ratings": {
         "men": {
-          "courseRating": 65.7,
-          "slopeRating": 114,
+          "courseRating": 60.0,
+          "slopeRating": 108,
           "par": 73
         },
         "women": {
-          "courseRating": 70.4,
-          "slopeRating": 120,
+          "courseRating": 62.9,
+          "slopeRating": 106,
           "par": 73
         }
       }
@@ -135,8 +175,8 @@
   "lat": 40.296512,
   "lon": -76.633512,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 862ca88b-cbd2-44ec-86ec-68c39c6756a7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 862ca88b-cbd2-44ec-86ec-68c39c6756a7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=163, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.hersheycountryclub.com",
     "phone": "+1 717 533 2360"

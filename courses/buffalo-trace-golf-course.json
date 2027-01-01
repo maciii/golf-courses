@@ -24,13 +24,46 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5473
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.3,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4622
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.1,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 4622,
+      "ratings": {
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 38.406462,
   "lon": -86.925713,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/189475345, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.buffalotracegolfcourse.com/wp-content/uploads/sites/8218/2021/06/Score-Card-1.jpg?w=1024 (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/189475345, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
+    "web": "https://www.buffalotracegolfcourse.com/",
     "phone": "+1 812 482 4600"
   }
 }

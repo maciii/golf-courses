@@ -24,12 +24,44 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 68.4,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5159
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.1,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4707
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.5,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4336,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 39.333431,
   "lon": -94.199826,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/64993901, 2027-01-01, klubem neověřeno; web klubu https://www.excelsiorgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.excelsiorgolf.com/docs/scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/64993901, 2027-01-01, klubem neověřeno; web klubu https://www.excelsiorgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.excelsiorgolf.com/",
     "phone": "+1 816 630 3731"

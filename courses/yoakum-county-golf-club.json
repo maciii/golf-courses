@@ -4,31 +4,94 @@
   "country": "US",
   "region": "Texas",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.4,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 6011
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 5622
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.6,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 5028,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 111,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.8,
+      "slopeRating": 99,
+      "par": 71,
+      "distance": 4474,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 99,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 114,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 33.048494,
   "lon": -102.811906,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://yoakumcountygolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1153502208, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://yoakumcountygolf.com/wp-content/uploads/sites/33/2024/12/Scorecard-2.webp (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://yoakumcountygolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1153502208, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://yoakumcountygolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

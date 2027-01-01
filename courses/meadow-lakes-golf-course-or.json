@@ -3,39 +3,103 @@
   "name": "Meadow Lakes Golf Course",
   "country": "US",
   "region": "Oregon",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6202
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.1,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4831,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.6,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4374,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    17,
+    11,
+    7,
+    1,
+    13,
+    5,
+    4,
+    14,
+    12,
+    18,
+    2,
+    8,
+    10,
+    16,
+    6
+  ],
   "lat": 44.296622,
   "lon": -120.855167,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.cityofprineville.com/1360/Meadow-Lakes (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/202624709, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cityofprineville.com/DocumentCenter/View/6691/2024-Scorecard (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.cityofprineville.com/1360/Meadow-Lakes (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/202624709, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.cityofprineville.com/1360/Meadow-Lakes"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

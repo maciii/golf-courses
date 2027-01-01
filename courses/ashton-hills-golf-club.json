@@ -24,12 +24,69 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.1,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5892
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5574
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.0,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4569,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    17,
+    13,
+    7,
+    15,
+    5,
+    1,
+    9,
+    14,
+    8,
+    12,
+    18,
+    2,
+    6,
+    16,
+    10,
+    4
+  ],
   "lat": 33.578614,
   "lon": -83.840902,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16678180, 2027-01-01, klubem neověřeno; web klubu https://www.ashtonhillsgc.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ashtonhillsgc.com/wp-content/uploads/sites/6838/2018/02/Ashton-Hills-Scorecard.pdf (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16678180, 2027-01-01, klubem neověřeno; web klubu https://www.ashtonhillsgc.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.ashtonhillsgc.com/",
     "phone": "+1 678 224 8586"

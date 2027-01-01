@@ -26,23 +26,65 @@
   ],
   "tees": [
     {
+      "id": "blue-blue",
+      "name": "Blue Blue",
+      "par": 71,
+      "distance": 5272
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.2,
+      "slopeRating": 105,
+      "par": 71,
+      "distance": 5005
+    },
+    {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 65.2,
+      "slopeRating": 104,
       "par": 71,
-      "distance": 4776
+      "distance": 4776,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 104,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 111,
+          "par": 71
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 63.5,
+      "slopeRating": 101,
       "par": 71,
-      "distance": 4438
+      "distance": 4438,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 101,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 108,
+          "par": 71
+        }
+      }
     }
   ],
   "lat": 38.950394,
   "lon": -90.213121,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.rollinghillsgc.com/scorecard/ (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295678324, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.rollinghillsgc.com/wp-content/uploads/sites/8763/2023/03/rhscorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://www.rollinghillsgc.com/scorecard/ (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295678324, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.rollinghillsgc.com/",
     "phone": "+1 877 610 1416"

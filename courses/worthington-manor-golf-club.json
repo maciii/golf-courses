@@ -24,10 +24,76 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 72,
+      "distance": 6552
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.4,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6432
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 5966
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 65.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4650,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    1,
+    9,
+    15,
+    13,
+    17,
+    11,
+    3,
+    14,
+    12,
+    2,
+    8,
+    16,
+    18,
+    4,
+    6,
+    10
+  ],
   "lat": 39.325029,
   "lon": -77.379843,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/53308620, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://i0.wp.com/www.worthingtonmanor.com/wp-content/uploads/2025/07/WM-Score-Card-Aug-2025-2.jpg?resize=721%2C1030&ssl=1 (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/53308620, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.worthingtonmanor.com/"
+  }
 }

@@ -28,14 +28,30 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 61.5,
+      "slopeRating": 103,
       "par": 63,
-      "distance": 4168
+      "distance": 4175
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 60.4,
+      "slopeRating": 99,
       "par": 63,
-      "distance": 3929
+      "distance": 3955,
+      "ratings": {
+        "men": {
+          "courseRating": 60.4,
+          "slopeRating": 99,
+          "par": 63
+        },
+        "women": {
+          "courseRating": 63.1,
+          "slopeRating": 105,
+          "par": 63
+        }
+      }
     },
     {
       "id": "red",
@@ -67,17 +83,10 @@
   "lat": 34.110101,
   "lon": -109.906342,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 28ad79b1-c608-4812-aa7e-79203131f3b7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.pinetoplakesgolf.com/wp-content/uploads/sites/8955/2026/04/Scorecard-1.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 28ad79b1-c608-4812-aa7e-79203131f3b7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.pinetoplakesgolf.com",
     "phone": "+1 928 369 4531"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

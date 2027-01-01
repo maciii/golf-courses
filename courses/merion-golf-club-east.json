@@ -27,16 +27,46 @@
   ],
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
-      "courseRating": 73.4,
-      "slopeRating": 146,
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 75.1,
+      "slopeRating": 151,
       "par": 70,
-      "distance": 6026,
+      "distance": 6351,
       "ratings": {
         "men": {
-          "courseRating": 73.4,
-          "slopeRating": 146,
+          "courseRating": 75.1,
+          "slopeRating": 151,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 73.8,
+      "slopeRating": 150,
+      "par": 70,
+      "distance": 6084,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 150,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "back-middle",
+      "name": "Back-Middle",
+      "courseRating": 72.2,
+      "slopeRating": 148,
+      "par": 70,
+      "distance": 5767,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 148,
           "par": 70
         }
       }
@@ -44,19 +74,39 @@
     {
       "id": "middle",
       "name": "Middle",
-      "courseRating": 71.3,
-      "slopeRating": 144,
+      "courseRating": 71.4,
+      "slopeRating": 145,
       "par": 70,
-      "distance": 5602,
+      "distance": 5581,
       "ratings": {
         "men": {
-          "courseRating": 71.3,
-          "slopeRating": 144,
+          "courseRating": 71.4,
+          "slopeRating": 145,
           "par": 70
         },
         "women": {
-          "courseRating": 77.4,
-          "slopeRating": 151,
+          "courseRating": 77.1,
+          "slopeRating": 152,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "middle-forward",
+      "name": "Middle-Forward",
+      "courseRating": 70.5,
+      "slopeRating": 143,
+      "par": 70,
+      "distance": 5355,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 143,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 149,
           "par": 74
         }
       }
@@ -65,18 +115,38 @@
       "id": "forward",
       "name": "Forward",
       "courseRating": 69.5,
-      "slopeRating": 136,
+      "slopeRating": 138,
       "par": 70,
-      "distance": 5254,
+      "distance": 5210,
       "ratings": {
         "men": {
           "courseRating": 69.5,
-          "slopeRating": 136,
+          "slopeRating": 138,
           "par": 70
         },
         "women": {
-          "courseRating": 75.2,
+          "courseRating": 74.8,
           "slopeRating": 147,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "forward-green",
+      "name": "Forward-Green",
+      "courseRating": 67.1,
+      "slopeRating": 132,
+      "par": 70,
+      "distance": 4677,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 132,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 140,
           "par": 74
         }
       }
@@ -105,8 +175,8 @@
   "lat": 40.000342,
   "lon": -75.314088,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f757d86d-9078-4fd1-a288-cbd3f5adc96c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f757d86d-9078-4fd1-a288-cbd3f5adc96c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=73, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.meriongolfclub.com"
   }

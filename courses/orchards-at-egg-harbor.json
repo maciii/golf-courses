@@ -24,7 +24,30 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.0,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6584
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.4,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6127
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4988
+    }
+  ],
   "strokeIndex": [
     7,
     11,
@@ -48,16 +71,9 @@
   "lat": 45.064952,
   "lon": -87.259689,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c4336080-6047-4608-9327-5932576af7e0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.orchardsateggharbor.com/images/pictures/scorecard-yardages.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c4336080-6047-4608-9327-5932576af7e0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.orchardsateggharbor.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Záznam v OpenGolfAPI už není dostupný"
-    }
   }
 }

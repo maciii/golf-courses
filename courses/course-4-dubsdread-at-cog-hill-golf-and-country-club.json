@@ -28,13 +28,13 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 78,
+      "courseRating": 78.0,
       "slopeRating": 153,
       "par": 72,
       "distance": 6907,
       "ratings": {
         "men": {
-          "courseRating": 78,
+          "courseRating": 78.0,
           "slopeRating": 153,
           "par": 72
         }
@@ -43,13 +43,13 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 76,
+      "courseRating": 76.0,
       "slopeRating": 146,
       "par": 72,
       "distance": 6532,
       "ratings": {
         "men": {
-          "courseRating": 76,
+          "courseRating": 76.0,
           "slopeRating": 146,
           "par": 72
         }
@@ -67,6 +67,11 @@
           "courseRating": 74.2,
           "slopeRating": 140,
           "par": 72
+        },
+        "women": {
+          "courseRating": 80.6,
+          "slopeRating": 150,
+          "par": 72
         }
       }
     },
@@ -81,6 +86,11 @@
         "men": {
           "courseRating": 73.2,
           "slopeRating": 138,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 148,
           "par": 72
         }
       }
@@ -99,7 +109,7 @@
           "par": 72
         },
         "women": {
-          "courseRating": 76.6,
+          "courseRating": 78.6,
           "slopeRating": 146,
           "par": 72
         }
@@ -126,14 +136,31 @@
       }
     },
     {
-      "id": "forward",
+      "id": "forward-2",
       "name": "Forward",
+      "courseRating": 72.6,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 4975,
+      "distance": 4958,
       "ratings": {
         "women": {
           "courseRating": 72.6,
-          "slopeRating": 135,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 67.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4873,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 124,
           "par": 72
         }
       }
@@ -162,8 +189,8 @@
   "lat": 41.676468,
   "lon": -87.95201,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0749d31c-63d6-4f07-bb3c-23a694373f69, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0749d31c-63d6-4f07-bb3c-23a694373f69, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.coghillgolf.com"
   }

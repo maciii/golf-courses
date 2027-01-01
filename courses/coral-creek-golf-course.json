@@ -26,6 +26,14 @@
   ],
   "tees": [
     {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 73.0,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6225
+    },
+    {
       "id": "coral",
       "name": "Coral",
       "par": 72,
@@ -34,20 +42,50 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 131,
       "par": 72,
       "distance": 5804
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5406
+      "distance": 5406,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 64.5,
+      "slopeRating": 110,
       "par": 72,
-      "distance": 4513
+      "distance": 4513,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,17 +111,10 @@
   "lat": 21.331184,
   "lon": -158.030997,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 67a141d2-616d-4f55-b1ba-ab1b4df51752, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://coralcreekgolf.com/images/scorecard/scorecard-02.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 67a141d2-616d-4f55-b1ba-ab1b4df51752, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.coralcreekgolf.com/",
     "phone": "+1 808 441 4653"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

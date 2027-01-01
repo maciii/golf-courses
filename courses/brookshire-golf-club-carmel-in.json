@@ -24,12 +24,52 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.8,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6375
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5858
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5306
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4738,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 39.963938,
   "lon": -86.095834,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/15854985, 2027-01-01, klubem neověřeno; web klubu https://www.brookshiregolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.brookshiregolf.com/course-information/ (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/15854985, 2027-01-01, klubem neověřeno; web klubu https://www.brookshiregolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.brookshiregolf.com/",
     "phone": "+1 317 846 7431"

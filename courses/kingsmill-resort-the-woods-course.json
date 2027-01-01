@@ -7,8 +7,8 @@
   "lat": 37.224906,
   "lon": -76.632955,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://kingsmill.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/240329991, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://kingsmill.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/240329991, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11876 (norma platná od January 1, 2024), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://kingsmill.com/"
   },
@@ -22,16 +22,164 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 72,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.4,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6089,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.5,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5739,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5489,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5302,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 67.2,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4936,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.7,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4707,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-green",
+      "name": "Gold/Green",
+      "courseRating": 62.2,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 3865,
+      "ratings": {
+        "men": {
+          "courseRating": 62.2,
+          "slopeRating": 105,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 59.5,
+      "slopeRating": 100,
+      "par": 72,
+      "distance": 3137,
+      "ratings": {
+        "men": {
+          "courseRating": 59.5,
+          "slopeRating": 100,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 61.4,
+          "slopeRating": 106,
+          "par": 72
+        }
+      }
+    }
+  ]
 }

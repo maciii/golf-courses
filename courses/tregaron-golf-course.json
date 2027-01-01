@@ -4,32 +4,98 @@
   "country": "US",
   "region": "Nebraska",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.3,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5951,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.5,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5302,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.1,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4667,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 111,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.0,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4022,
+      "ratings": {
+        "women": {
+          "courseRating": 66.0,
+          "slopeRating": 111,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 41.106701,
   "lon": -95.94302,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://tregarongolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3417151, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://tregarongolf.com/wp-content/uploads/2024/02/Scorecard.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://tregarongolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3417151, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://tregarongolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

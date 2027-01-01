@@ -24,12 +24,72 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 6366
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 6008
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 75.4,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 5626,
+      "ratings": {
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 71.4,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5032,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.1,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4461,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 43.038348,
   "lon": -77.828666,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/134221663, 2027-01-01, klubem neověřeno; web klubu https://www.millcreekgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.millcreekgolf.com/wp-content/uploads/sites/6227/2017/02/scorecard-championship.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/134221663, 2027-01-01, klubem neověřeno; web klubu https://www.millcreekgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.millcreekgolf.com/",
     "phone": "+1 585 889 4110"

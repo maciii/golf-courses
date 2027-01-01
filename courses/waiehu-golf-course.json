@@ -27,15 +27,32 @@
   "tees": [
     {
       "id": "men",
-      "name": "Men",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 111,
       "par": 72,
       "distance": 5788
     },
     {
       "id": "women",
-      "name": "Women",
+      "name": "Red",
+      "courseRating": 71.8,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5009
+      "distance": 5009,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 3894
     }
   ],
   "strokeIndex": [
@@ -61,17 +78,10 @@
   "lat": 20.926668,
   "lon": -156.49917,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 01c3614c-e4d8-4dab-9aa4-d904aa7a187d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.waiehugolf.com/wp-content/uploads/sites/8390/2022/01/0001.jpg?w=791 (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 01c3614c-e4d8-4dab-9aa4-d904aa7a187d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.waiehugolf.com/",
     "phone": "+1 808 270 7400"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

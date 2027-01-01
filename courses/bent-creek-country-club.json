@@ -28,14 +28,29 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73,
-      "slopeRating": 139,
+      "courseRating": 72.8,
+      "slopeRating": 144,
       "par": 71,
-      "distance": 6090,
+      "distance": 6060,
       "ratings": {
         "men": {
-          "courseRating": 73,
-          "slopeRating": 139,
+          "courseRating": 72.8,
+          "slopeRating": 144,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "laurel-pond",
+      "name": "Laurel Pond",
+      "courseRating": 71.3,
+      "slopeRating": 140,
+      "par": 71,
+      "distance": 5802,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 140,
           "par": 71
         }
       }
@@ -44,13 +59,33 @@
       "id": "blue",
       "name": "Blue",
       "courseRating": 70.4,
-      "slopeRating": 133,
+      "slopeRating": 136,
       "par": 71,
-      "distance": 5571,
+      "distance": 5592,
       "ratings": {
         "men": {
           "courseRating": 70.4,
-          "slopeRating": 133,
+          "slopeRating": 136,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 147,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.0,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5325,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 132,
           "par": 71
         }
       }
@@ -58,19 +93,34 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.2,
-      "slopeRating": 128,
+      "courseRating": 68.6,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5191,
+      "distance": 5199,
       "ratings": {
         "men": {
-          "courseRating": 68.2,
-          "slopeRating": 128,
+          "courseRating": 68.6,
+          "slopeRating": 129,
           "par": 71
         },
         "women": {
-          "courseRating": 73.5,
-          "slopeRating": 141,
+          "courseRating": 74.3,
+          "slopeRating": 142,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 67.2,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 4981,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 125,
           "par": 71
         }
       }
@@ -78,19 +128,19 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 65.8,
+      "courseRating": 66.5,
       "slopeRating": 122,
       "par": 71,
-      "distance": 4769,
+      "distance": 4837,
       "ratings": {
         "men": {
-          "courseRating": 65.8,
+          "courseRating": 66.5,
           "slopeRating": 122,
           "par": 71
         },
         "women": {
-          "courseRating": 70.7,
-          "slopeRating": 133,
+          "courseRating": 71.6,
+          "slopeRating": 136,
           "par": 71
         }
       }
@@ -98,13 +148,54 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.3,
-      "slopeRating": 131,
+      "courseRating": 65.1,
+      "slopeRating": 118,
       "par": 71,
+      "distance": 4546,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 68.9,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 4366,
       "ratings": {
         "women": {
-          "courseRating": 70.3,
-          "slopeRating": 131,
+          "courseRating": 68.9,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 63.5,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4193,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 124,
           "par": 71
         }
       }
@@ -113,8 +204,8 @@
   "lat": 40.118016,
   "lon": -76.351708,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 27f1dd7a-8d2c-426a-9beb-73d3d6524fc8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 27f1dd7a-8d2c-426a-9beb-73d3d6524fc8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=11, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.bentcreekcc.com"
   },

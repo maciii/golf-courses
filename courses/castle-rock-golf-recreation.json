@@ -28,20 +28,77 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5574
+      "distance": 5414,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67.5,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 5006
+      "distance": 4946,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.9,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4464,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 64.2,
+      "slopeRating": 117,
       "par": 71,
-      "distance": 4438
+      "distance": 4300,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -67,16 +124,9 @@
   "lat": 37.305434,
   "lon": -80.639568,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f397c8e2-946a-4c94-a89f-a1061f57aae5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f397c8e2-946a-4c94-a89f-a1061f57aae5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/53994 (norma platná od June 15, 2021), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://castlerockgolfclub.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

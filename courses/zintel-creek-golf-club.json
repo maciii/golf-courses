@@ -4,31 +4,84 @@
   "country": "US",
   "region": "Washington",
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "cannon",
+      "name": "Cannon",
+      "courseRating": 64.4,
+      "slopeRating": 119,
+      "par": 66,
+      "distance": 4522,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 119,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 123,
+          "par": 66
+        }
+      }
+    },
+    {
+      "id": "zintel",
+      "name": "Zintel",
+      "courseRating": 63.5,
+      "slopeRating": 115,
+      "par": 66,
+      "distance": 4252,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 115,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 121,
+          "par": 66
+        }
+      }
+    },
+    {
+      "id": "junior",
+      "name": "Junior",
+      "par": 66,
+      "distance": 2199
+    }
+  ],
   "lat": 46.212034,
   "lon": -119.145561,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.zintelcreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/27183423, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.zintelcreekgolfclub.com/_files/ugd/f92315_144bdaeff91f472bae5c1bd53fecb445.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.zintelcreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/27183423, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.zintelcreekgolfclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

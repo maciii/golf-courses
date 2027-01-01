@@ -24,12 +24,89 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.9,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6421
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.3,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6077
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5764,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5359,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.6,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4711,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 41.275973,
   "lon": -95.737122,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3952109, 2027-01-01, klubem neověřeno; web klubu https://www.benttreegolfcb.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.benttreegolfcb.com/images/2024_Scorecard.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3952109, 2027-01-01, klubem neověřeno; web klubu https://www.benttreegolfcb.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.benttreegolfcb.com/",
     "phone": "+1 712 566 9441"

@@ -1,0 +1,65 @@
+{
+  "id": "rob-roy-golf-club",
+  "name": "Rob Roy Golf Club",
+  "country": "US",
+  "region": "Illinois",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2763
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 36,
+      "distance": 2246
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2070
+    }
+  ],
+  "strokeIndex": [
+    4,
+    3,
+    8,
+    7,
+    1,
+    5,
+    9,
+    6,
+    2
+  ],
+  "lat": 42.091546,
+  "lon": -87.921089,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.robroygc.com/golf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.robroygc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12163900, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.robroygc.com/",
+    "phone": "+1 847 296 4653"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}

@@ -19,20 +19,94 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2529
+      "courseRating": 65.6,
+      "slopeRating": 107,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5082,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 107,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 113,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2430
+      "courseRating": 63.6,
+      "slopeRating": 103,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4669,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 103,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 108,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "courseRating": 62.0,
+      "slopeRating": 99,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4353,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 99,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 66.0,
+          "slopeRating": 104,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2256
+      "courseRating": 61.2,
+      "slopeRating": 97,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4181,
+      "ratings": {
+        "men": {
+          "courseRating": 61.2,
+          "slopeRating": 97,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 65.0,
+          "slopeRating": 102,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -49,17 +123,10 @@
   "lat": 39.79997,
   "lon": -89.609543,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e2f835e4-ac2b-4a82-ac2c-efa5c450b2e0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e2f835e4-ac2b-4a82-ac2c-efa5c450b2e0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.springfieldparkdistrictgolf.org/bergen_golf_course/",
     "phone": "+1 217 753 6211"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }
