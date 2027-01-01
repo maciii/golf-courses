@@ -6,34 +6,139 @@
   "region": "Ishikawa",
   "lat": 36.28309,
   "lon": 136.2691,
-  "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Ishikawa: https://www.pref.ishikawa.lg.jp/zei/qa/documents/tokutyousha.pdf (overeno 2027-01-01); mistni nazev: 片山津ゴルフ倶楽部 West; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+  "holeCount": 36,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
     },
-    "pars": {
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "inuwashi-out",
+      "name": "Inuwashi Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3052
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2859
+        }
+      ]
+    },
+    {
+      "id": "inuwashi-in",
+      "name": "Inuwashi In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3127
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2935
+        }
+      ]
+    },
+    {
+      "id": "asunaro-out",
+      "name": "Asunaro Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3106
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2882
+        }
+      ]
+    },
+    {
+      "id": "asunaro-in",
+      "name": "Asunaro In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2886
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2751
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.katayamazugc.co.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.katayamazugc.co.jp/course/w_inuwashi.html (overeno 2027-01-01); delky prepocteny z yardu; soucet prvni devitky Inuwashi z odpaliste Regular na webu nesedi se souctem jamek; Uredni seznam hrist prefektury Ishikawa: https://www.pref.ishikawa.lg.jp/zei/qa/documents/tokutyousha.pdf (overeno 2027-01-01); mistni nazev: 片山津ゴルフ倶楽部 West; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

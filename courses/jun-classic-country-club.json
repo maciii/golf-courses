@@ -7,33 +7,79 @@
   "lat": 36.73507,
   "lon": 140.10651,
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    1,
+    13,
+    7,
+    11,
+    17,
+    5,
+    16,
+    4,
+    10,
+    8,
+    2,
+    14,
+    12,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6238
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5960
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5395
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4472
+    }
+  ],
   "contact": {
     "phone": "+81 287-96-3535",
     "web": "https://www.junclassic.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ジュンクラシックカントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.junclassic.com/course_guide (overeno 2027-01-01); delky prepocteny z yardu; klub ma dve trasy po 18 jamkach, zapsana je prvni (Tsubaki); soucet na karte nesedi se souctem jamek; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ジュンクラシックカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

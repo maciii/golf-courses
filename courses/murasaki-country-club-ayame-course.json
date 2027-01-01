@@ -7,33 +7,197 @@
   "lat": 35.95348,
   "lon": 139.89056,
   "holeCount": 36,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    13,
+    1,
+    7,
+    5,
+    17,
+    11,
+    4,
+    10,
+    16,
+    2,
+    14,
+    8,
+    18,
+    6,
+    12,
+    9,
+    15,
+    3,
+    13,
+    7,
+    1,
+    17,
+    5,
+    11,
+    16,
+    4,
+    10,
+    2,
+    8,
+    14,
+    12,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east-out",
+      "name": "East Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2971
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2842
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2644
+        }
+      ]
+    },
+    {
+      "id": "east-in",
+      "name": "East In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2936
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2780
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2656
+        }
+      ]
+    },
+    {
+      "id": "west-out",
+      "name": "West Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2717
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2634
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2561
+        }
+      ]
+    },
+    {
+      "id": "west-in",
+      "name": "West In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2691
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2595
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2494
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.murasaki-cc.co.jp/ayame/",
     "phone": "+81 4-7124-1177"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.murasaki-cc.co.jp/ayame/ (overeno 2027-01-01); mistni nazev: 紫カントリークラブ あやめコース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.murasaki-cc.co.jp/ayame/course.html (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://www.murasaki-cc.co.jp/ayame/ (overeno 2027-01-01); mistni nazev: 紫カントリークラブ あやめコース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

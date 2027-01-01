@@ -6,37 +6,59 @@
   "region": "Hyogo",
   "lat": 34.8546,
   "lon": 135.20107,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5895
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5570
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4620
+    }
+  ],
   "contact": {
-    "phone": "+81 78-986-2233"
+    "phone": "+81 78-986-2233",
+    "web": "http://www.kitakobegolfcourse.com/"
   },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Hyogo: https://web.pref.hyogo.lg.jp/kk22/documents/20241001golf_kazeiichiran.pdf (overeno 2027-01-01); mistni nazev: 北神戸ゴルフ場; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.kitakobegolfcourse.com/%e3%82%b3%e3%83%bc%e3%82%b9%e3%82%ac%e3%82%a4%e3%83%89/ (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Hyogo: https://web.pref.hyogo.lg.jp/kk22/documents/20241001golf_kazeiichiran.pdf (overeno 2027-01-01); mistni nazev: 北神戸ゴルフ場; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

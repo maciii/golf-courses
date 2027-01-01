@@ -6,34 +6,58 @@
   "region": "Tochigi",
   "lat": 37.07162,
   "lon": 139.94176,
-  "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Tochigi: https://www.pref.tochigi.lg.jp/b07/life/zeikin/zeikin/documents/golf_tokuchosya_20260401.pdf (overeno 2027-01-01); mistni nazev: 那須ハイランドゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5705
     },
-    "pars": {
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5321
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4547
+    }
+  ],
+  "contact": {
+    "web": "https://www.konami.com/sportsclub/school/golf_academy/school/about/course/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.konami.com/sportsclub/school/golf_academy/school/about/course/ (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Tochigi: https://www.pref.tochigi.lg.jp/b07/life/zeikin/zeikin/documents/golf_tokuchosya_20260401.pdf (overeno 2027-01-01); mistni nazev: 那須ハイランドゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

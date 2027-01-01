@@ -6,37 +6,80 @@
   "region": "Fukuoka",
   "lat": 33.52917,
   "lon": 130.66341,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    5,
+    15,
+    3,
+    13,
+    1,
+    11,
+    7,
+    6,
+    12,
+    2,
+    18,
+    14,
+    8,
+    10,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6461
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6023
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5532
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5006
+    }
+  ],
   "contact": {
-    "phone": "+81 948-72-3223"
+    "phone": "+81 948-72-3223",
+    "web": "https://www.jruchino.cc/"
   },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Fukuoka: https://www.pref.fukuoka.lg.jp/uploaded/attachment/301971.pdf (overeno 2027-01-01); mistni nazev: JR内野カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.jruchino.cc/apps/course (overeno 2027-01-01); delky prepocteny z yardu; od ledna asi do poloviny cervna 2027 se jamka 3 hraje docasne jako par 4; Uredni seznam hrist prefektury Fukuoka: https://www.pref.fukuoka.lg.jp/uploaded/attachment/301971.pdf (overeno 2027-01-01); mistni nazev: JR内野カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

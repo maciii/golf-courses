@@ -7,29 +7,57 @@
   "lat": 42.9918,
   "lon": 141.77917,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6396
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5867
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5283
+    }
+  ],
+  "contact": {
+    "web": "http://www.sapporo-gc.or.jp/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 札幌ゴルフ倶楽部 由仁コース; pocet jamek a poloha https://www.openstreetmap.org/way/427556350 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.sapporo-gc.or.jp/yuni/course/hole/1/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; mistni nazev: 札幌ゴルフ倶楽部 由仁コース; pocet jamek a poloha https://www.openstreetmap.org/way/427556350 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

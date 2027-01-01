@@ -6,37 +6,116 @@
   "region": "Tochigi",
   "lat": 36.60699,
   "lon": 139.78354,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    13,
+    7,
+    1,
+    17,
+    11,
+    5,
+    10,
+    16,
+    4,
+    8,
+    2,
+    14,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6311,
+      "courseRating": 72.4,
+      "slopeRating": 132,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 79.1,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5967,
+      "courseRating": 70.6,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5230,
+      "courseRating": 67.5,
+      "slopeRating": 121,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4376
+    }
+  ],
   "contact": {
-    "phone": "+81 28-652-4411"
+    "phone": "+81 28-652-4411",
+    "web": "https://www.lakelandcc.co.jp/"
   },
   "source": "manual",
-  "attribution": "mistni nazev: レイクランドカントリークラブ; poloha https://www.openstreetmap.org/way/308842406 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lakelandcc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: レイクランドカントリークラブ; poloha https://www.openstreetmap.org/way/308842406 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

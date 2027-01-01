@@ -7,33 +7,197 @@
   "lat": 43.33499,
   "lon": 142.48678,
   "holeCount": 36,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    15,
+    7,
+    3,
+    1,
+    9,
+    17,
+    13,
+    10,
+    4,
+    14,
+    8,
+    18,
+    2,
+    16,
+    12,
+    6,
+    7,
+    15,
+    3,
+    13,
+    9,
+    1,
+    17,
+    11,
+    5,
+    10,
+    4,
+    14,
+    8,
+    18,
+    2,
+    16,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "prince",
+      "name": "Prince"
+    }
+  ],
+  "loops": [
+    {
+      "id": "palmer-out",
+      "name": "Palmer Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3316
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3096
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2270
+        }
+      ]
+    },
+    {
+      "id": "palmer-in",
+      "name": "Palmer In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3242
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3040
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2293
+        }
+      ]
+    },
+    {
+      "id": "king-out",
+      "name": "King Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3060
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2879
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2078
+        }
+      ]
+    },
+    {
+      "id": "king-in",
+      "name": "King In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3028
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2882
+        },
+        {
+          "id": "prince",
+          "name": "Prince",
+          "distance": 2152
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.princehotels.co.jp/golf/furano/",
     "phone": "+81 167-22-1111"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.princehotels.co.jp/golf/furano/ (overeno 2027-01-01); mistni nazev: 富良野ゴルフコース; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.princehotels.co.jp/golf/furano/course/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://www.princehotels.co.jp/golf/furano/ (overeno 2027-01-01); mistni nazev: 富良野ゴルフコース; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

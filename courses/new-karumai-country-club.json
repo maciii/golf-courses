@@ -6,38 +6,177 @@
   "region": "Iwate",
   "lat": 40.28622,
   "lon": 141.49251,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    7,
+    1,
+    4,
+    3,
+    6,
+    9,
+    5,
+    8,
+    2,
+    4,
+    7,
+    1,
+    6,
+    9,
+    3,
+    8,
+    5,
+    2,
+    7,
+    1,
+    4,
+    3,
+    6,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    }
+  ],
+  "loops": [
+    {
+      "id": "shirakaba",
+      "name": "Shirakaba",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3238
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3013
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2772
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2501
+        }
+      ]
+    },
+    {
+      "id": "nanakamado",
+      "name": "Nanakamado",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3139
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2975
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2767
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2414
+        }
+      ]
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3309
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2994
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2740
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2423
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.newkarumai.com/",
     "phone": "+81 195-45-3331"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.newkarumai.com/ (overeno 2027-01-01); mistni nazev: ニュー軽米カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.newkarumai.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://www.newkarumai.com/ (overeno 2027-01-01); mistni nazev: ニュー軽米カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

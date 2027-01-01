@@ -7,33 +7,158 @@
   "lat": 43.11485,
   "lon": 144.15124,
   "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    6,
+    9,
+    8,
+    2,
+    3,
+    7,
+    4,
+    6,
+    2,
+    7,
+    3,
+    4,
+    5,
+    1,
+    8,
+    9,
+    4,
+    3,
+    5,
+    9,
+    2,
+    1,
+    8,
+    7,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "pirika",
+      "name": "Pirika",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3216
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2794
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2599
+        }
+      ]
+    },
+    {
+      "id": "marimo",
+      "name": "Marimo",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3268
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2999
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2755
+        }
+      ]
+    },
+    {
+      "id": "tancho",
+      "name": "Tancho",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3226
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2999
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2729
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "http://akan-cc.co.jp/",
     "phone": "+81 154-23-1777"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://akan-cc.co.jp/ (overeno 2027-01-01); mistni nazev: 阿寒カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.akan-cc.co.jp/%e3%82%b3%e3%83%bc%e3%82%b9%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: http://akan-cc.co.jp/ (overeno 2027-01-01); mistni nazev: 阿寒カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "note": "Klub uvádí CR a SR jen pro dvojice devítek."
     }
   }
 }

@@ -7,33 +7,194 @@
   "lat": 36.51115,
   "lon": 139.73525,
   "holeCount": 45,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "tsukuba-out",
+      "name": "Tsukuba Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2940
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2736
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2144
+        }
+      ]
+    },
+    {
+      "id": "tsukuba-in",
+      "name": "Tsukuba In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3039
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2854
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2284
+        }
+      ]
+    },
+    {
+      "id": "nantai-out",
+      "name": "Nantai Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3167
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2978
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2306
+        }
+      ]
+    },
+    {
+      "id": "nantai-in",
+      "name": "Nantai In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2918
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2745
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2127
+        }
+      ]
+    },
+    {
+      "id": "fuji",
+      "name": "Fuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3028
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2815
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2330
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 289-75-2111",
     "web": "http://www.kanuma72.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鹿沼72カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kanuma72.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鹿沼72カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

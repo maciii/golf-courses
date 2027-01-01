@@ -7,33 +7,151 @@
   "lat": 34.84907,
   "lon": 135.10959,
   "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "ohhara",
+      "name": "Ohhara",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 2984
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2858
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2728
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2380
+        }
+      ]
+    },
+    {
+      "id": "shimizu",
+      "name": "Shimizu",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3015
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2926
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2802
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2437
+        }
+      ]
+    },
+    {
+      "id": "yutani",
+      "name": "Yutani",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3208
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3046
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2897
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2510
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "http://www.kansai-classic-gc.com/",
     "phone": "+81 794-72-1231"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.kansai-classic-gc.com/ (overeno 2027-01-01); mistni nazev: 関西クラシックゴルフ倶楽部; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.kansai-classic-gc.com/course/index.html (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: http://www.kansai-classic-gc.com/ (overeno 2027-01-01); mistni nazev: 関西クラシックゴルフ倶楽部; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

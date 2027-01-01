@@ -6,34 +6,63 @@
   "region": "Fukushima",
   "lat": 36.95004,
   "lon": 140.8063,
-  "source": "manual",
-  "attribution": "mistni nazev: ヘレナ国際カントリー倶楽部; poloha https://www.openstreetmap.org/way/106312097 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6493
     },
-    "holeCount": {
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6076
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5651
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4787
+    }
+  ],
+  "contact": {
+    "web": "https://cc.helena-international.jp/course"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://cc.helena-international.jp/course (overeno 2027-01-01); delky prepocteny z yardu; jamky 17 a 18 lze hrat i z druhych odpalist jako par 5 a 6, zapsana je zakladni varianta; mistni nazev: ヘレナ国際カントリー倶楽部; poloha https://www.openstreetmap.org/way/106312097 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

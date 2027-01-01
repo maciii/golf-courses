@@ -7,33 +7,245 @@
   "lat": 34.85508,
   "lon": 136.16072,
   "holeCount": 36,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    17,
+    7,
+    13,
+    1,
+    15,
+    3,
+    9,
+    10,
+    16,
+    4,
+    2,
+    14,
+    8,
+    18,
+    6,
+    12,
+    3,
+    9,
+    7,
+    13,
+    15,
+    1,
+    11,
+    17,
+    5,
+    10,
+    16,
+    2,
+    6,
+    8,
+    14,
+    18,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "king-out",
+      "name": "King Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3241
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2989
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2712
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2478
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2082
+        }
+      ]
+    },
+    {
+      "id": "king-in",
+      "name": "King In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3245
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2978
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2784
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2497
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2092
+        }
+      ]
+    },
+    {
+      "id": "queen-out",
+      "name": "Queen Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3054
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2950
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2704
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2451
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2104
+        }
+      ]
+    },
+    {
+      "id": "queen-in",
+      "name": "Queen In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3167
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3025
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2793
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2444
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2098
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 595-42-0050",
     "web": "http://www.japanccc.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: ジャパンクラシックカントリー倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.japanccc.jp/course/king.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: ジャパンクラシックカントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

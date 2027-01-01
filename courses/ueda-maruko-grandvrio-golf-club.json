@@ -6,37 +6,133 @@
   "region": "Nagano",
   "lat": 36.32859,
   "lon": 138.3105,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "mimaki",
+      "name": "Mimaki",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2996
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2800
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2321
+        }
+      ]
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3008
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2760
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2293
+        }
+      ]
+    },
+    {
+      "id": "fuji",
+      "name": "Fuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3093
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2872
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2430
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 268-42-4141"
+    "phone": "+81 268-42-4141",
+    "web": "http://maruko.grandvrio-golfclub.com/"
   },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Nagano: https://www.pref.nagano.lg.jp/zeimu/kurashi/kenze/aramashi/aramashi/golfujo/documents/golf260731.pdf (overeno 2027-01-01); mistni nazev: 上田丸子グランヴィリオゴルフ倶楽部; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.grandvrio-golfclub.com/maruko/course/ (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Nagano: https://www.pref.nagano.lg.jp/zeimu/kurashi/kenze/aramashi/aramashi/golfujo/documents/golf260731.pdf (overeno 2027-01-01); mistni nazev: 上田丸子グランヴィリオゴルフ倶楽部; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

@@ -7,32 +7,84 @@
   "lat": 36.38437,
   "lon": 139.56059,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ゴールド佐野カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    5,
+    17,
+    7,
+    1,
+    15,
+    3,
+    9,
+    12,
+    4,
+    18,
+    6,
+    14,
+    2,
+    8,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "distance": 6353
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5930
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5488
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "distance": 5006
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4447
+    }
+  ],
   "contact": {
-    "phone": "+81 283-62-5711"
+    "phone": "+81 283-62-5711",
+    "web": "https://www.goldgolf.co.jp/sano/course.html"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.goldgolf.co.jp/sano/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ゴールド佐野カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

@@ -7,32 +7,176 @@
   "lat": 36.53028,
   "lon": 139.70775,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 南摩城カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    9,
+    4,
+    1,
+    7,
+    8,
+    3,
+    6,
+    5,
+    9,
+    2,
+    4,
+    8,
+    1,
+    7,
+    3,
+    6,
+    5,
+    2,
+    8,
+    4,
+    7,
+    1,
+    3,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3230
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3052
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2938
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2576
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3073
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2885
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2798
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2625
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3164
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2980
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2815
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2508
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 289-77-2111"
+    "phone": "+81 289-77-2111",
+    "web": "http://www.nanmajo.golf-web.jp/course.html"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.nanmajo.golf-web.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 南摩城カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

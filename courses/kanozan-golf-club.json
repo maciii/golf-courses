@@ -7,33 +7,157 @@
   "lat": 35.25873,
   "lon": 139.97223,
   "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    1,
+    7,
+    4,
+    6,
+    9,
+    3,
+    5,
+    8,
+    2,
+    7,
+    4,
+    1,
+    9,
+    3,
+    6,
+    2,
+    8,
+    5,
+    7,
+    4,
+    1,
+    9,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "shiratori",
+      "name": "Shiratori",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2879
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2727
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2097
+        }
+      ]
+    },
+    {
+      "id": "tenjin",
+      "name": "Tenjin",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2931
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2789
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2058
+        }
+      ]
+    },
+    {
+      "id": "sengen",
+      "name": "Sengen",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2673
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2521
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2187
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 439-37-2211",
     "web": "http://www.kanozan.co.jp"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鹿野山ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.kanozan.co.jp/course/shiratori/index.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鹿野山ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

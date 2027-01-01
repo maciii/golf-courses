@@ -6,34 +6,187 @@
   "region": "Gunma",
   "lat": 36.91399,
   "lon": 139.07533,
-  "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Gunma: https://www.pref.gunma.jp/uploaded/attachment/709950.pdf (overeno 2027-01-01); mistni nazev: 水上高原ゴルフ場; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+  "holeCount": 36,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
     },
-    "pars": {
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "sky-out",
+      "name": "Sky Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3021
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2804
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2605
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2233
+        }
+      ]
+    },
+    {
+      "id": "sky-in",
+      "name": "Sky In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3231
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 3004
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2761
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2461
+        }
+      ]
+    },
+    {
+      "id": "forest-out",
+      "name": "Forest Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3011
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2788
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2598
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2293
+        }
+      ]
+    },
+    {
+      "id": "forest-in",
+      "name": "Forest In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3042
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2825
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2686
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2277
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.minakami-golf.jp/course/sky.html"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.minakami-golf.jp/course/sky.html (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Gunma: https://www.pref.gunma.jp/uploaded/attachment/709950.pdf (overeno 2027-01-01); mistni nazev: 水上高原ゴルフ場; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

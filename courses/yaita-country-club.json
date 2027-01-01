@@ -7,32 +7,196 @@
   "lat": 36.86668,
   "lon": 139.89298,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 矢板カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    1,
+    7,
+    2,
+    4,
+    3,
+    9,
+    6,
+    5,
+    2,
+    8,
+    7,
+    1,
+    4,
+    9,
+    3,
+    6,
+    5,
+    1,
+    8,
+    2,
+    7,
+    4,
+    9,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "rindo",
+      "name": "Rindo",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3037
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2906
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2783
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2664
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2302
+        }
+      ]
+    },
+    {
+      "id": "azami",
+      "name": "Azami",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 2989
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2836
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2717
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2661
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2468
+        }
+      ]
+    },
+    {
+      "id": "kikyo",
+      "name": "Kikyo",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3213
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3079
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2957
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "distance": 2819
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2529
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 287-44-1121"
+    "phone": "+81 287-44-1121",
+    "web": "http://www.yaita-cc.com/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.yaita-cc.com/courses (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 矢板カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "note": "Klub uvádí CR a SR jen pro dvojice devítek."
     }
   }
 }

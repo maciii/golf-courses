@@ -7,33 +7,140 @@
   "lat": 34.35222,
   "lon": 132.21191,
   "holeCount": 36,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "gongen-out",
+      "name": "Gongen Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3018
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2781
+        }
+      ]
+    },
+    {
+      "id": "gongen-in",
+      "name": "Gongen In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3116
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2917
+        }
+      ]
+    },
+    {
+      "id": "katsunari-out",
+      "name": "Katsunari Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2817
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2692
+        }
+      ]
+    },
+    {
+      "id": "katsunari-in",
+      "name": "Katsunari In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2798
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2633
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "http://hscc.sakura.ne.jp/",
     "phone": "+81 829-74-1151"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://hscc.sakura.ne.jp/ (overeno 2027-01-01); Uredni seznam hrist prefektury Hiroshima: https://www.pref.hiroshima.lg.jp/uploaded/attachment/667634.pdf (overeno 2027-01-01); mistni nazev: 広島佐伯カントリー倶楽部; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://hscc.sakura.ne.jp/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: http://hscc.sakura.ne.jp/ (overeno 2027-01-01); Uredni seznam hrist prefektury Hiroshima: https://www.pref.hiroshima.lg.jp/uploaded/attachment/667634.pdf (overeno 2027-01-01); mistni nazev: 広島佐伯カントリー倶楽部; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "note": "Indexy na kartě se opakují nebo některý chybí."
     }
   }
 }

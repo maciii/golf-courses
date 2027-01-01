@@ -7,33 +7,63 @@
   "lat": 42.94327,
   "lon": 141.49567,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6461
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5918
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "distance": 5557
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "distance": 4700
+    }
+  ],
   "contact": {
     "web": "https://sapporo-gc.or.jp/wattsu/",
     "phone": "+81 123-83-2777"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://sapporo-gc.or.jp/wattsu/ (overeno 2027-01-01); mistni nazev: 札幌ゴルフ倶楽部 輪厚コース; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://sapporo-gc.or.jp/wattsu/course/hole/1/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://sapporo-gc.or.jp/wattsu/ (overeno 2027-01-01); mistni nazev: 札幌ゴルフ倶楽部 輪厚コース; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

@@ -6,34 +6,49 @@
   "region": "Tochigi",
   "lat": 37.04128,
   "lon": 140.02318,
-  "source": "manual",
-  "attribution": "mistni nazev: 25 那須ゴルフガーデン; poloha https://www.openstreetmap.org/way/620549362 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "holeCount": 9,
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 2853
     },
-    "holeCount": {
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 2644
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 2321
+    }
+  ],
+  "contact": {
+    "web": "https://dormy-hotels.com/resort/hotels/nasu/golf/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://dormy-hotels.com/resort/hotels/nasu/golf/ (overeno 2027-01-01); delky prepocteny z yardu; soucet na karte nesedi se souctem jamek; mistni nazev: 25 那須ゴルフガーデン; poloha https://www.openstreetmap.org/way/620549362 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

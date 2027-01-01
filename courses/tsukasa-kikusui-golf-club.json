@@ -7,33 +7,58 @@
   "lat": 32.99161,
   "lon": 130.62416,
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6091
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5628
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4775
+    }
+  ],
   "contact": {
     "web": "https://tsukasa-gr.jp/",
     "phone": "+81 968-86-3123"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://tsukasa-gr.jp/ (overeno 2027-01-01); mistni nazev: 司菊水ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://tsukasa-gr.jp/tkg/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k hlavnimu; Web klubu: https://tsukasa-gr.jp/ (overeno 2027-01-01); mistni nazev: 司菊水ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

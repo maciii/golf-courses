@@ -7,33 +7,170 @@
   "lat": 43.02726,
   "lon": 141.76106,
   "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "lime",
+      "name": "Lime"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "mizu",
+      "name": "Mizu",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3174
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3002
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2804
+        },
+        {
+          "id": "lime",
+          "name": "Lime",
+          "distance": 2631
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2238
+        }
+      ]
+    },
+    {
+      "id": "hikari",
+      "name": "Hikari",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3069
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2865
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2670
+        },
+        {
+          "id": "lime",
+          "name": "Lime",
+          "distance": 2516
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2239
+        }
+      ]
+    },
+    {
+      "id": "kaze",
+      "name": "Kaze",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3080
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2901
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2724
+        },
+        {
+          "id": "lime",
+          "name": "Lime",
+          "distance": 2539
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2342
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 123-83-3400",
     "web": "https://www.yunitobu.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: ユニ東武ゴルフクラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.yunitobu.com/course/mizu/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: ユニ東武ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

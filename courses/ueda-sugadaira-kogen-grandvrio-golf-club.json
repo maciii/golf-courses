@@ -6,37 +6,59 @@
   "region": "Nagano",
   "lat": 36.53933,
   "lon": 138.35922,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 5906
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5555
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5016
+    }
+  ],
   "contact": {
-    "phone": "+81 268-74-2311"
+    "phone": "+81 268-74-2311",
+    "web": "https://www.grandvrio-golfclub.com/sugadaira/course/"
   },
   "source": "manual",
-  "attribution": "mistni nazev: 上田菅平高原グランヴィリオゴルフ倶楽部; poloha https://www.openstreetmap.org/way/1374005256 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.grandvrio-golfclub.com/sugadaira/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 上田菅平高原グランヴィリオゴルフ倶楽部; poloha https://www.openstreetmap.org/way/1374005256 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

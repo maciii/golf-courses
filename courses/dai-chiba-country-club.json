@@ -7,29 +7,93 @@
   "lat": 35.36339,
   "lon": 140.20227,
   "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "out",
+      "name": "Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2935
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "name": "In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2871
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2825
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.daichibacc.com/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 大千葉カントリー倶楽部; pocet jamek a poloha https://www.openstreetmap.org/way/560028617 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.daichibacc.com/courses.html (overeno 2027-01-01); delky prepocteny z yardu; klub uvadi jedine odpaliste bez nazvu; mistni nazev: 大千葉カントリー倶楽部; pocet jamek a poloha https://www.openstreetmap.org/way/560028617 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }
