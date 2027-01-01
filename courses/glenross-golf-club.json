@@ -1,0 +1,62 @@
+{
+  "id": "glenross-golf-club",
+  "name": "Glenross Golf Club",
+  "club": "Glenross Golf Club",
+  "country": "KR",
+  "region": "Gyeonggi-do",
+  "lat": 37.29457,
+  "lon": 127.18102,
+  "holeCount": 9,
+  "par": 36,
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.8,
+      "slopeRating": 126,
+      "distance": 5733,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "holeCount": 18
+        }
+      },
+      "holeCount": 18,
+      "par": 72
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.0,
+      "slopeRating": 122,
+      "distance": 4715,
+      "ratings": {
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 122,
+          "holeCount": 18
+        }
+      },
+      "holeCount": 18,
+      "par": 72
+    }
+  ],
+  "source": "manual",
+  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); delky a normy odpalist plati pro 18 jamek, dve kola; celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 글렌로스; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

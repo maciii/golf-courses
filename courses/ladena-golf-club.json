@@ -1,0 +1,281 @@
+{
+  "id": "ladena-golf-club",
+  "name": "Ladena Golf Club",
+  "club": "Ladena Golf Club",
+  "country": "KR",
+  "region": "Gangwon-do",
+  "lat": 37.84012,
+  "lon": 127.7232,
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    9,
+    1,
+    7,
+    3,
+    4,
+    2,
+    5,
+    9,
+    5,
+    6,
+    3,
+    1,
+    7,
+    2,
+    4,
+    8,
+    7,
+    1,
+    8,
+    5,
+    9,
+    6,
+    3,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "nature",
+      "name": "Nature",
+      "holeCount": 9,
+      "strokeIndex": [
+        8,
+        6,
+        9,
+        1,
+        7,
+        3,
+        4,
+        2,
+        5
+      ],
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.0,
+          "slopeRating": 137,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.0,
+              "slopeRating": 137
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.0,
+          "slopeRating": 131,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.0,
+              "slopeRating": 131
+            },
+            "women": {
+              "courseRating": 37.6,
+              "slopeRating": 135
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 34.2,
+          "slopeRating": 120,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 34.2,
+              "slopeRating": 120
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "holeCount": 9,
+      "strokeIndex": [
+        9,
+        5,
+        6,
+        3,
+        1,
+        7,
+        2,
+        4,
+        8
+      ],
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 35.9,
+          "slopeRating": 131,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.9,
+              "slopeRating": 131
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.0,
+          "slopeRating": 127,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.0,
+              "slopeRating": 127
+            },
+            "women": {
+              "courseRating": 37.7,
+              "slopeRating": 129
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 34.7,
+          "slopeRating": 117,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 34.7,
+              "slopeRating": 117
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "holeCount": 9,
+      "strokeIndex": [
+        7,
+        1,
+        8,
+        5,
+        9,
+        6,
+        3,
+        4,
+        2
+      ],
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.6,
+          "slopeRating": 130,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.6,
+              "slopeRating": 130
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.3,
+          "slopeRating": 126,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.3,
+              "slopeRating": 126
+            },
+            "women": {
+              "courseRating": 38.0,
+              "slopeRating": 131
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.2,
+          "slopeRating": 118,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.2,
+              "slopeRating": 118
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.ladena.co.kr",
+    "phone": "+82 33-260-1114"
+  },
+  "source": "manual",
+  "attribution": "pary a stroke index: web klubu https://www.ladena.co.kr/course/nature, https://www.ladena.co.kr/course/lake, https://www.ladena.co.kr/course/garden (2027-01-01); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 라데나; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "gaps": {
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "delky jen za 18 jamek"
+    }
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
