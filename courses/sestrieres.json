@@ -1,0 +1,76 @@
+{
+  "id": "sestrieres",
+  "name": "Sestrieres",
+  "club": "Golf Club Sestrieres",
+  "country": "IT",
+  "region": "Piemonte",
+  "holeCount": 18,
+  "par": 65,
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 63.8,
+      "slopeRating": 112,
+      "par": 65,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 112
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 60.6,
+      "slopeRating": 105,
+      "par": 65,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 105
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.8,
+      "slopeRating": 114,
+      "par": 65,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "lat": 44.95553,
+  "lon": 6.88008,
+  "source": "manual",
+  "attribution": "par a normy z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche); overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T12:17:00.000Z",
+  "contact": {
+    "web": "https://www.vialattea.it/Sport/Golf"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "unreachable",
+      "note": "web střediska čtení odmítá"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
