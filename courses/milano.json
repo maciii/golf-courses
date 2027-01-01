@@ -114,14 +114,30 @@
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 36.8,
+          "slopeRating": 129,
           "par": 36,
-          "distance": 3107
+          "distance": 3107,
+          "ratings": {
+            "men": {
+              "courseRating": 36.8,
+              "slopeRating": 129
+            }
+          }
         },
         {
           "id": "green",
           "name": "Green",
+          "courseRating": 35.0,
+          "slopeRating": 120,
           "par": 36,
-          "distance": 2767
+          "distance": 2767,
+          "ratings": {
+            "men": {
+              "courseRating": 35.0,
+              "slopeRating": 120
+            }
+          }
         },
         {
           "id": "blue",
@@ -132,14 +148,30 @@
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 37.7,
+          "slopeRating": 126,
           "par": 36,
-          "distance": 2738
+          "distance": 2738,
+          "ratings": {
+            "women": {
+              "courseRating": 37.7,
+              "slopeRating": 126
+            }
+          }
         },
         {
           "id": "orange",
           "name": "Orange",
+          "courseRating": 36.0,
+          "slopeRating": 119,
           "par": 36,
-          "distance": 2484
+          "distance": 2484,
+          "ratings": {
+            "women": {
+              "courseRating": 36.0,
+              "slopeRating": 119
+            }
+          }
         }
       ]
     },
@@ -168,14 +200,30 @@
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 36.6,
+          "slopeRating": 128,
           "par": 36,
-          "distance": 3132
+          "distance": 3132,
+          "ratings": {
+            "men": {
+              "courseRating": 36.6,
+              "slopeRating": 128
+            }
+          }
         },
         {
           "id": "green",
           "name": "Green",
+          "courseRating": 34.8,
+          "slopeRating": 119,
           "par": 36,
-          "distance": 2749
+          "distance": 2749,
+          "ratings": {
+            "men": {
+              "courseRating": 34.8,
+              "slopeRating": 119
+            }
+          }
         },
         {
           "id": "blue",
@@ -186,14 +234,30 @@
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 37.6,
+          "slopeRating": 131,
           "par": 36,
-          "distance": 2771
+          "distance": 2771,
+          "ratings": {
+            "women": {
+              "courseRating": 37.6,
+              "slopeRating": 131
+            }
+          }
         },
         {
           "id": "orange",
           "name": "Orange",
+          "courseRating": 35.9,
+          "slopeRating": 124,
           "par": 36,
-          "distance": 2475
+          "distance": 2475,
+          "ratings": {
+            "women": {
+              "courseRating": 35.9,
+              "slopeRating": 124
+            }
+          }
         }
       ]
     },
@@ -216,33 +280,65 @@
         {
           "id": "yellow",
           "name": "Yellow",
+          "courseRating": 35.4,
+          "slopeRating": 123,
           "par": 36,
-          "distance": 2973
+          "distance": 2973,
+          "ratings": {
+            "men": {
+              "courseRating": 35.4,
+              "slopeRating": 123
+            }
+          }
         },
         {
           "id": "green",
           "name": "Green",
+          "courseRating": 33.8,
+          "slopeRating": 117,
           "par": 36,
-          "distance": 2656
+          "distance": 2656,
+          "ratings": {
+            "men": {
+              "courseRating": 33.8,
+              "slopeRating": 117
+            }
+          }
         },
         {
           "id": "red",
           "name": "Red",
+          "courseRating": 36.4,
+          "slopeRating": 121,
           "par": 36,
-          "distance": 2646
+          "distance": 2646,
+          "ratings": {
+            "women": {
+              "courseRating": 36.4,
+              "slopeRating": 121
+            }
+          }
         },
         {
           "id": "orange",
           "name": "Orange",
+          "courseRating": 34.6,
+          "slopeRating": 115,
           "par": 36,
-          "distance": 2364
+          "distance": 2364,
+          "ratings": {
+            "women": {
+              "courseRating": 34.6,
+              "slopeRating": 115
+            }
+          }
         }
       ]
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=26 (varianta 1/2, 1/2, 1/3, overeno 2026-12-31); devitky Percorso Rosso, Percorso Giallo, Percorso Blu; stroke index v kazde devitce zapsan jako poradi 1-9; normy na 9 jamek; normy jsou v systemu jen pro dvojici Rosso a Giallo na 18 jamek (bila 75/132, zluta 73.4/129, cervena 75.3/129); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=26 (varianta 1/2, 1/2, 1/3, overeno 2026-12-31); devitky Percorso Rosso, Percorso Giallo, Percorso Blu; stroke index v kazde devitce zapsan jako poradi 1-9; normy na 9 jamek; normy jsou v systemu jen pro dvojici Rosso a Giallo na 18 jamek (bila 75/132, zluta 73.4/129, cervena 75.3/129); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (green, orange, red, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat Nove Perc.1, Nove Perc.2, Nove Perc.3, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 45.61698,
   "lon": 9.29287,
   "region": "Lombardia",

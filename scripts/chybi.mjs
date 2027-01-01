@@ -14,8 +14,10 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
-/** Druhy mezer podle důležitosti. První čtyři potřebuje výpočet handicapu nebo mapa. */
+/** Druhy mezer podle důležitosti. Základ potřebuje výpočet handicapu nebo mapa. */
 export const DRUHY = {
+  holeCount: 'počet jamek',
+  pars: 'pary jamek',
   strokeIndex: 'stroke index',
   ratings: 'CR a SR',
   distance: 'délky',
@@ -27,7 +29,7 @@ export const DRUHY = {
   contact: 'web klubu',
   photos: 'fotka',
 }
-const ZAKLAD = ['strokeIndex', 'ratings', 'distance', 'location']
+const ZAKLAD = ['holeCount', 'pars', 'strokeIndex', 'ratings', 'distance', 'location']
 
 export const DUVODY = {
   'not-published': 'klub neuvádí',
@@ -53,6 +55,8 @@ export function mezery(course) {
   const cast = (druh, { missing, of }) => {
     if (missing > 0) out[druh] = missing === of ? true : { missing, of }
   }
+  if (!course.holeCount) out.holeCount = true
+  if (!course.pars) out.pars = true
   if (!course.strokeIndex?.length) out.strokeIndex = true
   cast('ratings', odpaliste(course, maNormu))
   cast('distance', odpaliste(course, (tee) => tee.distance !== undefined))
@@ -135,7 +139,7 @@ function stranka({ total, complete, counts }) {
 <style>main{max-width:1100px;margin:0 auto;padding:24px clamp(16px,3vw,32px) 64px;display:grid;gap:20px}#f{display:flex;flex-wrap:wrap;gap:12px}#f label{flex:1 1 200px;font-weight:600;font-size:15px}#s li{padding:12px 0;border-top:1px solid var(--line)}#s p{font-size:15px;overflow-wrap:anywhere}</style></head>
 <body><header class="top"><a class="brand" href="../">FairSome Golf Courses</a></header><main>
 <h1>Co hřištím chybí</h1>
-<p>Stroke index, CR a SR, délky i polohu má ${complete} z ${total} hřišť.</p>
+<p>Pary, stroke index, CR a SR, délky i polohu má ${complete} z ${total} hřišť.</p>
 <div id="f"><label>Chybí<select id="d"><option value="">cokoli ze základu</option>${Object.entries(DRUHY).map(([druh, nazev]) => `<option value="${druh}">${html(nazev)} (${counts[druh]})</option>`).join('')}</select></label>
 <label>Země<select id="z"><option value="">všechny</option></select></label>
 <label>Hledání údaje<select id="h"><option value="">vše</option><option value="ne">bez zápisu</option><option value="ano">zapsaný důvod</option></select></label></div>

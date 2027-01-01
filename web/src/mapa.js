@@ -28,7 +28,7 @@ let fitLater = false
 
 const place = (course) => [course.r, country(course.c)].filter(Boolean).join(', ')
 const month = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(settings.locale, { timeZone: 'UTC', month: 'numeric', year: 'numeric' })
-const fact = (course) => el('span', { className: 'fact' }, dot(course.h), `${count('holes', course.h)}, ${t('par').toLowerCase()} ${course.a}`)
+const fact = (course) => el('span', { className: 'fact' }, dot(course.h), [course.h && count('holes', course.h), course.a && `${t('par').toLowerCase()} ${course.a}`].filter(Boolean).join(', '))
 const mark = (course) => (course.s ? el('span', { className: 'fact' }, star(), decimal(course.s)) : null)
 const deal = (course) => (course.d ? el('span', { className: 'tag' }, course.d.map((id) => cards[id]).join(', ')) : null)
 
@@ -187,7 +187,7 @@ function vykresli() {
     if (!visible) continue
     const [first] = group.list
     const one = group.list.length === 1
-    const text = one ? `${first.n}, ${count('holes', first.h)}` : count('courses', group.list.length)
+    const text = one ? [first.n, first.h && count('holes', first.h)].filter(Boolean).join(', ') : count('courses', group.list.length)
     const marker = L.marker(group.place, { icon: one ? pin(first.h, { size: mine[first.id] ? 24 : 20, played: mine[first.id] }) : clusterIcon(group.list), title: text, alt: text, riseOnHover: true })
     group.marker = marker
     onPick(marker, () => {

@@ -232,7 +232,7 @@ nehledal znovu hned příští týden:
 }
 ```
 
-- **Druhy:** `strokeIndex`, `ratings` (CR a SR), `ratingsSex` (pro koho norma platí),
+- **Druhy:** `holeCount`, `pars` (jen u hřišť bez parů, viz níže), `strokeIndex`, `ratings` (CR a SR), `ratingsSex` (pro koho norma platí),
   `source` (údaje z Golfshotu, které klub nepotvrdil), `distance`, `location`,
   `country`, `region`, `contact`, `photos`.
 - **`reason`:** `not-published` klub údaj neuvádí, `unreachable` web je nedostupný,
@@ -242,6 +242,32 @@ nehledal znovu hned příští týden:
 - Po doplnění údaje se jeho zápis smaže, `npm run validate` na to upozorní.
 - Změna samotného `gaps` nezvyšuje `updatedAt`. Do `course/<id>.json` pro aplikaci
   se pole nedostane.
+
+### Hřiště bez parů jamek
+
+Když víme, že hřiště existuje, ale neznáme pary jamek, zapíše se také. Soubor
+v `courses/` je stejný, jen pole `pars` chybí:
+
+```jsonc
+{
+  "id": "siltie-golf", "name": "Siltie", "country": "LV", "region": "Vidzeme",
+  "holeCount": 6, // když počet jamek neznáme, pole vynechat a zapsat gaps.holeCount
+  "par": 20, // celkový par, jen když ho zdroj uvádí; po doplnění pars smazat
+  "lat": 57.2419932, "lon": 26.350253,
+  "source": "manual", "attribution": "…", "updatedAt": "…",
+  "gaps": { "pars": { "checked": "2026-12-31", "reason": "not-published" } },
+}
+```
+
+- Poloha, země, zdroj a `gaps.pars` jsou povinné. `strokeIndex`, `women` a `loops`
+  bez `pars` být nesmí, odpaliště jen se známým celkovým `par`. Nic neodhadovat.
+- Aplikace taková hřiště nenačte, proto **nejsou** v `index.json` ani v
+  `course/<id>.json`. Vycházejí v `bez-karty/<KÓD>.json` (`id`, `name`, `club`,
+  `country`, `lat`, `lon`, `holeCount`, `par`, `updatedAt`), počty zemí jsou
+  v `bez-karty/index.json`.
+- Na webu jsou na mapě, v hledání i s vlastní stránkou, bez známek a návrhů oprav.
+- Po doplnění `pars` a zvýšení `updatedAt` hřiště přejde do `index.json` pod
+  stejným ID. ID se nesmí použít pro jiné hřiště.
 
 ### Resort: víc hřišť a víc devítek
 

@@ -48,7 +48,15 @@
     {
       "id": "white",
       "name": "White",
-      "distance": 5758
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "distance": 5758,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "yellow",
@@ -81,7 +89,15 @@
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 4992
+      "courseRating": 74.0,
+      "slopeRating": 131,
+      "distance": 4992,
+      "ratings": {
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
@@ -113,8 +129,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=435 (varianta PERCORSO 1, overeno 2026-12-31); devet jamek hranych dvakrat, druhy okruh ma vlastni stroke index; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=435 (varianta PERCORSO 1, overeno 2026-12-31); devet jamek hranych dvakrat, druhy okruh ma vlastni stroke index; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (blue, white) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 44.4399,
   "lon": 7.5819,
   "region": "Piemonte",

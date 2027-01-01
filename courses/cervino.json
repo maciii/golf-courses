@@ -48,32 +48,72 @@
     {
       "id": "white",
       "name": "White",
-      "distance": 5068
+      "courseRating": 65.0,
+      "slopeRating": 119,
+      "distance": 5068,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 119
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 4961
+      "courseRating": 64.6,
+      "slopeRating": 118,
+      "distance": 4961,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
-      "distance": 4528
+      "courseRating": 63.0,
+      "slopeRating": 114,
+      "distance": 4528,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 114
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 4472
+      "courseRating": 67.0,
+      "slopeRating": 117,
+      "distance": 4472,
+      "ratings": {
+        "women": {
+          "courseRating": 67.0,
+          "slopeRating": 117
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4372
+      "courseRating": 66.8,
+      "slopeRating": 116,
+      "distance": 4372,
+      "ratings": {
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=508 (varianta CERVINO 18 68, overeno 2026-12-31); klub v roce 2026 vypisuje i kolo 9+9 s normami, ty patri jen jemu; chybi normy, v systemu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=508 (varianta CERVINO 18 68, overeno 2026-12-31); klub v roce 2026 vypisuje i kolo 9+9 s normami, ty patri jen jemu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (blue, green, red, white, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche Provvisorio 2026, 2027-01-01), prirazeno podle paru 68 a delek",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 45.93597,
   "lon": 7.62858,
   "region": "Valle d'Aosta",

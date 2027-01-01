@@ -48,37 +48,85 @@
     {
       "id": "white",
       "name": "White",
-      "distance": 5315
+      "courseRating": 68.5,
+      "slopeRating": 128,
+      "distance": 5315,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 4956
+      "courseRating": 66.7,
+      "slopeRating": 125,
+      "distance": 4956,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
-      "distance": 4736
+      "courseRating": 65.6,
+      "slopeRating": 124,
+      "distance": 4736,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 4640
+      "courseRating": 70.0,
+      "slopeRating": 122,
+      "distance": 4640,
+      "ratings": {
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4347
+      "courseRating": 68.4,
+      "slopeRating": 119,
+      "distance": 4347,
+      "ratings": {
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 119
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "distance": 4190
+      "courseRating": 67.1,
+      "slopeRating": 118,
+      "distance": 4190,
+      "ratings": {
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=741 (varianta 18 Resort provv, overeno 2026-12-31); karta je v systemu oznacena jako provizorni; chybi normy, v systemu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=741 (varianta 18 Resort provv, overeno 2026-12-31); karta je v systemu oznacena jako provizorni; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (blue, green, orange, red, white, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 2026, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 45.94687,
   "lon": 8.4756,
   "region": "Piemonte",
