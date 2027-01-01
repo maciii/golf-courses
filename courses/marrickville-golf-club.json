@@ -1,0 +1,58 @@
+{
+  "id": "marrickville-golf-club",
+  "name": "Marrickville Golf Club",
+  "club": "Marrickville Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.91682,
+  "lon": 151.1379,
+  "holeCount": 18,
+  "pars": [3, 3, 3, 4, 3, 4, 3, 3, 3, 4, 3, 3, 3, 4, 3, 4, 4, 3],
+  "women": {
+    "pars": [4, 4, 3, 4, 3, 4, 3, 3, 3, 4, 3, 3, 3, 4, 3, 4, 4, 3]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 60,
+      "slopeRating": 99,
+      "par": 60,
+      "distance": 3660,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 99
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63,
+      "slopeRating": 96,
+      "par": 62,
+      "distance": 3595,
+      "ratings": {
+        "women": {
+          "courseRating": 63,
+          "slopeRating": 96
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://www.marrickvillegolf.com.au",
+    "phone": "+61 2 9558 1876",
+    "email": "manager@marrickvillegolf.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/marrickville-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

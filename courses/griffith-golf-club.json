@@ -1,0 +1,58 @@
+{
+  "id": "griffith-golf-club",
+  "name": "Griffith Golf Club",
+  "club": "Griffith Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.26201,
+  "lon": 146.0632,
+  "holeCount": 18,
+  "pars": [4, 4, 4, 3, 5, 4, 3, 4, 5, 4, 3, 4, 4, 4, 4, 3, 5, 4],
+  "women": {
+    "pars": [4, 4, 4, 3, 5, 4, 3, 4, 5, 4, 3, 5, 4, 4, 4, 3, 5, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5893,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5313,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://griffithgolfclub.com.au/",
+    "phone": "+61 2 6962 3173",
+    "email": "office@griffithgolfclub.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/griffith-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

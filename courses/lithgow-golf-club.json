@@ -1,0 +1,64 @@
+{
+  "id": "lithgow-golf-club",
+  "name": "Lithgow Golf Club",
+  "club": "Lithgow Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.45408,
+  "lon": 150.11386,
+  "holeCount": 18,
+  "pars": [5, 3, 4, 3, 5, 4, 5, 4, 3, 5, 4, 4, 3, 4, 5, 4, 4, 3],
+  "women": {
+    "pars": [5, 3, 4, 3, 5, 4, 5, 4, 3, 5, 5, 4, 3, 4, 5, 4, 4, 3]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 6002,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5851
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 122,
+      "par": 73,
+      "distance": 5367,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.lithgowgolfclub.com.au/",
+    "phone": "+61 2 6351 3164",
+    "email": "lithgowgolfclub@bigpond.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/lithgow-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

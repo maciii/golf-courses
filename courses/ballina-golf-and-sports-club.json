@@ -1,0 +1,64 @@
+{
+  "id": "ballina-golf-and-sports-club",
+  "name": "Ballina Golf & Sports Club",
+  "club": "Ballina Golf & Sports Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -28.85469,
+  "lon": 153.57991,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 5, 3, 5, 4, 4, 3, 4, 4, 3, 5, 3, 4, 4, 3, 4],
+  "women": {
+    "pars": [5, 4, 4, 5, 3, 4, 4, 4, 3, 4, 4, 3, 5, 3, 4, 5, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 6051,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5815
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5249,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 123
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://ballinagolfclub.com.au/",
+    "phone": "+61 2 6686 2766",
+    "email": "admin@ballinagolfclub.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/ballina-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

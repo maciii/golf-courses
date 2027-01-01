@@ -1,0 +1,60 @@
+{
+  "id": "leeton-golf-club",
+  "name": "Leeton Golf Club",
+  "club": "Leeton Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.56341,
+  "lon": 146.4064,
+  "holeCount": 18,
+  "pars": [4, 4, 5, 3, 4, 3, 4, 5, 4, 4, 4, 4, 3, 5, 3, 4, 5, 4],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5824,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5395
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5203,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.leetongolf.com.au/cms/",
+    "phone": "+61 2 6953 3292"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/leeton-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

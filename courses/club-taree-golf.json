@@ -1,0 +1,63 @@
+{
+  "id": "club-taree-golf",
+  "name": "Club Taree Golf",
+  "club": "Club Taree Golf",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -31.89546,
+  "lon": 152.44357,
+  "holeCount": 18,
+  "pars": [3, 4, 5, 3, 5, 4, 4, 5, 4, 4, 4, 3, 4, 3, 4, 3, 4, 4],
+  "women": {
+    "pars": [3, 5, 5, 3, 5, 4, 4, 5, 4, 4, 4, 3, 4, 3, 4, 3, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 5513,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5013,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 70,
+      "distance": 4975
+    }
+  ],
+  "contact": {
+    "web": "https://www.clubtaree.com.au/golf",
+    "phone": "+61 2 6539 4000"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/club-taree-golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

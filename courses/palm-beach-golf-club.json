@@ -1,0 +1,54 @@
+{
+  "id": "palm-beach-golf-club",
+  "name": "Palm Beach Golf Club",
+  "club": "Palm Beach Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.58994,
+  "lon": 151.32261,
+  "holeCount": 18,
+  "pars": [4, 3, 3, 4, 4, 3, 4, 3, 4, 4, 3, 3, 4, 4, 3, 4, 3, 4],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 63,
+      "slopeRating": 115,
+      "par": 64,
+      "distance": 4166,
+      "ratings": {
+        "men": {
+          "courseRating": 63,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65,
+      "slopeRating": 114,
+      "par": 64,
+      "distance": 3877,
+      "ratings": {
+        "women": {
+          "courseRating": 65,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.palmbeachgolf.com.au/",
+    "phone": "+61 2 9974 4079"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/palm-beach-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

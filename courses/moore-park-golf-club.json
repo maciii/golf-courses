@@ -1,0 +1,55 @@
+{
+  "id": "moore-park-golf-club",
+  "name": "Moore Park Golf Club",
+  "club": "Moore Park Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.90015,
+  "lon": 151.21889,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 5, 3, 5, 3, 4, 4, 3, 5, 4, 3, 4, 3, 5, 4, 4],
+  "strokeIndex": [2, 18, 7, 3, 14, 12, 16, 5, 10, 8, 9, 6, 4, 13, 17, 11, 15, 1],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 5775,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5559
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 4999,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://mooreparkgolf.com.au/",
+    "phone": "+61 2 9697 3877"
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/moore-park-golf-club/; stroke index web klubu https://mooreparkgolf.com.au/play/the-course/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

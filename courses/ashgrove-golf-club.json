@@ -1,0 +1,55 @@
+{
+  "id": "ashgrove-golf-club",
+  "name": "Ashgrove Golf Club",
+  "club": "Ashgrove Golf Club",
+  "country": "AU",
+  "region": "Queensland",
+  "lat": -27.44307,
+  "lon": 152.96124,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 5, 4, 3, 4, 4, 3, 3, 4, 4, 3, 5, 4, 4, 3, 4],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67,
+      "slopeRating": 124,
+      "par": 68,
+      "distance": 4946,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69,
+      "slopeRating": 129,
+      "par": 68,
+      "distance": 4497,
+      "ratings": {
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 129
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.ashgrovegolf.com.au/",
+    "phone": "+61 7 3366 1842",
+    "email": "admin@ashgrovegolf.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://www.ashgrovegolf.com.au/our-club/course; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

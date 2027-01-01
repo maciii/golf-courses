@@ -1,0 +1,73 @@
+{
+  "id": "antill-park-country-golf-club",
+  "name": "Antill Park Country Golf Club",
+  "club": "Antill Park Country Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.16406,
+  "lon": 150.62884,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 4, 3, 3, 5, 4, 3, 3, 5, 4, 4, 5, 3, 3, 4, 4],
+  "women": {
+    "pars": [5, 4, 4, 4, 3, 3, 5, 4, 3, 3, 5, 4, 5, 5, 3, 3, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5632
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "par": 71,
+      "distance": 5516
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5390,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 5111
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 71,
+      "distance": 4873,
+      "ratings": {
+        "women": {
+          "courseRating": 66,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://antillpark.com.au/",
+    "phone": "+61 2 4677 1512"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/antill-park-country-golf-club/ (součet parů žen na kartě svazu je 70, jamky dávají 71); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

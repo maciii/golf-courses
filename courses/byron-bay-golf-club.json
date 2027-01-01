@@ -1,0 +1,63 @@
+{
+  "id": "byron-bay-golf-club",
+  "name": "Byron Bay Golf Club",
+  "club": "Byron Bay Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -28.67332,
+  "lon": 153.6064,
+  "holeCount": 18,
+  "pars": [4, 4, 4, 4, 3, 5, 4, 3, 5, 4, 4, 3, 5, 5, 4, 4, 3, 4],
+  "women": {
+    "pars": [4, 4, 4, 5, 3, 5, 4, 3, 5, 5, 4, 3, 5, 5, 4, 4, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6303,
+      "ratings": {
+        "men": {
+          "courseRating": 74,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5960
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 136,
+      "par": 74,
+      "distance": 5433,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 136
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.byronbaygolfclub.com.au/",
+    "phone": "+61 2 6685 6470"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/byron-bay-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

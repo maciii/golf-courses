@@ -1,0 +1,53 @@
+{
+  "id": "axedale-golf-course",
+  "name": "Axedale Golf Course",
+  "club": "Axedale Golf Course",
+  "country": "AU",
+  "region": "Victoria",
+  "lat": -36.79441,
+  "lon": 144.49956,
+  "holeCount": 18,
+  "pars": [3, 4, 4, 5, 4, 3, 5, 4, 4, 4, 4, 3, 5, 3, 4, 3, 4, 3],
+  "strokeIndex": [18, 7, 16, 4, 13, 14, 2, 12, 6, 11, 8, 17, 5, 10, 3, 15, 1, 9],
+  "women": {
+    "pars": [3, 4, 4, 5, 4, 3, 5, 4, 4, 4, 4, 3, 5, 3, 5, 3, 4, 3],
+    "strokeIndex": [17, 11, 9, 5, 7, 13, 3, 15, 2, 6, 12, 8, 4, 10, 14, 18, 1, 16]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68,
+      "slopeRating": 120,
+      "par": 69,
+      "distance": 5126,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 4616,
+      "ratings": {
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://axedalegc.com.au/",
+    "phone": "+61 3 5439 7243"
+  },
+  "source": "manual",
+  "attribution": "karta klubu http://axedalegc.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

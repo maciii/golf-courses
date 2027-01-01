@@ -1,0 +1,68 @@
+{
+  "id": "wingham-golf-club",
+  "name": "Wingham Golf Club",
+  "club": "Wingham Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -31.87125,
+  "lon": 152.35575,
+  "holeCount": 18,
+  "pars": [4, 5, 3, 4, 4, 4, 3, 5, 4, 4, 4, 3, 4, 5, 4, 3, 5, 4],
+  "women": {
+    "pars": [4, 5, 3, 4, 5, 4, 3, 5, 4, 4, 5, 3, 4, 5, 4, 3, 5, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6035,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5834
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 127,
+      "par": 74,
+      "distance": 5491,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.winghamgolfclub.com/",
+    "phone": "+61 2 6553 4761",
+    "email": "admin@winghamgolf.com"
+  },
+  "history": {
+    "founded": 1914,
+    "source": "https://www.winghamgolfclub.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/wingham-golf-club/ (tištěný součet délek se liší od součtu jamek (white 5837 m, red 5494 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

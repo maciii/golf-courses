@@ -1,0 +1,53 @@
+{
+  "id": "corryong-golf-club",
+  "name": "Corryong Golf Club",
+  "club": "Corryong Golf Club",
+  "country": "AU",
+  "region": "Victoria",
+  "lat": -36.19126,
+  "lon": 147.89846,
+  "holeCount": 18,
+  "pars": [3, 4, 4, 5, 4, 4, 3, 4, 5, 3, 4, 4, 5, 4, 4, 4, 4, 4],
+  "strokeIndex": [14, 15, 2, 7, 11, 5, 10, 9, 3, 13, 16, 18, 6, 12, 4, 17, 8, 1],
+  "women": {
+    "pars": [3, 4, 5, 5, 4, 4, 3, 4, 4, 3, 4, 4, 5, 4, 4, 4, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5725,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 111
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5053,
+      "ratings": {
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://corryonggolfclub.com.au/",
+    "phone": "+61 3 6076 1081",
+    "email": "secretary@corryonggolfclub.com.au"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://corryonggolfclub.com.au/ (stroke index žen má na kartě číslo 4 u dvou jamek, proto vynechán); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "thredbo-golf-club",
+  "name": "Thredbo Golf Club",
+  "club": "Thredbo Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -36.50754,
+  "lon": 148.29746,
+  "holeCount": 9,
+  "pars": [5, 3, 4, 3, 3, 3, 4, 3, 4],
+  "women": {
+    "pars": [5, 3, 4, 3, 4, 3, 4, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 64,
+      "slopeRating": 123,
+      "par": 64,
+      "distance": 4216,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 64,
+      "distance": 3956,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65,
+      "slopeRating": 120,
+      "par": 66,
+      "distance": 3892,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 65,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 64,
+      "distance": 3710,
+      "holeCount": 18
+    }
+  ],
+  "contact": {
+    "web": "https://www.thredbo.com.au/activities/golf/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/thredbo-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

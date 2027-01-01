@@ -1,0 +1,57 @@
+{
+  "id": "hillston-golf-club",
+  "name": "Hillston Golf Club",
+  "club": "Hillston Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.47667,
+  "lon": 145.52761,
+  "holeCount": 18,
+  "pars": [4, 4, 4, 3, 5, 4, 4, 4, 3, 3, 4, 4, 4, 4, 4, 4, 3, 5],
+  "women": {
+    "pars": [4, 4, 4, 3, 5, 4, 5, 4, 3, 3, 4, 4, 4, 4, 4, 4, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66,
+      "slopeRating": 105,
+      "par": 70,
+      "distance": 5141,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 105
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67,
+      "slopeRating": 109,
+      "par": 71,
+      "distance": 4766,
+      "ratings": {
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 109
+        }
+      }
+    }
+  ],
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/hillston-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

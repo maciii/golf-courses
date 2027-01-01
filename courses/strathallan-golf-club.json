@@ -1,0 +1,53 @@
+{
+  "id": "strathallan-golf-club",
+  "name": "Strathallan Golf Club",
+  "club": "Strathallan Golf Club",
+  "country": "AU",
+  "region": "Victoria",
+  "lat": -37.7114,
+  "lon": 145.05904,
+  "holeCount": 18,
+  "pars": [4, 3, 4, 4, 3, 4, 3, 4, 4, 4, 3, 4, 4, 3, 4, 3, 4, 4],
+  "strokeIndex": [5, 17, 11, 1, 13, 3, 16, 10, 6, 9, 18, 12, 2, 14, 4, 15, 8, 7],
+  "women": {
+    "pars": [4, 3, 4, 5, 3, 4, 3, 4, 4, 4, 3, 4, 5, 3, 4, 3, 4, 4],
+    "strokeIndex": [3, 18, 11, 1, 16, 7, 14, 10, 6, 8, 17, 12, 2, 13, 4, 15, 9, 5]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66,
+      "slopeRating": 114,
+      "par": 66,
+      "distance": 4885,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71,
+      "slopeRating": 117,
+      "par": 68,
+      "distance": 4786,
+      "ratings": {
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://strathallangolf.com.au/",
+    "phone": "+61 3 9457 4734"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://strathallangolf.com.au/course/course-overview/ (odpaliště na kartě bez barvy, zapsaná jako Men a Ladies); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

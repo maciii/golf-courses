@@ -1,0 +1,54 @@
+{
+  "id": "bathurst-golf-club",
+  "name": "Bathurst Golf Club",
+  "club": "Bathurst Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.41843,
+  "lon": 149.55319,
+  "holeCount": 18,
+  "pars": [4, 5, 4, 4, 3, 4, 4, 3, 5, 4, 4, 4, 3, 4, 5, 3, 4, 4],
+  "strokeIndex": [6, 12, 9, 16, 2, 4, 7, 18, 13, 1, 17, 15, 10, 8, 11, 3, 14, 5],
+  "women": {
+    "pars": [4, 5, 4, 4, 3, 4, 4, 3, 5, 5, 4, 4, 3, 4, 5, 3, 4, 4],
+    "strokeIndex": [10, 8, 6, 18, 12, 2, 16, 14, 4, 17, 5, 9, 13, 1, 7, 15, 11, 3]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 6065,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 136
+        }
+      },
+      "courseRating": 72,
+      "slopeRating": 136
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5239,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 127
+        }
+      },
+      "courseRating": 73,
+      "slopeRating": 127
+    }
+  ],
+  "contact": {
+    "web": "https://bathurstgolf.com.au/",
+    "phone": "+61 2 6331 4144",
+    "email": "info@bathurstgolf.com.au"
+  },
+  "source": "manual",
+  "attribution": "karta klubu https://bathurstgolf.com.au/course-tour/; normy Golf NSW https://www.golfnsw.org.au/golf-clubs/bathurst-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

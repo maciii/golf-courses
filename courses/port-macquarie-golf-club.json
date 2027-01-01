@@ -1,0 +1,69 @@
+{
+  "id": "port-macquarie-golf-club",
+  "name": "Port Macquarie Golf Club",
+  "club": "Port Macquarie Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -31.48661,
+  "lon": 152.91472,
+  "holeCount": 18,
+  "pars": [5, 4, 4, 4, 3, 4, 3, 4, 5, 4, 4, 5, 3, 5, 4, 3, 4, 4],
+  "women": {
+    "pars": [5, 4, 4, 5, 3, 4, 3, 4, 5, 4, 4, 5, 3, 5, 4, 3, 4, 5]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6029
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5732,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74,
+      "slopeRating": 131,
+      "par": 74,
+      "distance": 5389,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "par": 72,
+      "distance": 4915
+    }
+  ],
+  "contact": {
+    "web": "https://www.portmacquariegolf.com.au/",
+    "phone": "+61 2 6582 0409"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/port-macquarie-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

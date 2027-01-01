@@ -1,0 +1,57 @@
+{
+  "id": "singleton-golf-club",
+  "name": "Singleton Golf Club",
+  "club": "Singleton Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -32.56258,
+  "lon": 151.18325,
+  "holeCount": 18,
+  "pars": [4, 3, 5, 4, 4, 3, 4, 4, 3, 4, 3, 5, 4, 5, 3, 4, 4, 3],
+  "women": {
+    "pars": [4, 3, 5, 5, 5, 3, 4, 4, 3, 4, 3, 5, 5, 4, 3, 4, 4, 3]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69,
+      "slopeRating": 123,
+      "par": 69,
+      "distance": 5464,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5118,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 129
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://singletongolf.au/",
+    "phone": "+61 2 6572 1633"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/singleton-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

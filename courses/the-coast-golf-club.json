@@ -1,0 +1,70 @@
+{
+  "id": "the-coast-golf-club",
+  "name": "The Coast Golf Club",
+  "club": "The Coast Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.98094,
+  "lon": 151.252,
+  "holeCount": 18,
+  "pars": [4, 5, 5, 3, 4, 5, 4, 3, 3, 4, 4, 3, 4, 4, 3, 4, 4, 4],
+  "women": {
+    "pars": [4, 5, 5, 3, 4, 5, 5, 3, 3, 4, 4, 3, 5, 4, 3, 4, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70,
+      "slopeRating": 132,
+      "par": 70,
+      "distance": 5807,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5491
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5009,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 70,
+      "distance": 4925
+    }
+  ],
+  "contact": {
+    "web": "https://www.coastgolf.com.au",
+    "phone": "+61 2 9311 7422",
+    "email": "office@coastgolf.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/the-coast-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

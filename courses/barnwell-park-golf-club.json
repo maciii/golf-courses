@@ -1,0 +1,58 @@
+{
+  "id": "barnwell-park-golf-club",
+  "name": "Barnwell Park Golf Club",
+  "club": "Barnwell Park Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.86447,
+  "lon": 151.11756,
+  "holeCount": 18,
+  "pars": [5, 3, 3, 4, 3, 4, 4, 3, 3, 3, 3, 4, 3, 3, 4, 3, 3, 3],
+  "women": {
+    "pars": [5, 3, 3, 4, 3, 5, 4, 3, 3, 3, 3, 4, 3, 3, 4, 3, 3, 3]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 60,
+      "slopeRating": 105,
+      "par": 61,
+      "distance": 3413,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 105
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62,
+      "slopeRating": 105,
+      "par": 62,
+      "distance": 3363,
+      "ratings": {
+        "women": {
+          "courseRating": 62,
+          "slopeRating": 105
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://barnwellparkgolfclub.com.au/",
+    "phone": "+61 2 9713 1162",
+    "email": "manager@barnwellparkgolfclub.com.au"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/barnwell-park-golf-club/ (součet parů žen na kartě svazu je 61, jamky dávají 62; tištěný součet délek se liší od součtu jamek (blue 3422 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

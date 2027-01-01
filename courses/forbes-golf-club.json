@@ -1,0 +1,58 @@
+{
+  "id": "forbes-golf-club",
+  "name": "Forbes Golf Club",
+  "club": "Forbes Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.37951,
+  "lon": 148.01964,
+  "holeCount": 18,
+  "pars": [3, 5, 3, 4, 4, 5, 5, 4, 3, 4, 4, 4, 4, 4, 5, 4, 4, 3],
+  "women": {
+    "pars": [3, 5, 3, 4, 4, 5, 4, 4, 3, 4, 5, 4, 4, 4, 5, 4, 4, 3]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6100,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5231,
+      "ratings": {
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://forbesgolf.org.au",
+    "phone": "+61 2 6851 1554",
+    "email": "forbesgolfnsw@gmail.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/forbes-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

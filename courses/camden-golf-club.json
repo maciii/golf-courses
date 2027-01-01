@@ -1,0 +1,75 @@
+{
+  "id": "camden-golf-club",
+  "name": "Camden Golf Club",
+  "club": "Camden Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.04847,
+  "lon": 150.72902,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 5, 4, 3, 4, 5, 3, 4, 4, 4, 4, 4, 4, 3, 5, 4],
+  "women": {
+    "pars": [4, 4, 3, 5, 4, 3, 5, 5, 4, 4, 4, 4, 4, 5, 4, 3, 5, 4]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5887,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 5678
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75,
+      "slopeRating": 130,
+      "par": 74,
+      "distance": 5378,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5236
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "par": 74,
+      "distance": 5117
+    }
+  ],
+  "contact": {
+    "web": "https://www.camdengolfclub.com.au/",
+    "phone": "+61 2 4646 1203"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/camden-golf-club/ (tištěný součet délek se liší od součtu jamek (black 5893 m, blue 5768 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

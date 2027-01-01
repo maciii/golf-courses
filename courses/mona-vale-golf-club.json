@@ -1,0 +1,63 @@
+{
+  "id": "mona-vale-golf-club",
+  "name": "Mona Vale Golf Club",
+  "club": "Mona Vale Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -33.68221,
+  "lon": 151.30751,
+  "holeCount": 18,
+  "pars": [5, 3, 5, 4, 5, 3, 4, 3, 4, 4, 5, 4, 5, 3, 4, 3, 4, 4],
+  "women": {
+    "pars": [5, 3, 5, 4, 5, 3, 4, 3, 4, 4, 5, 4, 5, 3, 5, 3, 4, 4]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6005,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5791
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75,
+      "slopeRating": 127,
+      "par": 73,
+      "distance": 5322,
+      "ratings": {
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "http://mvgc.com.au",
+    "phone": "+61 2 9999 4266"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/mona-vale-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

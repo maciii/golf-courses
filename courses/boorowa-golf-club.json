@@ -1,0 +1,55 @@
+{
+  "id": "boorowa-golf-club",
+  "name": "Boorowa Golf Club",
+  "club": "Boorowa Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -34.44094,
+  "lon": 148.71778,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 3, 4, 3, 4, 3, 4, 4, 4, 3, 3, 4, 3, 4, 3, 4],
+  "women": {
+    "pars": [5, 4, 3, 3, 4, 3, 4, 4, 5, 5, 4, 3, 3, 4, 3, 4, 3, 5]
+  },
+  "tees": [
+    {
+      "id": "red-men",
+      "name": "Red-Men",
+      "par": 69,
+      "distance": 4290,
+      "ratings": {
+        "men": {
+          "courseRating": 62,
+          "slopeRating": 97,
+          "par": 64
+        }
+      }
+    },
+    {
+      "id": "white-women",
+      "name": "White Women",
+      "courseRating": 67,
+      "slopeRating": 98,
+      "par": 69,
+      "distance": 4073,
+      "ratings": {
+        "women": {
+          "courseRating": 67,
+          "slopeRating": 98
+        }
+      }
+    }
+  ],
+  "contact": {
+    "phone": "+61 2 6385 3224"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/boorowa-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

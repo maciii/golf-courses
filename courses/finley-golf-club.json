@@ -1,0 +1,54 @@
+{
+  "id": "finley-golf-club",
+  "name": "Finley Golf Club",
+  "club": "Finley Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -35.65127,
+  "lon": 145.56247,
+  "holeCount": 18,
+  "pars": [5, 4, 3, 4, 4, 3, 5, 4, 5, 5, 3, 5, 3, 4, 4, 4, 4, 3],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5920,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5204,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.finleygolfclub.com.au/",
+    "phone": "+61 3 5883 1360"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/finley-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "cooma-golf-club",
+  "name": "Cooma Golf Club",
+  "club": "Cooma Golf Club",
+  "country": "AU",
+  "region": "New South Wales",
+  "lat": -36.22668,
+  "lon": 149.0647,
+  "holeCount": 18,
+  "pars": [4, 4, 5, 3, 4, 4, 4, 5, 3, 4, 3, 4, 4, 5, 4, 5, 3, 4],
+  "women": {
+    "pars": [4, 4, 5, 3, 5, 4, 4, 5, 3, 4, 3, 4, 4, 5, 4, 5, 3, 4]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5993,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 125,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5400
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73,
+      "distance": 5399
+    }
+  ],
+  "contact": {
+    "web": "https://www.coomagolfclub.com.au/",
+    "phone": "+61 2 6452 2243"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/cooma-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T14:00:00.000Z"
+}
