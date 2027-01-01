@@ -25,26 +25,120 @@
     4,
     3
   ],
-  "tees": [],
+  "strokeIndex": [
+    11,
+    3,
+    17,
+    9,
+    13,
+    2,
+    7,
+    15,
+    5,
+    12,
+    6,
+    18,
+    8,
+    1,
+    10,
+    16,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.8,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5891,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.1,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5349,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.5,
+      "slopeRating": 116,
+      "par": 68,
+      "distance": 4809,
+      "ratings": {
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 116,
+          "par": 68
+        }
+      }
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3
+    ],
+    "strokeIndex": [
+      11,
+      3,
+      17,
+      9,
+      13,
+      2,
+      7,
+      15,
+      5,
+      12,
+      6,
+      18,
+      8,
+      1,
+      10,
+      16,
+      4,
+      14
+    ]
+  },
   "lat": 57.16647,
   "lon": -2.08307,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); soucet paru 71, ctyri petky a pet trojek souhlasi s webem provozovatele https://www.sportaberdeen.co.uk/kings-links; ten uvadi delku 6442 yardu bez odpaliste, odkaz na kartu na nem nefunguje.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
-  },
+  "attribution": "Scorekarta klubu: https://www.sportaberdeen.co.uk/wp-content/uploads/2024/07/Kings-Links-Scorecard-Jul-24.pdf (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL); karta z cervence 2024; pohlavi norem karta neuvadi, odvozeno: cervena ma vyssi CR nez delsi zluta, je tedy damska",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://www.sportaberdeen.co.uk/kings-links"
   }

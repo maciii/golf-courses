@@ -25,12 +25,103 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.8,
+      "slopeRating": 136,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.8,
+      "slopeRating": 134,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 134,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.1,
+      "slopeRating": 129,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.0,
+      "slopeRating": 126,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65.5,
+      "slopeRating": 118,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 57.20559,
   "lon": -2.06934,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); soucet paru 71 souhlasi s celkovym parem klubu (https://murcarlinks.com/); na webu klubu se pary, stroke index a delky jamek nepodarilo najit; klub ma tabulku peti panskych (72,8/136 az 65,5/118) a ctyr damskych norem (77,9/145 az 72,3/131), neuvadi v ni ale jmena odpalist.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); soucet paru 71 souhlasi s celkovym parem klubu (https://murcarlinks.com/); na webu klubu se pary, stroke index a delky jamek nepodarilo najit; normy z tabulky klubu: https://murcarlinks.com/wp-content/uploads/2024/10/Murcar-SlopeRating2024_Oct.pdf (2027-01-01); delky odpalist Black, White, Yellow, Red, Blue klub neuvadi",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://murcarlinks.com/",
     "phone": "+44 1224 704354",
@@ -42,10 +133,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     },
