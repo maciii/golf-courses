@@ -51,27 +51,83 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6130
+      "courseRating": 73.9,
+      "slopeRating": 137,
+      "distance": 6130,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5885
+      "courseRating": 72.6,
+      "slopeRating": 134,
+      "distance": 5885,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5664
+      "courseRating": 71.3,
+      "slopeRating": 131,
+      "distance": 5664,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 5221
+      "courseRating": 68.1,
+      "slopeRating": 124,
+      "distance": 5221,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4887
+      "courseRating": 72.6,
+      "slopeRating": 127,
+      "distance": 4887,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +136,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.nishinomiya-cc.or.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 西宮カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

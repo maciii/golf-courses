@@ -51,22 +51,70 @@
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 6451
+      "courseRating": 74.3,
+      "slopeRating": 136,
+      "distance": 6451,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 80.6,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 6158
+      "courseRating": 72.8,
+      "slopeRating": 133,
+      "distance": 6158,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5795
+      "courseRating": 71.0,
+      "slopeRating": 129,
+      "distance": 5795,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 4875
+      "courseRating": 67.5,
+      "slopeRating": 121,
+      "distance": 4875,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "contact": {
@@ -75,11 +123,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.narakoku.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 奈良国際ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

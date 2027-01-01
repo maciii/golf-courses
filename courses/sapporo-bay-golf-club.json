@@ -51,22 +51,70 @@
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 6417
+      "courseRating": 74.5,
+      "slopeRating": 135,
+      "distance": 6417,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 81.4,
+          "slopeRating": 143
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 5922
+      "courseRating": 72.0,
+      "slopeRating": 129,
+      "distance": 5922,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5439
+      "courseRating": 69.6,
+      "slopeRating": 123,
+      "distance": 5439,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4710
+      "courseRating": 65.9,
+      "slopeRating": 115,
+      "distance": 4710,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "contact": {
@@ -74,11 +122,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://sapporobay-gc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 札幌ベイゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

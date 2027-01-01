@@ -51,27 +51,71 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6403
+      "courseRating": 74.5,
+      "slopeRating": 140,
+      "distance": 6403,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 6072
+      "courseRating": 72.7,
+      "slopeRating": 135,
+      "distance": 6072,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5751
+      "courseRating": 70.9,
+      "slopeRating": 133,
+      "distance": 5751,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 5299
+      "courseRating": 68.6,
+      "slopeRating": 128,
+      "distance": 5299,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 5201
+      "courseRating": 73.8,
+      "slopeRating": 130,
+      "distance": 5201,
+      "ratings": {
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +124,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.sumoto-golf.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 洲本ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

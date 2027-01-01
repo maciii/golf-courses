@@ -51,22 +51,70 @@
     {
       "id": "black",
       "name": "Black",
-      "distance": 6334
+      "courseRating": 73.5,
+      "slopeRating": 130,
+      "distance": 6334,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 80.6,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 5906
+      "courseRating": 71.4,
+      "slopeRating": 126,
+      "distance": 5906,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 5657
+      "courseRating": 70.2,
+      "slopeRating": 124,
+      "distance": 5657,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5352
+      "courseRating": 68.7,
+      "slopeRating": 120,
+      "distance": 5352,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 128
+        }
+      }
     }
   ],
   "contact": {
@@ -75,11 +123,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.hannogc.co.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 飯能ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }

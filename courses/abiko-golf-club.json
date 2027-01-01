@@ -51,7 +51,15 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6330
+      "courseRating": 72.8,
+      "slopeRating": 131,
+      "distance": 6330,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "regular",
@@ -75,11 +83,12 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.abikogc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 我孫子ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-01T15:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "Norma na webu klubu chybí nebo je nejasná u: Regular, Front, Ladies."
     }
   }
 }

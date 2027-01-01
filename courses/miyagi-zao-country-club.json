@@ -51,27 +51,87 @@
     {
       "id": "full-back",
       "name": "Full Back",
-      "distance": 6212
+      "courseRating": 72.6,
+      "slopeRating": 132,
+      "distance": 6212,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 144
+        }
+      }
     },
     {
       "id": "back",
       "name": "Back",
-      "distance": 5882
+      "courseRating": 70.9,
+      "slopeRating": 129,
+      "distance": 5882,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5556
+      "courseRating": 69.3,
+      "slopeRating": 127,
+      "distance": 5556,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 4834
+      "courseRating": 65.3,
+      "slopeRating": 118,
+      "distance": 4834,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4594
+      "courseRating": 64.0,
+      "slopeRating": 115,
+      "distance": 4594,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "contact": {
@@ -79,11 +139,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.daiwaroyalgolf.jp/miyagizaou_cc/course.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 宮城蔵王カントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-01T15:00:00.000Z"
 }
