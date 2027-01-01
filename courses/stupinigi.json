@@ -30,25 +30,49 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 61.8,
+      "slopeRating": 108,
       "distance": 3602,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 108
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 60.2,
+      "slopeRating": 108,
       "distance": 3292,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 108
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 63.0,
+      "slopeRating": 108,
       "distance": 3292,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 63.0,
+          "slopeRating": 108
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=40 (varianta 18 Buche par 64, overeno 2026-12-31); devet jamek hranych dvakrat, na druhe kolo stroke index sudy; delky a normy na 18 jamek; chybi normy, v systemu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=40 (varianta 18 Buche par 64, overeno 2026-12-31); devet jamek hranych dvakrat, na druhe kolo stroke index sudy; delky a normy na 18 jamek; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (green, red, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat PAR 64, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 45.01905,
   "lon": 7.62655,
   "region": "Piemonte",

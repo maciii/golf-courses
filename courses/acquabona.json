@@ -30,21 +30,37 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.4,
+      "slopeRating": 132,
       "par": 68,
       "distance": 5200,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.8,
+      "slopeRating": 122,
       "par": 68,
       "distance": 4644,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Popis jamek na webu klubu https://www.elbagolfacquabona.it/ (delky pro muze a zeny bez uvedeni barvy, zapsane jako zluta a cervena); devet jamek hranych dvakrat, na druhe kolo stroke index sudy; delky na 18 jamek jsou soucet jamek, klub s druhymi odpalisti uvadi 5144 m; overeno 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu https://www.elbagolfacquabona.it/ (delky pro muze a zeny bez uvedeni barvy, zapsane jako zluta a cervena); devet jamek hranych dvakrat, na druhe kolo stroke index sudy; delky na 18 jamek jsou soucet jamek, klub s druhymi odpalisti uvadi 5144 m; overeno 2026-12-31; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (red, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 42.78242,
   "lon": 10.34483,
   "region": "Toscana",
@@ -57,11 +73,5 @@
     "founded": 1971,
     "architect": "Gianni Albertini",
     "source": "https://www.elbagolfacquabona.it/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

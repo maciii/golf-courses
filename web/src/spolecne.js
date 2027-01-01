@@ -35,7 +35,7 @@ export function el(tag, properties = {}, ...children) {
   return node
 }
 
-export const kind = (holes) => (holes <= 9 ? 'j9' : holes <= 18 ? 'j18' : 'j27')
+export const kind = (holes) => (!holes ? 'j0' : holes <= 9 ? 'j9' : holes <= 18 ? 'j18' : 'j27')
 export const dot = (holes) => el('i', { className: `dot ${kind(holes)}`, ariaHidden: 'true' })
 
 /** Uložiště může prohlížeč zakázat, web bez něj musí fungovat dál. */

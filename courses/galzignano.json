@@ -30,17 +30,33 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 2048
+      "courseRating": 30.9,
+      "slopeRating": 108,
+      "distance": 2048,
+      "ratings": {
+        "men": {
+          "courseRating": 30.9,
+          "slopeRating": 108
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 1797
+      "courseRating": 30.6,
+      "slopeRating": 102,
+      "distance": 1797,
+      "ratings": {
+        "women": {
+          "courseRating": 30.6,
+          "slopeRating": 102
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfgalzignano.it/percorso1/le-buche (overeno 2026-12-31); devet jamek, stroke index na prvni kolo lichy, na druhe sudy; chybi normy, klub je na webu neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfgalzignano.it/percorso1/le-buche (overeno 2026-12-31); devet jamek, stroke index na prvni kolo lichy, na druhe sudy; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (red, yellow) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat Galzignano Course, 2027-01-01)",
+  "updatedAt": "2027-01-01T11:43:00.000Z",
   "lat": 45.29057,
   "lon": 11.76425,
   "region": "Veneto",

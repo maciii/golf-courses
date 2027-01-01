@@ -26,7 +26,7 @@ beforeEach(() => {
   const courses = [austerlitz, strandhill, kaskada]
   const api = createApi({
     db, verify: devAuth(), publisher: { read: (path) => publisher.read(path), propose: (change) => publisher.propose(change) },
-    catalogue: { courses: async () => courses, moved: async () => moved, course: async (id) => courses.find((course) => course.id === id), cards: async () => [{ id: 'alpin', name: 'Golf Alpin Card', courses: [] }] },
+    catalogue: { courses: async () => courses, moved: async () => moved, course: async (id) => courses.find((course) => course.id === id), find: async (id) => courses.find((course) => course.id === id) ?? null, cards: async () => [{ id: 'alpin', name: 'Golf Alpin Card', courses: [] }] },
     isAdmin: ({ id }) => id === 'dev:spravce', origins: [SITE], site: SITE, now: () => new Date(clock), log: () => {},
   })
   call = async (who, method, path, body) => {

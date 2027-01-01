@@ -47,8 +47,9 @@ export function sestavWeb(root, distDir) {
       ...(course.country ? { c: course.country } : {}),
       ...(course.region ? { r: course.region } : {}),
       ...(course.located ? { p: [+course.lat.toFixed(5), +course.lon.toFixed(5)] } : {}),
-      h: course.holeCount,
-      a: course.par,
+      ...(course.holeCount ? { h: course.holeCount } : {}),
+      ...(course.par ? { a: course.par } : {}),
+      ...(course.pars ? {} : { x: 1 }),
       ...(course.verified ? { u: course.verified } : {}),
       ...(course.cards.length > 0 ? { d: course.cards.map((card) => card.id) } : {}),
       ...(course.photos?.length > 0 ? { f: course.photos[0].url } : {}),
@@ -56,6 +57,10 @@ export function sestavWeb(root, distDir) {
     cards: data.cards.map(({ id, name, nameKey }) => ({ id, name, nameKey })),
   }
   writeFileSync(join(assets, 'katalog.json'), JSON.stringify(catalogue))
+  // Server účtů z katalogu potřebuje jen karty, kvůli nim nemá číst všechna hřiště.
+  writeFileSync(join(assets, 'karty.json'), JSON.stringify(data.cards.map((card) => ({
+    id: card.id, name: card.name, courses: catalogue.courses.filter((course) => course.d?.includes(card.id)).map((course) => course.id),
+  }))))
 
   const icon = (name, size, purpose = 'any') => ({ src: `ikony/${name}.png`, sizes: `${size}x${size}`, type: 'image/png', purpose })
   writeFileSync(join(assets, 'manifest.json'), JSON.stringify({
@@ -115,12 +120,19 @@ export function sestavWeb(root, distDir) {
   }
 
   const { url } = data.config
-  writeFileSync(
-    join(distDir, 'sitemap.xml'),
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
-      .map((path) => `<url><loc>${url}/${path}</loc></url>`)
-      .join('\n')}\n</urlset>\n`,
+  // Jeden soubor smí mít nejvýš 50 000 adres, sitemap.xml je proto jen seznam částí.
+  const sitemap = (name, tag, item, paths) => writeFileSync(
+    join(distDir, name),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<${tag} xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths
+      .map((path) => `<${item}><loc>${url}/${path}</loc></${item}>`)
+      .join('\n')}\n</${tag}>\n`,
   )
+  const parts = []
+  for (let from = 0; from < urls.length; from += 40000) {
+    parts.push(`sitemap-${parts.length + 1}.xml`)
+    sitemap(parts.at(-1), 'urlset', 'url', urls.slice(from, from + 40000))
+  }
+  sitemap('sitemap.xml', 'sitemapindex', 'sitemap', parts)
   writeFileSync(join(distDir, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${url}/sitemap.xml\n`)
   console.log(`web:       ${pages} stránek, ${Object.keys(LANGS).length} jazyků`)
 }

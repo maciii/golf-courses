@@ -94,8 +94,9 @@ export function nacti(root) {
           course.region ??
           exceptions[course.id] ??
           (located && course.country ? najdiRegion(regions, course.country, course.lon, course.lat) : ''),
-        par: sum(course.pars),
-        verified: course.updatedAt?.slice(0, 10) ?? '',
+        par: course.pars ? sum(course.pars) : course.par,
+        // Bez parů nebylo co ověřit, datum by lhalo.
+        verified: (course.pars && course.updatedAt?.slice(0, 10)) ?? '',
         cards: cards.filter((card) => card.courses[course.id]),
         perks: perks.filter((perk) => perk.courses.includes(course.id)),
       }
@@ -119,7 +120,8 @@ export function nacti(root) {
   for (const course of courses) {
     course.nearby = course.located
       ? located
-          .filter((other) => other !== course)
+          // Stupeň šířky je 111 km. Bez tohohle síta by se vzdálenost počítala každému s každým.
+          .filter((other) => other !== course && Math.abs(other.lat - course.lat) < 1)
           .map((other) => ({ course: other, km: km(course, other) }))
           .filter((other) => other.km <= 100)
           .sort((a, b) => a.km - b.km)
