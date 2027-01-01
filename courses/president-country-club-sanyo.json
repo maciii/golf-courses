@@ -7,32 +7,150 @@
   "lat": 34.07208,
   "lon": 131.14133,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: プレジデントカントリー倶楽部山陽; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "tsubaki",
+      "name": "Tsubaki",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3178
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3071
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2900
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2455
+        }
+      ]
+    },
+    {
+      "id": "satsuki",
+      "name": "Satsuki",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3167
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3028
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2889
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2526
+        }
+      ]
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2983
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2879
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2746
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2404
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 836-72-1611"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://pcc-sanyo.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Chugoku Golf Union: https://www.cgu.gr.jp/club/ (overeno 2027-01-01); mistni nazev: プレジデントカントリー倶楽部山陽; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

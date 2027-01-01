@@ -7,33 +7,176 @@
   "lat": 33.59206,
   "lon": 130.69881,
   "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    2,
+    1,
+    7,
+    4,
+    3,
+    6,
+    9,
+    2,
+    8,
+    5,
+    4,
+    7,
+    1,
+    3,
+    9,
+    6,
+    5,
+    8,
+    2,
+    4,
+    7,
+    1,
+    9,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3187
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2964
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2818
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2530
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3039
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2926
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2813
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2505
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3288
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2931
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2782
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2547
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 948-65-1155",
     "web": "https://www.aigc.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: 麻生飯塚ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.aigc.jp/course/blue/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: 麻生飯塚ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

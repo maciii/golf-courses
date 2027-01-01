@@ -6,38 +6,74 @@
   "region": "Saitama",
   "lat": 35.8935,
   "lon": 139.4076,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "distance": 6597
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6246
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5998
+    },
+    {
+      "id": "white-1",
+      "name": "White 1",
+      "distance": 5671
+    },
+    {
+      "id": "white-2",
+      "name": "White 2",
+      "distance": 5563
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4935
+    }
+  ],
   "contact": {
     "phone": "+81 42-953-9111",
     "web": "https://www.tokyogolfclub.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東京ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.tokyogolfclub.jp/course/hole01 (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東京ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

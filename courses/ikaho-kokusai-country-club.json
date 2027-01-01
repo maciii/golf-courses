@@ -7,33 +7,157 @@
   "lat": 36.51057,
   "lon": 138.94272,
   "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    4,
+    7,
+    1,
+    3,
+    9,
+    6,
+    5,
+    2,
+    8,
+    7,
+    4,
+    1,
+    9,
+    3,
+    6,
+    5,
+    8,
+    2,
+    7,
+    1,
+    4,
+    3,
+    6,
+    9
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "akagi",
+      "name": "Akagi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3193
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2915
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2379
+        }
+      ]
+    },
+    {
+      "id": "haruna",
+      "name": "Haruna",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3063
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2847
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2374
+        }
+      ]
+    },
+    {
+      "id": "ikaho",
+      "name": "Ikaho",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2662
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2457
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2187
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 279-22-1270",
     "web": "http://www.ikahokokusai.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 伊香保国際カンツリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: http://www.ikahokokusai.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 伊香保国際カンツリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

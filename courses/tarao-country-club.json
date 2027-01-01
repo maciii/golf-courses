@@ -7,33 +7,187 @@
   "lat": 34.81725,
   "lon": 136.07902,
   "holeCount": 36,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "west-out",
+      "name": "West Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3288
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3066
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2840
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2498
+        }
+      ]
+    },
+    {
+      "id": "west-in",
+      "name": "West In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3302
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3039
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2815
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2449
+        }
+      ]
+    },
+    {
+      "id": "east-out",
+      "name": "East Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3302
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3046
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2815
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2485
+        }
+      ]
+    },
+    {
+      "id": "east-in",
+      "name": "East In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3312
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3044
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2829
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2508
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 748-85-0025",
     "web": "https://www.tarao.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: タラオカントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Scorekarta klubu: https://www.tarao.co.jp/course/west.php (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: タラオカントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
   "updatedAt": "2027-01-01T00:00:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }
