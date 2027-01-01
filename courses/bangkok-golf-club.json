@@ -1,0 +1,79 @@
+{
+  "id": "bangkok-golf-club",
+  "name": "Bangkok Golf Club",
+  "club": "Bangkok Golf Club",
+  "country": "TH",
+  "region": "Pathum Thani",
+  "lat": 13.9828,
+  "lon": 100.5423,
+  "holeCount": 18,
+  "pars": [4, 3, 5, 4, 3, 4, 4, 4, 5, 4, 3, 4, 5, 3, 4, 4, 5, 4],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6326
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5934,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.9,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5597,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4750,
+      "ratings": {
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 124
+        }
+      }
+    }
+  ],
+  "contact": {
+    "web": "https://www.mbkgolf.com/bangkok-golf/",
+    "phone": "+66 2 501 2828"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz má u části odpališť jen odhad"
+    }
+  },
+  "source": "manual",
+  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; délky a normy Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/bangkok-golf-club/ (odhadované hodnoty svazu vynechány); overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}
