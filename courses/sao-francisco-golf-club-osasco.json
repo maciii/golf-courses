@@ -1,0 +1,67 @@
+{
+  "id": "sao-francisco-golf-club-osasco",
+  "name": "São Francisco Golf Club",
+  "club": "São Francisco Golf Club",
+  "country": "BR",
+  "region": "São Paulo",
+  "par": 71,
+  "tees": [
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 69.8,
+      "slopeRating": 120,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 71.6,
+      "slopeRating": 131,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 131
+        }
+      }
+    }
+  ],
+  "lat": -23.554,
+  "lon": -46.7666,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "robots-blocked",
+      "note": "web klubu čtení odmítá"
+    },
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

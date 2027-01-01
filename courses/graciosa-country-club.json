@@ -1,0 +1,117 @@
+{
+  "id": "graciosa-country-club",
+  "name": "Graciosa Country Club",
+  "club": "Graciosa Country Club",
+  "country": "BR",
+  "region": "Paraná",
+  "par": 71,
+  "tees": [
+    {
+      "id": "preto",
+      "name": "Preto",
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 67.4,
+      "slopeRating": 122,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 69.4,
+      "slopeRating": 127,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "amarelo",
+      "name": "Amarelo",
+      "courseRating": 61.9,
+      "slopeRating": 109,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.9,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 109
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 68.6,
+      "slopeRating": 120,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
+  "lat": -25.4086,
+  "lon": -49.2445,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.graciosa.com.br/",
+    "phone": "+55 41 3015 5005"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

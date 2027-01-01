@@ -1,0 +1,66 @@
+{
+  "id": "village-hill-golf",
+  "name": "Village Hill Golf & Thermas Residence",
+  "club": "Village Hill Golf & Thermas Residence",
+  "country": "BR",
+  "region": "Rio Grande do Sul",
+  "par": 70,
+  "tees": [
+    {
+      "id": "branco",
+      "name": "Branco",
+      "courseRating": 63.9,
+      "slopeRating": 110,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.9,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 65.7,
+      "slopeRating": 109,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 65.7,
+          "slopeRating": 109
+        }
+      }
+    }
+  ],
+  "lat": -27.4037004,
+  "lon": -52.317568,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.villagehill.com.br/"
+  },
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "sao-domingos-torres-golf-club",
+  "name": "São Domingos Torres Golf Club",
+  "club": "São Domingos Torres Golf Club",
+  "country": "BR",
+  "region": "Rio Grande do Sul",
+  "par": 68,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 63.2,
+      "slopeRating": 122,
+      "par": 68,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 64.8,
+      "slopeRating": 106,
+      "par": 68,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 106
+        }
+      }
+    }
+  ],
+  "lat": -29.312,
+  "lon": -49.7457,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

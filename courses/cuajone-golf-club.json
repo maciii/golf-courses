@@ -1,0 +1,64 @@
+{
+  "id": "cuajone-golf-club",
+  "name": "Cuajone Country Club",
+  "club": "Cuajone Country Club",
+  "country": "PE",
+  "region": "Moquegua",
+  "par": 66,
+  "tees": [
+    {
+      "id": "varones",
+      "name": "Varones",
+      "courseRating": 63.3,
+      "slopeRating": 101,
+      "par": 66,
+      "distance": 4542,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 101
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "damas",
+      "name": "Damas",
+      "courseRating": 63.6,
+      "slopeRating": 109,
+      "par": 66,
+      "distance": 4114,
+      "ratings": {
+        "women": {
+          "courseRating": 63.6,
+          "slopeRating": 109
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "lat": -17.0824,
+  "lon": -70.824,
+  "source": "manual",
+  "attribution": "Normy a délky svazu: https://golfperu.pe/fg/tablaswhs/12ratings.pdf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "gaps": {
+    "holeCount": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "počet jamek zdroj neuvádí"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}

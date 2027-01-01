@@ -1,0 +1,66 @@
+{
+  "id": "japeri-golfe",
+  "name": "Japeri Golfe",
+  "club": "Japeri Golfe",
+  "country": "BR",
+  "region": "Rio de Janeiro",
+  "holeCount": 9,
+  "par": 35,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 65,
+      "slopeRating": 114,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "vermelho",
+      "name": "Vermelho",
+      "courseRating": 66,
+      "slopeRating": 118,
+      "par": 70,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 66,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
+  "lat": -22.6633067,
+  "lon": -43.6121158,
+  "source": "manual",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://www.japerigolfe.com.br/; ověřeno 2027-01-01; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.japerigolfe.com.br/"
+  },
+  "history": {
+    "notes": "První veřejné golfové hřiště v Brazílii.",
+    "source": "https://www.japerigolfe.com.br/"
+  },
+  "gaps": {
+    "pars": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
