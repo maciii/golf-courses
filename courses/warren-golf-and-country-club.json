@@ -1,0 +1,85 @@
+{
+  "id": "warren-golf-and-country-club",
+  "name": "Warren Golf & Country Club",
+  "club": "Warren Golf & Country Club",
+  "country": "SG",
+  "region": "South West",
+  "holeCount": 18,
+  "lat": 1.3849,
+  "lon": 103.7369,
+  "pars": [4, 5, 4, 3, 4, 4, 3, 5, 4, 4, 3, 4, 5, 3, 5, 3, 4, 4],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 144,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 144
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 140,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 126,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.5,
+      "slopeRating": 135,
+      "par": 71,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 135
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "karta klubu https://www.warren.org.sg; klub vede Singapore Golf Association https://www.sga.org.sg/handicap/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/238927733; overeno 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.warren.org.sg"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  }
+}
