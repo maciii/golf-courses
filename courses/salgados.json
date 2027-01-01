@@ -48,35 +48,75 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 72.3,
-      "slopeRating": 120,
+      "courseRating": 73.2,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 6140
+      "distance": 6033,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 70,
-      "slopeRating": 123,
+      "courseRating": 71.2,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5700
+      "distance": 5615,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 77,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.6,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5201
+      "distance": 5119,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4756
+      "distance": 4684,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.nauhotels.com/en/golf/salgados-golf; poradi norem odpovida poradi odpalist na karte, klub neurcuje pohlavi; dalsi dve normy na webu (70.2/114 a 73/120) nejdou jednoznacne priradit (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T20:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.nauhotels.com/en/golf/salgados-golf; web klubu uvadi bez data a pohlavi jine normy a delky o 1 az 2 % vetsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index doplneny podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (overeno 2026-12-31); delky a normy podle svazu Federacao Portuguesa de Golfe https://portal.fpg.pt/handicaps-course-rating/campos-classificados-whs/ (2027-01-01)",
+  "updatedAt": "2027-01-01T01:00:00.000Z",
   "lat": 37.09591,
   "lon": -8.32548,
   "region": "Algarve",
@@ -89,12 +129,5 @@
     "founded": 1994,
     "architect": "Pedro Vasconcelos",
     "source": "https://www.nauhotels.com/en/golf/salgados-golf"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "délky odpališť na kartě klubu a na kartě svazu se liší"
-    }
   }
 }
