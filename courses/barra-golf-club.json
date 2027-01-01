@@ -7,37 +7,109 @@
   "holeCount": 9,
   "pars": [
     3,
-    5,
     4,
     4,
     4,
-    3,
+    4,
+    4,
     3,
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.6,
+      "slopeRating": 113,
+      "par": 66,
+      "distance": 4499,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 113,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 64.0,
+      "slopeRating": 110,
+      "par": 68,
+      "distance": 4177,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 110,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.4,
+      "slopeRating": 109,
+      "par": 66,
+      "distance": 3641,
+      "ratings": {
+        "women": {
+          "courseRating": 63.4,
+          "slopeRating": 109,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "lat": 57.00884,
   "lon": -7.50566,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 33 neni s cim porovnat; web klubu se nepodarilo najit; gaelsky nazev Comunn Goilf Bharraidh.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2337, trat Isle Of Barra Golf Club), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; devitka hrana dvakrat, normy a delky odpalist jsou za 18 jamek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2026-12-31",
       "reason": "not-published"
     }
+  },
+  "strokeIndex": [
+    1,
+    6,
+    2,
+    4,
+    5,
+    7,
+    3,
+    8,
+    9
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      4
+    ],
+    "strokeIndex": [
+      5,
+      3,
+      9,
+      1,
+      7,
+      8,
+      4,
+      2,
+      6
+    ]
   }
 }

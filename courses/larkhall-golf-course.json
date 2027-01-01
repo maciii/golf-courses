@@ -4,7 +4,7 @@
   "club": "Larkhall Golf Course",
   "country": "GB",
   "region": "South Lanarkshire",
-  "holeCount": 9,
+  "holeCount": 18,
   "pars": [
     4,
     3,
@@ -14,29 +14,147 @@
     4,
     4,
     3,
-    4
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5742,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 121,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.5,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 5250,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 116,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "courseRating": 69.8,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4945,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.4,
+      "slopeRating": 111,
+      "par": 68,
+      "distance": 4828,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 111,
+          "par": 68
+        }
+      }
+    }
+  ],
   "lat": 55.7389,
   "lon": -3.95686,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); pary neoverene, soucet 35 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2389, trat Larkhall), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; Red: zeny hraji z jine delky, proto samostatne odpaliste Red Ladies; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.slleisureandculture.co.uk/info/243/larkhall_golf_course"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    13,
+    15,
+    5,
+    1,
+    9,
+    7,
+    11,
+    17,
+    3,
+    12,
+    14,
+    4,
+    2,
+    10,
+    8,
+    6,
+    18,
+    16
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5
+    ],
+    "strokeIndex": [
+      9,
+      17,
+      3,
+      11,
+      13,
+      5,
+      1,
+      15,
+      7,
+      10,
+      18,
+      4,
+      12,
+      14,
+      6,
+      2,
+      16,
+      8
+    ]
   }
 }

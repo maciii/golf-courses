@@ -43,7 +43,8 @@
           "slopeRating": 124,
           "par": 69
         }
-      }
+      },
+      "distance": 5011
     },
     {
       "id": "yellow",
@@ -88,17 +89,73 @@
   "lat": 56.40922,
   "lon": -3.43688,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); soucet paru 68 souhlasi s celkovym parem klubu (https://www.northinchgolf.co.uk/); na webu klubu se pary, stroke index a delky jamek nepodarilo najit; v OpenStreetMap chybi par jamky 10, na webu klubu ma 152 yardu, zapsan je par 3, soucet tak dava celkovy par klubu 68; normy z tabulek klubu platnych od 7. 7. 2026; delka zlutych je soucet stranky jamek; delky prepocteny z yardu.",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2027-01-01); soucet paru 68 souhlasi s celkovym parem klubu (https://www.northinchgolf.co.uk/); na webu klubu se pary, stroke index a delky jamek nepodarilo najit; v OpenStreetMap chybi par jamky 10, na webu klubu ma 152 yardu, zapsan je par 3, soucet tak dava celkovy par klubu 68; normy z tabulek klubu platnych od 7. 7. 2026; delka zlutych je soucet stranky jamek; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2488, trat North Inch), 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.northinchgolf.co.uk/",
     "phone": "+44 1738 475478",
     "email": "northinchgolf@pkc.gov.uk"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    10,
+    6,
+    2,
+    16,
+    14,
+    12,
+    4,
+    8,
+    18,
+    11,
+    1,
+    7,
+    3,
+    15,
+    5,
+    17,
+    13,
+    9
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      4,
+      3,
+      4,
+      4,
+      3,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      3,
+      4,
+      5
+    ],
+    "strokeIndex": [
+      4,
+      12,
+      8,
+      14,
+      6,
+      16,
+      2,
+      10,
+      18,
+      15,
+      1,
+      7,
+      9,
+      13,
+      3,
+      17,
+      11,
+      5
+    ]
   }
 }

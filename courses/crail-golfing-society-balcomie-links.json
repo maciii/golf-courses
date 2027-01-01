@@ -30,7 +30,21 @@
       "id": "back",
       "name": "Back",
       "par": 69,
-      "distance": 5359
+      "distance": 5359,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 124,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 133,
+          "par": 72
+        }
+      },
+      "courseRating": 69.7,
+      "slopeRating": 124
     },
     {
       "id": "middle",
@@ -42,14 +56,28 @@
       "id": "forward",
       "name": "Forward",
       "par": 69,
-      "distance": 4761
+      "distance": 4761,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 117,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "courseRating": 66.3,
+      "slopeRating": 117
     }
   ],
   "lat": 56.28285,
   "lon": -2.60119,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://crailgolfingsociety.co.uk/golf/balcomie-links/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvy odpalist a stroke index stranka neuvadi, nazvy odpalist jsou podle poradi delek; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://crailgolfingsociety.co.uk/golf/balcomie-links/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvy odpalist a stroke index stranka neuvadi, nazvy odpalist jsou podle poradi delek; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2161, trat Crail Balcomie), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://crailgolfingsociety.co.uk",
     "phone": "+44 1333 450686",
@@ -66,5 +94,67 @@
       "checked": "2026-12-31",
       "reason": "not-published"
     }
+  },
+  "strokeIndex": [
+    15,
+    5,
+    13,
+    9,
+    1,
+    11,
+    7,
+    3,
+    17,
+    6,
+    14,
+    10,
+    2,
+    16,
+    18,
+    12,
+    4,
+    8
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      4,
+      3,
+      5,
+      3
+    ],
+    "strokeIndex": [
+      7,
+      5,
+      13,
+      9,
+      3,
+      17,
+      11,
+      1,
+      15,
+      8,
+      14,
+      2,
+      4,
+      16,
+      18,
+      6,
+      10,
+      12
+    ]
   }
 }

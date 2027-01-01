@@ -25,12 +25,68 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5681,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.8,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5320,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 4802,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 112,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 55.80437,
   "lon": -4.02075,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); soucet paru 71 souhlasi s celkovym parem klubu (https://www.bellshillgolfclub.com/); na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2065, trat Bellshill), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; Yellow: zeny hraji z jine delky, proto samostatne odpaliste Yellow Ladies; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.bellshillgolfclub.com/",
     "phone": "+44 1698 745124",
@@ -40,18 +96,66 @@
     "founded": 1905,
     "source": "https://www.bellshillgolfclub.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    9,
+    13,
+    3,
+    1,
+    5,
+    17,
+    15,
+    7,
+    11,
+    12,
+    8,
+    6,
+    18,
+    2,
+    14,
+    4,
+    16,
+    10
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4
+    ],
+    "strokeIndex": [
+      7,
+      9,
+      3,
+      1,
+      11,
+      17,
+      15,
+      13,
+      5,
+      4,
+      12,
+      8,
+      18,
+      14,
+      6,
+      2,
+      16,
+      10
+    ]
   }
 }

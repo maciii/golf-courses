@@ -50,19 +50,46 @@
       "id": "blue",
       "name": "Blue",
       "par": 71,
-      "distance": 5834
+      "distance": 5834,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 126,
+          "par": 71
+        }
+      },
+      "courseRating": 71.1,
+      "slopeRating": 126
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5450
+      "distance": 5450,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 122,
+          "par": 70
+        }
+      },
+      "courseRating": 69.1,
+      "slopeRating": 122
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 5063
+      "distance": 5063,
+      "ratings": {
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 125,
+          "par": 71
+        }
+      },
+      "courseRating": 71.9,
+      "slopeRating": 125
     }
   ],
   "women": {
@@ -90,17 +117,11 @@
   "lat": 55.63218,
   "lon": -4.68218,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.irgc.co.uk/course-hole-details?HoleID=4238034 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; yellow u muzu ma jamku 10 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.irgc.co.uk/course-hole-details?HoleID=4238034 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; yellow u muzu ma jamku 10 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2335, trat Irvine Ravenspark), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.irgc.co.uk",
     "phone": "+44 1294 271293",
     "email": "secretary@irgc.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

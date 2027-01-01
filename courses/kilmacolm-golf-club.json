@@ -50,19 +50,61 @@
       "id": "black",
       "name": "Black",
       "par": 69,
-      "distance": 5451
+      "distance": 5451,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 121,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 134,
+          "par": 72
+        }
+      },
+      "courseRating": 68.8,
+      "slopeRating": 121
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 69,
-      "distance": 5214
+      "distance": 5214,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 119,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "courseRating": 67.6,
+      "slopeRating": 119
     },
     {
       "id": "gold",
       "name": "Gold",
       "par": 72,
-      "distance": 4979
+      "distance": 4979,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 117,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "par": 72
+        }
+      },
+      "courseRating": 66.4,
+      "slopeRating": 117
     }
   ],
   "women": {
@@ -110,8 +152,8 @@
   "lat": 55.88909,
   "lon": -4.60812,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.kilmacolmgolfclub.com/the-course/course-overview/ (overeno 2026-12-31); zlata odpaliste maji na karte vlastni par a stroke index, zapsana jako damska; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.kilmacolmgolfclub.com/the-course/course-overview/ (overeno 2026-12-31); zlata odpaliste maji na karte vlastni par a stroke index, zapsana jako damska; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2354, trat Kilmacolm), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.kilmacolmgolfclub.com",
     "phone": "+44 1505 872139"
@@ -120,12 +162,5 @@
     "architect": "James Braid",
     "notes": "Braid návrh dokončil v roce 1924.",
     "source": "https://www.kilmacolmgolfclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "robots-blocked",
-      "note": "letni tabulka norem je v PDF, ktere web robotum zakazuje"
-    }
   }
 }

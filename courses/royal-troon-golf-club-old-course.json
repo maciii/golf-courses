@@ -51,13 +51,73 @@
       "name": "Standard",
       "par": 71,
       "distance": 6591
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.4,
+      "slopeRating": 140,
+      "par": 71,
+      "distance": 6058,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 140,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 148,
+          "par": 76
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.5,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 5653,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 136,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 143,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.3,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5247,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 138,
+          "par": 73
+        }
+      }
     }
   ],
   "lat": 55.5334,
   "lon": -4.6452,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.royaltroon.co.uk/the-courses/old-course/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; udaje ze stranek jednotlivych jamek, jedina rada delek bez barvy; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.royaltroon.co.uk/the-courses/old-course/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; udaje ze stranek jednotlivych jamek, jedina rada delek bez barvy; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2662, trat Royal Troon Old), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.royaltroon.co.uk"
   },
@@ -66,5 +126,27 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
+  },
+  "women": {
+    "pars": [
+      4,
+      5,
+      4,
+      5,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      3,
+      5,
+      5,
+      3,
+      4
+    ]
   }
 }

@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 62,
-      "distance": 3400
+      "distance": 3400,
+      "ratings": {
+        "men": {
+          "courseRating": 60.8,
+          "slopeRating": 104,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 109,
+          "par": 64
+        }
+      },
+      "courseRating": 60.8,
+      "slopeRating": 104
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 62,
-      "distance": 3327
+      "distance": 3327,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 103,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 62.8,
+          "slopeRating": 108,
+          "par": 64
+        }
+      },
+      "courseRating": 60.6,
+      "slopeRating": 103
     },
     {
       "id": "red",
       "name": "Red",
       "par": 60,
-      "distance": 3088
+      "distance": 3088,
+      "ratings": {
+        "men": {
+          "courseRating": 59.0,
+          "slopeRating": 98,
+          "par": 60
+        },
+        "women": {
+          "courseRating": 60.8,
+          "slopeRating": 103,
+          "par": 64
+        }
+      },
+      "courseRating": 60.8,
+      "slopeRating": 103
     }
   ],
   "women": {
@@ -110,17 +152,11 @@
   "lat": 57.12609,
   "lon": -2.68233,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.lumphanangolfclub.co.uk/course-hole-details?HoleID=551464 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma na karte jiny stroke index, zapsan je z red; yellow u zen ma na karte jiny stroke index, zapsan je z red; red u muzu ma jamku 4 par 3, jamku 13 par 3; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lumphanangolfclub.co.uk/course-hole-details?HoleID=551464 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma na karte jiny stroke index, zapsan je z red; yellow u zen ma na karte jiny stroke index, zapsan je z red; red u muzu ma jamku 4 par 3, jamku 13 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2422, trat Lumphanan), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.lumphanangolfclub.co.uk",
     "phone": "+44 1339 883480",
     "email": "secretary@lumphanangolfclub.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

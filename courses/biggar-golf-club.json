@@ -50,19 +50,46 @@
       "id": "white",
       "name": "White",
       "par": 68,
-      "distance": 5092
+      "distance": 5092,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 116,
+          "par": 68
+        }
+      },
+      "courseRating": 67.3,
+      "slopeRating": 116
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 68,
-      "distance": 4783
+      "distance": 4783,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 112,
+          "par": 68
+        }
+      },
+      "courseRating": 65.7,
+      "slopeRating": 112
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 4306
+      "distance": 4306,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 120,
+          "par": 68
+        }
+      },
+      "courseRating": 68.1,
+      "slopeRating": 120
     }
   ],
   "women": {
@@ -90,18 +117,11 @@
   "lat": 55.61904,
   "lon": -3.51236,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.biggargolfclub.co.uk/course-hole-details?HoleID=1403157 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.biggargolfclub.co.uk/course-hole-details?HoleID=1403157 (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2068, trat Biggar), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.biggargolfclub.co.uk",
     "phone": "+44 1899 220618",
     "email": "info@biggargolfclub.org.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "tabulky norem jsou na serveru, ktery se nepodarilo nacist"
-    }
   }
 }

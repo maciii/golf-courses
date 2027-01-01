@@ -50,19 +50,51 @@
       "id": "white",
       "name": "White",
       "par": 67,
-      "distance": 4973
+      "distance": 4973,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 113,
+          "par": 67
+        }
+      },
+      "courseRating": 66.8,
+      "slopeRating": 113
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 66,
-      "distance": 4747
+      "distance": 4747,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 111,
+          "par": 66
+        }
+      },
+      "courseRating": 65.6,
+      "slopeRating": 111
     },
     {
       "id": "red",
       "name": "Red",
       "par": 67,
-      "distance": 4308
+      "distance": 4308,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 105,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 114,
+          "par": 67
+        }
+      },
+      "courseRating": 67.7,
+      "slopeRating": 114
     }
   ],
   "women": {
@@ -110,17 +142,11 @@
   "lat": 57.66904,
   "lon": -1.92084,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.inverallochygolfclub.com/course; Course Rating ani Slope Rating klub na webu neuvadi (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.inverallochygolfclub.com/course; Course Rating ani Slope Rating klub na webu neuvadi (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2328, trat Inverallochy), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.inverallochygolfclub.com",
     "phone": "+44 1346 582000",
     "email": "secretary.inverallochygolfclub@gmail.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

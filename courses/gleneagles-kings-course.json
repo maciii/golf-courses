@@ -42,12 +42,41 @@
       "id": "green",
       "name": "Green",
       "par": 76,
-      "distance": 5370
+      "distance": 5370,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 129,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 134,
+          "par": 75
+        }
+      },
+      "courseRating": 69.5,
+      "slopeRating": 129
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 68
+      "par": 68,
+      "distance": 5662,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 134,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 139,
+          "par": 75
+        }
+      },
+      "courseRating": 70.8,
+      "slopeRating": 134
     }
   ],
   "women": {
@@ -70,13 +99,33 @@
       3,
       4,
       5
+    ],
+    "strokeIndex": [
+      5,
+      15,
+      9,
+      11,
+      17,
+      1,
+      3,
+      13,
+      7,
+      4,
+      16,
+      10,
+      2,
+      8,
+      14,
+      18,
+      6,
+      12
     ]
   },
   "lat": 56.2792,
   "lon": -3.75619,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://gleneagles.com/golf/the-kings (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; zelena odpaliste maji vlastni par, zapsana jako damska; cervena nejsou zapsana, jamka 1 ma na webu zrejme chybny par 3 na 286 yardu; u zlutych chybi delka, jamka 14 ma na webu zjevny preklep (449 yardu); poloha je stred arealu; white u muzu ma jamku 10 par 4; yellow u muzu ma jamku 6 par 4, jamku 10 par 4, jamku 18 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://gleneagles.com/golf/the-kings (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; zelena odpaliste maji vlastni par, zapsana jako damska; cervena nejsou zapsana, jamka 1 ma na webu zrejme chybny par 3 na 286 yardu; u zlutych chybi delka, jamka 14 ma na webu zjevny preklep (449 yardu); poloha je stred arealu; white u muzu ma jamku 10 par 4; yellow u muzu ma jamku 6 par 4, jamku 10 par 4, jamku 18 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2282, trat Gleneagles King's), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.gleneagles.com/golf",
     "phone": "+44 1764 662231"
@@ -91,5 +140,25 @@
       "checked": "2026-12-31",
       "reason": "not-published"
     }
-  }
+  },
+  "strokeIndex": [
+    7,
+    9,
+    5,
+    1,
+    13,
+    17,
+    3,
+    15,
+    11,
+    4,
+    10,
+    12,
+    8,
+    18,
+    2,
+    16,
+    6,
+    14
+  ]
 }

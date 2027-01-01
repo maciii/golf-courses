@@ -25,27 +25,121 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.3,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6551,
+      "ratings": {
+        "men": {
+          "courseRating": 75.3,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.3,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6131,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.3,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5761,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.2,
+      "slopeRating": 118,
+      "par": 68,
+      "distance": 4993,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 118,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 129,
+          "par": 74
+        }
+      }
+    }
+  ],
   "lat": 56.0646,
   "lon": -4.63574,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 72 neni s cim porovnat; na webu klubu se pary, stroke index a delky jamek nepodarilo najit.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2403, trat Loch Lomond), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.lochlomond.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    9,
+    5,
+    7,
+    11,
+    15,
+    1,
+    3,
+    17,
+    13,
+    2,
+    18,
+    8,
+    4,
+    14,
+    10,
+    12,
+    16,
+    6
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      5,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      5,
+      3,
+      4,
+      5,
+      4,
+      4,
+      5,
+      3,
+      4
+    ]
   }
 }

@@ -50,19 +50,56 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5679
+      "distance": 5679,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 118,
+          "par": 70
+        }
+      },
+      "courseRating": 70.0,
+      "slopeRating": 118
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5442
+      "distance": 5442,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 116,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 128,
+          "par": 74
+        }
+      },
+      "courseRating": 68.9,
+      "slopeRating": 116
     },
     {
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 4822
+      "distance": 4822,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 110,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 120,
+          "par": 71
+        }
+      },
+      "courseRating": 70.3,
+      "slopeRating": 120
     }
   ],
   "women": {
@@ -110,8 +147,8 @@
   "lat": 58.0234,
   "lon": -3.84299,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.broragolfclub.co.uk/golf_course (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; rozdeleni sloupcu cervenych a zlutych na muze a zeny je odvozeno z paru; karta uvadi i slozenou zlutou devitku hranou dvakrat, ta neni zapsana; yellow u zen ma jamku 5 par 5, jamku 10 par 5, jamku 17 par 5; yellow u zen ma na karte jiny stroke index, zapsan je z red; red u muzu ma jamku 8 par 4, jamku 11 par 4; red u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.broragolfclub.co.uk/golf_course (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; rozdeleni sloupcu cervenych a zlutych na muze a zeny je odvozeno z paru; karta uvadi i slozenou zlutou devitku hranou dvakrat, ta neni zapsana; yellow u zen ma jamku 5 par 5, jamku 10 par 5, jamku 17 par 5; yellow u zen ma na karte jiny stroke index, zapsan je z red; red u muzu ma jamku 8 par 4, jamku 11 par 4; red u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2097, trat Brora), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.broragolfclub.co.uk",
     "phone": "+44 1408 621417",
@@ -122,11 +159,5 @@
     "architect": "James Braid",
     "notes": "Plán jamek je z roku 1923.",
     "source": "https://www.broragolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

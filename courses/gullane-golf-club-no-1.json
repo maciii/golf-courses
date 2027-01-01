@@ -50,23 +50,128 @@
       "id": "standard",
       "name": "Standard",
       "par": 71,
-      "distance": 6276
+      "distance": 6276,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 127,
+          "par": 71
+        }
+      },
+      "courseRating": 73.9,
+      "slopeRating": 127
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.6,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 6019,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 139,
+          "par": 76
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5635,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 135,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75.0,
+      "slopeRating": 131,
+      "par": 74,
+      "distance": 5398,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 131,
+          "par": 74
+        }
+      }
     }
   ],
   "lat": 56.0317,
   "lon": -2.84342,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://gullanegolfclub.com/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; udaje ze stranek jednotlivych jamek, jedina rada delek bez barvy; poloha je stred arealu; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://gullanegolfclub.com/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; udaje ze stranek jednotlivych jamek, jedina rada delek bez barvy; poloha je stred arealu; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2303, trat Gullane No.1), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://gullanegolfclub.com",
     "phone": "+44 1620 842255",
     "email": "info@gullanegolfclub.com"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      5,
+      3,
+      5,
+      5,
+      3,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      14,
+      4,
+      8,
+      18,
+      2,
+      16,
+      6,
+      10,
+      12,
+      7,
+      1,
+      11,
+      15,
+      9,
+      3,
+      13,
+      5,
+      17
+    ]
   }
 }

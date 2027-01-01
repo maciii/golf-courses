@@ -25,30 +25,129 @@
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 76.8,
+      "slopeRating": 151,
+      "par": 71,
+      "distance": 6573,
+      "ratings": {
+        "men": {
+          "courseRating": 76.8,
+          "slopeRating": 151,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.8,
+      "slopeRating": 146,
+      "par": 71,
+      "distance": 6171,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 146,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 80.7,
+          "slopeRating": 153,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.1,
+      "slopeRating": 141,
+      "par": 71,
+      "distance": 5827,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 141,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 149,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "courseRating": 71.2,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 5486,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 135,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 143,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.3,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5002,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 56.32778,
   "lon": -2.75419,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 71 neni s cim porovnat; udaje klubu se zatim nepodarilo precist.",
-  "updatedAt": "2027-01-01T01:00:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2606, trat St Andrews Castle), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.standrews.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "udaje klubu se zatim nepodarilo precist"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "udaje klubu se zatim nepodarilo precist"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "udaje klubu se zatim nepodarilo precist"
-    }
-  }
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    7,
+    1,
+    13,
+    5,
+    17,
+    11,
+    12,
+    4,
+    8,
+    18,
+    14,
+    2,
+    16,
+    6,
+    10
+  ]
 }

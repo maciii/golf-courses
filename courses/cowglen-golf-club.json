@@ -50,19 +50,61 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5582
+      "distance": 5582,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 132,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 135,
+          "par": 74
+        }
+      },
+      "courseRating": 70.3,
+      "slopeRating": 132
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 70,
-      "distance": 5365
+      "distance": 5365,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 128,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 132,
+          "par": 73
+        }
+      },
+      "courseRating": 69.3,
+      "slopeRating": 128
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4740
+      "distance": 4740,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 122,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 124,
+          "par": 71
+        }
+      },
+      "courseRating": 71.0,
+      "slopeRating": 124
     }
   ],
   "women": {
@@ -110,8 +152,8 @@
   "lat": 55.81848,
   "lon": -4.31745,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://busoca.blob.core.windows.net/cowglenimages/Images/coursecard.png (overeno 2026-12-31); klub u jamky 3 uvadi stroke index 14, ktery ma i jamka 16; podle lichych cisel prvni devitky je zapsano 15; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://busoca.blob.core.windows.net/cowglenimages/Images/coursecard.png (overeno 2026-12-31); klub u jamky 3 uvadi stroke index 14, ktery ma i jamka 16; podle lichych cisel prvni devitky je zapsano 15; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2154, trat Cowglen), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://www.cowglengolfclub.co.uk",
     "phone": "+44 141 632 7463",
@@ -121,11 +163,5 @@
     "founded": 1906,
     "notes": "Hřiště později přepracoval James Braid.",
     "source": "https://www.cowglengolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

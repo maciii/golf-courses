@@ -30,20 +30,58 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5787
+      "distance": 5787,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "par": 71
+        }
+      },
+      "courseRating": 71.2,
+      "slopeRating": 124
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 71,
-      "distance": 5507
+      "distance": 5507,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 121,
+          "par": 71
+        }
+      },
+      "courseRating": 69.8,
+      "slopeRating": 121
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 4812,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
     }
   ],
   "lat": 55.80172,
   "lon": -3.98057,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://colvilleparkgc.co.uk/the-course.php (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://colvilleparkgc.co.uk/the-course.php (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2146, trat Colville Park), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-01T03:30:00.000Z",
   "contact": {
     "web": "https://colvilleparkgc.co.uk",
     "phone": "+44 1698 230218",
@@ -53,10 +91,46 @@
     "architect": "James Braid",
     "source": "https://colvilleparkgc.co.uk/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
+  "strokeIndex": [
+    11,
+    7,
+    1,
+    15,
+    17,
+    5,
+    3,
+    13,
+    9,
+    8,
+    6,
+    14,
+    12,
+    2,
+    18,
+    4,
+    10,
+    16
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      9,
+      1,
+      15,
+      17,
+      5,
+      13,
+      3,
+      7,
+      12,
+      4,
+      10,
+      2,
+      8,
+      16,
+      6,
+      14,
+      18
+    ]
   }
 }
