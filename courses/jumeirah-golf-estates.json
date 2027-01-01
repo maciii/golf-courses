@@ -1,8 +1,11 @@
 {
   "id": "jumeirah-golf-estates",
-  "name": "Jumeirah Golf Estates",
+  "name": "Jumeirah Golf Estates - Earth Course",
   "club": "Jumeirah Golf Estates",
   "country": "AE",
+  "region": "Dubai",
+  "lat": 25.02033,
+  "lon": 55.19976,
   "holeCount": 18,
   "pars": [
     4,
@@ -24,40 +27,6 @@
     3,
     5
   ],
-  "tees": [
-    {
-      "id": "silver",
-      "name": "Silver",
-      "courseRating": 71.8,
-      "slopeRating": 131,
-      "par": 72,
-      "distance": 5929
-    },
-    {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 77.5,
-      "slopeRating": 140,
-      "par": 72,
-      "distance": 7059
-    },
-    {
-      "id": "orange",
-      "name": "Orange",
-      "courseRating": 71.8,
-      "slopeRating": 128,
-      "par": 72,
-      "distance": 4978
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 74.6,
-      "slopeRating": 134,
-      "par": 72,
-      "distance": 6451
-    }
-  ],
   "strokeIndex": [
     11,
     7,
@@ -78,6 +47,95 @@
     8,
     10
   ],
+  "tees": [
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 72.5,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 5929,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 143
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 78.1,
+      "slopeRating": 154,
+      "par": 72,
+      "distance": 7059,
+      "ratings": {
+        "men": {
+          "courseRating": 78.1,
+          "slopeRating": 154
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 73,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 4978,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 75.1,
+      "slopeRating": 149,
+      "par": 72,
+      "distance": 6451,
+      "ratings": {
+        "men": {
+          "courseRating": 75.1,
+          "slopeRating": 149
+        }
+      }
+    },
+    {
+      "id": "composite",
+      "name": "Composite",
+      "courseRating": 73.8,
+      "slopeRating": 146,
+      "par": 72,
+      "distance": 6186,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 146
+        },
+        "women": {
+          "courseRating": 80.3,
+          "slopeRating": 149
+        }
+      }
+    }
+  ],
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "stroke index a delky puvodni udaje Ceska golfova federace; pary overene a odpaliste Composite: karta trati z turnaje svazu EGF v systemu Golf Genius: https://egf-ajgaxtommyfleetwoodinternationalpath.golfgenius.com (overeno 2027-01-01); normy Emirates Golf Federation: https://egfgolf.ae/courses/jumeirah-golf-estates (overeno 2027-01-01); prirazeni podle delky: Blue = Championship, Green = Tournament, Silver = Signature, Orange = Forward; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "contact": {
+    "web": "https://www.dubaigolf.com/jge/",
+    "phone": "+971 4 586 7777"
+  },
+  "updatedAt": "2027-01-01T00:00:00.000Z"
 }
