@@ -3,6 +3,7 @@
   "name": "Friiberghs Golfklubb",
   "club": "Friiberghs Golfklubb",
   "country": "SE",
+  "region": "Uppsala",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,37 +49,64 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 75.5,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 5359
+      "distance": 5359,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 73.0,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 4934
+      "distance": 4934,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 120,
       "par": 71,
-      "distance": 4481
+      "distance": 4481,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Popis jamek na webu klubu: https://friiberghsgk.se/spela/golfbanan/; delky a stroke indexy jsou z planu jamek Caddee vlozeneho na webu klubu; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://friiberghsgk.se/spela/golfbanan/; delky a stroke indexy jsou z planu jamek Caddee vlozeneho na webu klubu (overeno 2026-12-31); normy: https://friiberghsgk.se/wp-content/uploads/2026/06/FRIIBERGHS_GK_Course_Women.pdf (hodnoceni 2017-09-08, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 59.6997497,
   "lon": 17.4909421,
-  "region": "Uppsala",
   "contact": {
     "web": "https://friiberghsgk.se",
     "phone": "+46 171 46 30 12",
     "email": "bokning@friiberghsgk.se"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
+    "ratingsSex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub zverejnuje jen normu zen."
     }
   }
 }

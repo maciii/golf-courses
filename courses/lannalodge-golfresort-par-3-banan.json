@@ -3,6 +3,7 @@
   "name": "LannaLodge Golfresort – Par 3-banan",
   "club": "LannaLodge Golfresort",
   "country": "SE",
+  "region": "Örebro",
   "holeCount": 9,
   "pars": [
     3,
@@ -30,34 +31,50 @@
     {
       "id": "tee-1",
       "name": "Tee 1",
+      "courseRating": 51.0,
+      "slopeRating": 78,
       "par": 54,
       "distance": 1618,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.0,
+          "slopeRating": 78
+        },
+        "women": {
+          "courseRating": 53.7,
+          "slopeRating": 84
+        }
+      }
     },
     {
       "id": "tee-2",
       "name": "Tee 2",
+      "courseRating": 49.8,
+      "slopeRating": 73,
       "par": 54,
       "distance": 1372,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 49.8,
+          "slopeRating": 73
+        },
+        "women": {
+          "courseRating": 52.6,
+          "slopeRating": 79
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/lannalodge-golfresort; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/lannalodge-golfresort; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli (overeno 2026-12-31); normy: https://www.lannalodge.se/wp-content/uploads/2025/04/Slope-Table-Par-3-banan-M.pdf (hodnoceni 2024-09-02, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 59.2446186,
   "lon": 14.8996479,
-  "region": "Örebro",
   "contact": {
     "web": "https://www.lannalodge.se",
     "phone": "+46 19 16 40 70",
     "email": "info@lannalodge.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub normy pro tuto trať na webu neuvádí"
-    }
   }
 }

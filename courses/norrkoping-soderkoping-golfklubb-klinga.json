@@ -3,6 +3,7 @@
   "name": "Norrköping Söderköping Golfklubb - Klinga",
   "club": "Norrköping Söderköping Golfklubb",
   "country": "SE",
+  "region": "Östergötland",
   "holeCount": 18,
   "pars": [
     5,
@@ -48,49 +49,99 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 71.2,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 5761
+      "distance": 5761,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.4,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5560
+      "distance": 5560,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5079
+      "distance": 5079,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.6,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 4693
+      "distance": 4693,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 66.9,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 3946
+      "distance": 3946,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 113
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Plany jamek na Banguider.se: https://banguider.se/norrkoping-soderkoping-gk/klinga-1; pary, stroke indexy a delky jsou z planu jamek (GreenBird) na Banguider.se; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Plany jamek na Banguider.se: https://banguider.se/norrkoping-soderkoping-gk/klinga-1; pary, stroke indexy a delky jsou z planu jamek (GreenBird) na Banguider.se (overeno 2026-12-31); normy: https://www.nsgk.se/wp-content/uploads/2024/05/NORRKOPING_SODERKOPING_GK_Klinga_Men33.pdf (hodnoceni 2024-05-29, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 58.5549966,
   "lon": 16.0937477,
-  "region": "Östergötland",
   "contact": {
     "web": "https://www.nsgk.se",
     "phone": "+46 11 15 82 40",
     "email": "info@nsgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

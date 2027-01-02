@@ -4,35 +4,43 @@
   "club": "Lerjedalens Golfklubb",
   "country": "SE",
   "region": "Västra Götaland",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "par": 27,
+      "distance": 800
+    }
+  ],
   "lat": 57.794336,
   "lon": 12.119013,
   "source": "manual",
-  "attribution": "Web klubu: https://lerjedalen.se (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Popis klubu (Västgötabanan, 9 jamek, 800 m, par 27, tedy vsechny jamky par 3; klub nabizi i kratsi variantu 100-banan, 605 m): https://lerjedalen.se/spela/korthalsbanan/ (overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://lerjedalen.se",
     "phone": "+46 31 94 30 83",
     "email": "kansli@lerjedalen.se"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

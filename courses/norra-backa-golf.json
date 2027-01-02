@@ -3,6 +3,7 @@
   "name": "Norra Backa Golf",
   "club": "Norra Backa Golf Fjällbacka",
   "country": "SE",
+  "region": "Västra Götaland",
   "holeCount": 9,
   "pars": [
     4,
@@ -30,33 +31,49 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 61.9,
+      "slopeRating": 95,
       "par": 64,
       "distance": 3562,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 61.9,
+          "slopeRating": 95
+        },
+        "women": {
+          "courseRating": 64.1,
+          "slopeRating": 101
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 61.5,
+      "slopeRating": 96,
       "par": 64,
       "distance": 3088,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 60.3,
+          "slopeRating": 91
+        },
+        "women": {
+          "courseRating": 61.5,
+          "slopeRating": 96
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/norra-backa-golf-fjallbacka; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; delky druheho kola se mirne lisi, ulozene je prvni kolo; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/norra-backa-golf-fjallbacka; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; delky druheho kola se mirne lisi, ulozene je prvni kolo; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: http://golfkusten.se/wp-content/uploads/2023/04/NORRA_BACKA_GOLF_FJALLBACKA_Course_Men-1.pdf (hodnoceni 2022-08-19, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 58.6209858,
   "lon": 11.2984085,
-  "region": "Västra Götaland",
   "contact": {
     "web": "http://golfkusten.se",
     "email": "info@golfkusten.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

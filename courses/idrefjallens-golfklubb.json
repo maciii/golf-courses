@@ -3,6 +3,7 @@
   "name": "Idrefjällens Golfklubb",
   "club": "Idrefjällens Golfklubb",
   "country": "SE",
+  "region": "Dalarna",
   "holeCount": 18,
   "pars": [
     3,
@@ -48,32 +49,64 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 139,
       "par": 71,
-      "distance": 5465
+      "distance": 5465,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 133,
       "par": 71,
-      "distance": 4660
+      "distance": 4660,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 67.2,
+      "slopeRating": 116,
+      "par": 71,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/idrefjallens-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/idrefjallens-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); normy: https://www.idregolf.se/wp-content/uploads/2026/10/Slope-Table-Idre-M.pdf (hodnoceni 2026-08-13, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 61.8792793,
   "lon": 12.6948016,
-  "region": "Dalarna",
   "contact": {
     "web": "https://www.idregolf.se",
     "phone": "+46 253 202 75",
     "email": "golf@idrefjall.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP"
-    }
   }
 }

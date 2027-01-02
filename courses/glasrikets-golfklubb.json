@@ -3,6 +3,7 @@
   "name": "Glasrikets Golfklubb",
   "club": "Glasrikets Golfklubb Växjö",
   "country": "SE",
+  "region": "Kronoberg",
   "holeCount": 18,
   "pars": [
     5,
@@ -48,50 +49,99 @@
     {
       "id": "tee-60",
       "name": "Tee 60",
+      "courseRating": 72.4,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 6014
+      "distance": 6014,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "tee-56",
       "name": "Tee 56",
+      "courseRating": 70.2,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5607
+      "distance": 5607,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "tee-52",
       "name": "Tee 52",
+      "courseRating": 68.2,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5205
+      "distance": 5205,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "tee-49",
       "name": "Tee 49",
+      "courseRating": 66.6,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 4883
+      "distance": 4883,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "tee-44",
       "name": "Tee 44",
+      "courseRating": 69.0,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 4383
+      "distance": 4383,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 127
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/glasrikets-golfklubb-vaxjo; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/glasrikets-golfklubb-vaxjo; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: https://www.glasriketsgk.se/wp-content/uploads/2020/03/2020-03-GLASRIKETS_GK_Course_Men_RKa.pdf (hodnoceni 2017-05-11, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 56.8982747,
   "lon": 14.8669623,
-  "region": "Kronoberg",
   "contact": {
     "web": "https://www.glasriketsgk.se",
     "phone": "+46 470 653 20",
     "email": "info@glasriketsgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

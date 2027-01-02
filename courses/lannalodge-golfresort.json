@@ -3,6 +3,7 @@
   "name": "LannaLodge Golfresort",
   "club": "LannaLodge Golfresort",
   "country": "SE",
+  "region": "Örebro",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,34 +49,85 @@
     {
       "id": "tee-58",
       "name": "Tee 58",
+      "courseRating": 71.4,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 5667
+      "distance": 5667,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "tee-54",
       "name": "Tee 54",
+      "courseRating": 69.6,
+      "slopeRating": 124,
       "par": 71,
-      "distance": 5304
+      "distance": 5304,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "tee-50",
       "name": "Tee 50",
+      "courseRating": 67.6,
+      "slopeRating": 119,
       "par": 71,
-      "distance": 4927
+      "distance": 4927,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "tee-47",
       "name": "Tee 47",
+      "courseRating": 66.4,
+      "slopeRating": 117,
       "par": 71,
-      "distance": 4650
+      "distance": 4650,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/lannalodge-golfresort; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/lannalodge-golfresort; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); normy: https://www.lannalodge.se/wp-content/uploads/2020/05/Slopetabell-herrar-2020.pdf (hodnoceni 2016-12-06, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 59.2446186,
   "lon": 14.8996479,
-  "region": "Örebro",
   "contact": {
     "web": "https://www.lannalodge.se",
     "phone": "+46 19 16 40 70",
@@ -84,12 +136,5 @@
   "history": {
     "notes": "Hřiště z roku 1939.",
     "source": "https://www.caddee.se/klubb/lannalodge-golfresort"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP"
-    }
   }
 }
