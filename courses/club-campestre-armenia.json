@@ -4,36 +4,146 @@
   "club": "Club Campestre de Armenia",
   "country": "CO",
   "region": "Quindío",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    9,
+    7,
+    11,
+    15,
+    3,
+    1,
+    5,
+    6,
+    8,
+    10,
+    14,
+    12,
+    4,
+    16,
+    18,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      17,
+      3,
+      5,
+      15,
+      9,
+      13,
+      1,
+      7,
+      4,
+      8,
+      6,
+      10,
+      16,
+      14,
+      18,
+      12,
+      2
+    ]
+  },
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 72.2,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 6017,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blanca",
+      "name": "Blanca",
+      "courseRating": 69.8,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5553,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "rojas",
+      "name": "Rojas",
+      "courseRating": 66.2,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 5016,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "doradas",
+      "name": "Doradas",
+      "courseRating": 62.7,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4288,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 113
+        }
+      }
+    }
+  ],
   "lat": 4.4731,
   "lon": -75.7708,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/cc-armenia/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://clubcampestrearmenia.com/",
+    "phone": "+57 606 7479011"
   }
 }

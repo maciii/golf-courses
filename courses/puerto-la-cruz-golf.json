@@ -4,11 +4,50 @@
   "club": "Puerto La Cruz Golf & Country Club",
   "country": "VE",
   "region": "Anzoátegui",
+  "par": 70,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 69.6,
+      "slopeRating": 117,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 75,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 68,
+      "slopeRating": 117,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 10.1773,
   "lon": -64.6483,
   "source": "manual",
-  "attribution": "Seznam hřišť venezuelského svazu: https://fvg.org; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Seznam hřišť venezuelského svazu: https://fvg.org; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/26; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "history": {
     "founded": 1948,
     "source": "https://fvg.org"
@@ -28,10 +67,6 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },

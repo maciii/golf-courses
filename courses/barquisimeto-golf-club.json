@@ -47,11 +47,84 @@
       4
     ]
   },
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 72.3,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 6075,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 70.3,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5789,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gris",
+      "name": "Gris",
+      "courseRating": 67.7,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5306,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 66.8,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 5062,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 10.004,
   "lon": -69.2091,
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/5; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://barquisimetogolf.club",
     "phone": "+58 251 7200314"
@@ -62,14 +135,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
