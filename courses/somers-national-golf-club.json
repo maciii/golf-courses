@@ -1,0 +1,108 @@
+{
+  "id": "somers-national-golf-club",
+  "name": "Somers National Golf Club",
+  "country": "US",
+  "region": "New York",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5681
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5389,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.5,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4972,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.3,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4374,
+      "ratings": {
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "lat": 41.347569,
+  "lon": -73.703674,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.somersnational.com/templates/yootheme/cache/c6/scorecard-2024-c654df5b.jpeg (pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.somersnational.com/ (ověřeno 2027-01-02); poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "contact": {
+    "web": "https://www.somersnational.com/",
+    "phone": "+1 914 342 3273"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "karta uvádí index 6 dvakrát a 16 chybí"
+    }
+  }
+}
