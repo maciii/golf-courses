@@ -7,25 +7,346 @@
   "lat": 37.16634,
   "lon": 127.42421,
   "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "purple",
+      "name": "Purple"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "pink",
+      "name": "Pink"
+    }
+  ],
+  "loops": [
+    {
+      "id": "griffin",
+      "name": "Griffin",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 38.5,
+          "slopeRating": 154,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 38.5,
+              "slopeRating": 154
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 38.0,
+          "slopeRating": 149,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 38.0,
+              "slopeRating": 149
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 37.0,
+          "slopeRating": 145,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 37.0,
+              "slopeRating": 145
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.9,
+          "slopeRating": 146,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.9,
+              "slopeRating": 146
+            }
+          }
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "courseRating": 34.8,
+          "slopeRating": 140,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 34.8,
+              "slopeRating": 140
+            },
+            "women": {
+              "courseRating": 37.4,
+              "slopeRating": 140
+            }
+          }
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "courseRating": 35.3,
+          "slopeRating": 130,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.3,
+              "slopeRating": 130
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 38.4,
+          "slopeRating": 153,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 38.4,
+              "slopeRating": 153
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 37.9,
+          "slopeRating": 151,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 37.9,
+              "slopeRating": 151
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 37.2,
+          "slopeRating": 147,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 37.2,
+              "slopeRating": 147
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.2,
+          "slopeRating": 143,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.2,
+              "slopeRating": 143
+            }
+          }
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "courseRating": 34.9,
+          "slopeRating": 140,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 34.9,
+              "slopeRating": 140
+            },
+            "women": {
+              "courseRating": 37.6,
+              "slopeRating": 145
+            }
+          }
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "courseRating": 35.8,
+          "slopeRating": 135,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.8,
+              "slopeRating": 135
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyvern",
+      "name": "Wyvern",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 39.0,
+          "slopeRating": 155,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 39.0,
+              "slopeRating": 155
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 38.8,
+          "slopeRating": 155,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 38.8,
+              "slopeRating": 155
+            }
+          }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "courseRating": 37.7,
+          "slopeRating": 155,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 37.7,
+              "slopeRating": 155
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.9,
+          "slopeRating": 150,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.9,
+              "slopeRating": 150
+            }
+          }
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "courseRating": 34.6,
+          "slopeRating": 143,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 34.6,
+              "slopeRating": 143
+            },
+            "women": {
+              "courseRating": 37.3,
+              "slopeRating": 153
+            }
+          }
+        },
+        {
+          "id": "pink",
+          "name": "Pink",
+          "courseRating": 36.3,
+          "slopeRating": 146,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 36.3,
+              "slopeRating": 146
+            }
+          }
+        }
+      ]
+    }
+  ],
   "contact": {
+    "web": "https://www.wellingtoncc.co.kr/",
     "phone": "+82 31-645-1800"
   },
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); devitky: Wyvern, griffin, phoenix; mistni nazev: 웰링턴; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary: web klubu https://www.wellingtoncc.co.kr/golf/one/hole01.do (2027-01-02); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 웰링턴; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "normy kombinaci devitek jsou v databazi KGA, zapisou se s pary"
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "delky jen za 18 jamek"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

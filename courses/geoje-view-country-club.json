@@ -7,17 +7,93 @@
   "lat": 34.87921,
   "lon": 128.58906,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 거제뷰컨트리클럽; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    4,
+    2,
+    3,
+    7,
+    6,
+    8,
+    1,
+    5,
+    8,
+    3,
+    1,
+    6,
+    7,
+    4,
+    9,
+    2
+  ],
+  "tees": [],
+  "loops": [
+    {
+      "id": "sunrise",
+      "name": "Sunrise",
+      "holeCount": 9,
+      "strokeIndex": [
+        9,
+        5,
+        4,
+        2,
+        3,
+        7,
+        6,
+        8,
+        1
+      ],
+      "tees": []
     },
-    "contact": {
-      "checked": "2027-01-01",
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        8,
+        3,
+        1,
+        6,
+        7,
+        4,
+        9,
+        2
+      ],
+      "tees": []
+    }
+  ],
+  "source": "manual",
+  "attribution": "pary a stroke index: web klubu https://www.geojeview.co.kr/course (2027-01-02); existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 거제뷰컨트리클럽; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T18:00:00.000Z",
+  "contact": {
+    "web": "https://www.geojeview.co.kr/"
+  }
 }
