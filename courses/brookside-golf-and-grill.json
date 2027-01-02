@@ -3,40 +3,87 @@
   "name": "Brookside Golf and Grill",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5313
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 4910
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 4339
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 3882
+    }
+  ],
+  "strokeIndex": [
+    3,
+    5,
+    1,
+    15,
+    7,
+    11,
+    17,
+    9,
+    13,
+    18,
+    8,
+    2,
+    14,
+    4,
+    10,
+    6,
+    12,
+    16
+  ],
   "lat": 43.273229,
   "lon": -85.307271,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.brooksidegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293494449, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.brooksidegolf.com/assets/img/Brookside-Golf-Scorecard-1.jpg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.brooksidegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293494449, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.brooksidegolf.com/",
     "phone": "+1 616 984 2381"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

@@ -3,40 +3,192 @@
   "name": "Delbrook Golf Club",
   "country": "US",
   "region": "Wisconsin",
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    7,
+    2,
+    8,
+    1,
+    9,
+    3,
+    5,
+    4,
+    8,
+    5,
+    9,
+    1,
+    7,
+    6,
+    2,
+    3,
+    3,
+    6,
+    8,
+    2,
+    1,
+    4,
+    5,
+    9,
+    7
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2911
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2731
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2605
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 35,
+          "distance": 2338
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 3087
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2904
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2745
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 35,
+          "distance": 2414
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2986
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2866
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2747
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 37,
+          "distance": 2383
+        }
+      ]
+    }
+  ],
   "lat": 42.620138,
   "lon": -88.65531,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.delbrookgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/183802570, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.delbrookgolfclub.com/wp-content/uploads/sites/8076/2021/04/Full-Scorecard-1.jpg, https://www.delbrookgolfclub.com/wp-content/uploads/sites/8076/2021/04/Full-Scorecard-1.jpg?w=1024 (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.delbrookgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/183802570, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.delbrookgolfclub.com/",
     "phone": "+1 262 728 3966"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

@@ -4,35 +4,92 @@
   "country": "US",
   "region": "Kentucky",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.5,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6078
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5561
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5047
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.5,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4617,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    17,
+    9,
+    11,
+    15,
+    13,
+    3,
+    5,
+    14,
+    8,
+    18,
+    12,
+    10,
+    4,
+    16,
+    6,
+    2
+  ],
   "lat": 37.773045,
   "lon": -84.704498,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://peninsulagolfky.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://peninsulagolfky.com/wp-content/uploads/2017/11/scorecards.pdf, https://peninsulagolfky.com/wp-content/uploads/2017/11/scorecards.2-1.png (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://peninsulagolfky.com/ (ověřeno 2027-01-02); poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://peninsulagolfky.com/",
     "phone": "+1 859 548 5055"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

@@ -4,35 +4,110 @@
   "country": "US",
   "region": "Nebraska",
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "palmer",
+      "name": "Palmer",
+      "par": 72,
+      "distance": 6544
+    },
+    {
+      "id": "palmer-blue",
+      "name": "Palmer/Blue",
+      "par": 72,
+      "distance": 6243
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5941
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue/Green",
+      "par": 72,
+      "distance": 5752
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 5421
+    },
+    {
+      "id": "green-white",
+      "name": "Green/White",
+      "par": 72,
+      "distance": 5176
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 4945
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73,
+      "distance": 4605
+    }
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    11,
+    17,
+    1,
+    9,
+    5,
+    15,
+    3,
+    14,
+    4,
+    6,
+    12,
+    18,
+    2,
+    16,
+    8,
+    10
+  ],
   "lat": 42.488642,
   "lon": -96.491356,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.dakotadunescountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3949871, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.dakotadunescountryclub.com/images/pictures/scorecard2.jpg, https://www.dakotadunescountryclub.com/templates/yootheme/cache/66/scorecard2-66ba7847.jpeg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.dakotadunescountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3949871, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.dakotadunescountryclub.com/",
     "phone": "+1 605 232 3000"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

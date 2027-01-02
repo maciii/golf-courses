@@ -3,41 +3,91 @@
   "name": "Hurricane Golf Course",
   "country": "US",
   "region": "Arkansas",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6256
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5678
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.6,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 5152
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.1,
+      "slopeRating": 104,
+      "par": 72,
+      "distance": 4664
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.4,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4244,
+      "ratings": {
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 34.602711,
   "lon": -92.520916,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.hurricanegolfcc.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/19981180, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://www.hurricanegolfcc.com/golf (pary, délky, normy, přečteno 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.hurricanegolfcc.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/19981180, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.hurricanegolfcc.com/",
     "phone": "+1 501 847 2609",
     "email": "proshop@hurricanegolfcc.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

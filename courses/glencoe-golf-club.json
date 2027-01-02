@@ -4,36 +4,176 @@
   "country": "US",
   "region": "Illinois",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6030,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.1,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5752,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.7,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5508,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.3,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5224,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "courseRating": 63.4,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4237,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 59.4,
+      "slopeRating": 102,
+      "par": 72,
+      "distance": 3439,
+      "ratings": {
+        "men": {
+          "courseRating": 59.4,
+          "slopeRating": 102,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 62.3,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    15,
+    17,
+    11,
+    7,
+    3,
+    13,
+    9,
+    6,
+    12,
+    18,
+    2,
+    16,
+    14,
+    4,
+    10,
+    8
+  ],
   "lat": 42.144267,
   "lon": -87.778948,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://glencoegolfclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/14030135, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://glencoegolfclub.com/scorecard-ratings/ (pary, délky, SI, normy, přečteno 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://glencoegolfclub.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/14030135, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://glencoegolfclub.com/",
     "phone": "+1 847 835 0250",
     "email": "info@glencoegolfclub.com"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

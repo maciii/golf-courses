@@ -4,35 +4,125 @@
   "country": "US",
   "region": "New Hampshire",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.8,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6297
+    },
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 72.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6027
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5767
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5542
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5328
+    },
+    {
+      "id": "red-white",
+      "name": "Red/White",
+      "courseRating": 71.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 4853,
+      "ratings": {
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.4,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4485,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    13,
+    9,
+    1,
+    15,
+    5,
+    3,
+    11,
+    14,
+    16,
+    4,
+    8,
+    10,
+    18,
+    12,
+    2,
+    6
+  ],
   "lat": 43.545811,
   "lon": -71.134354,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://lwgcnh.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://lwgcnh.com/wp-content/uploads/2025/02/LWS-ScoreCard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://lwgcnh.com/ (ověřeno 2027-01-02); poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://lwgcnh.com/",
     "phone": "+1 603 569 3055"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

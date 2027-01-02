@@ -3,40 +3,120 @@
   "name": "Back Creek Golf Club",
   "country": "US",
   "region": "Delaware",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 6361
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 5946
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5543
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.4,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4732,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.8,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4398,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    1,
+    5,
+    13,
+    11,
+    7,
+    17,
+    3,
+    8,
+    4,
+    10,
+    2,
+    16,
+    12,
+    14,
+    18,
+    6
+  ],
   "lat": 39.496842,
   "lon": -75.759652,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://backcreekgc.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://backcreekgc.com/wp-content/uploads/2026/12/scorecard-back-opt.webp, https://backcreekgc.com/wp-content/uploads/2026/12/Scorecard-front-opt.webp (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://backcreekgc.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://backcreekgc.com/",
     "phone": "+1 302 378 6499"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

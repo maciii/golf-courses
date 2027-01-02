@@ -3,40 +3,190 @@
   "name": "Long Marsh",
   "country": "US",
   "region": "Florida",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "orange",
+      "name": "Orange"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    }
+  ],
+  "loops": [
+    {
+      "id": "long-meadow",
+      "name": "Long Meadow",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3248
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 3066
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2784
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 36,
+          "distance": 2378
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 1992
+        }
+      ]
+    },
+    {
+      "id": "white-marsh",
+      "name": "White Marsh",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3247
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 3033
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2758
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 36,
+          "distance": 2429
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2070
+        }
+      ]
+    },
+    {
+      "id": "pine-valley",
+      "name": "Pine Valley",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3269
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 3080
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2831
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "par": 36,
+          "distance": 2382
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2059
+        }
+      ]
+    }
+  ],
   "lat": 26.888974,
   "lon": -82.259438,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://rotondagolf.com/long-marsh-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4020054, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rotondagolf.com/wp-content/uploads/sites/219/2026/01/Long-Marsh-Scorecard-New.jpg (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://rotondagolf.com/long-marsh-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4020054, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://rotondagolf.com/long-marsh-course/",
     "phone": "+1 941 698 0918"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

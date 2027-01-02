@@ -3,40 +3,69 @@
   "name": "Black River Golf Course",
   "country": "US",
   "region": "Wisconsin",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 2879
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2665
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2531
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 36,
+      "distance": 2356
+    }
+  ],
+  "strokeIndex": [
+    6,
+    5,
+    1,
+    8,
+    3,
+    4,
+    2,
+    7,
+    9
+  ],
   "lat": 45.11717,
   "lon": -90.317311,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.blackrivergolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/85873882, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/76509b_cb033415afb54c3b9950db11958eea31~mv2.png/v1/fill/w_929,h_348,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/BRGC%20SCorecard2.png, https://static.wixstatic.com/media/76509b_62881bdc36c1427595a720c2366f9fd3~mv2.png/v1/fill/w_927,h_380,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/BRGC%20Scorecard1.png (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.blackrivergolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/85873882, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.blackrivergolf.com/",
     "phone": "+1 715 748 5520"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

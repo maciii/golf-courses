@@ -1,42 +1,106 @@
 {
   "id": "university-club-of-kentucky",
-  "name": "University Club of Kentucky",
+  "name": "University Club of Kentucky - Big Blue Course",
+  "club": "University Club of Kentucky",
   "country": "US",
   "region": "Kentucky",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "tee-five",
+      "name": "Tee Five",
+      "courseRating": 74.6,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6413
+    },
+    {
+      "id": "tee-four",
+      "name": "Tee Four",
+      "courseRating": 72.0,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5948
+    },
+    {
+      "id": "tee-three",
+      "name": "Tee Three",
+      "courseRating": 70.1,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5540
+    },
+    {
+      "id": "tee-two",
+      "name": "Tee Two",
+      "courseRating": 67.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5117
+    },
+    {
+      "id": "tee-one",
+      "name": "Tee One",
+      "courseRating": 68.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4457,
+      "ratings": {
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    11,
+    3,
+    15,
+    9,
+    1,
+    5,
+    17,
+    16,
+    18,
+    8,
+    14,
+    6,
+    2,
+    4,
+    12,
+    10
+  ],
   "lat": 38.116293,
   "lon": -84.608766,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.uclubkentucky.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/258229089, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.uclubkentucky.com/wp-content/uploads/sites/9762/2025/10/wildcat1.pdf, https://www.uclubkentucky.com/wp-content/uploads/sites/9762/2025/10/holebyhole.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.uclubkentucky.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/258229089, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.uclubkentucky.com/",
     "phone": "+1 859 381 8585"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

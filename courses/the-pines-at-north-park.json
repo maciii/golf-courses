@@ -3,40 +3,87 @@
   "name": "The Pines at North Park",
   "country": "US",
   "region": "Louisiana",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 67.1,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 5215
+    },
+    {
+      "id": "gold-black",
+      "name": "Gold/Black",
+      "courseRating": 63.8,
+      "slopeRating": 103,
+      "par": 70,
+      "distance": 4574
+    },
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 70.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4831,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    13,
+    1,
+    15,
+    17,
+    9,
+    5,
+    7,
+    14,
+    12,
+    6,
+    2,
+    18,
+    16,
+    8,
+    10,
+    4
+  ],
   "lat": 30.499159,
   "lon": -90.925623,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.thepinesatnorthpark.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/922779734, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.thepinesatnorthpark.com/wp-content/uploads/sites/7662/2023/01/Scorecard-back.png, https://www.thepinesatnorthpark.com/wp-content/uploads/sites/7662/2023/01/Scorecard-front.png (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.thepinesatnorthpark.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/922779734, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.thepinesatnorthpark.com/",
     "phone": "+1 225 523 4947"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

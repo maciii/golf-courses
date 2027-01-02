@@ -3,35 +3,133 @@
   "name": "The Dalles Country Club",
   "country": "US",
   "region": "Washington",
-  "holeCount": 9,
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue-gold",
+      "name": "Blue/Gold",
+      "courseRating": 69.6,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5581
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 68.0,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5283,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-red-purple",
+      "name": "White/Red/Purple",
+      "courseRating": 65.0,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4702,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-purple",
+      "name": "White/Purple",
+      "courseRating": 68.9,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4502,
+      "ratings": {
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 61.9,
+      "slopeRating": 99,
+      "par": 71,
+      "distance": 3964,
+      "ratings": {
+        "men": {
+          "courseRating": 61.9,
+          "slopeRating": 99,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 106,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    7,
+    15,
+    5,
+    1,
+    17,
+    13,
+    3,
+    6,
+    4,
+    12,
+    16,
+    14,
+    8,
+    18,
+    10,
+    2
+  ],
   "lat": 45.653522,
   "lon": -121.215547,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://thedallescountryclub.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/270761370, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://thedallescountryclub.net/wp-content/uploads/2021/08/Mens-Handicap.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://thedallescountryclub.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/270761370, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://thedallescountryclub.net/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

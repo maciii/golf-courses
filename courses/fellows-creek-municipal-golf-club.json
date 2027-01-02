@@ -3,36 +3,192 @@
   "name": "Fellows Creek Municipal Golf Club",
   "country": "US",
   "region": "Michigan",
-  "holeCount": 9,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    9,
+    8,
+    4,
+    5,
+    7,
+    3,
+    1,
+    6,
+    2,
+    8,
+    3,
+    6,
+    5,
+    7,
+    9,
+    1,
+    4,
+    2,
+    3,
+    8,
+    7,
+    4,
+    2,
+    1,
+    6,
+    9,
+    5
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2964
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2752
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2404
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2318
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2923
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2783
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2462
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2414
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2999
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2697
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2246
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2185
+        }
+      ]
+    }
+  ],
   "lat": 42.288849,
   "lon": -83.435613,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.fellowscreekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6031909, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.fellowscreekgolf.com/wp-content/uploads/sites/9708/2025/09/fellows-creek-scorecard.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.fellowscreekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6031909, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.fellowscreekgolf.com/",
     "phone": "+1 734 728 1300"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

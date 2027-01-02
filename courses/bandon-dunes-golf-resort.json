@@ -1,41 +1,158 @@
 {
   "id": "bandon-dunes-golf-resort",
-  "name": "Bandon Dunes Golf Resort",
+  "name": "Bandon Dunes Golf Resort - Bandon Course",
+  "club": "Bandon Dunes Golf Resort",
   "country": "US",
   "region": "Oregon",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6156,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 143,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71.1,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5688,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.1,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5227,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 65.5,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4609,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "royal-blue",
+      "name": "Royal Blue",
+      "courseRating": 61.6,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 3645,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 105,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.5,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    3,
+    5,
+    1,
+    17,
+    7,
+    11,
+    9,
+    8,
+    2,
+    18,
+    6,
+    16,
+    14,
+    10,
+    12,
+    4
+  ],
   "lat": 43.188082,
   "lon": -124.390162,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://bandondunesgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/node/3668057526, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bandondunesgolf.com/wp-content/uploads/2026/03/Website-Bandon-Scorecard-2026.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://bandondunesgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/node/3668057526, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://bandondunesgolf.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -3,40 +3,124 @@
   "name": "The Lakes Golf Course",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5751
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5320,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.0,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4501,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.7,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4220,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    11,
+    1,
+    5,
+    15,
+    17,
+    9,
+    3,
+    18,
+    14,
+    12,
+    6,
+    10,
+    8,
+    2,
+    16,
+    4
+  ],
   "lat": 44.94556,
   "lon": -84.646918,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.loongolfresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292985069, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.loongolfresort.com/_files/ugd/e7f752_bf8bc34468e64cc79cb6d08c4f56b2b6.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.loongolfresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292985069, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.loongolfresort.com/",
     "phone": "+1 989 732 4454"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

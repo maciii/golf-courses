@@ -1,42 +1,90 @@
 {
   "id": "eagle-creek-golf-club-indianapolis-in",
-  "name": "Eagle Creek Golf Club",
+  "name": "Eagle Creek Golf Club - Pines Course",
+  "club": "Eagle Creek Golf Club",
   "country": "US",
   "region": "Indiana",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6379
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5837
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.4,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4574,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    1,
+    15,
+    5,
+    11,
+    9,
+    17,
+    3,
+    10,
+    2,
+    18,
+    16,
+    8,
+    6,
+    12,
+    14,
+    4
+  ],
   "lat": 39.861962,
   "lon": -86.320249,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://eaglecreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/157028037, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://eaglecreekgolfclub.com/wp-content/uploads/2020/01/Eagle-Creek-Sycamore-Scorecard-back-1.jpg, https://eaglecreekgolfclub.com/wp-content/uploads/2020/01/scorecard1.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://eaglecreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/157028037, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://eaglecreekgolfclub.com/",
     "phone": "+1 317 297 3366"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

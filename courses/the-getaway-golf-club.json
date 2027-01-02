@@ -4,35 +4,62 @@
   "country": "US",
   "region": "Wisconsin",
   "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 35,
+      "distance": 2581
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2466
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2345
+    }
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    8,
+    2,
+    1,
+    3,
+    7,
+    5,
+    9
+  ],
   "lat": 45.35479,
   "lon": -91.636817,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.getawaygolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292637557, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/c3afb0_21e7138118e544a685478d27dfad1a0a~mv2.jpg/v1/fill/w_808,h_306,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/The%20Getaway%20Golf%20Club%20Scorecard%20Inside.jpg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.getawaygolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292637557, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.getawaygolfclub.com/",
     "phone": "+1 715 859 6311"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

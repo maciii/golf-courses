@@ -4,35 +4,62 @@
   "country": "US",
   "region": "Wisconsin",
   "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2787
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2651
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2244
+    }
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    8,
+    4,
+    2,
+    1,
+    3,
+    6,
+    9
+  ],
   "lat": 43.316329,
   "lon": -89.541257,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.lodigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/42607974, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lodigolf.com/uploads/4/7/4/0/47408567/published/lodi-golf-scorecard-yardage-and-par.jpg?1726093503 (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.lodigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/42607974, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.lodigolf.com/",
     "phone": "+1 608 592 3757"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

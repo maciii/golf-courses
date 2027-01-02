@@ -1,42 +1,90 @@
 {
   "id": "meadowbrook-golf-course-lubbock-tx",
-  "name": "Meadowbrook Golf Course",
+  "name": "Meadowbrook Golf Course - Canyon Course",
+  "club": "Meadowbrook Golf Course",
   "country": "US",
   "region": "Texas",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 70.1,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5722
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 69.0,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5496
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 74.3,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4986,
+      "ratings": {
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    13,
+    11,
+    3,
+    5,
+    15,
+    7,
+    9,
+    14,
+    10,
+    16,
+    18,
+    2,
+    6,
+    4,
+    12,
+    8
+  ],
   "lat": 33.599571,
   "lon": -101.830728,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/178103599, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.meadowbrooklubbock.com/images/scorecard-canyon.png, https://www.meadowbrooklubbock.com/docs/scorecard-canyon.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/178103599, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.meadowbrooklubbock.com/",
     "phone": "+1 806 765 6679"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

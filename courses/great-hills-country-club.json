@@ -3,39 +3,145 @@
   "name": "Great Hills Country Club",
   "country": "US",
   "region": "Texas",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.7,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 6069,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 138,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 71.6,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 5913,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 137,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 5581,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 134,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold-white",
+      "name": "Gold/White",
+      "courseRating": 68.1,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5137,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.7,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 4888,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4317,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    14,
+    2,
+    10,
+    16,
+    12,
+    4,
+    8,
+    17,
+    3,
+    15,
+    7,
+    9,
+    1,
+    5,
+    13,
+    11
+  ],
   "lat": 30.393697,
   "lon": -97.767259,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.greathillscc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/31098373, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.greathillscc.org/documents/10184/16728/Scorecard (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.greathillscc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/31098373, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.greathillscc.org/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

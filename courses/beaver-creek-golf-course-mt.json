@@ -3,36 +3,60 @@
   "name": "Beaver Creek Golf Course",
   "country": "US",
   "region": "Montana",
-  "holeCount": 9,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Men's",
+      "par": 72,
+      "distance": 5803
+    },
+    {
+      "id": "womens",
+      "name": "Women's",
+      "par": 72,
+      "distance": 5282
+    }
+  ],
   "lat": 48.553257,
   "lon": -109.767624,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.beavcreekgolf.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://www.beavcreekgolf.com/the-course (pary, délky, přečteno 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.beavcreekgolf.com/ (ověřeno 2027-01-02); poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.beavcreekgolf.com/",
     "phone": "+1 406 265 4201"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

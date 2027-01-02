@@ -4,34 +4,97 @@
   "country": "US",
   "region": "Montana",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black-i",
+      "name": "Black I",
+      "par": 71,
+      "distance": 6105
+    },
+    {
+      "id": "combo-i-ii",
+      "name": "Combo I/II",
+      "par": 71,
+      "distance": 5857
+    },
+    {
+      "id": "silver-ii",
+      "name": "Silver II",
+      "par": 71,
+      "distance": 5537
+    },
+    {
+      "id": "combo-ii-iii",
+      "name": "Combo II/III",
+      "par": 71,
+      "distance": 5314
+    },
+    {
+      "id": "gold-iii",
+      "name": "Gold III",
+      "par": 71,
+      "distance": 4893
+    },
+    {
+      "id": "white-iv",
+      "name": "White IV",
+      "par": 71,
+      "distance": 4476
+    }
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    13,
+    3,
+    17,
+    1,
+    11,
+    15,
+    7,
+    4,
+    16,
+    2,
+    18,
+    6,
+    12,
+    10,
+    8,
+    14
+  ],
   "lat": 48.930377,
   "lon": -115.050273,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.indianspringsmontana.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/475684995, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.indianspringsmontana.com/wp-content/uploads/2025/10/scorecard-10-8.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.indianspringsmontana.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/475684995, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.indianspringsmontana.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

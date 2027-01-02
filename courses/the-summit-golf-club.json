@@ -3,41 +3,108 @@
   "name": "The Summit Golf Club",
   "country": "US",
   "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.5,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6421
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.0,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5917
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5474,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 4723,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    1,
+    9,
+    11,
+    7,
+    5,
+    17,
+    3,
+    18,
+    14,
+    12,
+    10,
+    8,
+    2,
+    16,
+    4,
+    6
+  ],
   "lat": 44.492893,
   "lon": -92.949073,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.summitgolfclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6157551, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://images.squarespace-cdn.com/content/v1/6246dc5b153b0114dfab1fdb/b2cea613-fec7-45ce-a80e-94d2080f8aae/layout+scorecard+8.5x11.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.summitgolfclub.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6157551, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.summitgolfclub.com/",
     "phone": "+1 507 263 4648",
     "email": "info@summitgolfclub.com"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

@@ -4,34 +4,139 @@
   "country": "US",
   "region": "South Carolina",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "teal",
+      "name": "Teal",
+      "courseRating": 73.7,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6305,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "garnet",
+      "name": "Garnet",
+      "courseRating": 70.8,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5847,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 68.0,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5229,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "carolina-blue",
+      "name": "Carolina Blue",
+      "courseRating": 65.1,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4471,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 66.7,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4060,
+      "ratings": {
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    18,
+    10,
+    6,
+    16,
+    2,
+    12,
+    8,
+    11,
+    3,
+    15,
+    9,
+    5,
+    17,
+    13,
+    1,
+    7
+  ],
   "lat": 33.877556,
   "lon": -78.641497,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Carolinas Golf Association https://carolinasgolf.org/courses (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21296706, 2027-01-02",
-  "updatedAt": "2027-01-02T06:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://riverhillshdls.wpenginepowered.com/wp-content/uploads/2025/04/River-Hills-Scorecard-1024x870.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Carolinas Golf Association https://carolinasgolf.org/courses (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21296706, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.riverhillsgolf.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

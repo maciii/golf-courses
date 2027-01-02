@@ -1,42 +1,98 @@
 {
   "id": "pease-golf-course",
-  "name": "Pease Golf Course",
+  "name": "Pease Golf Course - 18-Hole Course",
+  "club": "Pease Golf Course",
   "country": "US",
   "region": "New Hampshire",
+  "holeCount": 18,
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.1,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5751
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.4,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5298
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.0,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4916
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.3,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4537,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 114,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    17,
+    13,
+    5,
+    9,
+    7,
+    11,
+    15,
+    12,
+    16,
+    6,
+    2,
+    14,
+    4,
+    18,
+    10,
+    8
+  ],
   "lat": 43.067357,
   "lon": -70.81948,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.peasegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/320123444, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.peasegolf.com/wp-content/uploads/2021/04/Pease-Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.peasegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/320123444, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.peasegolf.com/",
     "phone": "+1 603 433 1331"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -3,40 +3,236 @@
   "name": "Wildhorse GC @ Robson Ranch",
   "country": "US",
   "region": "Texas",
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    }
+  ],
+  "strokeIndex": [
+    8,
+    3,
+    7,
+    9,
+    5,
+    2,
+    4,
+    6,
+    1,
+    7,
+    8,
+    3,
+    2,
+    9,
+    1,
+    4,
+    5,
+    6,
+    5,
+    7,
+    9,
+    6,
+    3,
+    8,
+    4,
+    2,
+    1
+  ],
+  "loops": [
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3151
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2964
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2786
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2566
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2331
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 34,
+          "distance": 1905
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3121
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2897
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2740
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2496
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2303
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 34,
+          "distance": 1795
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3180
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2993
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2735
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2548
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2139
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 1540
+        }
+      ]
+    }
+  ],
   "lat": 33.140059,
   "lon": -97.242824,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10156067, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.robsonranchgolfclub.com/wp-content/uploads/sites/7815/2020/05/Wildhorse-Scorecard-27H-2.202.jpg?w=1024 (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10156067, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.robsonranchgolfclub.com/",
     "phone": "+1 940 246 1012"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

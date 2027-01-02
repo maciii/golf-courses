@@ -3,40 +3,136 @@
   "name": "Buffalo Hill Golf Course",
   "country": "US",
   "region": "Montana",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "flathead",
+      "name": "Flathead",
+      "courseRating": 71.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6040,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "stillwater",
+      "name": "Stillwater",
+      "courseRating": 69.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5668,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "whitewater",
+      "name": "Whitewater",
+      "courseRating": 67.1,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5204,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "whitefish",
+      "name": "Whitefish",
+      "courseRating": 65.3,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4727,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    15,
+    13,
+    7,
+    5,
+    11,
+    17,
+    9,
+    8,
+    6,
+    18,
+    2,
+    14,
+    10,
+    16,
+    4,
+    12
+  ],
   "lat": 48.216198,
   "lon": -114.315674,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://golfbuffalohill.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316256979, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfbuffalohill.com/wp-content/uploads/sites/44/2025/01/Champ-18-Updated-Scorecard.pdf, https://golfbuffalohill.com/wp-content/uploads/sites/44/2025/02/Screenshot-2025-02-14-9.11.37-AM.png (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://golfbuffalohill.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316256979, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://golfbuffalohill.com/",
     "phone": "+1 406 756 4530"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }
