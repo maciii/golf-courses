@@ -5,10 +5,148 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "loops": [
+    {
+      "id": "sud",
+      "name": "Sud",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2906
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2763
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2548
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2521
+        }
+      ]
+    },
+    {
+      "id": "este",
+      "name": "Este",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36
+        }
+      ]
+    },
+    {
+      "id": "oeste",
+      "name": "Oeste",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3240
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3084
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2696
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2696
+        }
+      ]
+    }
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
   "lat": -38.6940491,
   "lon": -62.2564377,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; kontakt a historie web klubu: https://www.palihuegolfclub.com.ar/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; karty devítek Sud, Este a Oeste na webu klubu: https://www.palihuegolfclub.com.ar/canchas/campos-de-juego/sud/; pary jamek 8 a 9 devítky Este jsou podle popisu klubu, karty těchto jamek na webu uvádějí jinak (čísla devítky Sud); délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T06:30:00.000Z",
   "contact": {
     "phone": "+54 291 487 6418",
@@ -20,22 +158,19 @@
     "source": "https://www.palihuegolfclub.com.ar/"
   },
   "gaps": {
-    "pars": {
+    "strokeIndex": {
       "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "Karta devítky Este má u jamek 8 a 9 chybně čísla jiné devítky."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "note": "Stroke indexy na webu klubu se v devítce Oeste opakují a v devítce Este chybí u dvou jamek."
     },
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "U devítky Este chybí délky jamek 8 a 9."
     }
   }
 }
