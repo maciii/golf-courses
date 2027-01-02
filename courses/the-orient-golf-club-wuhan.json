@@ -27,37 +27,112 @@
     3,
     5
   ],
+  "strokeIndex": [
+    13,
+    7,
+    3,
+    1,
+    17,
+    15,
+    11,
+    9,
+    5,
+    2,
+    16,
+    8,
+    6,
+    4,
+    12,
+    14,
+    10,
+    18
+  ],
   "tees": [
     {
-      "id": "black",
-      "name": "Black",
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.1,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 6280
+      "distance": 6280,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5850
+      "distance": 5850,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.1,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5193,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.6,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4684,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     }
   ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2001. Jako architekta portál uvádí: Ronald Fream.",
   "source": "manual",
-  "attribution": "pary a delky: tabulka hriste z verejneho turnaje na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=36908 (overeno 2027-01-01), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=264 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 湖北武汉东方国际高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/343 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=264 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 湖北武汉东方国际高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T18:34:37.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

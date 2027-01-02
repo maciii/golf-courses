@@ -7,20 +7,132 @@
   "lat": 37.7602,
   "lon": 120.83244,
   "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    6,
+    16,
+    17,
+    10,
+    2,
+    14,
+    18,
+    5,
+    9,
+    12,
+    3,
+    7,
+    11,
+    8,
+    4,
+    1,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 6057,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5592,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 5039,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.2,
+      "slopeRating": 107,
+      "par": 71,
+      "distance": 4408,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 107,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 116,
+          "par": 71
+        }
+      }
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2006. Jako architekta portál uvádí: Bernhard Langer.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=314 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 山东中粮君顶酒庄高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/324 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=314 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 山东中粮君顶酒庄高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

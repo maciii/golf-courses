@@ -7,20 +7,191 @@
   "lat": 30.87547,
   "lon": 121.20196,
   "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    9,
+    8,
+    3,
+    2,
+    5,
+    7,
+    1,
+    6,
+    5,
+    1,
+    6,
+    7,
+    2,
+    9,
+    4,
+    3,
+    8,
+    4,
+    5,
+    9,
+    6,
+    2,
+    8,
+    1,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3306
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3081
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2828
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2531
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3338
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3130
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2880
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2558
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3026
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2864
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2669
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2377
+        }
+      ]
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2006. Jako architekta portál uvádí: Nelson & Haworth.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=75 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 上海新天鸿名人高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/381 (A场+B场; A场+C场; B场+C场; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=75 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 上海新天鸿名人高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "normy plati pro dvojice devitek, format je neumi; A场+B场: muzi Gold 74.9/140, Blue 72.7/135, White 70.6/128, Red 67.5/121; zeny Blue 78.6/142, White 75.6/135, Red 71.8/128; A场+C场: muzi Gold 72.9/139, Blue 71.0/134, White 69.3/123, Red 66.4/116; zeny Blue 76.9/141, White 74.2/136, Red 70.6/128; B场+C场: muzi Gold 73.3/135, Blue 71.5/131, White 69.4/128, Red 66.3/121; zeny Blue 76.8/141, White 74.1/135, Red 70.5/127"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }
