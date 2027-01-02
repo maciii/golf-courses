@@ -336,9 +336,11 @@ klub podepsanou opravdu osmnáctijamkovou normu, patří k odpališti
 `"holeCount": 18` – aplikace ji pak zkrátí podílem hraných jamek.
 
 **Karta na osmnáct jamek neznamená osmnáctijamkové hřiště.** Devítka se na normu
-hraje dvakrát a šestka třikrát, svaz je proto vede jako 18 jamek. `holeCount`
-a `pars` jsou vždy počet jamek, které na hřišti opravdu jsou; norma, `par` a `distance`
-za celé kolo patří k odpališti s `"holeCount": 18` (vzor `courses/hukvaldy.json`).
+hraje dvakrát, svaz ji proto vede jako 18 jamek. `holeCount` a `pars` jsou u devítky
+počet jamek, které na hřišti opravdu jsou; norma, `par` a `distance` za celé kolo patří
+ke každému odpališti s `"holeCount": 18` (vzor `courses/hukvaldy.json`).
+**Šestky hrané třikrát se zatím nepřevádějí** a zůstávají vedené jako 18 jamek:
+aplikace by je na tři kola nenabídla. Totéž platí pro hřiště, kde má druhé kolo jiné pary.
 Poznávací znamení: pary se po devíti (šesti) jamkách opakují a stroke index jde po
 dvojicích (11/12) nebo trojicích. Kontrola na to upozorní, počet jamek je ale vždy
 potřeba doložit klubem nebo svazem. Má-li hřiště opravdu osmnáct různých jamek,
@@ -349,6 +351,13 @@ zapište doklad a upozornění zmizí:
 ```
 
 Pole je nepovinné a do `course/<id>.json` pro aplikaci se nedostane.
+
+Oprava počtu jamek nemění `id`. Vždy zvyšte (nebo doplňte) `updatedAt` a zapište ji do
+`zmeny-jamek/<KÓD ZEMĚ>.json`, trvalého seznamu opravených hřišť s původním a novým počtem:
+
+```jsonc
+{ "hukvaldy": { "from": 18, "to": 9, "date": "2027-01-02" } }
+```
 
 ### Co vypadá jako chyba a chyba to není
 

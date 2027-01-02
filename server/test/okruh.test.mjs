@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { opakovanyOkruh, zkontrolujOkruh } from '../../scripts/okruh.mjs'
+import { opakovanyOkruh, zkontrolujOkruh, zkontrolujZmenyJamek } from '../../scripts/okruh.mjs'
 
 const devitka = [4, 5, 3, 3, 3, 4, 3, 4, 4]
 const po2 = [9, 1, 11, 3, 17, 13, 5, 15, 7, 10, 2, 12, 4, 18, 14, 6, 16, 8]
@@ -28,4 +28,12 @@ test('ověřená osmnáctka neupozorňuje, neúplné ověření je chyba', () =>
   const dobre = { holeCountVerified: { checked: '2027-01-02', source: 'https://example.com/hriste' } }
   assert.deepEqual(zkontrolujOkruh(hriste(pars, po2, dobre)), { errors: [], warnings: [] })
   assert.equal(zkontrolujOkruh(hriste(pars, po2, { holeCountVerified: {} })).errors.length, 2)
+})
+
+test('seznam oprav musí sedět na katalog', () => {
+  const zmeny = { a: { from: 18, to: 9, date: '2027-01-02' } }
+  assert.deepEqual(zkontrolujZmenyJamek(zmeny, new Map([['a', 9]])), [])
+  assert.deepEqual(zkontrolujZmenyJamek(zmeny, new Map()), [])
+  assert.equal(zkontrolujZmenyJamek(zmeny, new Map([['a', 18]])).length, 1)
+  assert.equal(zkontrolujZmenyJamek({ a: { from: 9, to: 9 } }, new Map([['a', 9]])).length, 2)
 })

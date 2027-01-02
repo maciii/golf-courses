@@ -47,3 +47,15 @@ export function zkontrolujOkruh(course) {
   }
   return { errors, warnings }
 }
+
+/** Seznam opravených počtů jamek jedné země: { id: { from, to, date } }. Vrací chyby. */
+export function zkontrolujZmenyJamek(zmeny, pocetJamek) {
+  const errors = []
+  for (const [id, { from, to, date }] of Object.entries(zmeny)) {
+    if (!Number.isInteger(from) || !Number.isInteger(to) || from === to) errors.push(`${id}: from a to musí být různá celá čísla`)
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? '')) errors.push(`${id}: date není datum RRRR-MM-DD`)
+    // Zrušené hřiště v seznamu zůstává, seznam je trvalý.
+    if (pocetJamek.has(id) && pocetJamek.get(id) !== to) errors.push(`${id}: hřiště má ${pocetJamek.get(id)} jamek, seznam uvádí ${to}`)
+  }
+  return errors
+}
