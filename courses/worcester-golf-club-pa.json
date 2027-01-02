@@ -1,0 +1,76 @@
+{
+  "id": "worcester-golf-club-pa",
+  "name": "Worcester Golf Club",
+  "country": "US",
+  "region": "Pennsylvania",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.6,
+      "slopeRating": 117,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5572
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.4,
+      "slopeRating": 112,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5078
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4259
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.9,
+      "slopeRating": 107,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4080,
+      "ratings": {
+        "women": {
+          "courseRating": 64.9,
+          "slopeRating": 107,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "lat": 40.201809,
+  "lon": -75.373999,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.worcestergolfclub.com/wp-content/uploads/sites/6894/2018/03/course_scorecard.jpg (pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Golf Association of Philadelphia https://gapgolf.org/play/club-directory/worcester-golf-club/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/697038259, 2027-01-02",
+  "updatedAt": "2027-01-02T06:30:00.000Z",
+  "contact": {
+    "web": "https://www.worcestergolfclub.com"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "karta má index pro dvě kola po devíti"
+    }
+  }
+}
