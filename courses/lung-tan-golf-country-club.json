@@ -7,7 +7,33 @@
   "lat": 24.8375,
   "lon": 121.2215,
   "holeCount": 18,
-  "par": 72,
+  "pars": [4, 4, 3, 5, 4, 4, 3, 5, 4, 4, 4, 3, 4, 5, 4, 3, 4, 5],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6473
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6126
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5747
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5116
+    }
+  ],
   "contact": {
     "web": "https://www.lungtangolf.com.tw/",
     "phone": "+886 3 499 5506"
@@ -17,24 +43,17 @@
     "architect": "J. Michael Poellot",
     "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0030361&gid=16"
   },
-  "attribution": "původní název 龍潭高爾夫俱樂部; hřiště a kontakty vede Golf Course Association (高爾夫球場事業協進會) http://www.taiwangca.org.tw/course/data.php?pid=1&id=120; celkový par 72 a délka 7049 yd podle asociace; v OpenStreetMap vedeno jako 明台國際高爾夫球場; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "původní název 龍潭高爾夫俱樂部; hřiště a kontakty vede Golf Course Association (高爾夫球場事業協進會) http://www.taiwangca.org.tw/course/data.php?pid=1&id=120; karta z webu klubu https://www.lungtangolf.com.tw/venue-introduction.html (leták; jamky jen u Gold, u ostatních odpališť celkové délky); délky jsou v kartě v yardech, převedeno na metry; v OpenStreetMap vedeno jako 明台國際高爾夫球場; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "source": "manual",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "updatedAt": "2027-01-02T06:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "robots-blocked",
-      "note": "karta je jen jako obrázek na úložišti, které roboty odmítá"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "robots-blocked",
-      "note": "karta je jen jako obrázek na úložišti, které roboty odmítá"
+      "reason": "not-published"
     },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "robots-blocked",
-      "note": "karta je jen jako obrázek na úložišti, které roboty odmítá"
+      "reason": "not-published"
     }
   }
 }
