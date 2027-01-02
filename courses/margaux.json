@@ -3,17 +3,9 @@
   "name": "Margaux",
   "club": "Golf du Relais de Margaux",
   "country": "FR",
+  "region": "Nouvelle-Aquitaine",
   "holeCount": 18,
   "pars": [
-    5,
-    4,
-    3,
-    4,
-    4,
-    5,
-    3,
-    4,
-    3,
     4,
     5,
     4,
@@ -22,32 +14,78 @@
     4,
     3,
     4,
-    5
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3
   ],
-  "tees": [],
+  "strokeIndex": [
+    10,
+    16,
+    8,
+    18,
+    12,
+    4,
+    6,
+    2,
+    14,
+    7,
+    3,
+    17,
+    5,
+    1,
+    9,
+    15,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 6048
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 71,
+      "distance": 5584
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 5146
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4651
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.relais-margaux.com/en/golf-of-margaux/; pary jamek z OpenStreetMap contributors (ODbL), klub je po jamkach neuvadi, soucet 71 odpovida paru klubu; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T11:29:00.000Z",
+  "attribution": "Web klubu: https://www.relais-margaux.com/en/golf-of-margaux/; pary jamek z OpenStreetMap contributors (ODbL), klub je po jamkach neuvadi, soucet 71 odpovida paru klubu; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; poradi devitek, stroke index a delky z karty plnene hraci GolfingRecord: https://www.golfingrecord.com/golf-scorecard/934ea1b0-289e-4d8f-a83d-3ed27a50c4af (stejne poradi jamek a delky odpalist ma GolfPass: https://www.golfpass.com/travel-advisor/courses/24182-margaux-golf-club/scorecard-and-layout; OpenStreetMap ma devitky v opacnem poradi; overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 45.05452,
   "lon": -0.65907,
-  "region": "Nouvelle-Aquitaine",
   "contact": {
     "web": "https://www.relais-margaux.com/en/golf-of-margaux/",
     "phone": "+33 5 57 88 87 40",
     "email": "golf@relais-margaux.fr"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "GolfingRecord uvadi jen CR bez SR"
     }
   }
 }

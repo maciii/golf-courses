@@ -4,8 +4,6 @@
   "club": "Golf de Rimaison",
   "country": "FR",
   "region": "Bretagne",
-  "lat": 48.01021,
-  "lon": -3.0073,
   "holeCount": 9,
   "pars": [
     4,
@@ -18,26 +16,99 @@
     3,
     5
   ],
+  "strokeIndex": [
+    9,
+    17,
+    1,
+    11,
+    3,
+    13,
+    7,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 33.5,
+      "slopeRating": 128,
+      "par": 35,
+      "distance": 2417,
+      "ratings": {
+        "men": {
+          "courseRating": 33.5,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 35.8,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 33.1,
+      "slopeRating": 122,
+      "par": 35,
+      "distance": 2327,
+      "ratings": {
+        "men": {
+          "courseRating": 33.1,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 35.3,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 32.4,
+      "slopeRating": 119,
+      "par": 35,
+      "distance": 2188,
+      "ratings": {
+        "men": {
+          "courseRating": 32.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 34.4,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 31.8,
+      "slopeRating": 117,
+      "par": 35,
+      "distance": 2075,
+      "ratings": {
+        "men": {
+          "courseRating": 31.8,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 34,
+          "slopeRating": 112
+        }
+      }
+    }
+  ],
+  "lat": 48.01021,
+  "lon": -3.0073,
   "source": "manual",
-  "attribution": "Web klubu: https://golfderimaison.com/; 9 jamek, par 35, 2417 m: Recensement des équipements sportifs, Ministère des Sports (Licence Ouverte 2.0), https://equipements.sports.gouv.fr (ověřeno 2027-01-01) (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 9. 6. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Web klubu: https://golfderimaison.com/; 9 jamek, par 35, 2417 m: Recensement des équipements sportifs, Ministère des Sports (Licence Ouverte 2.0), https://equipements.sports.gouv.fr (ověřeno 2027-01-01) (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 9. 6. 2011, přečteno 2. 1. 2027); stroke index, delky a normy za 9 jamek z GolfPass: https://www.golfpass.com/travel-advisor/courses/24245-rimaison-golf-club/scorecard-and-layout, pary, stroke index i delky stejne jako GolfingRecord: https://www.golfingrecord.com/golf-scorecard/713d8a5f-d4a5-435f-a109-2704458fb227 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://golfderimaison.com",
     "phone": "+33 2 97 27 74 03",
     "email": "contact@golfderimaison.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

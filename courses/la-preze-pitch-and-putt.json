@@ -4,8 +4,6 @@
   "club": "Golf International de la Prèze",
   "country": "FR",
   "region": "Nouvelle-Aquitaine",
-  "lat": 45.71149,
-  "lon": 0.58481,
   "holeCount": 18,
   "holeCountVerified": {
     "checked": "2027-01-02",
@@ -31,9 +29,31 @@
     3,
     3
   ],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "courseRating": 51,
+      "slopeRating": 95,
+      "par": 54,
+      "distance": 1200,
+      "ratings": {
+        "men": {
+          "courseRating": 51,
+          "slopeRating": 95
+        },
+        "women": {
+          "courseRating": 52.1,
+          "slopeRating": 98
+        }
+      }
+    }
+  ],
+  "lat": 45.71149,
+  "lon": 0.58481,
   "source": "manual",
-  "attribution": "Web klubu: https://www.golfdelapreze.com (18 jamek, 1 200 m, ověřeno 2027-01-01); Web obce Rouzède, 18 jamek a pitch and putt s 18 jamkami: https://www.rouzede.com/annuaire/golf-de-la-preze/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 20. 8. 2013, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Web klubu: https://www.golfdelapreze.com (18 jamek, 1 200 m, ověřeno 2027-01-01); Web obce Rouzède, 18 jamek a pitch and putt s 18 jamkami: https://www.rouzede.com/annuaire/golf-de-la-preze/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 20. 8. 2013, přečteno 2. 1. 2027); normy z GolfPass: https://www.golfpass.com/travel-advisor/courses/43460-preze-golf-club-pitch-putt-course/scorecard-and-layout (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.golfdelapreze.com",
     "phone": "+33 5 45 23 24 74",
@@ -43,15 +63,6 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "klub uvádí jen celkovou délku bez odpaliště"
     }
   }
 }

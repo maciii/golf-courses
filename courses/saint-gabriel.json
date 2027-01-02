@@ -3,6 +3,7 @@
   "name": "Saint-Gabriel – 9 trous",
   "club": "Golf Saint Gabriel",
   "country": "FR",
+  "region": "Occitanie",
   "holeCount": 9,
   "pars": [
     3,
@@ -15,28 +16,56 @@
     4,
     5
   ],
-  "tees": [],
+  "strokeIndex": [
+    2,
+    3,
+    9,
+    6,
+    4,
+    1,
+    7,
+    5,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2811
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 36,
+      "distance": 2595
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2248
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2174
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://golfsaintgabriel.com/; pary jamek z OpenStreetMap contributors (ODbL), pary neoverene, klub je neuvadi; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T11:29:00.000Z",
+  "attribution": "Web klubu: https://golfsaintgabriel.com/; pary jamek z OpenStreetMap contributors (ODbL), pary neoverene, klub je neuvadi; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; stroke index a delky z GolfPass: https://www.golfpass.com/travel-advisor/courses/24587-saint-gabriel-golf-club/scorecard-and-layout (celkove delky jsou v metrech, i kdyz stranka pise yardy; overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 43.6519,
   "lon": 1.5375,
-  "region": "Occitanie",
   "contact": {
     "web": "https://golfsaintgabriel.com/"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "normy na GolfPass jsou pro muze a zeny skoro stejne a k delkam nesedi, nepouzite"
     }
   }
 }

@@ -3,6 +3,7 @@
   "name": "Digne-les-Bains",
   "club": "Golf de Digne-les-Bains By Adonis",
   "country": "FR",
+  "region": "Provence-Alpes-Côte-d'Azur",
   "holeCount": 18,
   "pars": [
     4,
@@ -24,28 +25,65 @@
     3,
     5
   ],
-  "tees": [],
+  "strokeIndex": [
+    1,
+    5,
+    17,
+    13,
+    9,
+    7,
+    3,
+    11,
+    15,
+    6,
+    10,
+    14,
+    16,
+    12,
+    4,
+    8,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "rep-1",
+      "name": "Repère 1",
+      "par": 72,
+      "distance": 5556
+    },
+    {
+      "id": "rep-2",
+      "name": "Repère 2",
+      "par": 72,
+      "distance": 5210
+    },
+    {
+      "id": "rep-3",
+      "name": "Repère 3",
+      "par": 72,
+      "distance": 4657
+    },
+    {
+      "id": "rep-4",
+      "name": "Repère 4",
+      "par": 72,
+      "distance": 4439
+    }
+  ],
   "source": "manual",
-  "attribution": "Turisticky web kraje: https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/golf-de-digne-les-bains-by-adonis-digne-les-bains-fr-2978820/; pary jamek z OpenStreetMap contributors (ODbL), soucet 72 odpovida paru na turistickem webu; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T11:29:00.000Z",
+  "attribution": "Turisticky web kraje: https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/golf-de-digne-les-bains-by-adonis-digne-les-bains-fr-2978820/; pary jamek z OpenStreetMap contributors (ODbL), soucet 72 odpovida paru na turistickem webu; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; stroke index a celkove delky z GolfPass: https://www.golfpass.com/travel-advisor/courses/24444-golf-resort-de-digne-les-bains-18-holes-course/scorecard-and-layout (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 44.04967,
   "lon": 6.17379,
-  "region": "Provence-Alpes-Côte-d'Azur",
   "contact": {
     "web": "https://www.golf-resort-digne.com/"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "GolfPass uvadi jen SR (muzi 132, 128, 122, 120; zeny 139, 134, 127, 125), CR ne"
     }
   }
 }
