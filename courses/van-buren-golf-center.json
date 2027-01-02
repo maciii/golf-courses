@@ -10,19 +10,56 @@
     4,
     4,
     3,
-    3,
+    4,
     4,
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 32,
+      "distance": 1922
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 32,
+      "distance": 1860
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 32,
+      "distance": 1773
+    }
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    9,
+    5,
+    3,
+    13,
+    11,
+    7,
+    15
+  ],
   "lat": 33.955031,
   "lon": -117.456836,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3568991, 2027-01-01, klubem neověřeno; web klubu https://www.vanburengolf.net/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.vanburengolf.net/wp-content/uploads/sites/9167/2023/08/scorecard_detail.jpg (pary, délky, SI, ověřeno okem 2027-01-02; délky převedeny z yardů); předchozí údaje: Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3568991, 2027-01-01, klubem neověřeno; web klubu https://www.vanburengolf.net/ (2027-01-01)",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://www.vanburengolf.net/",
     "phone": "+1 951 688 2563"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

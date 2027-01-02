@@ -5,7 +5,7 @@
   "region": "Iowa",
   "holeCount": 18,
   "pars": [
-    4,
+    3,
     3,
     4,
     5,
@@ -14,7 +14,7 @@
     5,
     4,
     4,
-    5,
+    4,
     4,
     3,
     5,
@@ -24,14 +24,60 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5530
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5189
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4599
+    }
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    1,
+    7,
+    3,
+    15,
+    9,
+    13,
+    17,
+    4,
+    8,
+    16,
+    18,
+    10,
+    12,
+    6,
+    2,
+    14
+  ],
   "lat": 41.838605,
   "lon": -90.552426,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11532487, 2027-01-01, klubem neověřeno; web klubu https://www.sbccgolf.club/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.sbccgolf.club/files/ScoreCard.jpg (pary, délky, SI, ověřeno okem 2027-01-02; délky převedeny z yardů); předchozí údaje: Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11532487, 2027-01-01, klubem neověřeno; web klubu https://www.sbccgolf.club/ (2027-01-01)",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://www.sbccgolf.club/",
     "phone": "+1 563 659 3187"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }
