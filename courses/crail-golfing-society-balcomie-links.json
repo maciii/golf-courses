@@ -49,8 +49,22 @@
     {
       "id": "middle",
       "name": "Middle",
-      "par": 69,
-      "distance": 4940
+      "par": 67,
+      "distance": 4940,
+      "courseRating": 67.5,
+      "slopeRating": 119,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 119,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
     },
     {
       "id": "forward",
@@ -76,8 +90,8 @@
   "lat": 56.28285,
   "lon": -2.60119,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://crailgolfingsociety.co.uk/golf/balcomie-links/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvy odpalist a stroke index stranka neuvadi, nazvy odpalist jsou podle poradi delek; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2161, trat Crail Balcomie), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://crailgolfingsociety.co.uk/golf/balcomie-links/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvy odpalist a stroke index stranka neuvadi, nazvy odpalist jsou podle poradi delek; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2161, trat Crail Balcomie), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy odpalist Middle: GolfPass, https://www.golfpass.com/travel-advisor/courses/16637-crail-golfing-society-balcomie-links-course (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "contact": {
     "web": "https://crailgolfingsociety.co.uk",
     "phone": "+44 1333 450686",
@@ -88,12 +102,6 @@
     "architect": "Old Tom Morris",
     "notes": "V roce 1900 rozšířeno na 18 jamek.",
     "source": "https://crailgolfingsociety.co.uk/golf/balcomie-links/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   },
   "strokeIndex": [
     15,
