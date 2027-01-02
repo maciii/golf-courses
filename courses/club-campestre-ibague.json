@@ -5,31 +5,154 @@
   "country": "CO",
   "region": "Tolima",
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    5,
+    15,
+    7,
+    1,
+    13,
+    17,
+    3,
+    18,
+    12,
+    4,
+    2,
+    8,
+    10,
+    16,
+    6,
+    14
+  ],
+  "women": {
+    "strokeIndex": [
+      9,
+      15,
+      5,
+      11,
+      1,
+      13,
+      7,
+      17,
+      3,
+      12,
+      18,
+      4,
+      2,
+      16,
+      8,
+      14,
+      10,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 73.5,
+      "slopeRating": 141,
+      "par": 71,
+      "distance": 6148,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 71.2,
+      "slopeRating": 139,
+      "par": 71,
+      "distance": 5720,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "courseRating": 68.3,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5303,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "rojas",
+      "name": "Rojas",
+      "par": 71,
+      "distance": 5028,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "5168",
+      "name": "5168",
+      "courseRating": 65.5,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4726,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 129
+        }
+      }
+    }
+  ],
   "lat": 4.3997,
   "lon": -75.1625,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/cc-ibague/ (stroke index se mezi odpališti mírně liší, zapsané je nejčastější pořadí); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.clubcampestreibague.com/",
+    "phone": "+57 608 2770141",
+    "email": "gerencia@ccibague.com"
   }
 }

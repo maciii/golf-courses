@@ -4,35 +4,100 @@
   "club": "Tennis Golf Club Cúcuta",
   "country": "CO",
   "region": "Norte de Santander",
+  "holeCount": 9,
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    4,
+    5,
+    3,
+    1,
+    7,
+    2,
+    9
+  ],
+  "tees": [
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 67.8,
+      "slopeRating": 137,
+      "par": 70,
+      "distance": 5417,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 67.8,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5221,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "rojas",
+      "name": "Rojas",
+      "par": 70,
+      "distance": 4720,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "4528",
+      "name": "4528",
+      "courseRating": 62.8,
+      "slopeRating": 109,
+      "par": 70,
+      "distance": 4140,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
   "lat": 7.8721,
   "lon": -72.4965,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/tennis-golf-club/ (stroke index se mezi odpališti mírně liší, zapsané je nejčastější pořadí; karta svazu je na dvě kola, stroke index přepočtený na pořadí 1 až 9); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "https://www.tennisgolfclub.com.co"
-  },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+    "web": "https://www.tennisgolfclub.com.co",
+    "phone": "+57 607 5756606"
   }
 }

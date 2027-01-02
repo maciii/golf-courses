@@ -47,36 +47,103 @@
   ],
   "tees": [
     {
+      "id": "payande",
+      "name": "Payandé",
+      "courseRating": 74.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6500,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 80.9,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
       "id": "saman",
       "name": "Samán",
+      "courseRating": 71.4,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 6060
+      "distance": 6060,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 141
+        }
+      }
     },
     {
-      "id": "tee-56",
-      "name": "Tee 56",
+      "id": "ceiba",
+      "name": "Ceiba",
+      "courseRating": 68.7,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 5619
+      "distance": 5619,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 131
+        }
+      }
     },
     {
-      "id": "tee-49",
-      "name": "Tee 49",
+      "id": "ceiba-ocobo",
+      "name": "Ceiba/Ocobo",
+      "courseRating": 67.2,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4858
+      "distance": 5250,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "ocobo",
+      "name": "Ocobo",
+      "courseRating": 65.5,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4858,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 107
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 120
+        }
+      }
     }
   ],
   "lat": 5.0782,
   "lon": -74.454,
   "source": "manual",
-  "attribution": "Karta kolumbijského svazu (turnajový systém): https://fcg.co.plus.golf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/payande/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "email": "reservas@clubpayande.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+    "email": "reservas@clubpayande.com",
+    "web": "https://clubpayande.com/"
   }
 }

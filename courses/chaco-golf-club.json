@@ -45,18 +45,79 @@
     12,
     16
   ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 128,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.9,
+      "slopeRating": 126,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.4,
+      "slopeRating": 124,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 126,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 126
+        }
+      }
+    }
+  ],
   "lat": -27.4675104,
   "lon": -58.9537835,
   "source": "manual",
-  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://fgnea.ar.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://fgnea.ar.plus.golf/; normy klubový systém Golfistics: https://www.chacogolfclub.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 362 442 7674"
+  },
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

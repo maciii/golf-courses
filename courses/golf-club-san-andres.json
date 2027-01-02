@@ -8,19 +8,77 @@
   "par": 72,
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.2,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5918
+      "distance": 5918,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 130,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 128,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 136,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.4,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "par": 73
+        }
+      }
     }
   ],
   "lat": -34.5606183,
   "lon": -58.5346484,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://sites.google.com/view/sagc-es/la-cancha; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://sites.google.com/view/sagc-es/la-cancha; délky převedeny z yardů; normy klubový systém Golfistics: https://tyc.sagc.ar/golf/calculadorahcpjuego.php, stáří normy neuvedeno; klub barvu u délky neuvádí, přiřazena podle CR; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "http://sagc.org.ar/"
+    "web": "http://sagc.org.ar/",
+    "phone": "+54 11 4752 3994"
   },
   "history": {
     "architect": "Mungo Park",
@@ -32,10 +90,6 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -27,26 +27,57 @@
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.8,
+      "slopeRating": 119,
       "par": 70,
-      "distance": 5443
+      "distance": 5443,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.4,
+      "slopeRating": 119,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.3,
+      "slopeRating": 123,
+      "par": 70,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "lat": -41.0517275,
   "lon": -71.5349908,
   "source": "manual",
-  "attribution": "Web klubu: https://www.llaollao.com/golf-mapa-hoyos/; u jamky 11 (162 yardů) je na mapě překlep par 4, s parem 3 sedí celkový par 70; klub uvádí jednu sadu délek; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://www.llaollao.com/golf-mapa-hoyos/; u jamky 11 (162 yardů) je na mapě překlep par 4, s parem 3 sedí celkový par 70; klub uvádí jednu sadu délek; délky převedeny z yardů; normy klubový systém Golfistics: https://www.golfllaollao.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; klub barvu u délky neuvádí, přiřazena podle CR; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "https://www.llaollao.com/golf-bariloche/"
+    "web": "https://www.llaollao.com/golf-bariloche/",
+    "phone": "+54 294 444 5753"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -87,18 +87,45 @@
       6
     ]
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 130,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 128,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
   "lat": -29.193338,
   "lon": -59.6754814,
   "source": "manual",
-  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://fgnea.ar.plus.golf/; karta z roku 2021; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://fgnea.ar.plus.golf/; karta z roku 2021; normy klubový systém Golfistics: https://www.sanjeronimodelreygolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 3482 42 9230"
+  },
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }
