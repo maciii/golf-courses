@@ -117,7 +117,7 @@ function mapa(ctx) {
 <div class="filters" id="panel-filtru" role="dialog" aria-label="${esc(t('filters'))}" hidden>
 <div class="head"><h2>${esc(t('filters'))}</h2><button class="icon" type="button" data-close aria-label="${esc(t('close'))}">${CROSS}</button></div>
 <div class="body">
-<fieldset><legend>${esc(t('holes_count'))}</legend><div class="chips">${[['9', l.count('holes', 9)], ['18', l.count('holes', 18)], ['27', '27+', t('or_more', { n: 27 })]].map(([value, text, label]) => chip('holes', value, `${dot(+value)}${esc(text)}`, label)).join('')}</div></fieldset>
+<fieldset><legend>${esc(t('holes_count'))}</legend><div class="chips">${[['9', l.count('holes', 9)], ['10-17', l.count('holes', 17).replace('17', '10–17')], ['18', l.count('holes', 18)], ['27', '27+', t('or_more', { n: 27 })]].map(([value, text, label]) => chip('holes', value, `${dot(parseInt(value))}${esc(text)}`, label)).join('')}</div></fieldset>
 <div class="row half"><label><b>${esc(t('country'))}</b><select id="zeme"><option value="">${esc(t('all_countries'))}</option></select></label>
 <label><b>${esc(t('region'))}</b><select id="region" disabled><option value="">${esc(t('all_regions'))}</option></select></label></div>
 ${ctx.config.ucet ? `<fieldset><legend>${esc(t('rated_h'))}</legend><div class="chips">${[4, 4.5].map((n) => chip('stars', n, esc(t('better', { n: l.number(n, 1) })))).join('')}</div></fieldset>\n` : ''}<fieldset><legend>${esc(t('cards'))}</legend><div class="chips">${ctx.cards.map((card) => chip('card', card.id, `${esc(l.cardName(card))} <small>${Object.keys(card.courses).length}</small>`)).join('')}</div><p class="note"><a href="${href('cards/')}">${esc(t('c_all'))}</a></p></fieldset>

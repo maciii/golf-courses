@@ -32,11 +32,11 @@ const fact = (course) => el('span', { className: 'fact' }, dot(course.h), [cours
 const mark = (course) => (course.s ? el('span', { className: 'fact' }, star(), decimal(course.s)) : null)
 const deal = (course) => (course.d ? el('span', { className: 'tag' }, course.d.map((id) => cards[id]).join(', ')) : null)
 
-const HOLES = { 9: (n) => n <= 9, 18: (n) => n > 9 && n <= 18, 27: (n) => n > 18 }
+const HOLES = { 9: (n) => n <= 9, '10-17': (n) => n > 9 && n < 18, 18: (n) => n === 18, 27: (n) => n > 18 }
 const label = {
   country: () => country(state.country),
   region: () => state.region,
-  holes: () => (state.holes === '27' ? t('or_more', { n: 27 }) : count('holes', +state.holes)),
+  holes: () => (state.holes === '27' ? t('or_more', { n: 27 }) : state.holes === '10-17' ? count('holes', 17).replace('17', '10–17') : count('holes', +state.holes)),
   card: () => cards[state.card],
   stars: () => t('better', { n: decimal(+state.stars) }),
   age: () => t(state.age === 'ok' ? 'age_ok' : 'age_none'),
