@@ -4,6 +4,7 @@
   "club": "Rhyl Golf Club",
   "country": "GB",
   "holeCount": 18,
+  "physicalHoles": 9,
   "pars": [
     4,
     4,
@@ -49,19 +50,61 @@
       "id": "gold",
       "name": "Gold",
       "par": 71,
-      "distance": 5557
+      "distance": 5557,
+      "courseRating": 69.9,
+      "slopeRating": 120,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 135,
+          "par": 75
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
       "par": 70,
-      "distance": 5316
+      "distance": 5316,
+      "courseRating": 68.6,
+      "slopeRating": 116,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 116,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
     },
     {
       "id": "bronze",
       "name": "Bronze",
       "par": 72,
-      "distance": 4911
+      "distance": 4911,
+      "courseRating": 71.8,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 112,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
     }
   ],
   "women": {
@@ -107,8 +150,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://rhylgolfclub.co.uk/wp-content/uploads/rhyl-golf-club-scorecard.webp; devet jamek hranych dvakrat z ruznych odpalist; normy karta neuvadi (v poli Course je jen par); stribrne maji jamku 18 par 4; pary a stroke index zen jsou ze sloupce bronzovych odpalist (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rhylgolfclub.co.uk/wp-content/uploads/rhyl-golf-club-scorecard.webp; devet jamek hranych dvakrat z ruznych odpalist; normy karta neuvadi (v poli Course je jen par); stribrne maji jamku 18 par 4; pary a stroke index zen jsou ze sloupce bronzovych odpalist (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; hriste ma 9 jamek, karta je na 18, pocet jamek: https://www.visitwales.com/activity/rhyl-golf-club-928600 (Visit Wales: 9 jamek, 18 odpalist) (overeno 2027-01-02); normy ze svazu Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101158), delky odpalist souhlasi s kartou klubu, 2027-01-01",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
   "lat": 53.3305,
   "lon": -3.455,
   "region": "Denbighshire",
@@ -120,11 +163,5 @@
     "founded": 1890,
     "architect": "James Braid",
     "source": "https://rhylgolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

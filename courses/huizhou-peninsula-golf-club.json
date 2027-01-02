@@ -27,28 +27,112 @@
     3,
     5
   ],
+  "strokeIndex": [
+    6,
+    17,
+    1,
+    18,
+    13,
+    14,
+    3,
+    5,
+    11,
+    15,
+    12,
+    16,
+    8,
+    9,
+    10,
+    4,
+    7,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.3,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6438,
+      "ratings": {
+        "men": {
+          "courseRating": 75.3,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5668,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5144,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.5,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4670,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2021.",
   "source": "manual",
-  "attribution": "pary: tabulka hriste z verejneho turnaje na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=36780 (overeno 2027-01-01); provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=446 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 广东惠州星河山海半岛高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/369 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=446 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 广东惠州星河山海半岛高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "odpaliste turnaje se od karty klubu mohou lisit, delky proto neprevzaty"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T18:34:37.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

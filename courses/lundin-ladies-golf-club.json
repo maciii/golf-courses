@@ -12,32 +12,86 @@
     4,
     4,
     3,
-    4,
+    3,
     4,
     3
   ],
-  "tees": [],
+  "strokeIndex": [
+    3,
+    11,
+    1,
+    9,
+    5,
+    17,
+    7,
+    13,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 62.4,
+      "slopeRating": 99,
+      "par": 66,
+      "distance": 4150,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 99,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 114,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.2,
+      "slopeRating": 100,
+      "par": 66,
+      "distance": 4360,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 100,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 118,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3
+    ]
+  },
   "lat": 56.21423,
   "lon": -2.95964,
   "source": "manual",
-  "attribution": "Pary a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright (2026-12-31); pary neoverene, soucet 34 neni s cim porovnat; web klubu se nepodarilo nacist.",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
-    "contact": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    }
+  "attribution": "Pary klubu: https://lundinladiesgolfclub.co.uk/course?ComeFromCat=253 (overeno 2027-01-02); stroke index, normy a delky Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2425, trat Lundin Ladies), 2027-01-02; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9); zeny maji z cervenych jamku 7 par 4, z bilych par 3; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
+  "contact": {
+    "web": "https://lundinladiesgolfclub.co.uk",
+    "phone": "+44 1333 320832",
+    "email": "llgolfclub@gmail.com"
   }
 }
