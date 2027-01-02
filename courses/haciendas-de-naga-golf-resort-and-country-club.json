@@ -4,40 +4,83 @@
   "club": "Haciendas de Naga Golf Resort & Country Club",
   "country": "PH",
   "region": "Naga",
+  "holeCount": 18,
+  "physicalHoles": 9,
   "lat": 13.64651,
   "lon": 123.26553,
+  "pars": [4, 3, 4, 5, 4, 3, 5, 4, 4, 4, 3, 4, 5, 4, 3, 5, 4, 4],
+  "strokeIndex": [2, 11, 18, 10, 8, 6, 13, 5, 14, 12, 7, 17, 3, 16, 4, 9, 15, 1],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 138,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 133,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 132,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.4,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 131
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/haciendas-de-naga-golf-resort-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1498101159; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Haciendas De Naga Golf Resort & Country Club / Haciendas de Naga Sports Club); devět jamek: svaz má v obou kolech stejné pary i délky jamek, liší se jen stroke index; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1498101159; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 54 472 0619",
     "email": "haciendasdenaga@enjoyrealty.com"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky ve svazové kartě nesedí s normou (nejspíš yardy zapsané jako metry)"
     }
   }
 }

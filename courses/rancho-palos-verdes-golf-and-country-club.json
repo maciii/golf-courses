@@ -4,53 +4,82 @@
   "club": "Rancho Palos Verdes Golf & Country Club",
   "country": "PH",
   "region": "Davao",
+  "holeCount": 18,
   "lat": 7.17377,
   "lon": 125.58914,
-  "holeCount": 18,
-  "pars": [
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4
+  "pars": [5, 3, 4, 4, 4, 3, 4, 5, 4, 4, 3, 5, 4, 4, 5, 4, 3, 4],
+  "strokeIndex": [6, 10, 18, 4, 8, 16, 14, 12, 2, 9, 15, 13, 1, 7, 5, 11, 17, 3],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.5,
+      "slopeRating": 133,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 125,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.4,
+      "slopeRating": 121,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 121
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/rancho-palos-verdes-gcc/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/32750431; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 3. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Rancho Palos Verdes Golf & Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/32750431; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 82 301 2100",
     "email": "rpvcc@yahoo.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky ve svazové kartě nesedí s normou (nejspíš yardy zapsané jako metry)"
     }
   }
 }

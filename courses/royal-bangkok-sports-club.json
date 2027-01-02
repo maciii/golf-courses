@@ -6,21 +6,6 @@
   "region": "Bangkok",
   "lat": 13.73893,
   "lon": 100.53744,
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "holeCount": 18,
   "pars": [
     3,
@@ -42,7 +27,75 @@
     3,
     4
   ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 64.3,
+      "slopeRating": 114,
+      "par": 66,
+      "distance": 4595,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 63.3,
+      "slopeRating": 112,
+      "par": 66,
+      "distance": 4399,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 112
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 61.5,
+      "slopeRating": 107,
+      "par": 66,
+      "distance": 4025,
+      "ratings": {
+        "men": {
+          "courseRating": 61.5,
+          "slopeRating": 107
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.7,
+      "slopeRating": 108,
+      "par": 66,
+      "distance": 3878,
+      "ratings": {
+        "women": {
+          "courseRating": 64.7,
+          "slopeRating": 108
+        }
+      }
+    }
+  ],
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
   "source": "manual",
   "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/royal-bangkok-sports-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/349671892; turistický průvodce Thai Holiday Guide https://www.thaiholidayguide.com/attraction/royal-bangkok-sports-club/; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 15. 10. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z"
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

@@ -8,29 +8,93 @@
   "lat": 14.1535,
   "lon": 121.15769,
   "pars": [4, 5, 3, 4, 4, 3, 4, 4, 5, 5, 3, 4, 5, 3, 4, 3, 5, 4],
+  "strokeIndex": [17, 11, 9, 1, 5, 13, 15, 7, 3, 8, 16, 6, 18, 4, 2, 12, 10, 14],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.0,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6203,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5783,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 121,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 65.5,
+      "slopeRating": 115,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4527,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "pary jamek OpenStreetMap contributors (ODbL), neověřené u klubu; klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/13509276; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Ayala Greenfield Golf & Leisure Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/13509276; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "email": "gm@ayalagreenfield.com.ph"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky u části odpališť nejsou ve svazové kartě věrohodné"
     }
   }
 }

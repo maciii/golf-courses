@@ -7,19 +7,120 @@
   "lat": 39.48766,
   "lon": 115.86243,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=428 uvadi zimni uzavreni (2027-01-01); mistni nazev: 河北涿州西京都高尔夫俱乐部-CD场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
+  "holeCountVerified": {
+    "checked": "2027-01-02",
+    "source": "https://m.cgahandicap.com/course/353"
+  },
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.4,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6447,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
     },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6154,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 138,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5808,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5320,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "source": "manual",
+  "attribution": "pary, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/353 (C场+D场; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=428 uvadi zimni uzavreni (2027-01-01); mistni nazev: 河北涿州西京都高尔夫俱乐部-CD场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "gaps": {
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta svazu CGA stroke index nema vyplneny"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

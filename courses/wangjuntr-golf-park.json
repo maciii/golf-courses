@@ -1,33 +1,102 @@
 {
   "id": "wangjuntr-golf-park",
-  "name": "Wangjuntr Golf Park",
+  "name": "Wangjuntr Golf Park – Highland",
   "club": "Wangjuntr Golf Park",
   "country": "TH",
   "region": "Rayong",
-  "holeCount": 36,
   "lat": 13.01086,
   "lon": 101.41599,
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
   "contact": {
     "web": "http://www.wangjuntrgolf.com",
     "phone": "+66 2 276 9073",
     "email": "golfwj@gmail.com"
   },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 76.6,
+      "slopeRating": 146,
+      "par": 72,
+      "distance": 6797,
+      "ratings": {
+        "men": {
+          "courseRating": 76.6,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.8,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6232,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.9,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5646,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.2,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5038,
+      "ratings": {
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 134
+        }
+      }
+    }
+  ],
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/wangjuntr-golf-park-highland-left/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/168181608; průvodce LENGOLF https://www.len.golf/golf-courses/pattaya/wangjuntr-golf-park/; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T22:30:00.000Z"
+  "attribution": "pary odvozené z popisu jamek a z počtu jamek každého paru na webu klubu http://www.wangjuntrgolf.com; hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/wangjuntr-golf-park-highland-left/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/168181608; průvodce LENGOLF https://www.len.golf/golf-courses/pattaya/wangjuntr-golf-park/; norma a délky platí pro levé greeny, svaz uvádí zvlášť i pravé; areál má dvě osmnáctky, Highland a Valley; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

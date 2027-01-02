@@ -7,20 +7,132 @@
   "lat": 23.35612,
   "lon": 111.22489,
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    6,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    9,
+    1,
+    17,
+    5,
+    15,
+    3,
+    7,
+    14,
+    16,
+    10,
+    6,
+    2,
+    12,
+    18,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.5,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6188,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5849,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 148,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.9,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5367,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.6,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4940,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2010.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=237 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 广西梧州桂茵高尔夫球场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/304 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=237 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 广西梧州桂茵高尔夫球场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

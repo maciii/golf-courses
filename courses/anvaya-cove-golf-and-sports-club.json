@@ -4,48 +4,90 @@
   "club": "Anvaya Cove Golf & Sports Club",
   "country": "PH",
   "region": "Bataan",
+  "holeCount": 18,
   "lat": 14.7204,
   "lon": 120.2611,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
-    5,
-    5,
-    4,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4
+  "pars": [4, 5, 4, 4, 4, 3, 4, 3, 5, 5, 4, 4, 3, 4, 5, 3, 4, 4],
+  "strokeIndex": [12, 8, 18, 10, 2, 14, 4, 16, 6, 11, 13, 5, 17, 3, 1, 15, 9, 7],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.8,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6417,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5938,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5486,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5217,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.1,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4567,
+      "ratings": {
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 122
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1593190157; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 1. 11. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Anvaya Cove Golf & Sports Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1593190157; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "email": "golf.operations@anvayacove.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

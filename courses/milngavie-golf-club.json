@@ -150,7 +150,21 @@
       "id": "red",
       "name": "Red",
       "par": 68,
-      "distance": 3292
+      "distance": 3292,
+      "ratings": {
+        "men": {
+          "courseRating": 59.8,
+          "slopeRating": 107,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 61.8,
+          "slopeRating": 109,
+          "par": 68
+        }
+      },
+      "courseRating": 59.8,
+      "slopeRating": 107
     }
   ],
   "women": {
@@ -198,18 +212,11 @@
   "lat": 55.95834,
   "lon": -4.3421,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.milngaviegolfclub.co.uk/course-hole-details?HoleID=3191617 (overeno 2026-12-31); par nekterych jamek se podle karty lisi: blue u muzu, green u muzu, green u zen, red u muzu, red u zen, white u muzu, yellow u muzu (celkovy par je u odpaliste); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2446, trat Milngavie), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.milngaviegolfclub.co.uk/course-hole-details?HoleID=3191617 (overeno 2026-12-31); par nekterych jamek se podle karty lisi: blue u muzu, green u muzu, green u zen, red u muzu, red u zen, white u muzu, yellow u muzu (celkovy par je u odpaliste); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2446, trat Milngavie), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; norma Red (muzi 59.8/107, zeny 61.8/109) ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2446, trat Milngavie), 2027-01-02",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
   "contact": {
     "web": "https://www.milngaviegolfclub.co.uk",
     "phone": "+44 141 956 1619",
     "email": "secretary@milngaviegolfclub.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "tabulky norem jsou na serveru, ktery se nepodarilo nacist"
-    }
   }
 }

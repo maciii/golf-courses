@@ -4,35 +4,67 @@
   "club": "West Highlands Golf Club",
   "country": "PH",
   "region": "Butuan",
+  "holeCount": 9,
   "lat": 8.91318,
   "lon": 125.50822,
+  "pars": [4, 4, 4, 4, 5, 4, 3, 3, 3],
+  "strokeIndex": [5, 1, 7, 8, 2, 4, 6, 9, 3],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 61.6,
+      "slopeRating": 118,
+      "par": 68,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 118
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 61.0,
+      "slopeRating": 112,
+      "par": 68,
+      "ratings": {
+        "men": {
+          "courseRating": 61.0,
+          "slopeRating": 112
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 58.3,
+      "slopeRating": 105,
+      "par": 68,
+      "ratings": {
+        "women": {
+          "courseRating": 58.3,
+          "slopeRating": 105
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/west-highlands-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/683035062; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (West Highlands Golf Club); devět jamek: svaz má v obou kolech stejné pary, párové pořadí jamek a téměř shodné délky; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/683035062; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
+    "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky ve svazové kartě nesedí s normou (nejspíš yardy zapsané jako metry)"
     }
   }
 }

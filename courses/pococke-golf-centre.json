@@ -5,31 +5,86 @@
   "country": "IE",
   "region": "Kilkenny",
   "holeCount": 18,
-  "par": 61,
+  "physicalHoles": 12,
+  "physicalHoleOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    6,
+    7,
+    11,
+    12
+  ],
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    16,
+    14,
+    18,
+    9,
+    11,
+    7,
+    3,
+    10,
+    1,
+    2,
+    5,
+    13,
+    17,
+    15,
+    8,
+    4,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "par": 61,
+      "distance": 3126
+    }
+  ],
   "lat": 52.6674,
   "lon": -7.223,
   "source": "manual",
-  "attribution": "Stránka klubu, 18 jamek, z toho 7 par 4 a 11 par 3 (celkem 61): https://pocockegolfcentre.com/; podle https://pocockegolfcentre.com/golf/ má hřiště 12 jamek a hraje se i na 18 (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T14:00:00.000Z",
+  "attribution": "Stránka klubu, 18 jamek, z toho 7 par 4 a 11 par 3 (celkem 61): https://pocockegolfcentre.com/; podle https://pocockegolfcentre.com/golf/ má hřiště 12 jamek a hraje se i na 18 (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary, stroke index a delky: GolfPass (data treti strany, ne z karty klubu, neovereno klubem), https://www.golfpass.com/travel-advisor/courses/40191-pococke-golf-course, pocty paru i soucet 61 souhlasi s klubem; poradi jamek 13 az 18 podle shodnych delek (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "web": "https://pocockegolfcentre.com",
     "phone": "+353567775644"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "klub uvádí počty parů, ne jejich pořadí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -7,20 +7,121 @@
   "lat": 39.48766,
   "lon": 115.86243,
   "holeCount": 18,
+  "holeCountVerified": {
+    "checked": "2027-01-02",
+    "source": "https://m.cgahandicap.com/course/353"
+  },
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6465,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 6016,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5500,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.3,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4846,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2020.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=427 uvadi zimni uzavreni (2027-01-01); mistni nazev: 河北涿州西京都高尔夫俱乐部-AB场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/353 (A场+B场; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=427 uvadi zimni uzavreni (2027-01-01); mistni nazev: 河北涿州西京都高尔夫俱乐部-AB场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta svazu CGA stroke index nema vyplneny"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

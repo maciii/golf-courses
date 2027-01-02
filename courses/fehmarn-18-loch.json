@@ -5,31 +5,128 @@
   "country": "DE",
   "region": "Schleswig-Holstein",
   "holeCount": 18,
-  "par": 72,
   "lat": 54.40587,
   "lon": 11.1668,
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    3,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    1,
+    9,
+    17,
+    11,
+    3,
+    15,
+    5,
+    2,
+    4,
+    12,
+    10,
+    6,
+    18,
+    14,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.5,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5708,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 137,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5042,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 124,
+          "par": 69
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 71.0,
+      "slopeRating": 126,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 119,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 60.7,
+      "slopeRating": 100,
+      "par": 65,
+      "ratings": {
+        "men": {
+          "courseRating": 60.1,
+          "slopeRating": 97,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 60.7,
+          "slopeRating": 100
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.golfpark-fehmarn.de/golfplatz/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://www.golfpark-fehmarn.de/golfplatz/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30; birdiebook a tabulky norem (05/2023) z webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.golfpark-fehmarn.de/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

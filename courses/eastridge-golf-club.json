@@ -4,45 +4,87 @@
   "club": "Eastridge Golf Club",
   "country": "PH",
   "region": "Rizal",
+  "holeCount": 18,
   "lat": 14.52669,
   "lon": 121.18656,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    3,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
-    5
+  "pars": [4, 5, 3, 4, 4, 5, 4, 3, 4, 4, 4, 3, 5, 4, 4, 3, 4, 5],
+  "strokeIndex": [5, 1, 17, 7, 11, 13, 3, 15, 9, 8, 4, 10, 6, 16, 14, 18, 2, 12],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 74.6,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6545,
+      "ratings": {
+        "men": {
+          "courseRating": 74.6,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6109,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 70.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5763,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5363,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4771,
+      "ratings": {
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 121
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/eastridge-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/31712056; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 30. 3. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Eastridge Golf Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/31712056; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
