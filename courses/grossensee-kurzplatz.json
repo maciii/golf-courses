@@ -4,29 +4,74 @@
   "club": "Golf-Club Großensee",
   "country": "DE",
   "region": "Schleswig-Holstein",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
   "lat": 53.6077,
   "lon": 10.32539,
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 25.8,
+      "slopeRating": 74,
+      "par": 27,
+      "ratings": {
+        "men": {
+          "courseRating": 25.8,
+          "slopeRating": 74
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 27.1,
+      "slopeRating": 82,
+      "par": 27,
+      "ratings": {
+        "women": {
+          "courseRating": 27.1,
+          "slopeRating": 82
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 25.8,
+      "slopeRating": 74,
+      "par": 27,
+      "ratings": {
+        "men": {
+          "courseRating": 25.8,
+          "slopeRating": 74
+        },
+        "women": {
+          "courseRating": 27.1,
+          "slopeRating": 82
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.gc-grossensee.de (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://www.gc-grossensee.de (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); počet jamek, pary (par 27 na 9 jamek) a normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.gc-grossensee.de",
     "phone": "+49 41546473"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },

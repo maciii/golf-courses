@@ -8,9 +8,108 @@
   "par": 36,
   "lat": 50.0164,
   "lon": 8.73082,
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 73.2,
+      "slopeRating": 130,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.3,
+      "slopeRating": 132,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 131,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.7,
+      "slopeRating": 124,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 119,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 72.9,
+      "slopeRating": 122,
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 58.6,
+      "slopeRating": 91,
+      "par": 60,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 58.6,
+          "slopeRating": 91
+        },
+        "women": {
+          "courseRating": 59.4,
+          "slopeRating": 90
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.golfclubneuhof.de/golfanlage/platz/skyline-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://www.golfclubneuhof.de/golfanlage/platz/skyline-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.golfclubneuhof.de",
     "phone": "+49 6102327927",
@@ -26,10 +125,6 @@
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "klub uvádí jen normy, kartu s jamkami ne"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     },
     "distance": {
       "checked": "2027-01-01",
