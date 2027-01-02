@@ -4,30 +4,230 @@
   "club": "Cascata Golf Club",
   "country": "TH",
   "region": "Nakhon Nayok",
-  "holeCount": 27,
   "lat": 13.98892,
   "lon": 100.94779,
+  "holeCount": 36,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
   "contact": {
     "web": "http://www.cascata.co.th",
     "phone": "+66 37 612 300",
     "email": "info@cascata.co.th"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
     },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3371
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3175
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2984
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2724
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2474
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3072
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2888
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2752
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2526
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2329
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3390
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3113
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2835
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2554
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2357
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "name": "D",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2921
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2865
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2590
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2342
+        }
+      ]
+    }
+  ],
+  "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
+      "note": "svaz TGA uvádí normy jen pro dvojice devítek A-B, B-C a C-A, ne pro jednotlivé devítky; devítka D normu nemá"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/; poloha z mapového odkazu svazu TGA; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/cascata-golf-club; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T22:30:00.000Z"
+  "attribution": "pary a délky z webu klubu https://cascata.co.th/course/layout/ (36 jamek, devítky A, B, C, D; délky přepočteny z yardů); hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/; poloha z mapového odkazu svazu TGA; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/cascata-golf-club; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }
