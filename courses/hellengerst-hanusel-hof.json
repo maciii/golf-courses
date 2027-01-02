@@ -3,6 +3,7 @@
   "name": "Hanusel Hof Hellengerst",
   "club": "Golfclub Hellengerst",
   "country": "DE",
+  "region": "Bayern",
   "holeCount": 18,
   "pars": [
     5,
@@ -48,31 +49,45 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.5,
+      "slopeRating": 133,
       "par": 71,
-      "distance": 5732
+      "distance": 5732,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.7,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 4918
+      "distance": 4918,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 116,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-allgaeu.de/wp-content/uploads/Score-Cards-scaled.jpg; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-allgaeu.de/wp-content/uploads/Score-Cards-scaled.jpg; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 47.65844,
   "lon": 10.19302,
-  "region": "Bayern",
   "contact": {
     "web": "https://www.golf-allgaeu.de",
     "phone": "+49 8378920014",
     "email": "golf@hanusel-hof.de"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

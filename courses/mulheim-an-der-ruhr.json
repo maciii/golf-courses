@@ -3,6 +3,7 @@
   "name": "Mülheim an der Ruhr",
   "club": "Golfclub Mülheim an der Ruhr",
   "country": "DE",
+  "region": "Nordrhein-Westfalen",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,49 +49,86 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.9,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 6252
+      "distance": 6252,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.9,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 6095
+      "distance": 6095,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5949
+      "distance": 5949,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 74.6,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5501
+      "distance": 5501,
+      "ratings": {
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 73.2,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5281
+      "distance": 5281,
+      "ratings": {
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gcmuelheim.com/platz/18-lochplatz.html; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gcmuelheim.com/platz/18-lochplatz.html; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 51.36913,
   "lon": 6.84391,
-  "region": "Nordrhein-Westfalen",
   "contact": {
     "web": "https://www.gcmuelheim.com",
     "phone": "+49 208483607",
     "email": "info@gcmuelheim.de"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -5,11 +5,66 @@
   "country": "DE",
   "region": "Baden-Württemberg",
   "holeCount": 9,
+  "par": 32,
   "lat": 49.24896,
   "lon": 8.6226,
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 30.6,
+      "slopeRating": 108,
+      "par": 32,
+      "ratings": {
+        "men": {
+          "courseRating": 30.6,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 32.4,
+          "slopeRating": 106
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 31.2,
+      "slopeRating": 102,
+      "par": 32,
+      "ratings": {
+        "men": {
+          "courseRating": 30.1,
+          "slopeRating": 102,
+          "par": 31
+        },
+        "women": {
+          "courseRating": 31.2,
+          "slopeRating": 102
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 29.7,
+      "slopeRating": 93,
+      "par": 32,
+      "ratings": {
+        "men": {
+          "courseRating": 29.7,
+          "slopeRating": 86
+        },
+        "women": {
+          "courseRating": 29.7,
+          "slopeRating": 93
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://gc-slr.de (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://gc-slr.de (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); celkový par a normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://gc-slr.de"
   },
@@ -19,10 +74,6 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },

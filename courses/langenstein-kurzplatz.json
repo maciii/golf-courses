@@ -27,28 +27,34 @@
     3,
     15
   ],
+  "lat": 47.84201,
+  "lon": 8.89552,
   "tees": [
     {
       "id": "tee",
       "name": "Tee",
+      "courseRating": 25.1,
+      "slopeRating": 75,
       "par": 27,
-      "distance": 694
+      "distance": 694,
+      "ratings": {
+        "men": {
+          "courseRating": 25.1,
+          "slopeRating": 75
+        },
+        "women": {
+          "courseRating": 26.7,
+          "slopeRating": 80
+        }
+      }
     }
   ],
-  "lat": 47.84201,
-  "lon": 8.89552,
   "source": "manual",
-  "attribution": "Karta na webu klubu: https://schloss-langenstein.com/oeffentlicher-9-loch-kurzplatz/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta na webu klubu: https://schloss-langenstein.com/oeffentlicher-9-loch-kurzplatz/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); normy z tabulky krátkého hřiště na webu klubu (29. 4. 2025) (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.schloss-langenstein.com",
     "phone": "+49 777450651",
     "email": "info@schloss-langenstein.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

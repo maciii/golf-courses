@@ -3,6 +3,7 @@
   "name": "Zieglers Golfplatz",
   "club": "Zieglers Golfplatz",
   "country": "DE",
+  "region": "Bayern",
   "holeCount": 9,
   "pars": [
     4,
@@ -19,30 +20,41 @@
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 30
+      "courseRating": 29.5,
+      "slopeRating": 99,
+      "par": 30,
+      "ratings": {
+        "men": {
+          "courseRating": 29.5,
+          "slopeRating": 99
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 30
+      "courseRating": 29.4,
+      "slopeRating": 96,
+      "par": 30,
+      "ratings": {
+        "women": {
+          "courseRating": 29.4,
+          "slopeRating": 96
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/240725947 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu má neplatný certifikát; barvy odpalist podle Hole19: https://www.hole19golf.com/courses/zieglers-golfplatz (overeno 2027-01-01), delky a normy odtud neprevzate; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T16:57:08.000Z",
+  "attribution": "Pary jamek: OpenStreetMap (golf=hole, ODbL), https://www.openstreetmap.org/way/240725947 (overeno 2026-12-31); pary neoverene, neni s cim porovnat; stroke index, normy a delky chybi: web klubu má neplatný certifikát; barvy odpalist podle Hole19: https://www.hole19golf.com/courses/zieglers-golfplatz (overeno 2027-01-01), delky a normy odtud neprevzate; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 48.72158,
   "lon": 11.23156,
-  "region": "Bayern",
   "contact": {
     "web": "https://zieglersgolfplatz.de/",
     "phone": "+49 84315387844",
     "email": "info@zieglersgolfplatz.de"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "unreachable"

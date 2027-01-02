@@ -25,9 +25,42 @@
     5,
     3
   ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.7,
+      "slopeRating": 132,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 121,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 131
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/1320 (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 23. 8. 2013, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/1320 (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 23. 8. 2013, přečteno 2. 1. 2027); normy z tabulky provozovatele hřiště (únor 2022) https://serrahn.vandervalk.de (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 53.65421,
   "lon": 12.33961,
   "contact": {
@@ -36,10 +69,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "unreachable"
     }
