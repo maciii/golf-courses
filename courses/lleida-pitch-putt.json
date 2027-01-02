@@ -25,10 +25,37 @@
     3,
     3
   ],
-  "tees": [],
+  "strokeIndex": [
+    15,
+    9,
+    1,
+    7,
+    5,
+    3,
+    13,
+    17,
+    11,
+    18,
+    2,
+    16,
+    4,
+    14,
+    10,
+    6,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 54,
+      "distance": 1597
+    }
+  ],
   "source": "manual",
-  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); pary jamek podle OpenStreetMap, klub ani federace je neuvádějí; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); pary jamek podle OpenStreetMap, klub ani federace je neuvádějí; poloha OpenStreetMap contributors (ODbL) 2027-01-01; stroke index a délky z adresáře GolfPass, ne z karty klubu, klub ani federace je neuvádějí: https://www.golfpass.com/travel-advisor/courses/36499-pitch-putt-lleida/scorecard-and-layout (přečteno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "lat": 41.67045,
   "lon": 0.64357,
   "contact": {
@@ -37,15 +64,7 @@
     "email": "info@pitchandputtlleida.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unreachable"
     }
