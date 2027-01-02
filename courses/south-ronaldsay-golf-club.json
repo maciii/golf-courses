@@ -26,19 +26,136 @@
     4,
     4
   ],
+  "strokeIndex": [
+    5,
+    11,
+    13,
+    1,
+    9,
+    15,
+    7,
+    3,
+    17,
+    10,
+    14,
+    2,
+    12,
+    6,
+    18,
+    4,
+    8,
+    16
+  ],
   "tees": [
     {
       "id": "standard",
       "name": "Standard",
       "par": 65,
       "distance": 4493
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.2,
+      "slopeRating": 114,
+      "par": 67,
+      "distance": 4576,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 114,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 64.0,
+      "slopeRating": 104,
+      "par": 66,
+      "distance": 4426,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 104,
+          "par": 66
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.2,
+      "slopeRating": 112,
+      "par": 66,
+      "distance": 4414,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 112,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
     }
   ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      3,
+      5,
+      4,
+      4
+    ],
+    "strokeIndex": [
+      3,
+      11,
+      9,
+      5,
+      17,
+      13,
+      1,
+      7,
+      15,
+      4,
+      16,
+      12,
+      6,
+      14,
+      18,
+      2,
+      8,
+      10
+    ]
+  },
   "lat": 58.8218,
   "lon": -2.9611,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://southronaldsaygolf.com/course/hole-by-hole-guide/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek s jinymi odpalisti pro druhe kolo; barvu odpalist ani stroke index stranka neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; hriste ma 9 jamek, karta je na 18, pocet jamek: https://southronaldsaygolf.com/ (overeno 2027-01-02)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://southronaldsaygolf.com/course/hole-by-hole-guide/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek s jinymi odpalisti pro druhe kolo; barvu odpalist ani stroke index stranka neuvadi; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; hriste ma 9 jamek, karta je na 18, pocet jamek: https://southronaldsaygolf.com/ (overeno 2027-01-02); stroke index a odpaliste White, Yellow a Red s normami ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2598, trat South Ronaldsay), 2027-01-02; svaz vede jamku 10 jako par 4 (klub par 3) a jamku 12 z bilych jako par 5; zeny maji z bilych jamku 12 par 5",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
   "contact": {
     "web": "https://southronaldsaygolf.com",
     "email": "southronaldsaygolfclub@gmail.com"

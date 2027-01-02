@@ -16,6 +16,17 @@
     3,
     4
   ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    17,
+    7,
+    1,
+    11,
+    13,
+    5
+  ],
   "tees": [
     {
       "id": "white",
@@ -28,9 +39,15 @@
           "courseRating": 63.6,
           "slopeRating": 102,
           "par": 64
+        },
+        "women": {
+          "courseRating": 67.0,
+          "slopeRating": 108,
+          "par": 68
         }
       },
-      "holeCount": 18
+      "holeCount": 18,
+      "distance": 4411
     },
     {
       "id": "yellow",
@@ -43,9 +60,15 @@
           "courseRating": 61.6,
           "slopeRating": 100,
           "par": 62
+        },
+        "women": {
+          "courseRating": 64.4,
+          "slopeRating": 104,
+          "par": 68
         }
       },
-      "holeCount": 18
+      "holeCount": 18,
+      "distance": 3861
     },
     {
       "id": "red",
@@ -54,20 +77,39 @@
       "slopeRating": 103,
       "par": 68,
       "ratings": {
+        "men": {
+          "courseRating": 60.8,
+          "slopeRating": 99,
+          "par": 62
+        },
         "women": {
           "courseRating": 63.6,
           "slopeRating": 103,
           "par": 68
         }
       },
-      "holeCount": 18
+      "holeCount": 18,
+      "distance": 3731
     }
   ],
+  "women": {
+    "pars": [
+      5,
+      3,
+      3,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4
+    ]
+  },
   "lat": 55.90097,
   "lon": -4.97528,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.innellangolfclub.co.uk/the-course/hole-1 (overeno 2026-12-31); normy a par odpalist jsou pro osmnact jamek, tedy dve kola; pary ze stranek jamek, par jamky 9 dopocitan z celkoveho paru 64 v tabulce norem; delky ani stroke index se na webu nepodarilo najit; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.innellangolfclub.co.uk/the-course/hole-1 (overeno 2026-12-31); normy a par odpalist jsou pro osmnact jamek, tedy dve kola; pary ze stranek jamek, par jamky 9 dopocitan z celkoveho paru 64 v tabulce norem; delky ani stroke index se na webu nepodarilo najit; poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index, delky a chybejici normy ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2325, trat Innellan), 2027-01-02; delky prepocteny z yardu",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
   "contact": {
     "web": "https://www.innellangolfclub.co.uk",
     "phone": "+44 1369 830242",
@@ -76,15 +118,5 @@
   "history": {
     "founded": 1891,
     "source": "https://www.innellangolfclub.co.uk/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

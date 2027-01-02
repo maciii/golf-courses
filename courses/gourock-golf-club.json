@@ -110,7 +110,21 @@
       "id": "blue",
       "name": "Blue",
       "par": 58,
-      "distance": 2455
+      "distance": 2455,
+      "ratings": {
+        "men": {
+          "courseRating": 56.2,
+          "slopeRating": 95,
+          "par": 58
+        },
+        "women": {
+          "courseRating": 58.8,
+          "slopeRating": 97,
+          "par": 58
+        }
+      },
+      "courseRating": 56.2,
+      "slopeRating": 95
     }
   ],
   "women": {
@@ -138,8 +152,8 @@
   "lat": 55.94645,
   "lon": -4.84443,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gourockgolfclub.com/course-hole-details?HoleId=558997 (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; zimni odpaliste nejsou zapsana; white: karta zen ma soucet 6408 yardu, zapsana je delka z karty muzu 6417; par nekterych jamek se podle karty lisi: blue u muzu, blue u zen, red u muzu, yellow u muzu (celkovy par je u odpaliste); jiny stroke index podle karty, nezapsany: blue u muzu, blue u zen, red u muzu; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2294, trat Gourock), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gourockgolfclub.com/course-hole-details?HoleId=558997 (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; zimni odpaliste nejsou zapsana; white: karta zen ma soucet 6408 yardu, zapsana je delka z karty muzu 6417; par nekterych jamek se podle karty lisi: blue u muzu, blue u zen, red u muzu, yellow u muzu (celkovy par je u odpaliste); jiny stroke index podle karty, nezapsany: blue u muzu, blue u zen, red u muzu; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2294, trat Gourock), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; norma Blue (muzi 56.2/95, zeny 58.8/97) ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2294, trat Gourock), 2027-01-02",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
   "contact": {
     "web": "https://www.gourockgolfclub.com",
     "phone": "+44 1475 631001",
@@ -148,11 +162,5 @@
   "history": {
     "notes": "V roce 1968 hřiště přestavěl Henry Cotton.",
     "source": "https://www.gourockgolfclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }
