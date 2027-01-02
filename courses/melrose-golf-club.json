@@ -16,12 +16,65 @@
     4,
     4
   ],
+  "strokeIndex": [
+    7,
+    2,
+    9,
+    3,
+    6,
+    4,
+    5,
+    1,
+    8
+  ],
   "tees": [
     {
       "id": "standard",
       "name": "Standard",
-      "par": 35,
-      "distance": 2515
+      "courseRating": 67.7,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5070,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 126,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.7,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 4843,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 121,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.0,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4552,
+      "ratings": {
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 124,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -40,8 +93,8 @@
   "lat": 55.58683,
   "lon": -2.72899,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://melrosegolfclub.co.uk/course/course-description/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvu odpalist ani stroke index stranka neuvadi; jamka 2 ma par 4/5, zapsan je muzum 4 a zenam 5; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://melrosegolfclub.co.uk/course/course-description/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvu odpalist ani stroke index stranka neuvadi; jamka 2 ma par 4/5, zapsan je muzum 4 a zenam 5; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy, delky a stroke index ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2438, trat Melrose), 2027-01-02; Standard jsou podle delky bila odpaliste; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9); stroke index je poradi cisel prvniho kola",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
   "contact": {
     "web": "https://melrosegolfclub.co.uk",
     "phone": "+44 1896 822855"
@@ -49,11 +102,5 @@
   "history": {
     "founded": 1880,
     "source": "https://melrosegolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

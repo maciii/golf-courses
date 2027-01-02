@@ -5,33 +5,66 @@
   "country": "DE",
   "region": "Brandenburg",
   "holeCount": 9,
-  "par": 36,
   "lat": 52.78484,
   "lon": 13.56809,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    15,
+    7,
+    9,
+    1,
+    11,
+    13,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 35.4,
+      "slopeRating": 125,
+      "par": 36,
+      "distance": 2950,
+      "ratings": {
+        "men": {
+          "courseRating": 35.4,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 36.3,
+      "slopeRating": 125,
+      "par": 36,
+      "distance": 2602,
+      "ratings": {
+        "women": {
+          "courseRating": 36.3,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.golfplatz-prenden.de/9-loch-platz.html (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://www.golfplatz-prenden.de/9-loch-platz.html (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); karta a tabulka norem 9 jamek z webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.golfplatz-prenden.de",
     "phone": "+49 333967790",
     "email": "info@golfplatz-prenden.de"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

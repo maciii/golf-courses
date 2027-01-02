@@ -27,28 +27,112 @@
     4,
     4
   ],
+  "strokeIndex": [
+    2,
+    12,
+    10,
+    18,
+    4,
+    16,
+    8,
+    6,
+    14,
+    7,
+    13,
+    17,
+    1,
+    11,
+    9,
+    5,
+    15,
+    3
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.6,
+      "slopeRating": 145,
+      "par": 72,
+      "distance": 6482,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6108,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 140,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 150,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5709,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.4,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5046,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 1999. Jako architekta portál uvádí: C.J. Tan.",
   "source": "manual",
-  "attribution": "pary: tabulka hriste z verejneho turnaje na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=37714 (overeno 2027-01-01); provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=729 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 海南兴隆橡树林高尔夫; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/385 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=729 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 海南兴隆橡树林高尔夫; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "odpaliste turnaje se od karty klubu mohou lisit, delky proto neprevzaty"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T18:34:37.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

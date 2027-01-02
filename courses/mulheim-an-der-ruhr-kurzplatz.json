@@ -7,29 +7,78 @@
   "holeCount": 9,
   "lat": 51.36913,
   "lon": 6.84391,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 51.8,
+      "slopeRating": 72,
+      "par": 54,
+      "distance": 1994,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.8,
+          "slopeRating": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 54.2,
+      "slopeRating": 85,
+      "par": 54,
+      "distance": 1994,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 54.2,
+          "slopeRating": 85
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 51.8,
+      "slopeRating": 74,
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.8,
+          "slopeRating": 74
+        },
+        "women": {
+          "courseRating": 54.2,
+          "slopeRating": 85
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.gcmuelheim.com (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://www.gcmuelheim.com (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); pary a délky z plánků jamek, normy z tabulek klubu na https://www.gcmuelheim.com (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.gcmuelheim.com",
     "phone": "+49 208483607",
     "email": "info@gcmuelheim.de"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

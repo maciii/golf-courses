@@ -48,31 +48,79 @@
     {
       "id": "goat",
       "name": "G.O.A.T.",
+      "courseRating": 71.7,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5903
+      "distance": 5903,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "bull",
       "name": "Bull",
+      "courseRating": 69.8,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5530
+      "distance": 5530,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "vulture",
       "name": "Vulture",
+      "courseRating": 67.5,
+      "slopeRating": 118,
       "par": 71,
-      "distance": 5092
+      "distance": 5092,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "deer",
       "name": "Deer",
+      "courseRating": 70.3,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 4724
+      "distance": 4724,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://altogolfclub.com/wp-content/uploads/2025/07/Score-card-The-Alto-1B-scaled.webp; karta 2025; normy CR/SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://altogolfclub.com/wp-content/uploads/2025/07/Score-card-The-Alto-1B-scaled.webp; karta 2025; normy klub na webu neuvádí, jsou z registru federace RFEG https://rfegolf.es/club/almenara-hotel-golf, rozestavení Pinos+Lagos pod dřívějším jménem areálu Almenara, kde má stejné pary, stroke index i délky (ověřeno 2027-01-02) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "lat": 36.27068,
   "lon": -5.34556,
   "region": "Andalucía",
@@ -84,11 +132,5 @@
   "history": {
     "architect": "Dave Thomas",
     "source": "https://altogolfclub.com/golf/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
