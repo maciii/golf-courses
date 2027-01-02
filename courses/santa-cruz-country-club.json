@@ -5,7 +5,26 @@
   "country": "BR",
   "region": "Rio Grande do Sul",
   "holeCount": 18,
-  "par": 70,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "azul",
@@ -67,8 +86,8 @@
   "lat": -29.7126,
   "lon": -52.402,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://www.sccc.com.br/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://www.sccc.com.br/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 23. 9. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.sccc.com.br/",
     "phone": "+55 51 3711 3362",
@@ -79,11 +98,6 @@
     "source": "https://www.sccc.com.br/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

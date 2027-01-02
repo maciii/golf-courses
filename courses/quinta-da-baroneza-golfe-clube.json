@@ -5,7 +5,26 @@
   "country": "BR",
   "region": "São Paulo",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "preto",
@@ -119,19 +138,14 @@
   "lat": -22.9898,
   "lon": -46.6999,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 26. 6. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.quintadabaroneza.com.br/",
     "phone": "+55 11 2490 2570",
     "email": "secretaria@quintadabaroneza.com.br"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked",
-      "note": "web klubu čtení odmítá"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

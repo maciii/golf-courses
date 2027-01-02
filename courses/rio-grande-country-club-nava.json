@@ -4,13 +4,23 @@
   "club": "Río Grande Country Club",
   "country": "MX",
   "region": "Coahuila",
-  "holeCount": 9,
-  "par": 36,
   "lat": 28.5802268,
   "lon": -100.5227355,
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu: https://riograndecountryclub.com; ověřeno 2027-01-01; poloha z mapy svazu FMG, OpenStreetMap hřiště nemá",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu: https://riograndecountryclub.com; ověřeno 2027-01-01; poloha z mapy svazu FMG, OpenStreetMap hřiště nemá; pary z dat třetí strany, ne z karty klubu (údaje z 9. 5. 2018, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://riograndecountryclub.com",
     "phone": "+52 878 104 0318"
@@ -20,10 +30,6 @@
     "source": "https://riograndecountryclub.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -4,22 +4,27 @@
   "club": "Golf Club Matterhorn",
   "country": "CH",
   "region": "Valais",
-  "holeCount": 9,
-  "par": 36,
   "lat": 46.08438,
   "lon": 7.77724,
+  "holeCount": 9,
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://www.golf-zermatt.com (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://www.golf-zermatt.com (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30; pary z dat třetí strany, ne z karty klubu (údaje z 6. 2. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.golf-zermatt.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "karta leží na serveru s neplatným certifikátem"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unreachable",

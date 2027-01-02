@@ -5,10 +5,29 @@
   "country": "DE",
   "region": "Bayern",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
   "source": "manual",
-  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/8893; web klubu: https://www.golfpark-oberzwieselau.de/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/8893; web klubu: https://www.golfpark-oberzwieselau.de/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 30. 5. 2023, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "lat": 49.01629,
   "lon": 13.27336,
   "contact": {
@@ -17,10 +36,6 @@
     "email": "info@golfpark-oberzwieselau.de"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

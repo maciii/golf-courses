@@ -7,18 +7,32 @@
   "lat": -12.1658,
   "lon": 26.4164,
   "holeCount": 18,
-  "par": 73,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
   "source": "manual",
-  "attribution": "Popis klubu, 18 jamek, par 73: https://www.kansanshigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Popis klubu, 18 jamek, par 73: https://www.kansanshigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 1. 2023, přečteno 2. 1. 2027)",
   "contact": {
     "web": "https://www.kansanshigolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenStreetMap má pary jen u prvních devíti jamek"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published",
@@ -33,5 +47,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

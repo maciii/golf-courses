@@ -5,7 +5,17 @@
   "country": "CL",
   "region": "Región Metropolitana de Santiago",
   "holeCount": 9,
-  "par": 36,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
   "tees": [
     {
       "id": "blue",
@@ -56,17 +66,13 @@
   "lat": -33.7364344,
   "lon": -70.5725008,
   "source": "manual",
-  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-y-Polo-El-Principal/id:5457cecb-585c-4509-95f1-3fdc0a6407ac; délky převedeny z yardů; počet jamek: https://golferos.com/clubes/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-y-Polo-El-Principal/id:5457cecb-585c-4509-95f1-3fdc0a6407ac; délky převedeny z yardů; počet jamek: https://golferos.com/clubes/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 31. 5. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "phone": "+56 2 2854 7282",
     "web": "https://clubelprincipal.cl/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

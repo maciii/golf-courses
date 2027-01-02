@@ -3,22 +3,28 @@
   "name": "Albion Country Club",
   "country": "US",
   "region": "Nebraska",
-  "holeCount": 9,
   "lat": 41.686996,
   "lon": -98.020707,
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://albioncountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296308068, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://albioncountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296308068, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 3. 12. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://albioncountryclub.com/",
     "phone": "+1 402 395 2493"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

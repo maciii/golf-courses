@@ -3,22 +3,28 @@
   "name": "Skyway Golf Course",
   "country": "US",
   "region": "Utah",
-  "holeCount": 9,
   "lat": 41.717717,
   "lon": -112.184376,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://skywaycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/267016362, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://skywaycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/267016362, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 12. 9. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://skywaycountryclub.com/",
     "phone": "+1 435 257 5706"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
