@@ -30,25 +30,61 @@
       "id": "championship",
       "name": "Championship",
       "par": 72,
-      "distance": 6492
+      "distance": 6492,
+      "courseRating": 76.3,
+      "slopeRating": 138,
+      "ratings": {
+        "men": {
+          "courseRating": 76.3,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
     },
     {
       "id": "medal",
       "name": "Medal",
       "par": 72,
-      "distance": 6149
+      "distance": 6149,
+      "courseRating": 74.0,
+      "slopeRating": 138,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
     },
     {
       "id": "middle",
       "name": "Middle",
       "par": 72,
-      "distance": 5825
+      "distance": 5825,
+      "courseRating": 71.7,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
       "par": 72,
-      "distance": 5116
+      "distance": 5116,
+      "courseRating": 73.4,
+      "slopeRating": 131,
+      "ratings": {
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
@@ -69,8 +105,8 @@
   "lat": 55.58509,
   "lon": -4.65621,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://dundonaldlinks.com/golf/course-guide/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2211, trat Dundonald Links), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://dundonaldlinks.com/golf/course-guide/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; stroke index stranka neuvadi; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2211, trat Dundonald Links), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy odpalist Championship, Medal, Middle, Front (stredni a predni tam o 30 a 35 yardu kratsi): GolfPass, https://www.golfpass.com/travel-advisor/courses/17208-dundonald-links (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "contact": {
     "web": "https://www.dundonaldlinks.com"
   },
@@ -78,12 +114,6 @@
     "founded": 1911,
     "architect": "Willie Fernie",
     "source": "https://www.dundonaldlinks.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   },
   "strokeIndex": [
     4,

@@ -30,13 +30,41 @@
       "id": "back",
       "name": "Back",
       "par": 72,
-      "distance": 6051
+      "distance": 6051,
+      "courseRating": 73.1,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.3,
+          "slopeRating": 143,
+          "par": 74
+        }
+      }
     },
     {
       "id": "middle",
       "name": "Middle",
       "par": 72,
-      "distance": 5616
+      "distance": 5616,
+      "courseRating": 70.8,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 137,
+          "par": 74
+        }
+      }
     },
     {
       "id": "forward",
@@ -62,18 +90,12 @@
   "lat": 56.27641,
   "lon": -2.5968,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://crailgolfingsociety.co.uk/golf/craighead-links/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvy odpalist a stroke index stranka neuvadi, nazvy odpalist jsou podle poradi delek; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2161, trat Crail Craighead), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://crailgolfingsociety.co.uk/golf/craighead-links/ (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; barvy odpalist a stroke index stranka neuvadi, nazvy odpalist jsou podle poradi delek; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2161, trat Crail Craighead), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy odpalist Back, Middle (tam o 34 a 43 yardu delsi): GolfPass, https://www.golfpass.com/travel-advisor/courses/16638-crail-golfing-society-craighead-links-course (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "contact": {
     "web": "https://crailgolfingsociety.co.uk",
     "phone": "+44 1333 450686",
     "email": "info@crailgolfingsociety.co.uk"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   },
   "strokeIndex": [
     9,

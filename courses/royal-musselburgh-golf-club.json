@@ -50,7 +50,21 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5719
+      "distance": 5719,
+      "courseRating": 69.9,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 135,
+          "par": 73
+        }
+      }
     },
     {
       "id": "yellow",
@@ -138,8 +152,8 @@
   "lat": 55.95126,
   "lon": -2.99806,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.royalmusselburgh.co.uk/the-course/course-layout/; Course Rating ani Slope Rating klub na webu neuvadi; soucet zlutych jamek je 5880 yardu, karta uvadi 5867, zapsan je soucet jamek; karta ma u jamky 5 z cervenych par 5 pri 309 yardech, soucty karty 37 a 73 odpovidaji paru 4, ten je zapsan (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2560, trat Royal Musselburgh), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.royalmusselburgh.co.uk/the-course/course-layout/; Course Rating ani Slope Rating klub na webu neuvadi; soucet zlutych jamek je 5880 yardu, karta uvadi 5867, zapsan je soucet jamek; karta ma u jamky 5 z cervenych par 5 pri 309 yardech, soucty karty 37 a 73 odpovidaji paru 4, ten je zapsan (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2560, trat Royal Musselburgh), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy odpalist White: GolfPass, https://www.golfpass.com/travel-advisor/courses/16719-royal-musselburgh-golf-club (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "contact": {
     "web": "https://www.royalmusselburgh.co.uk",
     "phone": "+44 1875 819000"
@@ -149,11 +163,5 @@
     "architect": "James Braid",
     "notes": "Současné hřiště je z roku 1926.",
     "source": "https://www.royalmusselburgh.co.uk/the-course/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
