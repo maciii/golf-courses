@@ -71,24 +71,52 @@
       "id": "white",
       "name": "White",
       "par": 71,
-      "distance": 5496
+      "distance": 5496,
+      "courseRating": 70.2,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "green",
       "name": "Green",
       "par": 71,
-      "distance": 5314
+      "distance": 5314,
+      "courseRating": 69.3,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 71,
-      "distance": 4771
+      "distance": 4771,
+      "courseRating": 66.4,
+      "slopeRating": 110,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.stackstowngolfclub.ie/wp-content/uploads/2022/07/Hole-2.pdf; delky prevedeny z yardu; karta z materialu klubu k jamkam (2022) uvadi jen SSS, ne Course Rating; bila ma na 10. jamce dve odpaliste, 154 a 174 yardu, ukladame delsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.stackstowngolfclub.ie/wp-content/uploads/2022/07/Hole-2.pdf; delky prevedeny z yardu; karta z materialu klubu k jamkam (2022) uvadi jen SSS, ne Course Rating; bila ma na 10. jamce dve odpaliste, 154 a 174 yardu, ukladame delsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30214, trat Stackstown-Cottage, shodne pary vsech jamek, delky se lisi do 1 %), 2027-01-02; svaz vede i druhou variantu Gate (par 72)",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "lat": 53.2592915,
   "lon": -6.2658109,
   "region": "Dún Laoghaire–Rathdown",
@@ -96,11 +124,5 @@
     "web": "https://www.stackstowngolfclub.ie",
     "phone": "+35314941993",
     "email": "admin@stackstowngolfclub.ie"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

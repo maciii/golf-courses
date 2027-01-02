@@ -24,17 +24,101 @@
     4,
     5
   ],
+  "strokeIndex": [
+    17,
+    15,
+    7,
+    1,
+    9,
+    11,
+    5,
+    13,
+    3,
+    2,
+    16,
+    4,
+    12,
+    8,
+    10,
+    14,
+    18,
+    6
+  ],
   "tees": [
     {
       "id": "standard",
       "name": "Standard",
       "par": 72,
-      "distance": 6543
+      "distance": 6543,
+      "courseRating": 74.0,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "hog-2",
+      "name": "Hog 2",
+      "par": 72,
+      "distance": 6250,
+      "courseRating": 72.0,
+      "slopeRating": 124,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "hog-3",
+      "name": "Hog 3",
+      "par": 72,
+      "distance": 5989,
+      "courseRating": 71.0,
+      "slopeRating": 122,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "hog-4",
+      "name": "Hog 4",
+      "par": 72,
+      "distance": 5587,
+      "courseRating": 69.0,
+      "slopeRating": 117,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "hog-5",
+      "name": "Hog 5",
+      "par": 72,
+      "distance": 4791,
+      "courseRating": 68.0,
+      "slopeRating": 115,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 115
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.hogsheadgolfclub.com/; delky prevedeny z yardu; web uvadi par a jednu delku na jamku, u jamky 13 rozsah 165 az 230 yardu, proto delky po jamkach nejsou; celkem 7155 yardu podle klubu; stroke index, CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hogsheadgolfclub.com/; delky prevedeny z yardu; web uvadi par a jednu delku na jamku, u jamky 13 rozsah 165 az 230 yardu, proto delky po jamkach nejsou; celkem 7155 yardu podle klubu; stroke index, CR a SR klub neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index, normy a dalsi odpaliste Hog 2 az 5: GolfPass (data treti strany, ne z karty klubu, neovereno klubem), https://www.golfpass.com/courses/25897-hogs-head-golf-club/scorecard-and-layout, pary souhlasi s klubem, Course Rating je tam jen v celych cislech (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "lat": 51.814,
   "lon": -10.164,
   "region": "Kerry",
@@ -44,15 +128,5 @@
   "history": {
     "founded": 2017,
     "source": "https://www.hogsheadgolfclub.com/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }
