@@ -4,8 +4,6 @@
   "club": "Tandil Golf Club",
   "country": "AR",
   "region": "Buenos Aires",
-  "lat": -37.3304423,
-  "lon": -59.1015904,
   "holeCount": 18,
   "pars": [
     5,
@@ -27,11 +25,57 @@
     4,
     4
   ],
+  "strokeIndex": [
+    15,
+    7,
+    1,
+    5,
+    9,
+    3,
+    17,
+    11,
+    13,
+    8,
+    14,
+    2,
+    6,
+    18,
+    10,
+    16,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.2,
+      "par": 70,
+      "distance": 5634
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "par": 70,
+      "distance": 5356
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.7,
+      "par": 70,
+      "distance": 4736
+    }
+  ],
+  "lat": -37.3304423,
+  "lon": -59.1015904,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 28. 4. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; karta na webu klubu: https://www.tandilgolfclub.com/?page=golfcourse; délky převedeny z yardů; Course Rating bez Slope Ratingu (Blue a White muži, Red ženy): https://www.golfmarysierras.com/clubes; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T06:30:00.000Z",
   "contact": {
-    "phone": "+54 249 462 4322"
+    "phone": "+54 249 462 4322",
+    "web": "https://www.tandilgolfclub.com/"
   },
   "history": {
     "founded": 1934,
@@ -39,17 +83,10 @@
     "source": "https://www.golfmarysierras.com/clubes"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Zveřejněný je jen Course Rating, Slope Rating chybí."
     }
   }
 }
