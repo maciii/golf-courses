@@ -4,6 +4,7 @@
   "club": "Golf Club Vittel-Hazeau",
   "country": "FR",
   "holeCount": 18,
+  "physicalHoles": 9,
   "pars": [
     4,
     3,
@@ -48,31 +49,79 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 127,
       "par": 70,
-      "distance": 5594
+      "distance": 5594,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.3,
+      "slopeRating": 120,
       "par": 70,
-      "distance": 5243
+      "distance": 5243,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 65.7,
+      "slopeRating": 115,
       "par": 70,
-      "distance": 4736
+      "distance": 4736,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 64.3,
+      "slopeRating": 112,
       "par": 70,
-      "distance": 4440
+      "distance": 4440,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 118
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-vittel-hazeau.com/module/cms/Photos/images/Golf-Vittel-Hazeau-score.jpg; areal ma 9 jamek, na 6 z nich jsou pro druhe kolo jina odpaliste, karta je na 18 jamek; u cervene karta uvadi celkem 4441 m, soucet jamek je 4440 m; CR a SR karta neuvadi; delka je soucet jamek, karta tiskne Red 4441 m (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-vittel-hazeau.com/module/cms/Photos/images/Golf-Vittel-Hazeau-score.jpg; areal ma 9 jamek, na 6 z nich jsou pro druhe kolo jina odpaliste, karta je na 18 jamek; u cervene karta uvadi celkem 4441 m, soucet jamek je 4440 m; CR a SR karta neuvadi; delka je soucet jamek, karta tiskne Red 4441 m (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-club-de-vittel-hazeau (Bois de Hazeau; etalonnage 2016, overeno [272, 127, 289, 131, 123, 372, 273, 251, 371, 272, 118, 280, 130, 142, 283, 273, 363, 371]); hriste ma 9 jamek, karta je na 18, pocet jamek: https://www.golf-vittel-hazeau.com (9 trous, a jouer egalement en 18 trous) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 48.19042,
   "lon": 5.93556,
   "region": "Grand Est",

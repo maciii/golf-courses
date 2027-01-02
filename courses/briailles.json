@@ -48,31 +48,79 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 65.9,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 4696
+      "distance": 4696,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 65.2,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 4545
+      "distance": 4545,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 64.2,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 4352
+      "distance": 4352,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 63.3,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4171
+      "distance": 4171,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfdebriailles.fr/wp-content/uploads/2023/09/carte-score.jpg; delka je soucet jamek, karta tiskne White 4693 m; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfdebriailles.fr/wp-content/uploads/2023/09/carte-score.jpg; delka je soucet jamek, karta tiskne White 4693 m; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-st-pourcain-sur-sioule (Saint Pourçain; etalonnage 2018, overeno [216, 132, 133, 154, 379, 260, 330, 226, 287, 93, 93, 232, 154, 379, 260, 330, 226, 287])",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 46.30398,
   "lon": 3.33445,
   "region": "Auvergne-Rhône-Alpes",
@@ -80,11 +128,5 @@
     "web": "https://golfdebriailles.fr",
     "phone": "+33 7 43 37 04 27",
     "email": "golfdesaintpourcain@gmail.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

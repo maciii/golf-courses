@@ -30,31 +30,50 @@
     {
       "id": "white",
       "name": "White",
-      "par": 29,
-      "distance": 1356
+      "courseRating": 54.2,
+      "slopeRating": 100,
+      "par": 58,
+      "distance": 2712,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 54.2,
+          "slopeRating": 100
+        },
+        "women": {
+          "courseRating": 56.7,
+          "slopeRating": 100
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 29,
-      "distance": 1116
+      "courseRating": 51.7,
+      "slopeRating": 100,
+      "par": 58,
+      "distance": 2232,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.7,
+          "slopeRating": 100
+        },
+        "women": {
+          "courseRating": 53.9,
+          "slopeRating": 100
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-ecancourt.fr/wp-content/uploads/2026/05/CARTE-DE-SCORE-ECANCOURT-2026.pdf; zeny maji na karte jiny stroke index (5 1 13 15 9 11 3 7 17); starsi karta z roku 2022 ma jine poradi jamek; chybi: CR a SR karta uvadi bez odpaliste (muzi 54,2/100, zeny 56,7/100 za 18 jamek), proto nejsou zapsane (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golf-ecancourt.fr/wp-content/uploads/2026/05/CARTE-DE-SCORE-ECANCOURT-2026.pdf; zeny maji na karte jiny stroke index (5 1 13 15 9 11 3 7 17); starsi karta z roku 2022 ma jine poradi jamek; karta klubu uvadi CR a SR bez odpaliste (muzi 54,2/100, zeny 56,7/100 za 18 jamek), podle svazu patri bilym (overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/as-du-golf-d-ecancourt (Ecancourt; etalonnage 2005, overeno [135, 198, 105, 77, 102, 103, 215, 121, 60, 135, 198, 105, 77, 102, 103, 215, 121, 60]); norma, par a delka odpalist jsou za 18 jamek",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 49.00885,
   "lon": 2.01499,
   "region": "Île-de-France",
   "contact": {
     "web": "https://golf-ecancourt.fr",
     "phone": "+33 1 34 21 17 99"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "CR a SR karta uvadi bez odpaliste (muzi 54,2/100, zeny 56,7/100 za 18 jamek), proto nejsou zapsane"
-    }
   }
 }
