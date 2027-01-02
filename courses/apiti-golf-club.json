@@ -5,28 +5,52 @@
   "country": "NZ",
   "region": "Manawatū-Whanganui",
   "holeCount": 9,
+  "pars": [
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2907
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2453
+    }
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    4,
+    1,
+    5,
+    9,
+    7,
+    8,
+    2
+  ],
   "lat": -39.94266,
   "lon": 175.90771,
   "contact": {
     "email": "apitigolfclub@gmail.com"
   },
   "source": "manual",
-  "attribution": "Hriste a provoz: turisticke centrum Feilding https://www.feilding.co.nz/, overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Hriste a provoz: turisticke centrum Feilding https://www.feilding.co.nz/, overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary, stroke index a delky; pary 8 z 9 jamek souhlasi s OpenStreetMap, sesta tam par nema: GolfPass (data adresare, ne karta klubu) https://www.golfpass.com/travel-advisor/courses/17574-apiti-golf-club/scorecard-and-layout, precteno 2027-01-02",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "contact": {
@@ -34,5 +58,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }
