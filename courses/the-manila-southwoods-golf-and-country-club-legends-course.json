@@ -8,25 +8,105 @@
   "lat": 14.31993,
   "lon": 121.04629,
   "pars": [4, 4, 3, 4, 4, 5, 3, 5, 4, 4, 4, 3, 4, 5, 4, 3, 5, 4],
+  "strokeIndex": [13, 5, 15, 3, 7, 1, 17, 11, 9, 8, 16, 12, 18, 4, 10, 14, 2, 6],
+  "women": {
+    "strokeIndex": [11, 1, 15, 5, 7, 3, 17, 9, 13, 8, 14, 12, 18, 4, 10, 16, 2, 6]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.8,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6443,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5912,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.3,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5605,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5294,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.9,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4684,
+      "ratings": {
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4940,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "hřiště na webu klubu https://www.manilasouthwoods.com; pary jamek OpenStreetMap contributors (ODbL), neověřené u klubu; klub vede National Golf Association of the Philippines https://ngap.ph/the-manila-southwoods-golf-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/16611953; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (The Manila Southwoods Golf & Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/16611953; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "web": "https://www.manilasouthwoods.com",
     "email": "clubgm@manilasouthwoods.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

@@ -4,49 +4,120 @@
   "club": "The Riviera Golf Club",
   "country": "PH",
   "region": "Cavite",
+  "holeCount": 18,
   "lat": 14.23507,
   "lon": 120.95073,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    5,
-    3,
-    4
+  "pars": [4, 4, 4, 3, 5, 4, 4, 3, 4, 5, 4, 3, 4, 4, 4, 5, 3, 4],
+  "strokeIndex": [7, 3, 9, 17, 1, 11, 13, 15, 5, 12, 8, 6, 14, 2, 18, 10, 16, 4],
+  "women": {
+    "strokeIndex": [9, 5, 17, 11, 1, 7, 13, 15, 3, 18, 2, 10, 16, 14, 8, 6, 12, 4]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 74.1,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 6443,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 6048,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 70.6,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5765,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.7,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5540,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 66.6,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 5105,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.8,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4677,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 124
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/the-riviera-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/11907837; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 1. 4. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (The Riviera Golf Club / The Riviera Golf Club - Langer Course); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/11907837; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 46 414 2837",
     "email": "golf.operations@therivieragolf.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

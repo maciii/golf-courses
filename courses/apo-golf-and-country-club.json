@@ -4,49 +4,77 @@
   "club": "Apo Golf & Country Club",
   "country": "PH",
   "region": "Davao",
+  "holeCount": 18,
   "lat": 7.04969,
   "lon": 125.5292,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    5,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
-    5
+  "pars": [4, 4, 5, 3, 4, 5, 3, 4, 4, 4, 3, 4, 5, 4, 4, 4, 3, 5],
+  "strokeIndex": [13, 1, 3, 17, 9, 5, 15, 7, 11, 4, 8, 2, 12, 10, 14, 6, 18, 16],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6545,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.4,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6161,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.2,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5848,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.6,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5134,
+      "ratings": {
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 126
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/30478360; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 25. 6. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Apo Golf & Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/30478360; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 82 297 2090",
     "email": "apogolfcc@yahoo.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

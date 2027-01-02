@@ -1,48 +1,79 @@
 {
   "id": "caliraya-springs-golf-club",
-  "name": "Caliraya Springs Golf Club",
+  "name": "Caliraya Springs Golf Club (Palmer Course)",
   "club": "Caliraya Springs Golf Club",
   "country": "PH",
   "region": "Laguna",
+  "holeCount": 18,
   "lat": 14.28538,
   "lon": 121.55637,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    3,
-    5,
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4
+  "pars": [4, 4, 3, 5, 4, 5, 3, 4, 4, 4, 3, 5, 4, 3, 4, 5, 4, 4],
+  "strokeIndex": [3, 7, 15, 17, 11, 1, 13, 9, 5, 4, 18, 10, 2, 16, 8, 14, 6, 12],
+  "women": {
+    "strokeIndex": [3, 13, 11, 17, 9, 1, 15, 7, 5, 4, 18, 8, 10, 16, 2, 6, 14, 12]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6197,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5756,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.1,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5137,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.5,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4446,
+      "ratings": {
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 118
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/1568934; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 5. 4. 2023, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Caliraya Springs Golf Club / Arnold Palmer); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/1568934; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -8,30 +8,89 @@
   "lat": 14.22892,
   "lon": 121.07888,
   "pars": [4, 5, 3, 4, 4, 3, 4, 5, 4, 5, 3, 4, 4, 5, 4, 4, 3, 4],
+  "strokeIndex": [5, 9, 15, 7, 1, 13, 11, 17, 3, 18, 16, 10, 6, 14, 2, 8, 12, 4],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 77.5,
+      "slopeRating": 141,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 77.5,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "courseRating": 74.0,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6882,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 70.1,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6054,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.9,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5376,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 124
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "pary jamek OpenStreetMap contributors (ODbL), neověřené u klubu; klub vede National Golf Association of the Philippines https://ngap.ph/the-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/128948346; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (The Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/128948346; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 49 554 9600",
     "email": "info@thecountryclub.com.ph"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky u části odpališť nejsou ve svazové kartě věrohodné"
     }
   }
 }

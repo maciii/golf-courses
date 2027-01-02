@@ -4,53 +4,69 @@
   "club": "Mactan Island Golf Club",
   "country": "PH",
   "region": "Lapu-Lapu",
+  "holeCount": 18,
   "lat": 10.30762,
   "lon": 123.97035,
-  "holeCount": 18,
-  "pars": [
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    3,
-    3,
-    5,
-    4,
-    4,
-    4
+  "pars": [4, 3, 4, 5, 3, 4, 5, 4, 3, 4, 4, 3, 3, 3, 5, 4, 4, 4],
+  "strokeIndex": [1, 13, 9, 3, 11, 17, 15, 7, 5, 8, 2, 10, 16, 6, 18, 14, 12, 4],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65.8,
+      "slopeRating": 120,
+      "par": 69,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.2,
+      "slopeRating": 118,
+      "par": 69,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.3,
+      "slopeRating": 113,
+      "par": 69,
+      "ratings": {
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 113
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/mactan-island-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/244117954; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 9. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Mactan Island Golf Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/244117954; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 32 340 8598",
     "email": "mactanislandgolf@yahoo.com.ph"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky ve svazové kartě nesedí s normou (nejspíš yardy zapsané jako metry)"
     }
   }
 }

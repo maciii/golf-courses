@@ -4,48 +4,94 @@
   "club": "South Pacific Golf & Leisure Estates",
   "country": "PH",
   "region": "Davao",
+  "holeCount": 18,
   "lat": 7.06586,
   "lon": 125.51118,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    3,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    4,
-    4,
-    5,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5
+  "pars": [4, 5, 3, 4, 3, 4, 5, 4, 4, 4, 4, 5, 3, 4, 3, 4, 4, 5],
+  "strokeIndex": [8, 14, 16, 2, 18, 4, 12, 6, 10, 9, 1, 7, 17, 13, 15, 5, 11, 3],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 71.3,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5845,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5653,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5322,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.9,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4707,
+      "ratings": {
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 120
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/south-pacific-golf-leisure-estates/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1120578954; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 4. 2025, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (South Pacific Golf & Leisure Estates); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1120578954; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
+    "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky u části odpališť nejsou ve svazové kartě věrohodné"
     }
   }
 }

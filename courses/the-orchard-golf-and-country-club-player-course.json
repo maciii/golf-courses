@@ -7,54 +7,91 @@
   "holeCount": 18,
   "lat": 14.34986,
   "lon": 120.95564,
-  "pars": [4, 4, 3, 5, 3, 4, 4, 4, 5, 4, 3, 3, 4, 3, 4, 4, 4, 5],
+  "pars": [4, 4, 3, 5, 3, 4, 4, 4, 5, 4, 3, 5, 4, 3, 4, 4, 4, 5],
+  "strokeIndex": [9, 3, 17, 1, 15, 7, 13, 11, 5, 10, 16, 2, 4, 18, 8, 14, 12, 6],
+  "women": {
+    "strokeIndex": [7, 11, 17, 1, 15, 9, 3, 13, 5, 8, 16, 2, 10, 18, 14, 12, 4, 6]
+  },
   "tees": [
     {
       "id": "gold",
       "name": "Gold",
-      "par": 70,
-      "distance": 6312
+      "par": 72,
+      "distance": 6312,
+      "courseRating": 72.0,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 70,
-      "distance": 5867
+      "par": 72,
+      "distance": 5867,
+      "courseRating": 70.0,
+      "slopeRating": 132,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
-      "par": 70,
-      "distance": 5551
+      "par": 72,
+      "distance": 5551,
+      "courseRating": 68.1,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 70,
-      "distance": 5293
+      "par": 72,
+      "distance": 5293,
+      "courseRating": 66.4,
+      "slopeRating": 122,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 70,
-      "distance": 4887
+      "par": 72,
+      "distance": 4887,
+      "courseRating": 69.4,
+      "slopeRating": 124,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "karta klubu https://theorchardgolf.com/gary-player-course/; klub vede National Golf Association of the Philippines https://ngap.ph/the-orchard-golf-and-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/8791554; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu https://theorchardgolf.com/gary-player-course/; par 12. jamky podle svazu (klub u 610 yardů uvádí tiskovou chybou par 3); stroke index a normy dle svazu National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (The Orchard Golf & Country Club / The Orchard Golf & Country Club - Player Course) poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/8791554; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "web": "https://www.theorchardgolf.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "pořadí jamek na webu klubu netvoří úplnou řadu 1 až 18"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }
