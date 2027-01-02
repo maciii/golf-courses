@@ -7,36 +7,110 @@
   "lat": -33.2772439,
   "lon": -70.5364912,
   "source": "manual",
-  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Hacienda-Santa-Martina-Nature-Golf-Club/id:5457d4e9-43d4-4f7e-838b-4fd80a6407ac; svaz vede dvě osmnáctijamkové trasy s parem 72, web klubu mluví o jednom devítijamkovém hřišti; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Hacienda-Santa-Martina-Nature-Golf-Club/id:5457d4e9-43d4-4f7e-838b-4fd80a6407ac; svaz vede dvě osmnáctijamkové trasy s parem 72, web klubu mluví o jednom devítijamkovém hřišti; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary, počet jamek, stroke index, normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30081-hacienda-santa-martina-nature-club-golf/scorecard-and-layout (ověřeno 2027-01-02); pořadí parů posledních dvou jamek má OpenStreetMap opačně, web klubu mluví i o devítijamkovém hřišti",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://www.santamartina.cl/",
     "phone": "+56 2 2756 0500",
     "email": "contacto@santamartina.cl"
   },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Svaz vede 18 jamek ve dvou trasách, web klubu uvádí 9."
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "holeCount": 18,
+  "strokeIndex": [
+    15,
+    5,
+    17,
+    13,
+    7,
+    9,
+    11,
+    1,
+    3,
+    2,
+    6,
+    10,
+    16,
+    4,
+    8,
+    12,
+    14,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6394,
+      "par": 72,
+      "courseRating": 71.1,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 126
+        }
+      }
     },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Není jasné, zda má hřiště 9, nebo 18 jamek."
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5945,
+      "par": 72,
+      "courseRating": 67.9,
+      "slopeRating": 114,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 114
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Normy svazu patří dvěma trasám, které nejde přiřadit."
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5384,
+      "par": 72,
+      "courseRating": 69.2,
+      "slopeRating": 117,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      }
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4887,
+      "par": 72,
+      "courseRating": 70.3,
+      "slopeRating": 120,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 120
+        }
+      }
     }
-  }
+  ]
 }

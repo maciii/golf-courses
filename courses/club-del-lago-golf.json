@@ -72,22 +72,52 @@
       "id": "championship",
       "name": "Championship",
       "par": 73,
-      "distance": 6460
+      "distance": 6460,
+      "courseRating": 74.7,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5810,
+      "par": 73,
+      "courseRating": 71.6,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5436,
+      "par": 76,
+      "courseRating": 74.5,
+      "slopeRating": 130,
+      "ratings": {
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "lat": -34.8663197,
   "lon": -55.0560579,
   "source": "manual",
-  "attribution": "Pary a délky ze stránek jamek na webu klubu: https://clubdellago.golf/; stroke index a dámské pary z turnajových karet svazu AUG: https://aug.uy.plus.golf/; klub uvádí jednu sadu délek bez barvy; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary a délky ze stránek jamek na webu klubu: https://clubdellago.golf/; stroke index a dámské pary z turnajových karet svazu AUG: https://aug.uy.plus.golf/; klub uvádí jednu sadu délek bez barvy; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30061-lago-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://clubdellago.golf/",
     "email": "info@clubdellago.golf"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }
