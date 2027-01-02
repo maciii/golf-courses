@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { opakovanyOkruh, zkontrolujOkruh } from '../../scripts/okruh.mjs'
+
+const devitka = [4, 5, 3, 3, 3, 4, 3, 4, 4]
+const po2 = [9, 1, 11, 3, 17, 13, 5, 15, 7, 10, 2, 12, 4, 18, 14, 6, 16, 8]
+const hriste = (pars, strokeIndex, extra) => ({ holeCount: pars.length, pars, strokeIndex, ...extra })
+
+test('devítka hraná dvakrát', () => {
+  assert.deepEqual(opakovanyOkruh(hriste([...devitka, ...devitka], po2)), { okruh: 9, jiste: true })
+  assert.deepEqual(opakovanyOkruh(hriste([...devitka, ...devitka])), { okruh: 9, jiste: false })
+})
+
+test('šestka hraná třikrát', () => {
+  const index = [2, 7, 4, 16, 10, 13, 1, 8, 5, 17, 11, 14, 3, 9, 6, 18, 12, 15]
+  assert.deepEqual(opakovanyOkruh(hriste(Array(18).fill(3), index)), { okruh: 6, jiste: true })
+})
+
+test('různé devítky a skutečná devítka projdou', () => {
+  assert.equal(opakovanyOkruh(hriste([...devitka, ...devitka.toReversed()], po2)), null)
+  assert.equal(opakovanyOkruh(hriste(devitka, [9, 1, 11, 3, 17, 13, 5, 15, 7])), null)
+  assert.equal(opakovanyOkruh({ holeCount: 18 }), null)
+})
+
+test('ověřená osmnáctka neupozorňuje, neúplné ověření je chyba', () => {
+  const pars = [...devitka, ...devitka]
+  assert.equal(zkontrolujOkruh(hriste(pars, po2)).warnings.length, 1)
+  const dobre = { holeCountVerified: { checked: '2027-01-02', source: 'https://example.com/hriste' } }
+  assert.deepEqual(zkontrolujOkruh(hriste(pars, po2, dobre)), { errors: [], warnings: [] })
+  assert.equal(zkontrolujOkruh(hriste(pars, po2, { holeCountVerified: {} })).errors.length, 2)
+})

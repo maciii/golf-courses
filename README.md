@@ -335,6 +335,21 @@ osmnáctijamková norma na devítce udělá handicap zhruba dvojnásobný. Když
 klub podepsanou opravdu osmnáctijamkovou normu, patří k odpališti
 `"holeCount": 18` – aplikace ji pak zkrátí podílem hraných jamek.
 
+**Karta na osmnáct jamek neznamená osmnáctijamkové hřiště.** Devítka se na normu
+hraje dvakrát a šestka třikrát, svaz je proto vede jako 18 jamek. `holeCount`
+a `pars` jsou vždy počet jamek, které na hřišti opravdu jsou; norma, `par` a `distance`
+za celé kolo patří k odpališti s `"holeCount": 18` (vzor `courses/hukvaldy.json`).
+Poznávací znamení: pary se po devíti (šesti) jamkách opakují a stroke index jde po
+dvojicích (11/12) nebo trojicích. Kontrola na to upozorní, počet jamek je ale vždy
+potřeba doložit klubem nebo svazem. Má-li hřiště opravdu osmnáct různých jamek,
+zapište doklad a upozornění zmizí:
+
+```jsonc
+"holeCountVerified": { "checked": "2027-01-02", "source": "https://…" }
+```
+
+Pole je nepovinné a do `course/<id>.json` pro aplikaci se nedostane.
+
 ### Co vypadá jako chyba a chyba to není
 
 - **Předsunutá odpaliště mívají jiný par než hřiště.** Weitra má ze zelených
