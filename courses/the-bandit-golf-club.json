@@ -7,29 +7,114 @@
   "pars": [
     4,
     3,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
-    3,
     4,
     3,
     4,
     5,
     4,
     3,
-    5
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 6318
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.9,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5823
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.6,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5346
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "courseRating": 65.4,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 4759,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 110,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "courseRating": 62.7,
+      "slopeRating": 105,
+      "par": 71,
+      "distance": 4031,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 105,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 66.0,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    12,
+    14,
+    6,
+    8,
+    4,
+    16,
+    2,
+    9,
+    17,
+    5,
+    11,
+    3,
+    13,
+    1,
+    7,
+    15
+  ],
   "lat": 29.632317,
   "lon": -98.055821,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2587667, 2027-01-01, klubem neověřeno; web klubu https://www.banditgolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.banditgolfclub.com/templates/yootheme/cache/d0/scorecard-d0cba15e.jpeg (pary, délky, normy, SI, ověřeno okem 2027-01-02; délky převedeny z yardů); předchozí údaje: Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2587667, 2027-01-01, klubem neověřeno; web klubu https://www.banditgolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://www.banditgolfclub.com/",
     "phone": "+1 830 609 4665"

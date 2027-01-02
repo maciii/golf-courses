@@ -3,37 +3,40 @@
   "name": "University of Michigan Golf Course",
   "country": "US",
   "region": "Michigan",
-  "holeCount": 9,
-  "par": 35,
   "lat": 42.258545,
   "lon": -83.745266,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.ohio.edu/recreation (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/263921112, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "web": "https://www.ohio.edu/recreation",
-    "phone": "+1 734 615 4653"
-  },
+  "attribution": "Hřiště a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/263921112, 2027-01-01, klubem neověřeno; dříve uvedený web patřil jinému místu, odebraný 2027-01-02; web podle OpenStreetMap",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "gaps": {
     "pars": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
+    },
+    "holeCount": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
     },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
     }
+  },
+  "contact": {
+    "web": "https://umgolfcourse.umich.edu/",
+    "phone": "+1 734 615 4653"
   }
 }

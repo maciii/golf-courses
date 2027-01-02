@@ -3,36 +3,40 @@
   "name": "Spring Brook Golf Course",
   "country": "US",
   "region": "Wisconsin",
-  "holeCount": 18,
   "lat": 43.607661,
   "lon": -89.812213,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://springbrookgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7614664, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "web": "https://springbrookgc.com/",
-    "phone": "+1 608 254 1477"
-  },
+  "attribution": "Hřiště a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7614664, 2027-01-01, klubem neověřeno; dříve uvedený web patřil jinému místu, odebraný 2027-01-02; web podle OpenStreetMap",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "gaps": {
     "pars": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
+    },
+    "holeCount": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
     },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu zatím nenalezena"
     }
+  },
+  "contact": {
+    "web": "https://www.spring-brook.com/golf.cfm",
+    "phone": "+1 608 254 1477"
   }
 }

@@ -1,59 +1,97 @@
 {
   "id": "legacy-golf-course-la-porte-in",
-  "name": "Legacy Golf Course",
+  "name": "Legacy Hills Golf Club",
   "country": "US",
   "region": "Indiana",
-  "holeCount": 9,
+  "holeCount": 18,
   "pars": [
     4,
     4,
+    5,
+    4,
+    5,
     3,
+    4,
     5,
     3,
     4,
     4,
+    3,
     4,
-    4
+    4,
+    3,
+    4,
+    4,
+    5
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5977
+    },
+    {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2723
+      "courseRating": 69.2,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5488
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.0,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 5155
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2580
+      "courseRating": 68.8,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4489,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
-    13,
-    3,
+    11,
     5,
-    1,
     17,
-    9,
     15,
+    9,
+    13,
+    1,
+    3,
     7,
-    11
+    12,
+    14,
+    8,
+    6,
+    4,
+    2,
+    18,
+    16,
+    10
   ],
   "lat": 41.642497,
   "lon": -86.753932,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste cbb14361-b8c2-44f3-a4b0-c01522612f4f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.legacyhillsgc.com/wp-content/uploads/sites/9536/2026/03/LHGC-Scorecard-2026.pdf (pary, počet jamek, délky, normy, SI, ověřeno okem 2027-01-02; délky převedeny z yardů); předchozí údaje: OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste cbb14361-b8c2-44f3-a4b0-c01522612f4f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "http://www.legacyhillsgc.com/business-page/",
     "phone": "+1 219 324 4777"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }
