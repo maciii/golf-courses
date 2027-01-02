@@ -4,39 +4,46 @@
   "club": "Permas Jaya Golf Club",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 9,
   "lat": 1.49117,
   "lon": 103.81016,
-  "holeCount": 9,
-  "pars": [
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4
+  "pars": [4, 3, 5, 4, 3, 4, 5, 4, 4],
+  "strokeIndex": [2, 8, 1, 3, 7, 6, 5, 4, 9],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6250,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5820,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5310,
+      "holeCount": 18
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/214821829; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 3. 6. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYpermasjaya.html (návštěva 2/2024); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/214821829; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "gaps": {
-    "strokeIndex": {
+    "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu normy neuvádí"
     }
   }
 }

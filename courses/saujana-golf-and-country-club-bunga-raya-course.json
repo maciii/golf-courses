@@ -8,26 +8,71 @@
   "lat": 3.10636,
   "lon": 101.56609,
   "pars": [5, 4, 4, 4, 4, 3, 5, 4, 4, 5, 4, 3, 4, 5, 3, 4, 3, 4],
+  "strokeIndex": [13, 7, 1, 3, 5, 17, 11, 15, 9, 2, 18, 14, 6, 8, 10, 16, 12, 4],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.5,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6432,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6011,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5611,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5105,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 129
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "karta klubu https://www.saujanagolf.com.my/bungacourse/; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/21701673; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia/MYsaujana.html (návštěva 6/2017); karta klubu https://www.saujanagolf.com.my/bungacourse/; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/21701673; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://saujanagolf.com.my",
     "phone": "+60 3 78461466",
     "email": "golf@saujana.com.my"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

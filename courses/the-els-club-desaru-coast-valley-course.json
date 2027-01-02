@@ -4,49 +4,75 @@
   "club": "The Els Club Desaru Coast",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.54929,
   "lon": 104.2539,
-  "holeCount": 18,
-  "pars": [
-    4,
-    3,
-    4,
-    4,
-    5,
-    3,
-    4,
-    5,
-    4,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4
+  "pars": [4, 3, 4, 4, 5, 3, 4, 5, 4, 5, 4, 4, 3, 5, 4, 4, 3, 4],
+  "strokeIndex": [13, 11, 7, 3, 9, 5, 17, 15, 1, 8, 12, 16, 10, 6, 18, 4, 14, 2],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.0,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6566,
+      "ratings": {
+        "men": {
+          "courseRating": 75.0,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 73.0,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6252,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "courseRating": 70.9,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5826,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "courseRating": 70.9,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4831,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 126
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "hřiště na webu klubu https://www.elsclubmalaysia.com; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/491886099; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 10. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYelsdesaruvalley.html (návštěva 5/2019); hřiště na webu klubu https://www.elsclubmalaysia.com; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/491886099; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://www.elsclubmalaysia.com",
     "phone": "+60 7 8780000",
     "email": "reservation.ecdc@elsclubmalaysia.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

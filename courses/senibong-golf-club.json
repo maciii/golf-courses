@@ -4,49 +4,63 @@
   "club": "Senibong Golf Club",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.40229,
   "lon": 103.60282,
-  "holeCount": 18,
-  "pars": [
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    5,
-    3,
-    5,
-    4,
-    4,
-    4,
-    4,
-    5,
-    5,
-    4,
-    4,
-    3
+  "pars": [4, 3, 4, 4, 3, 4, 5, 3, 5, 4, 4, 4, 4, 5, 5, 4, 4, 3],
+  "strokeIndex": [5, 11, 17, 1, 15, 13, 7, 9, 3, 12, 18, 16, 2, 6, 8, 4, 10, 14],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.7,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5541,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.1,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5029,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.9,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4382,
+      "ratings": {
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 118
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/180657423; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 28. 9. 2023, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYsenibong.html (návštěva 2/2024); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/180657423; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 7 5964211",
     "email": "senibonggolfclub@gmail.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

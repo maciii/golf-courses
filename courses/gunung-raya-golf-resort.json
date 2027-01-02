@@ -4,49 +4,77 @@
   "club": "Gunung Raya Golf Resort",
   "country": "MY",
   "region": "Kedah",
+  "holeCount": 18,
   "lat": 6.37387,
   "lon": 99.85927,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4
+  "pars": [4, 5, 4, 3, 4, 4, 3, 5, 4, 5, 3, 4, 4, 4, 5, 4, 3, 4],
+  "strokeIndex": [11, 5, 7, 13, 3, 17, 9, 15, 1, 16, 14, 2, 8, 6, 18, 10, 12, 4],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.8,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6377,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5879,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.0,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5431,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4889,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 121
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/kedah/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/949749948; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 15. 12. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia/MYggunungraya.html (návštěva 3/2024); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/kedah/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/949749948; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 4 9668148",
     "email": "admin@golfgr.com.my"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

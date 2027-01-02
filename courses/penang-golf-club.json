@@ -4,36 +4,63 @@
   "club": "Penang Golf Club",
   "country": "MY",
   "region": "Pulau Pinang",
+  "holeCount": 18,
   "lat": 5.33726,
   "lon": 100.2863,
+  "pars": [4, 4, 5, 4, 3, 5, 4, 3, 4, 4, 4, 5, 3, 4, 3, 5, 4, 4],
+  "strokeIndex": [5, 1, 15, 9, 17, 3, 7, 13, 11, 6, 10, 4, 14, 12, 18, 2, 8, 16],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5846,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5510,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4910,
+      "ratings": {
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/penang/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/8312297; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia1/MYpenang.html (návštěva 12/2023); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/penang/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/8312297; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 4 6442255",
     "email": "admin@penanggolfclub.com.my"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

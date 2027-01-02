@@ -1,40 +1,81 @@
 {
   "id": "tiara-melaka-golf-and-country-club",
-  "name": "Tiara Melaka Golf & Country Club",
+  "name": "Tiara Melaka Golf & Country Club (Lake–Meadow)",
   "club": "Tiara Melaka Golf & Country Club",
   "country": "MY",
   "region": "Melaka",
-  "holeCount": 27,
+  "holeCount": 18,
   "lat": 2.27645,
   "lon": 102.31431,
+  "pars": [4, 4, 3, 5, 4, 4, 3, 4, 5, 4, 5, 4, 3, 4, 3, 5, 4, 4],
+  "strokeIndex": [17, 3, 11, 5, 9, 13, 15, 1, 7, 12, 8, 10, 18, 4, 16, 6, 2, 14],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6322,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5913,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5467,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4656
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/melaka/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/499599430; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia1/MYtiara.html (návštěva 8/1999); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/melaka/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/499599430; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 6 2312366",
     "email": "tmgcc1@gmail.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu uvádí normy jen u části odpališť"
     }
   }
 }

@@ -1,39 +1,84 @@
 {
   "id": "palm-resort-golf-and-country-club",
-  "name": "Palm Resort Golf & Country Club",
+  "name": "Palm Resort Golf & Country Club (Allamanda Course)",
   "club": "Palm Resort Golf & Country Club",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.65065,
   "lon": 103.65189,
+  "pars": [4, 3, 5, 4, 4, 4, 5, 3, 4, 4, 5, 3, 4, 4, 4, 5, 3, 4],
+  "strokeIndex": [7, 11, 15, 3, 5, 13, 1, 9, 17, 10, 8, 16, 6, 2, 12, 14, 18, 4],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.0,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6278,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5913,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5515,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5012,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 136
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/322857341; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYpalmresort.html (návštěva 2/2024); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/322857341; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 7 5996222",
     "email": "info@palmresort.com"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

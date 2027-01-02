@@ -1,42 +1,50 @@
 {
   "id": "starhill-golf-and-country-club",
-  "name": "StarHill Golf & Country Club",
+  "name": "StarHill Golf & Country Club (Bukit Course)",
   "club": "StarHill Golf & Country Club",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.56618,
   "lon": 103.72436,
+  "pars": [4, 5, 4, 3, 4, 4, 3, 5, 4, 4, 5, 3, 4, 5, 3, 4, 4, 4],
+  "strokeIndex": [17, 9, 13, 15, 3, 7, 11, 5, 1, 18, 8, 14, 4, 10, 16, 12, 6, 2],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6297
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5654
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4997
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/793463267; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYstarhill.html (návštěva 9/2000); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/793463267; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 7 5588111"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu normy neuvádí"
     }
   }
 }

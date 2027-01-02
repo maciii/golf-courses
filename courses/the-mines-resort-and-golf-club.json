@@ -4,48 +4,76 @@
   "club": "The Mines Resort & Golf Club",
   "country": "MY",
   "region": "Selangor",
+  "holeCount": 18,
   "lat": 3.03702,
   "lon": 101.71663,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    4,
-    3,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4
+  "pars": [4, 5, 4, 4, 3, 4, 3, 5, 4, 4, 3, 5, 4, 4, 4, 3, 4, 4],
+  "strokeIndex": [9, 3, 1, 7, 11, 17, 15, 13, 5, 10, 12, 14, 2, 6, 18, 16, 4, 8],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.7,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 6191,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5749,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5275,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.1,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 4759,
+      "ratings": {
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 124
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/4465847; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 10. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia/MYmines.html (návštěva 6/2017); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/4465847; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 3 89436268"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

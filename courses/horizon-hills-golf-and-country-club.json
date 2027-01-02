@@ -4,40 +4,75 @@
   "club": "Horizon Hills Golf & Country Club",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.45295,
   "lon": 103.64105,
+  "pars": [4, 5, 3, 4, 4, 5, 4, 3, 4, 4, 4, 3, 5, 4, 4, 4, 3, 5],
+  "strokeIndex": [11, 1, 15, 17, 13, 5, 3, 9, 7, 10, 6, 14, 16, 2, 8, 18, 12, 4],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.6,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6271,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5951,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5632,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5162,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/180666321; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu https://hhgcc.com.my/scorecard/; normy z karty klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYhorizonhills.html (návštěva 2/2024); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/180666321; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 7 2323166",
-    "email": "general@hhgcc.com.my"
-  },
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "web klubu neznáme"
-    }
+    "email": "general@hhgcc.com.my",
+    "web": "https://hhgcc.com.my"
   }
 }

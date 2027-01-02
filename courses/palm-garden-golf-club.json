@@ -4,49 +4,77 @@
   "club": "Palm Garden Golf Club",
   "country": "MY",
   "region": "Putrajaya",
+  "holeCount": 18,
   "lat": 2.96462,
   "lon": 101.71367,
-  "holeCount": 18,
-  "pars": [
-    4,
-    3,
-    4,
-    5,
-    5,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    3,
-    5,
-    3,
-    5,
-    4,
-    3,
-    4
+  "pars": [4, 3, 4, 5, 5, 4, 3, 4, 4, 5, 4, 3, 5, 3, 5, 4, 3, 4],
+  "strokeIndex": [9, 17, 11, 3, 5, 1, 7, 15, 13, 6, 16, 14, 2, 8, 10, 18, 12, 4],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.6,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6027,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5780,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5361,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.0,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4978,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 126
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/162059707; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 7. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia/MYpalmgarden.html (návštěva 6/2017); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/162059707; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 3 82136310",
     "email": "golfdept@palmgarden.net.my"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

@@ -1,43 +1,57 @@
 {
   "id": "sutera-harbour-golf-and-country-club",
-  "name": "Sutera Harbour Golf & Country Club",
+  "name": "Sutera Harbour Golf & Country Club (Lakes–Heritage)",
   "club": "Sutera Harbour Golf & Country Club",
   "country": "MY",
   "region": "Sabah",
+  "holeCount": 18,
   "lat": 5.96862,
   "lon": 116.05865,
+  "pars": [5, 3, 4, 4, 4, 5, 3, 4, 4, 4, 5, 4, 4, 4, 3, 4, 3, 5],
+  "strokeIndex": [13, 15, 9, 3, 11, 1, 17, 5, 7, 16, 4, 6, 2, 14, 12, 10, 18, 8],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6316
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5933
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5497
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5034
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/sabah/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/14256790; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia1/MYsuteraharbour.html (návštěva 12/2008); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/sabah/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/14256790; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 88 312222",
     "email": "golfclub@suteraharbour.com.my"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta uvádí normy jen po devítkách (muži Black/Blue/White): Lakes 36.4/123, 35.6/120, 34.3/115; Heritage 36.8/117, 35.7/112, 34.6/108; Gardens 35.8/122, 35.0/118, 33.9/113"
     }
   }
 }

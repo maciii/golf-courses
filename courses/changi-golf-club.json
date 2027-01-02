@@ -8,6 +8,7 @@
   "lat": 1.38598,
   "lon": 103.98433,
   "pars": [3, 3, 4, 3, 5, 4, 4, 4, 4],
+  "strokeIndex": [3, 6, 4, 9, 1, 8, 5, 2, 7],
   "tees": [
     {
       "id": "blue",
@@ -20,7 +21,8 @@
           "courseRating": 33.3,
           "slopeRating": 122
         }
-      }
+      },
+      "distance": 2474
     },
     {
       "id": "white",
@@ -46,24 +48,22 @@
           "courseRating": 35.1,
           "slopeRating": 132
         }
-      }
+      },
+      "distance": 2268
     }
   ],
   "source": "manual",
-  "attribution": "web klubu https://www.changigolfclub.org.sg (obsah robotům nepřístupný); pary jamek OpenStreetMap contributors (ODbL), neověřené u klubu; klub vede Singapore Golf Association https://www.sga.org.sg/handicap/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/42064047; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "pary, stroke index a délky z karty klubu, fotografie na http://golferroka.com/golfsingapore/SGchangi.html; web klubu https://www.changigolfclub.org.sg (obsah robotům nepřístupný); klub vede Singapore Golf Association https://www.sga.org.sg/handicap/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/42064047; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://www.changigolfclub.org.sg",
     "phone": "+65 6545 5133"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta uvádí délky jen pro Blue a Red"
     }
   }
 }
