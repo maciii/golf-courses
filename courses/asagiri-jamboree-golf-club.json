@@ -11,33 +11,135 @@
     "web": "https://www.asagiri.net/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 朝霧ジャンボリーゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.asagiri.net/course/ (overeno 2027-01-02); delky k levemu greenu; delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 朝霧ジャンボリーゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     }
-  }
+  },
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    9,
+    8,
+    2,
+    1,
+    5,
+    3,
+    7,
+    5,
+    6,
+    4,
+    7,
+    9,
+    2,
+    1,
+    8,
+    3,
+    5,
+    8,
+    2,
+    4,
+    7,
+    1,
+    9,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "fuji",
+      "name": "Fuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3116
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2883
+        }
+      ]
+    },
+    {
+      "id": "kai",
+      "name": "Kai",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3223
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2879
+        }
+      ]
+    },
+    {
+      "id": "suruga",
+      "name": "Suruga",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3118
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2867
+        }
+      ]
+    }
+  ]
 }

@@ -27,27 +27,96 @@
     3,
     4
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.1,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6657,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6085,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5630,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.7,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5073,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "http://www.xagolf.com.cn",
     "phone": "+86 29 8667 7111"
   },
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2000.",
   "source": "manual",
-  "attribution": "pary: tabulka hriste z verejneho turnaje na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=37051 (overeno 2027-01-01); provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=270 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 陕西西安国际高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01; kontakt: web klubu http://www.xagolf.com.cn (2027-01-01)",
+  "attribution": "pary, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/314 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=270 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 陕西西安国际高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01; kontakt: web klubu http://www.xagolf.com.cn (2027-01-01)",
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "odpaliste turnaje se od karty klubu mohou lisit, delky proto neprevzaty"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta svazu CGA stroke index nema vyplneny"
     }
   },
-  "updatedAt": "2027-01-01T18:34:37.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

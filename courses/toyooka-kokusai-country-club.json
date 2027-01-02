@@ -65,25 +65,67 @@
     1,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
   "loops": [
     {
       "id": "shishigahana",
       "name": "Shishigahana",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 2967
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2819
+        }
+      ]
     },
     {
       "id": "fudo",
       "name": "Fudo",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3165
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2975
+        }
+      ]
     },
     {
       "id": "iwamuro",
       "name": "Iwamuro",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 2655
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2461
+        }
+      ]
     }
   ],
   "contact": {
@@ -91,16 +133,12 @@
     "web": "http://www.toyookakokusaicc.com/"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.toyookakokusaicc.com/course/shishigahana (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 豊岡国際カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.toyookakokusaicc.com/wp2021/course/shishigahana (overeno 2027-01-02); Scorekarta klubu: https://www.toyookakokusaicc.com/course/shishigahana (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 豊岡国際カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
     }
   }
 }

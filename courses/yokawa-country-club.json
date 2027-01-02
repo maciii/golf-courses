@@ -7,37 +7,80 @@
   "lat": 34.87366,
   "lon": 135.13472,
   "contact": {
-    "web": "http://yokawacc.jp/",
+    "web": "https://yokawa.chateraisegolf.jp/",
     "phone": "+81 794-72-1150"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://yokawacc.jp/ (overeno 2027-01-01); mistni nazev: 吉川カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://yokawa.chateraisegolf.jp/course/ (overeno 2027-01-02); delky prepocteny z yardu; mistni nazev: 吉川カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     }
-  }
+  },
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    7,
+    13,
+    1,
+    5,
+    17,
+    11,
+    10,
+    4,
+    16,
+    8,
+    14,
+    2,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "ct",
+      "name": "CT",
+      "distance": 6313
+    },
+    {
+      "id": "bt",
+      "name": "BT",
+      "distance": 5956
+    },
+    {
+      "id": "rt",
+      "name": "RT",
+      "distance": 5607
+    },
+    {
+      "id": "lt",
+      "name": "LT",
+      "distance": 4552
+    }
+  ]
 }

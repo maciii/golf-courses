@@ -51,22 +51,60 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6214
+      "distance": 6214,
+      "courseRating": 71.9,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5960
+      "distance": 5960,
+      "courseRating": 70.6,
+      "slopeRating": 129,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 5747
+      "distance": 5747,
+      "courseRating": 69.6,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4434
+      "distance": 4434,
+      "ratings": {
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "contact": {
@@ -75,11 +113,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.fujilakeside-cc.jp/course (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; mistni nazev: 富士レイクサイドカントリー倶楽部; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

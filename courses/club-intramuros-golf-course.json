@@ -4,48 +4,62 @@
   "club": "Club Intramuros Golf Course",
   "country": "PH",
   "region": "Manila",
+  "holeCount": 18,
   "lat": 14.58822,
   "lon": 120.976,
-  "holeCount": 18,
-  "pars": [
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3
+  "pars": [3, 4, 3, 4, 4, 3, 5, 4, 4, 3, 4, 3, 4, 4, 4, 3, 4, 3],
+  "strokeIndex": [17, 7, 13, 3, 5, 15, 1, 9, 11, 12, 4, 18, 6, 10, 2, 16, 8, 14],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 60.9,
+      "slopeRating": 106,
+      "par": 66,
+      "distance": 4151,
+      "ratings": {
+        "men": {
+          "courseRating": 60.9,
+          "slopeRating": 106
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 58.1,
+      "slopeRating": 105,
+      "par": 66,
+      "distance": 3750,
+      "ratings": {
+        "men": {
+          "courseRating": 58.1,
+          "slopeRating": 105
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 60.8,
+      "slopeRating": 98,
+      "par": 66,
+      "distance": 3280,
+      "ratings": {
+        "women": {
+          "courseRating": 60.8,
+          "slopeRating": 98
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/club-intramuros-golf/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/17944530; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 1. 9. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Club Intramuros Golf Course); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/17944530; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "email": "cigcreservations@yahoo.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

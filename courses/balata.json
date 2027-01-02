@@ -3,33 +3,50 @@
   "name": "Balata",
   "club": "Balata Golf Practice",
   "country": "FR",
-  "region": "Nouvelle-Aquitaine",
   "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 32,
+      "distance": 1640
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 32,
+      "distance": 1458
+    }
+  ],
+  "region": "Nouvelle-Aquitaine",
   "lat": 45.43678,
   "lon": -1.104,
   "source": "manual",
-  "attribution": "Popis klubu, 9 rustikálních jamek: https://balata-golf-medoc.com/; seznam svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/balata-golf-practice (ověřeno 2027-01-01); poloha Recensement des équipements sportifs, Ministère des Sports (Licence Ouverte 2.0) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://balata-golf-medoc.com/wp-content/uploads/2024/09/carte-score-a-imprimer-1.pdf (9 jamek, na druhe kolo jina odpaliste a praporky, 1555 a 1386 m; overeno 2027-01-02); Popis klubu, 9 rustikálních jamek: https://balata-golf-medoc.com/; seznam svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/balata-golf-practice (ověřeno 2027-01-01); poloha Recensement des équipements sportifs, Ministère des Sports (Licence Ouverte 2.0) 2027-01-01",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://balata-golf-medoc.com",
     "phone": "+33 6 51 10 06 34",
     "email": "contact@balata-golf-medoc.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

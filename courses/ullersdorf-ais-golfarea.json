@@ -27,28 +27,34 @@
     8,
     9
   ],
+  "lat": 51.073686,
+  "lon": 13.896952,
   "tees": [
     {
       "id": "tee",
       "name": "Tee",
+      "courseRating": 26.2,
+      "slopeRating": 75,
       "par": 28,
-      "distance": 965
+      "distance": 965,
+      "ratings": {
+        "men": {
+          "courseRating": 26.2,
+          "slopeRating": 75
+        },
+        "women": {
+          "courseRating": 27.4,
+          "slopeRating": 83
+        }
+      }
     }
   ],
-  "lat": 51.073686,
-  "lon": 13.896952,
   "source": "manual",
-  "attribution": "Karta na webu klubu: https://www.golfanlage-ullersdorf.de/gaeste/scorekarte/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta na webu klubu: https://www.golfanlage-ullersdorf.de/gaeste/scorekarte/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.golfanlage-ullersdorf.de/",
     "phone": "+49 3528 48060",
     "email": "info@golfanlage-ullersdorf.de"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

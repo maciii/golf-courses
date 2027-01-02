@@ -29,24 +29,89 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "distance": 6420,
+      "courseRating": 73.5,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 80.4,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
       "id": "blue",
       "name": "Blue",
-      "distance": 5917
+      "distance": 5917,
+      "courseRating": 71.0,
+      "slopeRating": 124,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5632
+      "distance": 5632,
+      "courseRating": 69.5,
+      "slopeRating": 121,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "front-1",
       "name": "Front 1",
-      "distance": 4933
+      "distance": 4933,
+      "courseRating": 66.0,
+      "slopeRating": 112,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 4249
+      "distance": 4249,
+      "courseRating": 62.7,
+      "slopeRating": 104,
+      "ratings": {
+        "men": {
+          "courseRating": 62.7,
+          "slopeRating": 104
+        },
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "contact": {
@@ -55,12 +120,8 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: http://hitsujigaoka-cc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 羊ヶ丘カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

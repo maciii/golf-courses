@@ -3,6 +3,7 @@
   "name": "Härnösands Golfklubb",
   "club": "Härnösands Golfklubb",
   "country": "SE",
+  "region": "Västernorrland",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,38 +49,65 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 72.5,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5754
+      "distance": 5754,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.6,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 4720
+      "distance": 4720,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 67.1,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 3854
+      "distance": 3854,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 121
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/harnosands-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/harnosands-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: https://www.harnosandgk.se/wp-content/uploads/2021/08/HARNOSANDS_GK_Course_Men-28.pdf (hodnoceni 2017-07-26, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 62.6704202,
   "lon": 17.9586769,
-  "region": "Västernorrland",
   "contact": {
     "web": "https://www.harnosandgk.se",
     "phone": "+46 611 670 00",
     "email": "info@harnosandgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

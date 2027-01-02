@@ -4,49 +4,94 @@
   "club": "Sherwood Hills Golf Club",
   "country": "PH",
   "region": "Cavite",
+  "holeCount": 18,
   "lat": 14.25728,
   "lon": 120.89051,
-  "holeCount": 18,
-  "pars": [
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    5,
-    3,
-    4,
-    4
+  "pars": [4, 3, 4, 5, 4, 3, 4, 5, 4, 4, 3, 5, 4, 4, 5, 3, 4, 4],
+  "strokeIndex": [3, 13, 17, 11, 5, 9, 7, 15, 1, 6, 18, 4, 8, 16, 14, 2, 10, 12],
+  "women": {
+    "strokeIndex": [5, 11, 7, 3, 9, 17, 15, 13, 1, 10, 18, 2, 4, 8, 6, 14, 12, 16]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 75.0,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6636,
+      "ratings": {
+        "men": {
+          "courseRating": 75.0,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.2,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6282,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 71.5,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5987,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5265,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4579,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 121
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/sherwood-hills-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/987623407; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 8. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Sherwood Hills Golf Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/987623407; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 46 419 0671",
     "email": "golf_sherwood@yahoo.com.ph"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

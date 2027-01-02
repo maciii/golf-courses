@@ -3,6 +3,7 @@
   "name": "Chalmers Golfklubb",
   "club": "Chalmers Golfklubb",
   "country": "SE",
+  "region": "Västra Götaland",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,50 +49,99 @@
     {
       "id": "tee-57",
       "name": "Tee 57",
+      "courseRating": 70.8,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5712
+      "distance": 5712,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "tee-55",
       "name": "Tee 55",
+      "courseRating": 69.9,
+      "slopeRating": 126,
       "par": 71,
-      "distance": 5532
+      "distance": 5532,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "tee-50",
       "name": "Tee 50",
+      "courseRating": 67.4,
+      "slopeRating": 120,
       "par": 71,
-      "distance": 5006
+      "distance": 5006,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "tee-47",
       "name": "Tee 47",
+      "courseRating": 66.1,
+      "slopeRating": 118,
       "par": 71,
-      "distance": 4741
+      "distance": 4741,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 122
+        }
+      }
     },
     {
       "id": "tee-43",
       "name": "Tee 43",
+      "courseRating": 68.6,
+      "slopeRating": 115,
       "par": 71,
-      "distance": 4314
+      "distance": 4314,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 115
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/chalmers-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/chalmers-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); normy: https://www.chgk.se/wp-content/uploads/2025/03/CHALMERS_GK_Course_Men-5.pdf (hodnoceni 2017-08-12, overeno 2027-01-02), barvy z tabulky prirazene k ocislovanym odpalistim podle poradi delek; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 57.6951014,
   "lon": 12.2642056,
-  "region": "Västra Götaland",
   "contact": {
     "web": "https://www.chgk.se",
     "phone": "+46 31 91 84 30",
     "email": "info@chgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP"
-    }
   }
 }

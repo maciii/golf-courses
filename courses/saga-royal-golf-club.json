@@ -47,22 +47,29 @@
     6,
     10
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "bt",
+      "name": "BT",
+      "distance": 6328
+    },
+    {
+      "id": "rt",
+      "name": "RT",
+      "distance": 5962
+    }
+  ],
   "contact": {
     "web": "https://www.daiwaroyalgolf.jp/saga_gc/",
     "phone": "+81 955-62-2070"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.daiwaroyalgolf.jp/saga_gc/course.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 佐賀ロイヤルゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://daiwaroyalgolf.jp/saga_gc/course.html (overeno 2027-01-02); delky k prvnimu uvedenemu greenu; Scorekarta klubu: https://www.daiwaroyalgolf.jp/saga_gc/course.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 佐賀ロイヤルゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
     }
   }
 }

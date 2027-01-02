@@ -47,9 +47,18 @@
     {
       "id": "red",
       "name": "Red",
-      "par": 64,
+      "par": 66,
       "distance": 3603,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 110,
+          "par": 66
+        }
+      },
+      "courseRating": 63.2,
+      "slopeRating": 110
     }
   ],
   "women": {
@@ -79,8 +88,8 @@
   "lat": 56.48314,
   "lon": -5.73007,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://craignuregolfclub.co.uk/wp-content/uploads/2020/06/New-scorecard.jpg (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; popis hriste na webu uvadi delky z delsich odpalist (2524 yardu za devet jamek); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2160, trat Craignure Golf Club), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://craignuregolfclub.co.uk/the-course/ (overeno 2027-01-02)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://craignuregolfclub.co.uk/wp-content/uploads/2020/06/New-scorecard.jpg (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; popis hriste na webu uvadi delky z delsich odpalist (2524 yardu za devet jamek); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2160, trat Craignure Golf Club), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://craignuregolfclub.co.uk/the-course/ (overeno 2027-01-02); norma Red (zeny 63.2/110) ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2160, trat Craignure Golf Club), 2027-01-02",
+  "updatedAt": "2027-01-02T17:00:00.000Z",
   "contact": {
     "web": "https://craignuregolfclub.co.uk",
     "email": "info@craignuregolfclub.co.uk"
@@ -89,11 +98,5 @@
     "founded": 1895,
     "notes": "Hřiště bylo obnoveno v roce 1980.",
     "source": "https://craignuregolfclub.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

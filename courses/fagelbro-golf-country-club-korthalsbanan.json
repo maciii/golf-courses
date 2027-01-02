@@ -3,6 +3,7 @@
   "name": "Fågelbro Golf & Country Club – Korthålsbanan",
   "club": "Fågelbro Golf & Country Club",
   "country": "SE",
+  "region": "Stockholm",
   "holeCount": 9,
   "pars": [
     3,
@@ -30,27 +31,31 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 53.7,
+      "slopeRating": 77,
       "par": 54,
       "distance": 2146,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 53.7,
+          "slopeRating": 77
+        },
+        "women": {
+          "courseRating": 56.1,
+          "slopeRating": 86
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/fagelbro-golf-country-club; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/fagelbro-golf-country-club; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: https://fagelbrogolf.se/wp-content/uploads/2025/06/Korthalsbanan-herrar.pdf (hodnoceni 2025-05-10, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 59.2733973,
   "lon": 18.5596567,
-  "region": "Stockholm",
   "contact": {
     "web": "https://fagelbrogolf.se",
     "phone": "+46 8 571 418 00",
     "email": "kansli@fagelbrogolf.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub normy pro tuto trať na webu neuvádí; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

@@ -12,28 +12,134 @@
     "web": "https://towadako-gc.net/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association, Aomori: https://www.tga.gr.jp/aomori/reports_membership.php (overeno 2027-01-01); mistni nazev: 十和田湖高原ゴルフクラブ; poloha Geospatial Information Authority of Japan (GSI), popisek hriste ve statni mape 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://towadako-gc.net/course/ (overeno 2027-01-02); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association, Aomori: https://www.tga.gr.jp/aomori/reports_membership.php (overeno 2027-01-01); mistni nazev: 十和田湖高原ゴルフクラブ; poloha Geospatial Information Authority of Japan (GSI), popisek hriste ve statni mape 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "Klub popisuje tři devítky (Minami Hakkoda, Oirase, Towadako) bez parů a délek."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "Klub popisuje tři devítky (Minami Hakkoda, Oirase, Towadako) bez parů a délek."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published",
-      "note": "Klub popisuje tři devítky (Minami Hakkoda, Oirase, Towadako) bez parů a délek."
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     }
-  }
+  },
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    2,
+    7,
+    1,
+    4,
+    9,
+    6,
+    3,
+    2,
+    8,
+    5,
+    1,
+    7,
+    4,
+    3,
+    9,
+    6,
+    5,
+    2,
+    8,
+    4,
+    7,
+    1,
+    3,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "minami-hakkoda",
+      "name": "Minami Hakkoda",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3170
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2865
+        }
+      ]
+    },
+    {
+      "id": "oirase",
+      "name": "Oirase",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3114
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2825
+        }
+      ]
+    },
+    {
+      "id": "towadako",
+      "name": "Towadako",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3219
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2973
+        }
+      ]
+    }
+  ]
 }

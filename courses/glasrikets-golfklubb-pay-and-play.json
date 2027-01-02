@@ -3,6 +3,7 @@
   "name": "Glasrikets Golfklubb – Pay & Play",
   "club": "Glasrikets Golfklubb",
   "country": "SE",
+  "region": "Kronoberg",
   "holeCount": 12,
   "pars": [
     3,
@@ -23,26 +24,34 @@
       "id": "green-white",
       "name": "Green/White",
       "par": 38,
-      "distance": 1613
+      "distance": 1613,
+      "ratings": {
+        "men": {
+          "courseRating": 55.4,
+          "slopeRating": 86,
+          "par": 57,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 57.7,
+          "slopeRating": 88,
+          "par": 57,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/glasrikets-golfklubb-vaxjo; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; dvanactijamkove hriste, ulozenych je prvnich 12 jamek kola na 18; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/glasrikets-golfklubb-vaxjo; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; dvanactijamkove hriste, ulozenych je prvnich 12 jamek kola na 18; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: https://www.glasriketsgk.se/wp-content/uploads/2025/01/Slope-Table-12-halsbanan-PAYPLAY-M-1_GGK.pdf (hodnoceni 2024-08-14, overeno 2027-01-02), hriste ma 12 jamek, norma plati pro 18 jamek (par 57); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 56.8982747,
   "lon": 14.8669623,
-  "region": "Kronoberg",
   "contact": {
     "web": "https://www.glasriketsgk.se",
     "phone": "+46 470 653 20",
     "email": "info@glasriketsgk.se"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    },
     "strokeIndex": {
       "checked": "2026-12-31",
       "reason": "unclear",

@@ -9,31 +9,72 @@
   "holeCount": 27,
   "contact": {
     "phone": "+81 743-69-2133",
-    "web": "http://www.kasugadai.com/"
+    "web": "https://kasugadai.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 春日台カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kasugadai.jp/course/ (overeno 2027-01-02); Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 春日台カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "note": "Klub u východní devítky uvádí číslo 7 u dvou jamek."
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "note": "Klub uvádí jedinou délku jamky bez označení odpaliště (celkem 3 508, 3 357 a 3 340 yardů)."
     }
-  }
+  },
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9
+    },
+    {
+      "id": "center",
+      "name": "Center",
+      "holeCount": 9
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9
+    }
+  ]
 }

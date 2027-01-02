@@ -3,6 +3,7 @@
   "name": "Kallin – 9-Loch-Platz",
   "club": "Golfanlage Kallin",
   "country": "DE",
+  "region": "Brandenburg",
   "holeCount": 9,
   "pars": [
     3,
@@ -30,37 +31,62 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 31.5,
+      "slopeRating": 110,
       "par": 32,
-      "distance": 2144
+      "distance": 2144,
+      "ratings": {
+        "men": {
+          "courseRating": 31.5,
+          "slopeRating": 110
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 32,
+      "slopeRating": 111,
       "par": 32,
-      "distance": 1901
+      "distance": 1901,
+      "ratings": {
+        "men": {
+          "courseRating": 30.4,
+          "slopeRating": 106
+        },
+        "women": {
+          "courseRating": 32,
+          "slopeRating": 111
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
-      "par": 32,
-      "distance": 1646
+      "courseRating": 30.2,
+      "slopeRating": 105,
+      "par": 31,
+      "distance": 1646,
+      "ratings": {
+        "men": {
+          "courseRating": 29.5,
+          "slopeRating": 100
+        },
+        "women": {
+          "courseRating": 30.2,
+          "slopeRating": 105
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golf-kallin.de/wp-content/uploads/2026/02/Ansicht-Scorekarte-9-Loch-2026.pdf; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golf-kallin.de/wp-content/uploads/2026/02/Ansicht-Scorekarte-9-Loch-2026.pdf; normy klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z tabulek na webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.69617,
   "lon": 12.9723,
-  "region": "Brandenburg",
   "contact": {
     "web": "https://golf-kallin.de",
     "phone": "+49 332308940",
     "email": "info@golf-kallin.de"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

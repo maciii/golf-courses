@@ -102,13 +102,25 @@
     {
       "id": "purple",
       "name": "Purple",
+      "courseRating": 61.8,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 3624
+      "distance": 3624,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 66,
+          "slopeRating": 125
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2023/07/sainte-maxime-carte-de-score-2022.png; karta 2022 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bluegreen.fr/wp-content/uploads/2023/07/sainte-maxime-carte-de-score-2022.png; karta 2022 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-bluegreen-sainte-maxime (Sainte Maxime; etalonnage 2018, overeno [200, 310, 165, 112, 349, 267, 110, 140, 105, 243, 365, 100, 250, 220, 83, 227, 138, 240])",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 43.33307,
   "lon": 6.64785,
   "region": "Provence-Alpes-Côte-d'Azur",

@@ -15,15 +15,28 @@
     {
       "id": "white",
       "name": "White",
-      "par": 14,
-      "distance": 878
+      "courseRating": 62.6,
+      "slopeRating": 117,
+      "par": 63,
+      "distance": 3942,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "lat": 45.39741,
   "lon": 5.17555,
   "source": "manual",
-  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-la-bievre, par 14 a 878 m potvrzuje klub: https://www.bievre-isere.com/les-services/sport-loisirs/golf-de-la-bievre/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-la-bievre, par 14 a 878 m potvrzuje klub: https://www.bievre-isere.com/les-services/sport-loisirs/golf-de-la-bievre/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-la-bievre (La Bièvre; etalonnage 2005, overeno [280, 150, 178, 270, 280, 150, 178, 270, 280, 150, 178, 270, 280, 150, 178, 270, 280, 150]); norma, par a delka odpalist jsou za 18 jamek, 4 jamky hrane dokola",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.bievre-isere.com/les-services/sport-loisirs/golf-de-la-bievre/",
     "phone": "+33 4 74 54 32 70",
@@ -39,11 +52,6 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "svaz uvádí pořadí jen pro 18 jamek"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz uvádí normu jen pro 18 jamek na čtyřech jamkách"
     }
   }
 }

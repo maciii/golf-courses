@@ -4,53 +4,71 @@
   "club": "Canlubang Golf & Country Club",
   "country": "PH",
   "region": "Laguna",
+  "holeCount": 18,
   "lat": 14.198,
   "lon": 121.04772,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5
+  "pars": [4, 5, 4, 3, 4, 4, 4, 3, 5, 4, 5, 4, 3, 4, 4, 4, 3, 5],
+  "strokeIndex": [11, 13, 7, 17, 5, 1, 9, 15, 3, 2, 18, 10, 14, 6, 16, 8, 12, 4],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6204,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5580,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.0,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 4776,
+      "ratings": {
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 128
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://ngap.ph/canlubang-golf-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/107017060; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 14. 1. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Canlubang Golf & Country Club / Canlubang Golf & Country Club - South Course); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/107017060; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 49 543 2670",
     "email": "cgcc.makatioffice@gmail.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
     }
+  },
+  "holeCountVerified": {
+    "checked": "2027-01-02",
+    "source": "https://federalland.ph/knowledge-hub/golf-courses-and-clubs-in-laguna/"
   }
 }

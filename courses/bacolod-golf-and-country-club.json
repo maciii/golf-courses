@@ -4,53 +4,73 @@
   "club": "Bacolod Golf & Country Club",
   "country": "PH",
   "region": "Bacolod",
+  "holeCount": 18,
   "lat": 10.62775,
   "lon": 123.02942,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    5,
-    4,
-    4,
-    3
+  "pars": [4, 4, 3, 4, 5, 4, 4, 3, 4, 3, 4, 4, 4, 4, 5, 4, 4, 3],
+  "strokeIndex": [7, 17, 11, 15, 3, 5, 1, 13, 9, 14, 10, 4, 18, 6, 12, 2, 16, 8],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.9,
+      "slopeRating": 126,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.5,
+      "slopeRating": 123,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 120,
+      "par": 70,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 120
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/515497211; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 4. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Bacolod Golf & Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/515497211; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 34 710 2001",
     "email": "bgcci_@yahoo.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky ve svazové kartě nesedí s normou (nejspíš yardy zapsané jako metry)"
     }
   }
 }

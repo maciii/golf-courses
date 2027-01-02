@@ -8,54 +8,93 @@
   "lat": 13.96351,
   "lon": 121.19057,
   "pars": [4, 3, 4, 5, 4, 4, 4, 3, 5, 4, 3, 4, 4, 5, 3, 4, 5, 4],
+  "strokeIndex": [11, 17, 5, 1, 7, 9, 13, 15, 3, 12, 18, 8, 14, 2, 16, 10, 6, 4],
   "tees": [
     {
       "id": "black",
       "name": "Black",
-      "par": 72
+      "par": 72,
+      "courseRating": 74.0,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      },
+      "distance": 6377
     },
     {
       "id": "gold",
       "name": "Gold",
-      "par": 72
+      "par": 72,
+      "courseRating": 72.3,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 127
+        }
+      },
+      "distance": 6052
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 72
+      "par": 72,
+      "courseRating": 69.8,
+      "slopeRating": 124,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 138
+        }
+      },
+      "distance": 5775
     },
     {
       "id": "white",
       "name": "White",
-      "par": 72
+      "par": 72,
+      "courseRating": 67.4,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 123
+        }
+      },
+      "distance": 5330
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 72
+      "par": 72,
+      "courseRating": 70.4,
+      "slopeRating": 119,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 119
+        }
+      },
+      "distance": 4878
     }
   ],
   "source": "manual",
-  "attribution": "karta klubu https://malarayat.com; klub vede National Golf Association of the Philippines https://ngap.ph/mount-malarayat-golf-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/5172611; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu https://malarayat.com; stroke index a normy a délky dle svazu National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Mount Malarayat Golf & Country Club / Mount Malarayat Golf - Mt. Lobo & Mt. Malipunyo) poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/5172611; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "web": "https://malarayat.com",
     "phone": "+63 43 756 7007",
     "email": "golf@malarayat.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "klub u délek neuvádí jednotku"
-    }
   }
 }

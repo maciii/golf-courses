@@ -48,57 +48,89 @@
     {
       "id": "rep-1",
       "name": "Repère 1",
+      "courseRating": 74,
+      "slopeRating": 155,
       "par": 72,
-      "distance": 6207
+      "distance": 6207,
+      "ratings": {
+        "men": {
+          "courseRating": 74,
+          "slopeRating": 155
+        }
+      }
     },
     {
       "id": "rep-2",
       "name": "Repère 2",
-      "courseRating": 74.3,
-      "slopeRating": 143,
+      "courseRating": 73.1,
+      "slopeRating": 151,
       "par": 72,
       "distance": 6053,
       "ratings": {
         "men": {
-          "courseRating": 74.3,
-          "slopeRating": 143
+          "courseRating": 73.1,
+          "slopeRating": 151
         }
       }
     },
     {
       "id": "rep-3",
       "name": "Repère 3",
-      "courseRating": 71.4,
-      "slopeRating": 138,
+      "courseRating": 70.8,
+      "slopeRating": 142,
       "par": 72,
       "distance": 5526,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 138
+          "courseRating": 70.8,
+          "slopeRating": 142
         },
         "women": {
-          "courseRating": 77,
-          "slopeRating": 141
+          "courseRating": 76.2,
+          "slopeRating": 151
         }
       }
     },
     {
       "id": "rep-4",
       "name": "Repère 4",
+      "courseRating": 68.6,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 5088
+      "distance": 5088,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 145
+        }
+      }
     },
     {
       "id": "rep-5",
       "name": "Repère 5",
+      "courseRating": 66.5,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 4663
+      "distance": 4663,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://barbaroux.com/fr/parcours/parcours; barvy odpalist stranka textem neuvadi, serazeno od nejdelsich; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-barbaroux (Barbaroux; etalonnage 1999, overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T21:56:00.000Z",
+  "attribution": "Scorekarta klubu: https://barbaroux.com/fr/parcours/parcours; barvy odpalist stranka textem neuvadi, serazeno od nejdelsich; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-barbaroux (Barbaroux Haut; etalonnage 2015, delky sedi s klubem na metr, overeno 2027-01-02), nahradily starsi normy karty Barbaroux z roku 1999",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 43.40622,
   "lon": 6.17148,
   "region": "Provence-Alpes-Côte-d'Azur",
@@ -106,12 +138,5 @@
     "web": "https://barbaroux.com",
     "phone": "+33 4 94 69 63 63",
     "email": "contact@barbaroux.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "cast norem doplnena z karty svazu, zbytek svaz neuvadi nebo se odpaliste lisi"
-    }
   }
 }

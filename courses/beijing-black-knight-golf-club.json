@@ -6,7 +6,7 @@
   "region": "Beijing",
   "lat": 40.02722,
   "lon": 116.58054,
-  "holeCount": 18,
+  "holeCount": 27,
   "pars": [
     4,
     3,
@@ -25,10 +25,132 @@
     4,
     5,
     3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
     4
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3217
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2968
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2708
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2213
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3392
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3147
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2802
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2355
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3142
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2833
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2492
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2146
+        }
+      ]
+    }
+  ],
   "source": "manual",
-  "attribution": "pary: tabulka hriste z verejneho turnaje na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=37510 (overeno 2027-01-01); provoz: turnaj 3. a 4. 12. 2026 https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=37778, rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=927 uvadi rezervaci jen telefonicky (2027-01-01); mistni nazev: 北京黑骑士高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), 2027-01-01",
+  "attribution": "pary, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/338 (AB场; AC场; BC场; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: turnaj 3. a 4. 12. 2026 https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=37778, rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=927 uvadi rezervaci jen telefonicky (2027-01-01); mistni nazev: 北京黑骑士高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), 2027-01-01",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -36,18 +158,15 @@
       "note": "web ani telefon klubu zatim nedohledan"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "odpaliste turnaje se od karty klubu mohou lisit, delky proto neprevzaty"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta svazu CGA stroke index nema vyplneny"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "normy plati pro dvojice devitek, format je neumi; AB场: muzi Black 74.3/137, Blue 71.8/131, White 68.2/116, Red 63.5/105; zeny Blue 77.5/144, White 73.8/134, Red 68.1/118; AC场: muzi Black 72.9/132, Blue 70.1/125, White 66.5/115, Red 62.3/105; zeny Blue 75.6/133, White 71.9/125, Red 66.2/112; BC场: muzi Black 73.5/135, Blue 71.2/130, White 67.1/115, Red 63.2/106; zeny Blue 76.9/139, White 72.8/130, Red 67.2/116"
     }
   },
-  "updatedAt": "2027-01-01T22:00:10.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

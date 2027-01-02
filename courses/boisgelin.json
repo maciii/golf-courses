@@ -36,31 +36,83 @@
     {
       "id": "white",
       "name": "White",
-      "par": 44,
-      "distance": 2944
+      "courseRating": 64.6,
+      "slopeRating": 124,
+      "par": 66,
+      "distance": 4331,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 44,
-      "distance": 2746
+      "courseRating": 63.8,
+      "slopeRating": 117,
+      "par": 66,
+      "distance": 4008,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 113
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 44,
-      "distance": 2645
+      "courseRating": 63.2,
+      "slopeRating": 116,
+      "par": 66,
+      "distance": 3839,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 111
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 44,
-      "distance": 2437
+      "courseRating": 62.4,
+      "slopeRating": 113,
+      "par": 66,
+      "distance": 3571,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 64.5,
+          "slopeRating": 109
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.leboisgelin.com/wp-content/uploads/2021/07/carte-score-boisgelin.pdf; hriste ma 12 jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.leboisgelin.com/wp-content/uploads/2021/07/carte-score-boisgelin.pdf; hriste ma 12 jamek; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-gilles-de-boisgelin (Parcours Boisgelin; etalonnage 2022, overeno [227, 134, 197, 88, 134, 353, 372, 151, 72, 253, 294, 163, 227, 134, 197, 88, 134, 353]); norma, par a delka odpalist jsou za 18 jamek, tedy 12 jamek a znovu jamky 1 az 6",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 48.68195,
   "lon": -3.02474,
   "region": "Bretagne",
@@ -68,11 +120,5 @@
     "web": "https://www.leboisgelin.com",
     "phone": "+33 2 96 22 61 67",
     "email": "golf@leboisgelin.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -3,6 +3,7 @@
   "name": "Torshälla Golfklubb",
   "club": "Torshälla Golfklubb",
   "country": "SE",
+  "region": "Södermanland",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,49 +49,103 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.3,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 6307
+      "distance": 6307,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.8,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5854
+      "distance": 5854,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.5,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5607
+      "distance": 5607,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.4,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 4845
+      "distance": 4845,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 67.9,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 4477
+      "distance": 4477,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 103
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Popis jamek na webu klubu: https://torshallagk.se/banor/9a8d6f7b-7e3d-4ac3-a3de-207995d78806-3/; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://torshallagk.se/banor/9a8d6f7b-7e3d-4ac3-a3de-207995d78806-3/ (overeno 2026-12-31); normy: https://torshallagk.se/wp-content/uploads/2025/11/Slope-Tables_Torshalla-H.pdf (hodnoceni 2023-05-26, overeno 2027-01-02), odpaliste 1 az 5 z tabulky prirazena podle poradi delek; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 59.4103711,
   "lon": 16.4493263,
-  "region": "Södermanland",
   "contact": {
     "web": "https://torshallagk.se",
     "phone": "+46 16 35 87 22",
     "email": "kansli@torshallagk.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

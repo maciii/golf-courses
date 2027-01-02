@@ -61,13 +61,22 @@
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2320
+      "par": 70,
+      "distance": 4640,
+      "holeCount": 18,
+      "courseRating": 69.6,
+      "slopeRating": 119,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://tramoregolfclub.com/wp-content/uploads/2025/02/NewTownNineScoreCard.webp; devitka; indexy na karte jen licha cisla, prevedeno na 1 az 9; karta uvadi jen SSS, ne Course Rating (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T16:57:08.000Z",
+  "attribution": "Scorekarta klubu: https://tramoregolfclub.com/wp-content/uploads/2025/02/NewTownNineScoreCard.webp; devitka; indexy na karte jen licha cisla, prevedeno na 1 az 9; karta uvadi jen SSS, ne Course Rating (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; norma cervenych zen za 18 jamek (2x9): Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30285, trat Tramore-Newtown), 2027-01-02; ostatni odpaliste svaz nema",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "lat": 52.1589133,
   "lon": -7.176355,
   "region": "Waterford",
@@ -75,11 +84,5 @@
     "web": "https://tramoregolfclub.com/",
     "phone": "+35351386170",
     "email": "info@tramoregolfclub.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

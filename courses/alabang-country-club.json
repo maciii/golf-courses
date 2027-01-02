@@ -8,25 +8,87 @@
   "lat": 14.40245,
   "lon": 121.02201,
   "pars": [4, 4, 5, 4, 4, 3, 5, 3, 4, 4, 4, 3, 5, 4, 3, 4, 4, 5],
+  "strokeIndex": [17, 13, 5, 1, 7, 15, 3, 11, 9, 2, 8, 18, 16, 12, 14, 4, 6, 10],
+  "women": {
+    "strokeIndex": [11, 17, 7, 1, 5, 15, 3, 13, 9, 2, 6, 16, 14, 12, 18, 8, 4, 10]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.0,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6330,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5895,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.7,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5455,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.1,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4906,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "pary jamek OpenStreetMap contributors (ODbL), neověřené u klubu; klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/4913973; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Alabang Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/4913973; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "email": "golf@acci.com.ph"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

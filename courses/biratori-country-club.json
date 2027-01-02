@@ -31,27 +31,87 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6090
+      "distance": 6090,
+      "courseRating": 71.7,
+      "slopeRating": 133,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "back",
       "name": "Back",
-      "distance": 5871
+      "distance": 5871,
+      "courseRating": 70.9,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5453
+      "distance": 5453,
+      "courseRating": 68.8,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 4743
+      "distance": 4743,
+      "courseRating": 65.1,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4713
+      "distance": 4713,
+      "courseRating": 64.9,
+      "slopeRating": 117,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "contact": {
@@ -60,12 +120,8 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://biracc.com/guide/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 平取カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
