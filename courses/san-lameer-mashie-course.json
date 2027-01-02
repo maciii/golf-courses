@@ -19,8 +19,8 @@
   "lat": -30.940427,
   "lon": 30.292729,
   "source": "manual",
-  "attribution": "Web klubu: 9 jamek, všechny par 3, 798 m: https://www.sanlameer.co.za/?p=7355 (ověřeno 2027-01-01); jen pro hosty areálu; poloha areálu (ne krátkého hřiště) OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:31:00.000Z",
+  "attribution": "Web klubu: 9 jamek, všechny par 3, 798 m: https://www.sanlameer.co.za/?p=7355 (ověřeno 2027-01-01); jen pro hosty areálu; poloha areálu (ne krátkého hřiště) OpenStreetMap contributors (ODbL) 2027-01-01; normy na 9 jamek z https://www.golfpass.com/travel-advisor/courses/39835-san-lameer-country-club-mashie-course/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:18:00.000Z",
   "contact": {
     "web": "https://www.sanlameer.co.za/",
     "phone": "+27 39 313 0111"
@@ -29,17 +29,28 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "tees": [
     {
       "id": "standard",
       "name": "Standard",
-      "distance": 798
+      "courseRating": 26.0,
+      "slopeRating": 82,
+      "par": 27,
+      "distance": 798,
+      "ratings": {
+        "men": {
+          "courseRating": 26.0,
+          "slopeRating": 82,
+          "par": 27
+        },
+        "women": {
+          "courseRating": 27.6,
+          "slopeRating": 90,
+          "par": 27
+        }
+      }
     }
   ]
 }

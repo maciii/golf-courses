@@ -19,18 +19,13 @@
   "lat": -26.15108,
   "lon": 27.99216,
   "source": "manual",
-  "attribution": "Web hřiště, dřívější Creek 9, 9 jamek par 3 a délky: https://www.themashie.co.za/ a https://www.themashie.co.za/the-course/ (ověřeno 2027-01-02); odpaliště web nepojmenovává; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-02T17:02:00.000Z",
+  "attribution": "Web hřiště, dřívější Creek 9, 9 jamek par 3 a délky: https://www.themashie.co.za/ a https://www.themashie.co.za/the-course/ (ověřeno 2027-01-02); odpaliště web nepojmenovává; poloha OpenStreetMap contributors (ODbL) 2027-01-01; stroke indexy podle https://www.golfpass.com/travel-advisor/courses/36383-creek-9-golf-club/scorecard-and-layout (ověřeno 2027-01-02), s webem hřiště se shodují kromě jamky 5, kde web omylem opakuje index 3",
+  "updatedAt": "2027-01-02T17:18:00.000Z",
   "contact": {
     "web": "https://www.themashie.co.za/",
     "email": "info@themashie.co.za"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "web hřiště má index 3 dvakrát (jamky 3 a 5) a index 6 chybí"
-    },
     "ratings": {
       "checked": "2027-01-02",
       "reason": "not-published"
@@ -43,5 +38,16 @@
       "par": 27,
       "distance": 1219
     }
+  ],
+  "strokeIndex": [
+    7,
+    8,
+    3,
+    2,
+    6,
+    9,
+    1,
+    5,
+    4
   ]
 }
