@@ -7,9 +7,17 @@
   "holeCount": 9,
   "lat": 49.95353,
   "lon": 11.63894,
+  "tees": [
+    {
+      "id": "tee",
+      "name": "Tee",
+      "par": 29,
+      "distance": 1408
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://golfclub-bayreuth.de (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Web klubu: https://golfclub-bayreuth.de (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); celkový par a délka z webu klubu (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://golfclub-bayreuth.de",
     "phone": "+49 921970704",
@@ -21,16 +29,13 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
-  }
+  },
+  "par": 29
 }
