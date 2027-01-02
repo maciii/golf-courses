@@ -3,16 +3,8 @@
   "name": "The Lakes at El Segundo",
   "country": "US",
   "region": "California",
-  "holeCount": 18,
+  "holeCount": 10,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,40 +17,30 @@
     3
   ],
   "tees": [],
-  "strokeIndex": [
-    17,
-    7,
-    1,
-    5,
-    13,
-    11,
-    3,
-    15,
-    9,
-    18,
-    8,
-    2,
-    6,
-    14,
-    12,
-    4,
-    16,
-    10
-  ],
   "lat": 33.912142,
   "lon": -118.393775,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ac5e331f-bb1b-4508-874b-46d3f148db5c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Počet jamek a samé pary 3: https://www.cbsnews.com/losangeles/news/topgolf-opens-first-of-its-kind-experience-in-el-segundo-with-venue-and-newly-renovated-lakes-at-el-segundo-golf-course (2027-01-02); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ac5e331f-bb1b-4508-874b-46d3f148db5c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://www.golfthelakes.com/",
     "phone": "+1 424 499 1328"
   },
   "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "starší karta počítala 18 jamek, k nynějšímu okruhu kartu nemáme"
+    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "starší karta počítala 18 jamek, k nynějšímu okruhu kartu nemáme"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "starší karta počítala 18 jamek, k nynějšímu okruhu kartu nemáme"
     }
   }
 }
