@@ -4,53 +4,54 @@
   "club": "Tanjong Puteri Golf Resort",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.4406,
   "lon": 103.95126,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    4
+  "pars": [4, 4, 5, 4, 3, 4, 4, 3, 5, 5, 4, 4, 3, 5, 4, 3, 4, 4],
+  "strokeIndex": [3, 9, 11, 7, 15, 1, 5, 17, 13, 6, 8, 12, 16, 10, 14, 18, 4, 2],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6380
+    },
+    {
+      "id": "white-1",
+      "name": "White 1",
+      "par": 72,
+      "distance": 5973
+    },
+    {
+      "id": "white-2",
+      "name": "White 2",
+      "par": 72,
+      "distance": 5563
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5084
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/335982403; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 11. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYtanjongputeristraits.html (návštěva 2/2024); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/335982403; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 7 2711888",
     "email": "golfreservation@tpgr.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu normy neuvádí"
     }
   }
 }

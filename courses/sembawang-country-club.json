@@ -4,44 +4,80 @@
   "club": "Sembawang Country Club",
   "country": "SG",
   "region": "North West",
+  "holeCount": 18,
   "lat": 1.41675,
   "lon": 103.81672,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    5,
-    5,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5,
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3
+  "pars": [4, 4, 5, 5, 4, 3, 4, 3, 4, 4, 5, 5, 4, 4, 4, 3, 4, 3],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 139,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 137,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 128,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.5,
+      "slopeRating": 134,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 134
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Singapore Golf Association https://www.sga.org.sg/handicap/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/390777717; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 31. 8. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "klub vede Singapore Golf Association https://www.sga.org.sg/handicap/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/390777717; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 31. 8. 2026, přečteno 2. 1. 2027); normy Singapore Golf Association https://sga.org.sg/golf-development/handicap/",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "gaps": {
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "svaz uvádí jen normy"
     },
     "contact": {
       "checked": "2027-01-01",

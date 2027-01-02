@@ -4,36 +4,63 @@
   "club": "Daiman 18",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.52779,
   "lon": 103.8058,
+  "pars": [4, 5, 3, 4, 5, 3, 4, 4, 4, 4, 5, 3, 5, 4, 4, 4, 3, 4],
+  "strokeIndex": [17, 1, 7, 11, 9, 15, 3, 13, 5, 12, 2, 14, 4, 8, 16, 6, 10, 18],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6001,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5497,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5000,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/404678070; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYdaiman.html (návštěva 2/2024); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/404678070; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 7 3516813",
     "email": "daiman18@daimangolf.com.my"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

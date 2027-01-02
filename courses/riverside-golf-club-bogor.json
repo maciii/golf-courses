@@ -4,45 +4,73 @@
   "club": "Riverside Golf Club",
   "country": "ID",
   "region": "Jawa Barat",
+  "holeCount": 18,
   "lat": -6.42634,
   "lon": 106.90028,
-  "holeCount": 18,
-  "pars": [
-    5,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    5
+  "pars": [5, 3, 4, 3, 4, 4, 5, 4, 5, 4, 3, 4, 4, 3, 4, 4, 4, 5],
+  "strokeIndex": [15, 9, 3, 13, 7, 11, 1, 17, 5, 6, 14, 2, 18, 4, 16, 10, 12, 8],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6402,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6041,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5645,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 4951,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 133
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "provoz doložen https://www.jawapos.com/sports/2602050433/faldo-series-kompetisi-golf-nasional-untuk-pegolf-junior-miliki-jiwa-kompetitif; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/166670007; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 9. 2. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfindonesia/IDriverside.html (návštěva 9/2016); provoz doložen https://www.jawapos.com/sports/2602050433/faldo-series-kompetisi-golf-nasional-untuk-pegolf-junior-miliki-jiwa-kompetitif; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/166670007; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"

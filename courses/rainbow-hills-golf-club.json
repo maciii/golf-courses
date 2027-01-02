@@ -1,32 +1,76 @@
 {
   "id": "rainbow-hills-golf-club",
-  "name": "Rainbow Hills Golf Club",
+  "name": "Rainbow Hills Golf Club (Forest–Mountain)",
   "club": "Rainbow Hills Golf Club",
   "country": "ID",
   "region": "Jawa Barat",
-  "holeCount": 27,
+  "holeCount": 18,
   "lat": -6.61826,
   "lon": 106.88203,
+  "pars": [4, 4, 3, 5, 4, 3, 5, 4, 4, 4, 4, 4, 5, 4, 3, 4, 3, 5],
+  "strokeIndex": [7, 17, 13, 9, 3, 11, 5, 15, 1, 14, 4, 12, 18, 2, 8, 16, 10, 6],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6235,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5841,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5598,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.7,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 4847,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "provoz doložen https://seop0309.blogspot.com/2026/03/rainbow-hills-golf-club-premier-27-hole.html; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/142579270; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfindonesia/IDrainbowhills.html (návštěva 9/2019); provoz doložen https://seop0309.blogspot.com/2026/03/rainbow-hills-golf-club-premier-27-hole.html; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/142579270; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"

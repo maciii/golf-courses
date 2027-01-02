@@ -4,49 +4,75 @@
   "club": "Kelab Rahman Putra Malaysia",
   "country": "MY",
   "region": "Selangor",
+  "holeCount": 18,
   "lat": 3.21828,
   "lon": 101.55204,
-  "holeCount": 18,
-  "pars": [
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    5,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    5
+  "pars": [4, 3, 5, 4, 3, 4, 4, 4, 5, 5, 4, 3, 4, 4, 3, 4, 4, 5],
+  "strokeIndex": [11, 5, 15, 3, 17, 13, 7, 1, 9, 12, 4, 14, 18, 10, 16, 6, 2, 8],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6141,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5701,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5315,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 4999,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 135
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "hřiště na webu klubu https://krpm.com.my; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/93591035; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 11. 2014, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia/MYrahmanputra.html (návštěva 11/2022); hřiště na webu klubu https://krpm.com.my; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/93591035; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://krpm.com.my",
     "phone": "+60 3 61566870",
     "email": "krpm@krpm.com.my"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

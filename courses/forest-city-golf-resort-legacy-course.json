@@ -4,48 +4,74 @@
   "club": "Forest City Golf Resort",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.40717,
   "lon": 103.54694,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    5,
-    3,
-    4,
-    3,
-    5,
-    4,
-    4
+  "pars": [4, 4, 5, 4, 3, 4, 5, 3, 4, 4, 4, 5, 3, 4, 3, 5, 4, 4],
+  "strokeIndex": [13, 9, 5, 3, 17, 15, 1, 11, 7, 8, 14, 2, 16, 12, 18, 4, 6, 10],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6754,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6197,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5631,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4892,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 115
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "web klubu https://fcgolfresort.com (obsah robotům nepřístupný); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1473803086; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 9. 12. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYforestcity.html (návštěva 2/2024); web klubu https://fcgolfresort.com (obsah robotům nepřístupný); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1473803086; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://fcgolfresort.com",
     "email": "golfbooking@fcgolfresort.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    }
   }
 }

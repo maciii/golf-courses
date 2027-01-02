@@ -8,26 +8,70 @@
   "lat": 3.10563,
   "lon": 101.57684,
   "pars": [4, 3, 5, 4, 3, 4, 4, 5, 4, 4, 4, 3, 5, 4, 4, 3, 4, 5],
+  "strokeIndex": [11, 13, 7, 15, 17, 3, 5, 9, 1, 10, 6, 16, 18, 2, 4, 14, 12, 8],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.0,
+      "slopeRating": 145,
+      "par": 72,
+      "distance": 6571,
+      "ratings": {
+        "men": {
+          "courseRating": 75.0,
+          "slopeRating": 145
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.9,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6162,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5658
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.2,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5170,
+      "ratings": {
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 134
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "karta klubu https://www.saujanagolf.com.my/palmcourse/; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/21701672; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia/MYsaujana.html (návštěva 6/2017); karta klubu https://www.saujanagolf.com.my/palmcourse/; klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/selangor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/21701672; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://saujanagolf.com.my",
     "phone": "+60 3 78461466",
     "email": "golf@saujana.com.my"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu uvádí normy jen u části odpališť"
     }
   }
 }

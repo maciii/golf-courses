@@ -4,47 +4,73 @@
   "club": "Klub Golf Bogor Raya",
   "country": "ID",
   "region": "Jawa Barat",
+  "holeCount": 18,
   "lat": -6.6014,
   "lon": 106.83549,
-  "holeCount": 18,
-  "pars": [
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    5,
-    3,
-    4
+  "pars": [5, 4, 3, 4, 4, 4, 3, 5, 4, 4, 3, 5, 4, 4, 3, 5, 3, 4],
+  "strokeIndex": [10, 12, 18, 14, 4, 2, 16, 8, 6, 17, 13, 7, 5, 3, 9, 11, 15, 1],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 6317,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5970,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5551,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.8,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 4913,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 129
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "web klubu https://www.klubgolfbogorraya.com (obsah robotům nepřístupný); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/142575989; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 5. 2013, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfindonesia/IDbogorraya.html (návštěva 9/2019); web klubu https://www.klubgolfbogorraya.com (obsah robotům nepřístupný); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/142575989; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://www.klubgolfbogorraya.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    }
   }
 }

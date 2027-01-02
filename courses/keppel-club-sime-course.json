@@ -4,47 +4,81 @@
   "club": "Keppel Club",
   "country": "SG",
   "region": "North West",
+  "holeCount": 18,
   "lat": 1.34283,
   "lon": 103.81111,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    3,
-    5,
-    4,
-    5,
-    4,
-    4
+  "pars": [4, 5, 3, 4, 4, 4, 3, 4, 5, 4, 3, 4, 3, 5, 4, 5, 4, 4],
+  "strokeIndex": [1, 9, 15, 11, 5, 17, 13, 7, 3, 10, 12, 8, 18, 2, 14, 4, 6, 16],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.3,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5941,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.5,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5584,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5190,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.3,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4749,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 124
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "web klubu https://www.keppelclub.com.sg (obsah robotům nepřístupný); klub vede Singapore Golf Association https://www.sga.org.sg/handicap/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/37586157; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 14. 10. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfsingapore/SGsime.html (karta klubu Keppel); web klubu https://www.keppelclub.com.sg (obsah robotům nepřístupný); klub vede Singapore Golf Association https://www.sga.org.sg/handicap/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/37586157; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "web": "https://www.keppelclub.com.sg"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    }
   }
 }

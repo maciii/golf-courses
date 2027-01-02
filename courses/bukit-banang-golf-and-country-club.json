@@ -4,49 +4,63 @@
   "club": "Bukit Banang Golf & Country Club",
   "country": "MY",
   "region": "Johor",
+  "holeCount": 18,
   "lat": 1.80039,
   "lon": 102.96885,
-  "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
-    5,
-    3,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    4
+  "pars": [4, 5, 4, 4, 4, 3, 5, 3, 4, 4, 5, 4, 3, 4, 4, 3, 5, 4],
+  "strokeIndex": [5, 1, 7, 11, 3, 15, 17, 9, 13, 12, 10, 4, 14, 16, 2, 18, 8, 6],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.8,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6304,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5794,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 74.8,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5374,
+      "ratings": {
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 134
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/686918646; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 1. 2023, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysiajohor/MYbukitbanang.html (návštěva 8/1999); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/johor/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/686918646; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 7 4286001",
     "email": "banang@berjayaclubs.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

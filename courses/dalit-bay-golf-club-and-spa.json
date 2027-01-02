@@ -4,53 +4,78 @@
   "club": "Dalit Bay Golf Club & Spa",
   "country": "MY",
   "region": "Sabah",
+  "holeCount": 18,
   "lat": 6.15482,
   "lon": 116.15221,
-  "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    5,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    4,
-    5,
-    4,
-    4,
-    3,
-    4
+  "pars": [4, 4, 5, 3, 5, 4, 4, 3, 4, 4, 3, 5, 4, 5, 4, 4, 3, 4],
+  "strokeIndex": [17, 7, 5, 15, 9, 13, 3, 11, 1, 16, 18, 8, 2, 6, 4, 14, 12, 10],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.0,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6369,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5956,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5617
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.3,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5076,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 120
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/sabah/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/130856224; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 8. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfmalaysia1/MYdalitbay.html (návštěva 12/2008); klub vede Malaysian Golf Association https://mgaonline.com.my/affiliated-clubs/sabah/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/130856224; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "contact": {
     "phone": "+60 88 791188",
     "email": "dalitbaygolf.rrr@shangri-la.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "web klubu neznáme"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu uvádí normy jen u části odpališť"
     }
   }
 }

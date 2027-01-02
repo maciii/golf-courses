@@ -4,45 +4,73 @@
   "club": "Cengkareng Golf Club",
   "country": "ID",
   "region": "Banten",
+  "holeCount": 18,
   "lat": -6.12465,
   "lon": 106.67183,
-  "holeCount": 18,
-  "pars": [
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    3,
-    5
+  "pars": [5, 4, 4, 3, 4, 5, 4, 3, 4, 4, 4, 3, 4, 5, 4, 4, 3, 5],
+  "strokeIndex": [18, 6, 8, 14, 2, 10, 16, 12, 4, 13, 17, 7, 1, 15, 3, 5, 11, 9],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6383,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5860,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5229,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.3,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4625,
+      "ratings": {
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 117
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "provoz doložen https://seop0309.blogspot.com/2026/03/real-review-why-cengkareng-golf-club-is.html; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/203319399; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 2. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta klubu, fotografie na http://golferroka.com/golfindonesia/IDcenkareng.html (návštěva 4/2012); provoz doložen https://seop0309.blogspot.com/2026/03/real-review-why-cengkareng-golf-club-is.html; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/203319399; overeno 2027-01-01",
+  "updatedAt": "2027-01-02T19:00:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
