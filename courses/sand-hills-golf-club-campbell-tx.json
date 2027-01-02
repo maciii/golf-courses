@@ -3,23 +3,28 @@
   "name": "Sand Hills Golf Club",
   "country": "US",
   "region": "Texas",
-  "holeCount": 9,
-  "par": 36,
   "lat": 33.19301,
   "lon": -95.912205,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://sandhillscountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1579124719, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://sandhillscountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1579124719, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 2. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://sandhillscountryclub.com/",
     "phone": "+1 903 886 4455"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

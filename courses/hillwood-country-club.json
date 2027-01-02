@@ -3,22 +3,37 @@
   "name": "Hillwood Country Club",
   "country": "US",
   "region": "Tennessee",
-  "holeCount": 18,
   "lat": 36.120926,
   "lon": -86.865748,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.hillwoodcc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/320125894, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.hillwoodcc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/320125894, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 10. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.hillwoodcc.org/",
     "phone": "+1 615 352 6591"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

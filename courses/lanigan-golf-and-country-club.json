@@ -4,7 +4,17 @@
   "country": "CA",
   "region": "Saskatchewan",
   "holeCount": 9,
-  "par": 35,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
   "tees": [
     {
       "id": "standard",
@@ -16,18 +26,14 @@
   "lat": 51.850475,
   "lon": -105.011674,
   "source": "manual",
-  "attribution": "Turisticky web: https://www.tourismsaskatchewan.com/listings/75/lanigan-golf-and-country-club (overeno 2027-01-01); par a delka podle https://canadagolfcard.com/c/lanigan-golf-and-country-club, tam i slope 113 bez course ratingu; delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:40:00.000Z",
+  "attribution": "Turisticky web: https://www.tourismsaskatchewan.com/listings/75/lanigan-golf-and-country-club (overeno 2027-01-01); par a delka podle https://canadagolfcard.com/c/lanigan-golf-and-country-club, tam i slope 113 bez course ratingu; delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 22. 8. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.lanigan.ca/play/golf-course",
     "phone": "+1 306 365 3080",
     "email": "lgcc@sasktel.net"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

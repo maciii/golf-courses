@@ -4,7 +4,27 @@
   "club": "Club de Golf La Vitoria",
   "country": "BO",
   "region": "Tarija",
-  "par": 70,
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
   "tees": [
     {
       "id": "azul",
@@ -50,19 +70,10 @@
   "lat": -21.5138,
   "lon": -64.7866,
   "source": "manual",
-  "attribution": "Pánské normy bolivijského svazu: https://www.boliviagolf.org/es/handicap; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pánské normy bolivijského svazu: https://www.boliviagolf.org/es/handicap; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 15. 5. 2023, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
     "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },

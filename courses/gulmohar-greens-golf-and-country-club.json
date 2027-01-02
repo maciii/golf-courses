@@ -7,7 +7,17 @@
   "lat": 22.9619,
   "lon": 72.43144,
   "holeCount": 9,
-  "par": 36,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
   "tees": [
     {
       "id": "course",
@@ -17,7 +27,7 @@
     }
   ],
   "source": "manual",
-  "attribution": "Web klubu: https://gulmohargreens.com/; adresář indických hřišť gradygolf.in (ověřeno tam 21. srpna 2026): https://gradygolf.in/where-to-play/gulmohar-greens-golf-and-country-club (ověřeno 2027-01-01); poloha podle adresáře gradygolf.in, v OpenStreetMap hřiště nenalezeno (2027-01-01)",
+  "attribution": "Web klubu: https://gulmohargreens.com/; adresář indických hřišť gradygolf.in (ověřeno tam 21. srpna 2026): https://gradygolf.in/where-to-play/gulmohar-greens-golf-and-country-club (ověřeno 2027-01-01); poloha podle adresáře gradygolf.in, v OpenStreetMap hřiště nenalezeno (2027-01-01); pary z dat třetí strany, ne z karty klubu (údaje z 30. 1. 2013, přečteno 2. 1. 2027)",
   "contact": {
     "web": "https://gulmohargreens.com/",
     "phone": "+91 96876 28050"
@@ -27,10 +37,6 @@
     "source": "https://gradygolf.in/where-to-play/gulmohar-greens-golf-and-country-club"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -40,5 +46,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

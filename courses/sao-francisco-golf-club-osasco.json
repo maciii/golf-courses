@@ -4,7 +4,27 @@
   "club": "São Francisco Golf Club",
   "country": "BR",
   "region": "São Paulo",
-  "par": 71,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
   "tees": [
     {
       "id": "branco",
@@ -38,22 +58,12 @@
   "lat": -23.554,
   "lon": -46.7666,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek a kontakt: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek a kontakt: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 17. 8. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "phone": "+55 11 3681 8752"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked",
-      "note": "web klubu čtení odmítá"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "svaz uvádí 9 jamek, ale normu a par 71 vede pro osmnáctijamkové kolo s odlišnými pary"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -5,7 +5,26 @@
   "country": "JM",
   "region": "Saint James",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
   "tees": [
     {
       "id": "back",
@@ -20,8 +39,8 @@
   "lat": 18.52188,
   "lon": -77.81495,
   "source": "manual",
-  "attribution": "web klubu https://www.rosehall.com/golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "web klubu https://www.rosehall.com/golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 17. 1. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.rosehall.com/golf/",
     "phone": "+1 876-953-2984",
@@ -32,10 +51,6 @@
     "source": "https://www.rosehall.com/golf/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

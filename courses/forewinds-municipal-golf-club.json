@@ -3,22 +3,28 @@
   "name": "Forewinds Municipal Golf Club",
   "country": "US",
   "region": "Kansas",
-  "holeCount": 9,
   "lat": 37.174453,
   "lon": -101.399023,
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu http://stevenscountyks.com/forewinds-golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/662850876, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu http://stevenscountyks.com/forewinds-golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/662850876, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 10. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "http://stevenscountyks.com/forewinds-golf-course/",
     "phone": "+1 620 544 8269"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

@@ -3,23 +3,37 @@
   "name": "The Golf Club of Oklahoma",
   "country": "US",
   "region": "Oklahoma",
-  "holeCount": 18,
-  "par": 72,
   "lat": 35.966173,
   "lon": -95.742621,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfcluboklahoma.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/189483177, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.golfcluboklahoma.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/189483177, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 15. 5. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.golfcluboklahoma.com/",
     "phone": "+1 918 486 6575"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

@@ -5,7 +5,26 @@
   "country": "AE",
   "region": "Dubai",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
   "tees": [
     {
       "id": "black",
@@ -76,8 +95,8 @@
   "lat": 25.03567,
   "lon": 55.21302,
   "source": "manual",
-  "attribution": "delky z webu klubu: https://www.elsclubdubai.com/ (overeno 2027-01-01); hriste, par a normy Emirates Golf Federation: https://egfgolf.ae/courses/the-els-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "delky z webu klubu: https://www.elsclubdubai.com/ (overeno 2027-01-01); hriste, par a normy Emirates Golf Federation: https://egfgolf.ae/courses/the-els-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.elsclubdubai.com/",
     "phone": "+971 4 425 1000",
@@ -88,10 +107,6 @@
     "source": "https://egfgolf.ae/courses/the-els-club"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

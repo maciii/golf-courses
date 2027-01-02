@@ -5,7 +5,26 @@
   "country": "CL",
   "region": "Región Metropolitana de Santiago",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
   "tees": [
     {
       "id": "blue",
@@ -67,8 +86,8 @@
   "lat": -33.3381569,
   "lon": -70.5294663,
   "source": "manual",
-  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-Lomas-de-La-Dehesa/id:5457a225-aac4-461b-9948-44160a6407ac; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-Lomas-de-La-Dehesa/id:5457a225-aac4-461b-9948-44160a6407ac; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 9. 12. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.golflomas.cl/",
     "phone": "+56 2 2242 5153",
@@ -79,10 +98,6 @@
     "source": "https://www.golflomas.cl/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -4,7 +4,27 @@
   "club": "Graciosa Country Club",
   "country": "BR",
   "region": "Paraná",
-  "par": 71,
+  "holeCount": 18,
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
   "tees": [
     {
       "id": "preto",
@@ -88,23 +108,13 @@
   "lat": -25.4086,
   "lon": -49.2445,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 2. 11. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.graciosa.com.br/",
     "phone": "+55 41 3015 5005"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -3,23 +3,37 @@
   "name": "Turkey Creek Golf Course",
   "country": "US",
   "region": "Kansas",
-  "holeCount": 18,
-  "par": 70,
   "lat": 38.35497,
   "lon": -97.653132,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfturkeycreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/46342164, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.golfturkeycreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/46342164, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 3. 2. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.golfturkeycreek.com/",
     "phone": "+1 620 241 8530"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

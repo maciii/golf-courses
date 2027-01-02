@@ -5,7 +5,26 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
   "tees": [
     {
       "id": "black",
@@ -89,8 +108,8 @@
   "lat": -34.9812962,
   "lon": -58.6714149,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.lamartonagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; délky web klubu: http://www.lamartona.com.ar/, převedeny z yardů; telefon adresář AAG; dámská norma White 67,4/113 vynechána, je nižší než pánská; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.lamartonagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; délky web klubu: http://www.lamartona.com.ar/, převedeny z yardů; telefon adresář AAG; dámská norma White 67,4/113 vynechána, je nižší než pánská; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 9. 11. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "http://www.lamartona.com.ar/",
     "email": "lamartona@lamartona.com.ar",
@@ -102,10 +121,6 @@
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

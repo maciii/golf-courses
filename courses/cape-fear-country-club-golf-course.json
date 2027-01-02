@@ -3,21 +3,36 @@
   "name": "Cape Fear Country Club Golf Course",
   "country": "US",
   "region": "North Carolina",
-  "holeCount": 18,
   "lat": 34.216858,
   "lon": -77.919895,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.capefearcountryclub.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/479644879, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.capefearcountryclub.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/479644879, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 5. 2. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.capefearcountryclub.net/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

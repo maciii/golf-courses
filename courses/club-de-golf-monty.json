@@ -4,7 +4,26 @@
   "country": "CA",
   "region": "Quebec",
   "holeCount": 18,
-  "par": 65,
+  "pars": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
   "tees": [
     {
       "id": "standard",
@@ -16,8 +35,8 @@
   "lat": 45.81126,
   "lon": -72.436453,
   "source": "manual",
-  "attribution": "Web klubu: https://clubdegolfmonty.com/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Web klubu: https://clubdegolfmonty.com/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 20. 10. 2021, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://clubdegolfmonty.com/",
     "phone": "+1 819 398 5242"
@@ -27,10 +46,6 @@
     "source": "https://clubdegolfmonty.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
