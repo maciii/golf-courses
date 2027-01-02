@@ -36,29 +36,122 @@
     3,
     5
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
   "loops": [
     {
-      "id": "1",
-      "name": "1",
+      "id": "a",
+      "name": "A",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3022
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2850
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2708
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2484
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "2",
+      "id": "b",
+      "name": "B",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 2852
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2614
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2456
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2289
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "3",
+      "id": "c",
+      "name": "C",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3317
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3082
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2707
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2406
+        }
+      ]
     }
   ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2002.",
   "source": "manual",
-  "attribution": "pary: tabulky hriste z verejnych turnaju na portalu Wifigolf https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=36759 a https://overview.wifigolf.com/home/mobile/index.php/Home/Rank/yard.html?lang=cn&mtid=31080 (overeno 2027-01-01); devitky jsou tu ocislovane podle turnaju, nazvy klubu nezname; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=253 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 湖南长沙青竹湖高尔夫; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/319 (AB场; BC场; CA场; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=253 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 湖南长沙青竹湖高尔夫; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -66,18 +159,15 @@
       "note": "web ani telefon klubu zatim nedohledan"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "odpaliste turnaje se od karty klubu mohou lisit, delky proto neprevzaty"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta svazu CGA stroke index nema vyplneny"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "normy plati pro dvojice devitek, format je neumi; AB场: muzi Black 71.6/140, Blue 69.2/129, White 67.7/125, Red 65.8/120; zeny Blue 75.4/147, White 73.6/143, Red 70.5/134; BC场: muzi Black 72.6/140, Blue 69.9/131, White 67.2/125, Red 64.9/120; zeny Blue 76.1/148, White 72.9/141, Red 69.4/131; CA场: muzi Black 73.2/150, Blue 71.4/133, White 68.8/127, Red 66.2/121; zeny Blue 78.0/152, White 74.9/145, Red 70.6/135"
     }
   },
-  "updatedAt": "2027-01-01T18:34:37.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }
