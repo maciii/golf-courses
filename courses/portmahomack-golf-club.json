@@ -4,8 +4,18 @@
   "club": "Portmahomack Golf Club",
   "country": "GB",
   "region": "Highland",
-  "holeCount": 9,
+  "holeCount": 18,
+  "physicalHoles": 9,
   "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
     4,
     4,
     4,
@@ -30,8 +40,7 @@
           "slopeRating": 109,
           "par": 68
         }
-      },
-      "holeCount": 18
+      }
     },
     {
       "id": "yellow",
@@ -51,8 +60,7 @@
           "slopeRating": 117,
           "par": 67
         }
-      },
-      "holeCount": 18
+      }
     },
     {
       "id": "red",
@@ -72,14 +80,13 @@
           "slopeRating": 115,
           "par": 68
         }
-      },
-      "holeCount": 18
+      }
     }
   ],
   "lat": 57.83437,
   "lon": -3.82302,
   "source": "manual",
-  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2521, trat Portmahomack (Tarbat)), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.portmahomack.org/see-and-do/golf (overeno 2027-01-02)",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2521, trat Portmahomack (Tarbat)), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; hriste ma 9 jamek, karta je na 18, pocet jamek: https://www.portmahomack.org/see-and-do/golf (overeno 2027-01-02)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "gaps": {
     "contact": {
@@ -88,27 +95,45 @@
     }
   },
   "strokeIndex": [
-    7,
-    5,
-    1,
+    14,
+    10,
+    2,
+    16,
     8,
     4,
-    2,
-    9,
+    18,
+    12,
     6,
-    3
+    15,
+    11,
+    1,
+    17,
+    5,
+    3,
+    7,
+    13,
+    9
   ],
   "women": {
     "strokeIndex": [
-      6,
-      5,
-      1,
-      8,
-      3,
-      7,
-      9,
+      12,
+      10,
       2,
-      4
+      16,
+      6,
+      14,
+      18,
+      4,
+      8,
+      13,
+      9,
+      1,
+      17,
+      5,
+      15,
+      7,
+      3,
+      11
     ]
   }
 }
