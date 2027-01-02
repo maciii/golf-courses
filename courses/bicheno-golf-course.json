@@ -7,7 +7,56 @@
   "lat": -41.84965,
   "lon": 148.26481,
   "holeCount": 18,
+  "physicalHoles": 9,
   "pars": [4, 4, 4, 3, 4, 3, 5, 4, 5, 4, 4, 4, 3, 4, 3, 4, 4, 5],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 5757,
+      "courseRating": 72,
+      "slopeRating": 111,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 111
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "courseRating": 71,
+      "slopeRating": 104,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 104
+        },
+        "women": {
+          "courseRating": 77,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5171,
+      "courseRating": 72,
+      "slopeRating": 116,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://www.bichenogolfclub.com.au/"
   },
@@ -15,17 +64,9 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "pary web klubu, popis jamek https://www.bichenogolfclub.com.au/index.php/course; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary web klubu, popis jamek https://www.bichenogolfclub.com.au/index.php/course; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); hriste ma 9 jamek, karta je na 18, pocet jamek: web klubu https://www.bichenogolfclub.com.au/index.php/course (overeno 2027-01-02); normy web klubu https://www.bichenogolfclub.com.au/index.php/course (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }
