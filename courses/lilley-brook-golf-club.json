@@ -49,19 +49,44 @@
       "id": "white",
       "name": "White",
       "par": 69,
-      "distance": 5680
+      "distance": 5680,
+      "courseRating": 70.8,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 128,
+          "par": 69
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 69,
-      "distance": 5467
+      "distance": 5467,
+      "courseRating": 69.7,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 127,
+          "par": 69
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 72,
-      "distance": 4999
+      "distance": 4999,
+      "ratings": {
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
     }
   ],
   "women": {
@@ -107,8 +132,8 @@
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.lilleybrook.co.uk/the-course/course-overview/; chybi: CR a SR odpalist White, Yellow, Red (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lilleybrook.co.uk/the-course/course-overview/; CR a SR z tehoz webu (overeno 2027-01-02); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "lat": 51.869917,
   "lon": -2.056707,
   "region": "Gloucestershire",
@@ -119,12 +144,5 @@
   "history": {
     "architect": "Dr Alister MacKenzie",
     "source": "https://www.lilleybrook.co.uk/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "odpaliste White, Yellow, Red"
-    }
   }
 }
