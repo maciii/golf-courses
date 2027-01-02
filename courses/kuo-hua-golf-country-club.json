@@ -8,7 +8,26 @@
   "lon": 121.4799,
   "holeCount": 18,
   "pars": [4, 4, 3, 5, 3, 4, 4, 5, 4, 4, 3, 5, 4, 4, 3, 5, 4, 4],
+  "strokeIndex": [17, 5, 15, 1, 11, 7, 13, 3, 9, 12, 14, 6, 16, 2, 18, 10, 4, 8],
   "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6483
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5867
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5193
+    },
     {
       "id": "standard",
       "name": "Standard",
@@ -17,27 +36,20 @@
   ],
   "contact": {
     "web": "https://khgolf.net/",
-    "phone": "+886 2 8626 1281"
+    "phone": "+886 2 8626 1281",
+    "email": "service@khgolf.com.tw"
   },
   "history": {
     "architect": "阿部恒雄",
     "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0030361&gid=62"
   },
-  "attribution": "původní název 北投國華高爾夫俱樂部; pary jamek OpenStreetMap contributors (ODbL), klub je na čitelném webu neuvádí, pary neověřené; údaje tchajwanského úřadu pro turismus https://www.taiwan.net.tw/m1.aspx?sNo=0030361&gid=62; délka 7090 yd; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "původní název 北投國華高爾夫俱樂部; karta z webu klubu https://khgolf.net/kh-golf-course-map/ (přepsáno z obrázků jamek; u jamky 3 má nadpis par 4, popis a obrázek par 3), pary se shodují s OpenStreetMap; délky jsou v kartě v yardech, převedeno na metry; údaje tchajwanského úřadu pro turismus https://www.taiwan.net.tw/m1.aspx?sNo=0030361&gid=62; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "source": "manual",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "updatedAt": "2027-01-02T06:00:00.000Z",
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "robots-blocked"
-    },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "robots-blocked"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "robots-blocked"
+      "reason": "not-published"
     }
   }
 }
