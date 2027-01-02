@@ -48,25 +48,49 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 73.6,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 6325
+      "distance": 6325,
+      "ratings": {
+        "men": {
+          "courseRating": 73.6,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.6,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5950
+      "distance": 5950,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 76.3,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 5429
+      "distance": 5429,
+      "ratings": {
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 138
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.leongolf.es/campo/; pary, stroke index a delky z planku jednotlivych jamek; chybi normy CR/SR, klub je na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.leongolf.es/campo/; pary, stroke index a delky z planku jednotlivych jamek; chybi normy CR/SR, klub je na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z adresáře GolfPass, ne z karty klubu, klub ani federace je neuvádějí: https://www.golfpass.com/travel-advisor/courses/23497-leon-golf-club/scorecard-and-layout, stroke index i délky bílých a červených souhlasí s klubem, žluté tam mají 5995 m (přečteno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "lat": 42.56596,
   "lon": -5.73854,
   "region": "Castilla y León",
@@ -74,11 +98,5 @@
     "web": "https://www.leongolf.es/",
     "phone": "+34 987 30 34 00",
     "email": "info@leongolf.es"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

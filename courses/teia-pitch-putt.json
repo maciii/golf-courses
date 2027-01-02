@@ -25,9 +25,43 @@
     3,
     3
   ],
+  "strokeIndex": [
+    14,
+    2,
+    12,
+    6,
+    4,
+    18,
+    10,
+    16,
+    8,
+    11,
+    17,
+    7,
+    5,
+    13,
+    15,
+    9,
+    3,
+    1
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 54,
+      "distance": 1413
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 54,
+      "distance": 1198
+    }
+  ],
   "source": "manual",
-  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); klub uvádí délky 1413 m a 1198 m (rozestavení EPPA): https://clubsaccura.es/teia (2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 8. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); klub uvádí délky 1413 m a 1198 m (rozestavení EPPA): https://clubsaccura.es/teia (2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 8. 2010, přečteno 2. 1. 2027); stroke index a délky z adresáře GolfPass, ne z karty klubu, klub ani federace je neuvádějí: https://www.golfpass.com/travel-advisor/courses/35977-barcelona-teia-pitch-putt/scorecard-and-layout (přečteno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "lat": 41.49465,
   "lon": 2.33254,
   "contact": {
@@ -36,15 +70,7 @@
     "email": "info.teia@accura.es"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

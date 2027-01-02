@@ -30,14 +30,22 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 52.8,
+      "slopeRating": 67,
       "par": 54,
       "distance": 1822,
+      "ratings": {
+        "men": {
+          "courseRating": 52.8,
+          "slopeRating": 67
+        }
+      },
       "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Devět tříparových jamek, 911 m, podle klubu https://www.sherrygolf.com/campo-de-golf/; stroke index z registru federace RFEG https://rfegolf.es/club/sherry-golf-jerez, který má kratší rozestavení (809 m) s normou muži 50,6/64, ženy 52,2/65; k délce klubu neodpovídá, proto chybí (ověřeno 2027-01-01); devět jamek hraných dvakrát, délka, par a norma odpališť jsou za 18 jamek; poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:30:00.000Z",
+  "attribution": "Devět tříparových jamek, 911 m, podle klubu https://www.sherrygolf.com/campo-de-golf/; stroke index z registru federace RFEG https://rfegolf.es/club/sherry-golf-jerez, který má kratší rozestavení (809 m) s normou muži 50,6/64, ženy 52,2/65; k délce klubu neodpovídá, proto chybí (ověřeno 2027-01-01); devět jamek hraných dvakrát, délka, par a norma odpališť jsou za 18 jamek; poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01; norma žlutých z adresáře GolfPass, ne z karty klubu, klub ani federace je neuvádějí: https://www.golfpass.com/travel-advisor/courses/29473-sherry-golf-jerez-par-3-course/scorecard-and-layout, délka 911 m souhlasí s klubem; adresář uvádí devítkovou 26,4/67, zde je přepočtená na 18 jamek (přečteno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "lat": 36.65905,
   "lon": -6.15628,
   "region": "Andalucía",
@@ -45,12 +53,5 @@
     "web": "https://www.sherrygolf.com/",
     "phone": "+34 956 08 83 30",
     "email": "info@sherrygolf.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Norma v registru platí pro 809 m, klub uvádí 911 m."
-    }
   }
 }

@@ -5,29 +5,42 @@
   "country": "ES",
   "region": "Murcia",
   "holeCount": 6,
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 21,
+      "distance": 1249
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 21,
+      "distance": 1159
+    }
+  ],
   "source": "manual",
-  "attribution": "Šest krátkých jamek vedle osmnáctky podle klubu https://ugolfiberia.com/hacienda-del-alamo/; poloha je střed celého areálu (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:30:00.000Z",
+  "attribution": "Šest krátkých jamek vedle osmnáctky podle klubu https://ugolfiberia.com/hacienda-del-alamo/; poloha je střed celého areálu (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary a délky z adresáře GolfPass, ne z karty klubu, klub ani federace je neuvádějí: https://www.golfpass.com/travel-advisor/courses/35476-hacienda-del-alamo-golf-resort-academy-course/scorecard-and-layout, tam pod dřívějším jménem Hacienda del Álamo (přečteno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "lat": 37.7561524,
   "lon": -1.1943561,
   "contact": {
     "web": "https://ugolfiberia.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "Klub uvádí jen počet jamek."
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

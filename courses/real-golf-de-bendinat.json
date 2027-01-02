@@ -48,19 +48,35 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.3,
+      "slopeRating": 129,
       "par": 69,
-      "distance": 5470
+      "distance": 5470,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 73.1,
+      "slopeRating": 129,
       "par": 69,
-      "distance": 4848
+      "distance": 4848,
+      "ratings": {
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 129
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.realgolfbendinat.com/wp-content/uploads/2024/05/score_compressed.pdf; karta uvadi jen slope 129 bez course ratingu; soucet zlutych podle jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.realgolfbendinat.com/wp-content/uploads/2024/05/score_compressed.pdf; karta uvadi jen slope 129 bez course ratingu; soucet zlutych podle jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; course rating a norma červených z adresáře GolfPass, ne z karty klubu, klub ani federace je neuvádějí: https://www.golfpass.com/travel-advisor/courses/23553-real-golf-de-bendinat/scorecard-and-layout, délky i slope 129 souhlasí s kartou klubu (přečteno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:45:00.000Z",
   "lat": 39.5455,
   "lon": 2.583,
   "region": "Islas Baleares",
@@ -73,12 +89,5 @@
     "founded": 1986,
     "architect": "Martin Hawtree",
     "source": "https://www.realgolfbendinat.com/recorrido/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub uvadi jen slope"
-    }
   }
 }
