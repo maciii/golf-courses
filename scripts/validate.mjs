@@ -15,6 +15,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { zkontrolujGaps } from './chybi.mjs'
+import { zkontrolujOkruh, zkontrolujZmenyJamek } from './okruh.mjs'
 
 // fileURLToPath, ne .pathname - na Windows by z toho vypadlo "/D:/...".
 const dir = process.argv[2] ?? join(fileURLToPath(new URL('..', import.meta.url)), 'courses')
@@ -118,6 +119,10 @@ for (const file of files) {
   const gaps = zkontrolujGaps(course)
   errors.push(...gaps.errors.map((message) => `${at}: ${message}`))
   warnings.push(...gaps.warnings.map((message) => `${at}: ${message}`))
+
+  const okruh = zkontrolujOkruh(course)
+  errors.push(...okruh.errors.map((message) => `${at}: ${message}`))
+  warnings.push(...okruh.warnings.map((message) => `${at}: ${message}`))
 
   const parSum = course.pars.reduce((sum, par) => sum + par, 0)
 
@@ -339,6 +344,18 @@ for (const [stare, { id: nove, sameLayout }] of Object.entries(prevody)) {
   if (platna.has(stare)) errors.push(`presmerovani.json: zrušené ID ${stare} je znovu použité`)
   if (!platna.has(nove)) errors.push(`presmerovani.json: ${stare} vede na neexistující ${nove}`)
   if (typeof sameLayout !== 'boolean') errors.push(`presmerovani.json: ${stare} nemá sameLayout`)
+}
+
+// Trvalý seznam opravených počtů jamek, jeden soubor na zemi.
+const pocetJamek = new Map(
+  files.map((file) => [
+    file.replace(/\.json$/, ''),
+    JSON.parse(readFileSync(new URL(`../courses/${file}`, import.meta.url), 'utf8')).holeCount,
+  ]),
+)
+for (const file of readdirSync(new URL('../zmeny-jamek/', import.meta.url))) {
+  const zmeny = JSON.parse(readFileSync(new URL(`../zmeny-jamek/${file}`, import.meta.url), 'utf8'))
+  errors.push(...zkontrolujZmenyJamek(zmeny, pocetJamek).map((message) => `zmeny-jamek/${file}: ${message}`))
 }
 
 // Stejné pary i stroke indexy ve stejné zemi jsou skoro jistě totéž hřiště.
