@@ -1,0 +1,70 @@
+{
+  "id": "hsin-feng-golf-country-club",
+  "name": "Hsin Feng Golf & Country Club – West/East",
+  "club": "Hsin Feng Golf & Country Club",
+  "country": "TW",
+  "region": "Hsinchu County",
+  "lat": 24.8783,
+  "lon": 120.979,
+  "holeCount": 18,
+  "pars": [4, 4, 3, 4, 5, 3, 4, 4, 5, 4, 3, 4, 4, 5, 4, 4, 3, 5],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "par": 72
+    }
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "par": 36
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "par": 36
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.hgcc.com.tw/",
+    "phone": "+886 3 557 7827"
+  },
+  "history": {
+    "founded": 1968,
+    "notes": "První hřiště na Tchaj-wanu s 27 jamkami.",
+    "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0030361&gid=28"
+  },
+  "attribution": "původní název 新豐高爾夫球場; pary jamek OpenStreetMap contributors (ODbL), klub je na čitelném webu neuvádí, pary neověřené; hřiště a kontakty vede Golf Course Association (高爾夫球場事業協進會) http://www.taiwangca.org.tw/course/data.php?pid=1&id=490; areál má 27 jamek, střední devítka zde chybí, její pary nejsou známé; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "source": "manual",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published"
+    },
+    "distance": {
+      "checked": "2027-01-02",
+      "reason": "not-published"
+    }
+  }
+}

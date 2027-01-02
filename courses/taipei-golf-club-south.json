@@ -1,0 +1,107 @@
+{
+  "id": "taipei-golf-club-south",
+  "name": "Taipei Golf Club – South (C/D)",
+  "club": "Taipei Golf Club",
+  "country": "TW",
+  "region": "Taoyuan City",
+  "lat": 25.0653,
+  "lon": 121.3243,
+  "holeCount": 18,
+  "pars": [4, 5, 4, 3, 4, 4, 5, 3, 4, 4, 3, 4, 4, 4, 5, 5, 4, 3],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6365
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5946
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5311
+    }
+  ],
+  "loops": [
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3288
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3076
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2733
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "name": "D",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3077
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2870
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2578
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.taipeigolf.com.tw/",
+    "phone": "+886 3 324 1311"
+  },
+  "history": {
+    "founded": 1984,
+    "architect": "富田潔",
+    "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0030361&gid=23"
+  },
+  "attribution": "původní název 台北高爾夫俱樂部 南區 (C, D); karta z webu klubu https://www.taipeigolf.com.tw/page/fairway-3.asp; délky jsou v kartě v yardech, převedeno na metry; ověřeno 2027-01-02; poloha areálu OpenStreetMap contributors (ODbL)",
+  "source": "manual",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "plánky devítky C uvádějí obtížnost 1 dvakrát"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "klub uvádí jen Course Rating 72,4 bez Slope"
+    }
+  }
+}

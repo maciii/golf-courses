@@ -25,23 +25,63 @@
     4,
     5
   ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5982,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 118,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5281,
+      "ratings": {
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 124
+        }
+      }
+    }
+  ],
   "lat": -34.4693115,
   "lon": -58.6161319,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); pary OpenStreetMap contributors (ODbL), pary neověřené; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); pary a délky web klubu: http://www.pachecogolfclub.com/18-hoyos.html, délky převedeny z yardů; normy klubový systém Golfistics: https://www.pachecogolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "http://www.pachecogolfclub.com/"
+    "web": "http://www.pachecogolfclub.com/",
+    "phone": "+54 11 4740 9820"
   },
   "history": {
     "founded": 1928,
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"

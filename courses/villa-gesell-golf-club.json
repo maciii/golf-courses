@@ -5,32 +5,115 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    3,
+    15,
+    11,
+    1,
+    13,
+    7,
+    9,
+    2,
+    6,
+    18,
+    8,
+    4,
+    10,
+    14,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5883,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5597,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.1,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4916,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4916,
+      "ratings": {
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
   "lat": -37.2406504,
   "lon": -56.9836839,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; normy klubový systém Golfistics: https://www.villagesellgolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/villa-gesell-golf-club, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 2255 45 8249"
+  },
   "history": {
     "founded": 1965,
-    "source": "https://www.golfmarysierras.com/clubes"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+    "source": "https://www.golfmarysierras.com/clubes; https://teedel1.com/canchas/villa-gesell-golf-club",
+    "architect": "Luther Koontz"
   }
 }

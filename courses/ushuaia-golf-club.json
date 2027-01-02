@@ -5,25 +5,58 @@
   "country": "AR",
   "region": "Tierra del Fuego",
   "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    5,
+    8,
+    6,
+    3,
+    2,
+    9,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "par": 35,
+      "distance": 2499
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "par": 35,
+      "distance": 2155
+    }
+  ],
   "lat": -54.8322903,
   "lon": -68.4169685,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; Karta klubu: http://v4.tierradelfuego.org.ar/funcardio/golftarj.gif, stránka z roku 2009, délky převedeny z yardů, na druhém kole se hraje z jiných odpališť, stroke index přepočtený na 1 až 9 z indexů prvního kola; telefon adresář AAG; kontakt web klubu: https://ushuaiagolfclub.com.ar/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 2901 43 2946",
+    "web": "https://ushuaiagolfclub.com.ar/",
+    "email": "ushuaiagolfclub@gmail.com"
+  },
+  "history": {
+    "founded": 1992,
+    "source": "http://v4.tierradelfuego.org.ar/funcardio/golftarj.gif"
+  },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -5,11 +5,46 @@
   "country": "AR",
   "region": "Neuquén",
   "holeCount": 9,
+  "par": 34,
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.2,
+      "slopeRating": 116,
+      "par": 68,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.8,
+      "slopeRating": 120,
+      "par": 68,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": -40.7859981,
   "lon": -71.6199386,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.cumelengolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 294 449 4187"
+  },
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
@@ -19,12 +54,8 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }
