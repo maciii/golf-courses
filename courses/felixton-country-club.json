@@ -7,25 +7,8 @@
   "lat": -28.82626,
   "lon": 31.89264,
   "source": "manual",
-  "attribution": "Web klubu, 9 jamek, všechny par 3: https://www.felixtoncountryclub.co.za/ a https://www.felixtoncountryclub.co.za/the-course/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-02T17:02:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "web klubu uvádí jen plán hřiště"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "web klubu uvádí jen plán hřiště"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "web klubu uvádí jen plán hřiště"
-    }
-  },
+  "attribution": "Web klubu, 9 jamek, všechny par 3: https://www.felixtoncountryclub.co.za/ a https://www.felixtoncountryclub.co.za/the-course/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2027-01-01; stroke indexy, normy a délka na 18 jamek (dvě kola) z https://www.golfpass.com/travel-advisor/courses/43548-felixton-country-club/scorecard-and-layout (ověřeno 2027-01-02), indexy převedené z lichých čísel osmnáctkové karty",
+  "updatedAt": "2027-01-02T17:18:00.000Z",
   "holeCount": 9,
   "pars": [
     3,
@@ -40,5 +23,50 @@
   ],
   "contact": {
     "web": "https://www.felixtoncountryclub.co.za/"
-  }
+  },
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    6,
+    5,
+    2,
+    4,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "courseRating": 52.3,
+      "slopeRating": 98,
+      "par": 54,
+      "distance": 1971,
+      "ratings": {
+        "men": {
+          "courseRating": 52.3,
+          "slopeRating": 98,
+          "par": 54
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "courseRating": 53.4,
+      "slopeRating": 99,
+      "par": 54,
+      "distance": 1971,
+      "ratings": {
+        "women": {
+          "courseRating": 53.4,
+          "slopeRating": 99,
+          "par": 54
+        }
+      },
+      "holeCount": 18
+    }
+  ]
 }
