@@ -5,29 +5,57 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "physicalHoles": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "par": 70,
+      "distance": 5762
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "par": 70,
+      "distance": 4948
+    }
+  ],
   "lat": -34.4856134,
   "lon": -58.5878174,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); hřiště má 9 jamek, hraje se dvakrát z jiných odpališť; počet jamek, pary a délky převedené z yardů: karta klubu https://www.boulognegolfclub.com/cancha.html (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T15:54:00.000Z",
   "contact": {
     "phone": "+54 11 4765 7525",
     "web": "https://www.boulognegolfclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "Karta klubu uvádí index 5 u jamek 5 i 15 a index 11 chybí."
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
