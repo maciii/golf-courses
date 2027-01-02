@@ -1,42 +1,149 @@
 {
   "id": "minnesota-national-golf-course",
-  "name": "Minnesota National Golf Course",
+  "name": "Minnesota National Golf Course - Championship Course",
+  "club": "Minnesota National Golf Course",
   "country": "US",
   "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.6,
+      "slopeRating": 148,
+      "par": 72,
+      "distance": 6611,
+      "ratings": {
+        "men": {
+          "courseRating": 75.6,
+          "slopeRating": 148,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.7,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6246,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.7,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5837,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.4,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5371,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.1,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4699,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    15,
+    11,
+    1,
+    7,
+    3,
+    13,
+    5,
+    2,
+    12,
+    14,
+    8,
+    16,
+    18,
+    10,
+    6,
+    4
+  ],
   "lat": 46.703496,
   "lon": -93.347121,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://minnesotanational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1557709945, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://minnesotanational.com/wp-content/uploads/2025/02/scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://minnesotanational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1557709945, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://minnesotanational.com/",
     "phone": "+1 218 426 4444"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

@@ -3,39 +3,191 @@
   "name": "Cardinal Creek Golf Course",
   "country": "US",
   "region": "Illinois",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    5,
+    6,
+    4,
+    3,
+    8,
+    1,
+    9,
+    2,
+    7,
+    5,
+    8,
+    6,
+    2,
+    1,
+    3,
+    9,
+    4,
+    7,
+    4,
+    8,
+    5,
+    2,
+    9,
+    1,
+    7,
+    6,
+    3
+  ],
+  "loops": [
+    {
+      "id": "the-cardinal-north",
+      "name": "The Cardinal (North)",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2862
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2765
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2429
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2330
+        }
+      ]
+    },
+    {
+      "id": "crooked-creek-center",
+      "name": "Crooked Creek (Center)",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2842
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2761
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2414
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2355
+        }
+      ]
+    },
+    {
+      "id": "the-road-course-south",
+      "name": "The Road Course (South)",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2940
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2787
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2446
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2341
+        }
+      ]
+    }
+  ],
   "lat": 41.345981,
   "lon": -87.610578,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://cardinalcreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3382796, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://cardinalcreekgolfclub.com/wp-content/uploads/2021/06/Scorecard-full.jpg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://cardinalcreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3382796, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://cardinalcreekgolfclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

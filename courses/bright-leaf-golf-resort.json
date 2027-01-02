@@ -1,41 +1,82 @@
 {
   "id": "bright-leaf-golf-resort",
-  "name": "Bright Leaf Golf Resort",
+  "name": "Bright Leaf Golf Resort - 18-Hole Course",
+  "club": "Bright Leaf Golf Resort",
   "country": "US",
   "region": "Kentucky",
+  "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5920
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.9,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5397
+    },
+    {
+      "id": "red-gold",
+      "name": "Red/Gold",
+      "courseRating": 65.3,
+      "slopeRating": 108,
+      "par": 74,
+      "distance": 4830
+    }
+  ],
+  "strokeIndex": [
+    16,
+    18,
+    2,
+    10,
+    12,
+    14,
+    8,
+    6,
+    4,
+    15,
+    7,
+    1,
+    3,
+    5,
+    9,
+    17,
+    11,
+    13
+  ],
   "lat": 37.71944,
   "lon": -84.816205,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.brightleafgolfresort.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.brightleafgolfresort.com/s/Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.brightleafgolfresort.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.brightleafgolfresort.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

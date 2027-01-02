@@ -1,42 +1,90 @@
 {
   "id": "university-of-illinois-golf-course",
-  "name": "University of Illinois Golf Course",
+  "name": "University of Illinois Golf Course - Orange Course",
+  "club": "University of Illinois Golf Course",
   "country": "US",
   "region": "Illinois",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.7,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6278
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 71.7,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6070
+    },
+    {
+      "id": "womens",
+      "name": "Women's",
+      "courseRating": 72.4,
+      "slopeRating": 125,
+      "par": 76,
+      "distance": 5150,
+      "ratings": {
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 125,
+          "par": 76
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    9,
+    1,
+    3,
+    17,
+    11,
+    13,
+    5,
+    2,
+    10,
+    14,
+    16,
+    12,
+    6,
+    4,
+    8,
+    18
+  ],
   "lat": 40.046992,
   "lon": -88.261925,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.uofigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10235110, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.uofigolf.com/wp-content/uploads/sites/7314/2019/03/UofIScorecard_1024x513.jpg, https://www.uofigolf.com/wp-content/uploads/sites/7314/2019/03/scorecard2_1024x508.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.uofigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10235110, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.uofigolf.com/",
     "phone": "+1 217 359 5613"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -3,40 +3,168 @@
   "name": "Sycamore Hills Golf Club",
   "country": "US",
   "region": "Ohio",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    }
+  ],
+  "loops": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2835
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2704
+        },
+        {
+          "id": "hybrid",
+          "name": "Hybrid",
+          "par": 35,
+          "distance": 2499
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2285
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2785
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2642
+        },
+        {
+          "id": "hybrid",
+          "name": "Hybrid",
+          "par": 35,
+          "distance": 2449
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2179
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2657
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2501
+        },
+        {
+          "id": "hybrid",
+          "name": "Hybrid",
+          "par": 35,
+          "distance": 2475
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2163
+        }
+      ]
+    }
+  ],
   "lat": 41.345747,
   "lon": -83.19015,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Ohio Golf Association https://www.ohiogolf.org/clubs/sycamore-hills-golf-club-fremont-oh (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/374521490, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.sycamorehillsgolf.com/wp-content/uploads/sites/8660/2026/02/2026-Scorecard.pdf (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Ohio Golf Association https://www.ohiogolf.org/clubs/sycamore-hills-golf-club-fremont-oh (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/374521490, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "http://www.sycamorehillsgolf.com",
     "phone": "+1 419 332 5716"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "seznam svazu počet jamek neuvádí"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

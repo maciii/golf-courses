@@ -3,40 +3,63 @@
   "name": "The Freeport Club",
   "country": "US",
   "region": "Illinois",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 35,
+      "distance": 2994
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 35,
+      "distance": 2909
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 35,
+      "distance": 2600
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 35,
+      "distance": 2479
+    }
+  ],
   "lat": 42.282997,
   "lon": -89.656003,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://freeportclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/26443907, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://freeportclub.com/golf-the-freeport-club/ (pary, délky, přečteno 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://freeportclub.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/26443907, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://freeportclub.com/",
     "phone": "+1 815 232 1165"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

@@ -3,40 +3,93 @@
   "name": "Augusta Country Club",
   "country": "US",
   "region": "Maine",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 70,
+      "distance": 5682
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5434
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 70,
+      "distance": 5069
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 73,
+      "distance": 4566
+    },
+    {
+      "id": "royal",
+      "name": "Royal",
+      "par": 73,
+      "distance": 4000
+    }
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    5,
+    1,
+    15,
+    13,
+    11,
+    3,
+    9,
+    4,
+    8,
+    12,
+    2,
+    10,
+    18,
+    14,
+    16,
+    6
+  ],
   "lat": 44.324661,
   "lon": -69.874859,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.augustacountryclub.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20071811, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.augustacountryclub.org/s/14265-135075-Augusta-Country-Club.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.augustacountryclub.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20071811, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.augustacountryclub.org/",
     "phone": "+1 207 623 3021"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

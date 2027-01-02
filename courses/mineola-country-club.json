@@ -3,36 +3,67 @@
   "name": "Mineola Country Club",
   "country": "US",
   "region": "Texas",
-  "holeCount": 9,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 68.9,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5568
+    },
+    {
+      "id": "black-silver",
+      "name": "Black/Silver",
+      "courseRating": 65.5,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4812
+    },
+    {
+      "id": "red-gold",
+      "name": "Red/Gold",
+      "courseRating": 62.6,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4264
+    }
+  ],
   "lat": 32.669026,
   "lon": -95.505724,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://mineolagolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/515444377, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://mineolagolfclub.com/wp-content/uploads/2024/10/Score-card-course-map.pdf (pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://mineolagolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/515444377, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://mineolagolfclub.com/",
     "phone": "+1 903 569 2472"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

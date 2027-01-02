@@ -3,39 +3,213 @@
   "name": "Tiburon Golf Course",
   "country": "US",
   "region": "Nebraska",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship"
+    },
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    6,
+    7,
+    4,
+    1,
+    9,
+    3,
+    2,
+    5,
+    4,
+    1,
+    3,
+    7,
+    8,
+    6,
+    9,
+    2,
+    3,
+    7,
+    1,
+    5,
+    2,
+    8,
+    9,
+    6,
+    4
+  ],
+  "loops": [
+    {
+      "id": "great-white",
+      "name": "Great White",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "championship",
+          "name": "Championship",
+          "par": 36,
+          "distance": 3251
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3045
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2846
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 2522
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2345
+        }
+      ]
+    },
+    {
+      "id": "mako",
+      "name": "Mako",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "championship",
+          "name": "Championship",
+          "par": 36,
+          "distance": 3129
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 2923
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2739
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 2615
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2380
+        }
+      ]
+    },
+    {
+      "id": "hammerhead",
+      "name": "Hammerhead",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "championship",
+          "name": "Championship",
+          "par": 36,
+          "distance": 3182
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 2954
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2780
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 2455
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2238
+        }
+      ]
+    }
+  ],
   "lat": 41.156199,
   "lon": -96.185982,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://tiburongolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7802231, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://tiburongolf.com/wp-content/uploads/scorecard-great-white-scaled-1-808x1024.jpg, https://tiburongolf.com/wp-content/uploads/scorecard-mako-scaled-1-843x1024.jpg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://tiburongolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7802231, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://tiburongolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

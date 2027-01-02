@@ -3,39 +3,169 @@
   "name": "Alpine Valley Resort",
   "country": "US",
   "region": "Wisconsin",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    6,
+    9,
+    3,
+    4,
+    2,
+    1,
+    8,
+    5,
+    9,
+    3,
+    6,
+    8,
+    2,
+    1,
+    7,
+    4,
+    7,
+    4,
+    9,
+    3,
+    1,
+    6,
+    8,
+    5,
+    2
+  ],
+  "loops": [
+    {
+      "id": "summit-front",
+      "name": "Summit Front",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2726
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2593
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2274
+        }
+      ]
+    },
+    {
+      "id": "summit-back",
+      "name": "Summit Back",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2858
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2707
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2377
+        }
+      ]
+    },
+    {
+      "id": "sugar-creek",
+      "name": "Sugar Creek",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2644
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2505
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 35,
+          "distance": 2230
+        }
+      ]
+    }
+  ],
   "lat": 42.738204,
   "lon": -88.430519,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.alpinevalleyresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/758644689, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.alpinevalleyresort.com/wp-content/uploads/2024/02/score_card-1024x501.png (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.alpinevalleyresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/758644689, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.alpinevalleyresort.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

@@ -4,36 +4,135 @@
   "country": "US",
   "region": "Idaho",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69.5,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5739,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "courseRating": 68.6,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5496,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.1,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4893,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 60.4,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 3914,
+      "ratings": {
+        "men": {
+          "courseRating": 60.4,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.5,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    9,
+    3,
+    15,
+    11,
+    1,
+    7,
+    17,
+    12,
+    10,
+    2,
+    4,
+    8,
+    6,
+    18,
+    14,
+    16
+  ],
   "lat": 47.706333,
   "lon": -116.818293,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://cdagolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3944799, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://cdagolfclub.com/wp-content/uploads/2023/03/Scorecard-Back.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://cdagolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3944799, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://cdagolfclub.com/",
     "phone": "+1 208 765 0218"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

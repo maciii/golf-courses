@@ -3,35 +3,107 @@
   "name": "Lakewood Oaks Country Club",
   "country": "US",
   "region": "Missouri",
-  "holeCount": 9,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.8,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5762
+    },
+    {
+      "id": "black-gold",
+      "name": "Black/Gold",
+      "courseRating": 69.4,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5526
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.8,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5389
+    },
+    {
+      "id": "gold-green",
+      "name": "Gold/Green",
+      "courseRating": 67.0,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4963
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.9,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4728,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    11,
+    17,
+    15,
+    1,
+    9,
+    3,
+    7,
+    6,
+    10,
+    12,
+    18,
+    16,
+    2,
+    8,
+    4,
+    14
+  ],
   "lat": 39.006303,
   "lon": -94.363789,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://lakewoodoakscc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4253572, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lakewoodoakscc.com/wp-content/uploads/2026/02/score-card.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://lakewoodoakscc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4253572, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://lakewoodoakscc.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

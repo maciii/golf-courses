@@ -3,36 +3,170 @@
   "name": "Wedgewood Golf Course",
   "country": "US",
   "region": "Pennsylvania",
-  "holeCount": 18,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    }
+  ],
+  "strokeIndex": [
+    1,
+    7,
+    6,
+    2,
+    8,
+    9,
+    5,
+    4,
+    3,
+    6,
+    9,
+    7,
+    8,
+    2,
+    4,
+    5,
+    3,
+    1,
+    2,
+    6,
+    3,
+    9,
+    1,
+    8,
+    7,
+    4,
+    5
+  ],
+  "loops": [
+    {
+      "id": "pine",
+      "name": "Pine",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2692
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2583
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2334
+        }
+      ]
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2837
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2686
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2485
+        }
+      ]
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2734
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2559
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2311
+        }
+      ]
+    }
+  ],
   "lat": 40.542567,
   "lon": -75.4388,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.wedge.distinctgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5597045, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.wedge.distinctgolf.com/wp-content/uploads/sites/8767/2026/10/Wedgewood-Scorecard.png (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.wedge.distinctgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5597045, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.wedge.distinctgolf.com/",
     "phone": "+1 610 797 4551"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

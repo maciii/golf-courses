@@ -3,39 +3,191 @@
   "name": "Golf at Indian Creek",
   "country": "US",
   "region": "Nebraska",
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "champ",
+      "name": "Champ"
+    },
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "middle",
+      "name": "Middle"
+    },
+    {
+      "id": "forward",
+      "name": "Forward"
+    }
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    6,
+    4,
+    9,
+    1,
+    8,
+    7,
+    2,
+    6,
+    5,
+    1,
+    3,
+    9,
+    2,
+    4,
+    8,
+    7,
+    6,
+    4,
+    3,
+    9,
+    2,
+    1,
+    5,
+    8,
+    7
+  ],
+  "loops": [
+    {
+      "id": "red-feather",
+      "name": "Red Feather",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champ",
+          "name": "Champ",
+          "par": 36,
+          "distance": 3238
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "par": 36,
+          "distance": 2959
+        },
+        {
+          "id": "middle",
+          "name": "Middle",
+          "par": 36,
+          "distance": 2721
+        },
+        {
+          "id": "forward",
+          "name": "Forward",
+          "par": 36,
+          "distance": 2317
+        }
+      ]
+    },
+    {
+      "id": "blackbird",
+      "name": "Blackbird",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champ",
+          "name": "Champ",
+          "par": 36,
+          "distance": 3469
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "par": 36,
+          "distance": 3105
+        },
+        {
+          "id": "middle",
+          "name": "Middle",
+          "par": 36,
+          "distance": 2815
+        },
+        {
+          "id": "forward",
+          "name": "Forward",
+          "par": 36,
+          "distance": 2341
+        }
+      ]
+    },
+    {
+      "id": "gray-hawk",
+      "name": "Gray Hawk",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champ",
+          "name": "Champ",
+          "par": 36,
+          "distance": 3452
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "par": 36,
+          "distance": 3037
+        },
+        {
+          "id": "middle",
+          "name": "Middle",
+          "par": 36,
+          "distance": 2741
+        },
+        {
+          "id": "forward",
+          "name": "Forward",
+          "par": 36,
+          "distance": 2445
+        }
+      ]
+    }
+  ],
   "lat": 41.29685,
   "lon": -96.229273,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://indiancreekexperience.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/182967882, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://indiancreekexperience.com/wp-content/uploads/2026/02/imgi_1_Indian_Creek_Scorecard.png (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://indiancreekexperience.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/182967882, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://indiancreekexperience.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

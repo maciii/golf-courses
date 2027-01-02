@@ -1,38 +1,98 @@
 {
   "id": "michigan-city-municipal-golf-course",
-  "name": "Michigan City Municipal Golf Course",
+  "name": "Michigan City Municipal Golf Course - South Course",
+  "club": "Michigan City Municipal Golf Course",
   "country": "US",
   "region": "Indiana",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.7,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5641
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5465
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.2,
+      "slopeRating": 104,
+      "par": 72,
+      "distance": 4897
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.2,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4612,
+      "ratings": {
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    17,
+    3,
+    1,
+    13,
+    7,
+    11,
+    15,
+    2,
+    6,
+    16,
+    14,
+    18,
+    8,
+    4,
+    10,
+    12
+  ],
   "lat": 41.707026,
   "lon": -86.842966,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.michigancitygolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16138124, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.michigancitygolfcourse.com/wp-content/uploads/sites/7490/2019/05/SouthCourseScoreCard.jpg, https://www.michigancitygolfcourse.com/wp-content/uploads/sites/7490/2019/05/north-south-score-card-21.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.michigancitygolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16138124, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.michigancitygolfcourse.com/",
     "phone": "+1 219 873 1516"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

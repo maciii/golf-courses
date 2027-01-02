@@ -1,42 +1,84 @@
 {
   "id": "dismal-river-club",
-  "name": "Dismal River Club",
+  "name": "Dismal River Club - Red Course",
+  "club": "Dismal River Club",
   "country": "US",
   "region": "Nebraska",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 6395
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5717
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4424
+    }
+  ],
+  "strokeIndex": [
+    14,
+    2,
+    8,
+    10,
+    6,
+    16,
+    4,
+    18,
+    12,
+    9,
+    11,
+    13,
+    1,
+    7,
+    17,
+    15,
+    5,
+    3
+  ],
   "lat": 41.857661,
   "lon": -101.275256,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://dismalriver.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/682327570, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://dismalriver.com/wp-content/uploads/2026/03/Dismal-River-Club-Red-Scorecard.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://dismalriver.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/682327570, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://dismalriver.com/",
     "phone": "+1 308 546 2900"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

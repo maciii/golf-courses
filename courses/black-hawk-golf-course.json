@@ -1,41 +1,138 @@
 {
   "id": "black-hawk-golf-course",
-  "name": "Black Hawk Golf Course",
+  "name": "Black Hawk Golf Course - 1st/2nd Nine",
+  "club": "Black Hawk Golf Course",
   "country": "US",
   "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5517,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66.9,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 5170,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.7,
+      "slopeRating": 99,
+      "par": 72,
+      "distance": 4543,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 99,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 61.0,
+      "slopeRating": 97,
+      "par": 72,
+      "distance": 3900,
+      "ratings": {
+        "men": {
+          "courseRating": 61.0,
+          "slopeRating": 97,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.0,
+          "slopeRating": 102,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    5,
+    13,
+    15,
+    3,
+    9,
+    11,
+    1,
+    8,
+    14,
+    16,
+    2,
+    4,
+    12,
+    6,
+    18,
+    10
+  ],
   "lat": 40.763956,
   "lon": -80.410398,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://blackhawkgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/550543426, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://blackhawkgolfcourse.com/wp-content/uploads/2025/05/2025-Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://blackhawkgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/550543426, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://blackhawkgolfcourse.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

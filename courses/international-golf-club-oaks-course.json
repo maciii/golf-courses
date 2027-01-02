@@ -1,6 +1,6 @@
 {
   "id": "international-golf-club-oaks-course",
-  "name": "International Golf Club Oaks Course",
+  "name": "The International - Oaks Course",
   "country": "US",
   "region": "Massachusetts",
   "holeCount": 18,
@@ -26,59 +26,46 @@
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
-      "courseRating": 73.5,
-      "slopeRating": 132,
+      "id": "tournament",
+      "name": "Tournament",
       "par": 72,
-      "distance": 6350,
-      "ratings": {
-        "men": {
-          "courseRating": 73.5,
-          "slopeRating": 132,
-          "par": 72
-        }
-      }
+      "distance": 6507
     },
     {
-      "id": "regular",
-      "name": "Regular",
-      "courseRating": 72.5,
-      "slopeRating": 129,
+      "id": "i",
+      "name": "I",
+      "courseRating": 73.4,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6003,
-      "ratings": {
-        "men": {
-          "courseRating": 72.5,
-          "slopeRating": 129,
-          "par": 72
-        }
-      }
+      "distance": 6276
     },
     {
-      "id": "middle",
-      "name": "Middle",
-      "courseRating": 69,
-      "slopeRating": 123,
+      "id": "ii",
+      "name": "II",
+      "courseRating": 71.2,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5390,
-      "ratings": {
-        "men": {
-          "courseRating": 69,
-          "slopeRating": 123,
-          "par": 72
-        }
-      }
+      "distance": 5894
     },
     {
-      "id": "forward",
-      "name": "Forward",
+      "id": "iii",
+      "name": "III",
+      "courseRating": 68.7,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 4794,
+      "distance": 5316
+    },
+    {
+      "id": "iv",
+      "name": "IV",
+      "courseRating": 69.8,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4659,
       "ratings": {
         "women": {
-          "courseRating": 70.8,
-          "slopeRating": 126,
+          "courseRating": 69.8,
+          "slopeRating": 121,
           "par": 72
         }
       }
@@ -104,13 +91,14 @@
     14,
     10
   ],
-  "lat": 42.686047,
-  "lon": -71.289731,
-  "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 549bee26-f905-427d-af1b-510d76b03989, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "lat": 42.432149,
+  "lon": -71.652868,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.theinternational.com/wp-content/uploads/2024/10/TheOaks_scorecard.png (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.theinternational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29778520, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
-    "web": "https://www.fouroakscountryclub.com/",
-    "phone": "+1 978 455 0054"
-  }
+    "web": "https://www.theinternational.com/",
+    "phone": "+1 978 779 6910"
+  },
+  "club": "The International"
 }

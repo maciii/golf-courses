@@ -3,36 +3,192 @@
   "name": "The Ridges at Village Creek Golf Course",
   "country": "US",
   "region": "Arkansas",
-  "holeCount": 9,
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    }
+  ],
+  "strokeIndex": [
+    6,
+    3,
+    9,
+    1,
+    8,
+    4,
+    7,
+    2,
+    5,
+    6,
+    8,
+    9,
+    2,
+    3,
+    7,
+    5,
+    4,
+    1,
+    6,
+    5,
+    9,
+    3,
+    2,
+    1,
+    7,
+    8,
+    4
+  ],
+  "loops": [
+    {
+      "id": "west-ridge",
+      "name": "West Ridge",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3342
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3117
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2815
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 2259
+        }
+      ]
+    },
+    {
+      "id": "north-ridge",
+      "name": "North Ridge",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3286
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3037
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2754
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 2341
+        }
+      ]
+    },
+    {
+      "id": "east-ridge",
+      "name": "East Ridge",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3469
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3161
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2764
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 2401
+        }
+      ]
+    }
+  ],
   "lat": 35.178688,
   "lon": -90.714099,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://theridgesatvillagecreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/672948392, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://theridgesatvillagecreek.com/wp-content/uploads/2023/09/SCORECARD.jpg, https://theridgesatvillagecreek.com/wp-content/uploads/2023/09/10.-SCORECARD-compressed.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://theridgesatvillagecreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/672948392, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://theridgesatvillagecreek.com/",
     "phone": "+1 870 238 5226"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

@@ -4,36 +4,139 @@
   "country": "US",
   "region": "Michigan",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 74.7,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6415
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 72.7,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6085
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 70.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5645
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "courseRating": 66.8,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5014,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 64.0,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4517,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 60.7,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 3714,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 106,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 63.9,
+          "slopeRating": 109,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    15,
+    11,
+    5,
+    17,
+    9,
+    3,
+    7,
+    16,
+    8,
+    18,
+    14,
+    4,
+    12,
+    2,
+    6,
+    10
+  ],
   "lat": 43.109421,
   "lon": -85.255095,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://candlestoneresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/230883603, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://candlestoneresort.com/wp-content/uploads/2025/02/Scorecard-rotated-pdfresizer.com-1.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://candlestoneresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/230883603, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://candlestoneresort.com/",
     "phone": "+1 616 794 1580"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -4,35 +4,93 @@
   "country": "US",
   "region": "North Carolina",
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6038
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5683
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4963,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.6,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4654,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 36.438602,
   "lon": -79.319336,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://caswellpines.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://caswellpines.com/golf-course/ (pary, délky, normy, přečteno 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://caswellpines.com/ (ověřeno 2027-01-02); poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://caswellpines.com/",
     "phone": "+1 336 694 2255"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

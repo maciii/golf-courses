@@ -3,40 +3,168 @@
   "name": "North Branch Golf Course",
   "country": "US",
   "region": "Indiana",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "prairie",
+      "name": "Prairie",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2626
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2543
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2209
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 35,
+          "distance": 2071
+        }
+      ]
+    },
+    {
+      "id": "meadow",
+      "name": "Meadow",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2951
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2805
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2201
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2157
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2537
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2383
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2107
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 35,
+          "distance": 1861
+        }
+      ]
+    }
+  ],
   "lat": 39.330694,
   "lon": -85.33209,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://northbranchgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/159608711, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://northbranchgc.com/wp-content/uploads/2021/09/Scorecard.jpg, https://northbranchgc.com/wp-content/uploads/2021/09/Scorecard-1030x443.jpg (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://northbranchgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/159608711, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://northbranchgc.com/",
     "phone": "+1 812 663 6062"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

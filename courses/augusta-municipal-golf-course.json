@@ -3,40 +3,120 @@
   "name": "Augusta Municipal Golf Course",
   "country": "US",
   "region": "Georgia",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.8,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6085
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5656
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.4,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5276
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "courseRating": 65.5,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4796,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.3,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4000,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    2,
+    18,
+    10,
+    6,
+    8,
+    4,
+    16,
+    3,
+    9,
+    11,
+    1,
+    17,
+    15,
+    5,
+    13,
+    7
+  ],
   "lat": 33.463533,
   "lon": -82.044139,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfthepatch.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/26379904, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfthepatch.com/wp-content/uploads/sites/9830/2026/07/The-Patch-Scorecard_Page_2.jpg?w=1024 (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfthepatch.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/26379904, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.golfthepatch.com/",
     "phone": "+1 706 941 5550"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

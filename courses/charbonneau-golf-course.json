@@ -3,39 +3,169 @@
   "name": "Charbonneau Golf Course",
   "country": "US",
   "region": "Oregon",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    8,
+    7,
+    6,
+    1,
+    4,
+    3,
+    2,
+    8,
+    7,
+    2,
+    9,
+    3,
+    6,
+    1,
+    4,
+    5,
+    8,
+    6,
+    4,
+    2,
+    1,
+    3,
+    7,
+    9,
+    5
+  ],
+  "loops": [
+    {
+      "id": "green",
+      "name": "Green",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 31,
+          "distance": 1964
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 31,
+          "distance": 1877
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 33,
+          "distance": 1786
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 31,
+          "distance": 1932
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 31,
+          "distance": 1826
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 32,
+          "distance": 1693
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 31,
+          "distance": 1835
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 31,
+          "distance": 1748
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 32,
+          "distance": 1642
+        }
+      ]
+    }
+  ],
   "lat": 45.288815,
   "lon": -122.757105,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.charbonneaugolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12760592, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.charbonneaugolfclub.com/wp-content/uploads/sites/8990/2023/07/scorecard.jpg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.charbonneaugolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12760592, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.charbonneaugolfclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

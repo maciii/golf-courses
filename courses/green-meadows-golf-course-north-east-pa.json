@@ -4,35 +4,134 @@
   "country": "US",
   "region": "Pennsylvania",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5767,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 130,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5240,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.0,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5062,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.5,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4734,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    15,
+    11,
+    13,
+    9,
+    17,
+    1,
+    3,
+    12,
+    10,
+    8,
+    14,
+    2,
+    18,
+    16,
+    6,
+    4
+  ],
   "lat": 42.202962,
   "lon": -79.878473,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://greenmeadowsgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/760076917, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://greenmeadowsgc.com/wp-content/uploads/2026/09/scorecard-1024x775.png (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://greenmeadowsgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/760076917, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://greenmeadowsgc.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

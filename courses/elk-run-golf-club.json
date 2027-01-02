@@ -4,36 +4,86 @@
   "country": "US",
   "region": "Indiana",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6330
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 5942
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5377
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4915
+    }
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    3,
+    11,
+    1,
+    7,
+    5,
+    17,
+    9,
+    16,
+    10,
+    2,
+    14,
+    18,
+    4,
+    8,
+    12,
+    6
+  ],
   "lat": 38.31664,
   "lon": -85.73524,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://elkrungolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/363163994, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://elkrungolfclub.com/wp-content/uploads/2024/10/scorecard.jpeg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://elkrungolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/363163994, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://elkrungolfclub.com/",
     "phone": "+1 812 283 9022"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

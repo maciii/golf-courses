@@ -3,40 +3,212 @@
   "name": "Tanglewood Golf Club",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "silver",
+      "name": "Silver"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3123
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2927
+        },
+        {
+          "id": "blue-white",
+          "name": "Blue/White",
+          "par": 36,
+          "distance": 2774
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2660
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2488
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2188
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3279
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3083
+        },
+        {
+          "id": "blue-white",
+          "name": "Blue/White",
+          "par": 36,
+          "distance": 2876
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2709
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2536
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2348
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3189
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2926
+        },
+        {
+          "id": "blue-white",
+          "name": "Blue/White",
+          "par": 36,
+          "distance": 2791
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2665
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "par": 36,
+          "distance": 2517
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2307
+        }
+      ]
+    }
+  ],
   "lat": 42.455993,
   "lon": -83.58178,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.tanglewoodlion.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13892528, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.tanglewoodlion.com/wp-content/uploads/sites/4655/2026/01/175042-Tanglewood-Score-Cards-woLogo-PRF2.pdf (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.tanglewoodlion.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13892528, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.tanglewoodlion.com/",
     "phone": "+1 248 486 3355"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

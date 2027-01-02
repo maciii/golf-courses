@@ -3,39 +3,92 @@
   "name": "Bella Vista Golf Course",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "par": 72,
+      "distance": 6411
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5973
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5572
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 4844
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4608
+    }
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    11,
+    1,
+    17,
+    5,
+    13,
+    9,
+    15,
+    2,
+    4,
+    16,
+    6,
+    14,
+    18,
+    12,
+    10,
+    8
+  ],
   "lat": 41.826675,
   "lon": -84.962955,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://bellavistagolf.org/ (ověřeno 2027-01-02), klubem neověřeno; poloha klubu podle adresy, US Census Geocoder, 2027-01-02",
-  "updatedAt": "2027-01-02T01:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://bellavistagolf.org/wp-content/uploads/sites/219/2023/04/Scorecard-back9.png (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://bellavistagolf.org/ (ověřeno 2027-01-02); poloha klubu podle adresy, US Census Geocoder, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://bellavistagolf.org/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

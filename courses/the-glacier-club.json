@@ -1,41 +1,95 @@
 {
   "id": "the-glacier-club",
-  "name": "The Glacier Club",
+  "name": "The Glacier Club - Mountain Course",
+  "club": "The Glacier Club",
   "country": "US",
   "region": "Colorado",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 71,
+      "distance": 6433
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 5923
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5604
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 71,
+      "distance": 4922
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 71,
+      "distance": 4233
+    }
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    5,
+    11,
+    17,
+    9,
+    15,
+    13,
+    1,
+    18,
+    14,
+    10,
+    6,
+    8,
+    2,
+    12,
+    4,
+    16
+  ],
   "lat": 37.500103,
   "lon": -107.808726,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://theglacierclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://theglacierclub.com/golf/ (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://theglacierclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://theglacierclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

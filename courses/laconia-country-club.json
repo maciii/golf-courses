@@ -3,40 +3,87 @@
   "name": "Laconia Country Club",
   "country": "US",
   "region": "New Hampshire",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "i",
+      "name": "I",
+      "par": 72,
+      "distance": 6230
+    },
+    {
+      "id": "ii",
+      "name": "II",
+      "par": 72,
+      "distance": 5805
+    },
+    {
+      "id": "iii",
+      "name": "III",
+      "par": 72,
+      "distance": 5176
+    },
+    {
+      "id": "iv",
+      "name": "IV",
+      "par": 72,
+      "distance": 4458
+    }
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    5,
+    17,
+    1,
+    13,
+    15,
+    9,
+    7,
+    4,
+    8,
+    12,
+    6,
+    18,
+    2,
+    16,
+    14,
+    10
+  ],
   "lat": 43.562084,
   "lon": -71.476601,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.laconiacountryclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://www.laconiacountryclub.com/ (pary, délky, SI, přečteno 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.laconiacountryclub.com/ (ověřeno 2027-01-02); poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.laconiacountryclub.com/",
     "phone": "+1 603 524 1274"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

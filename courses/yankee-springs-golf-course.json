@@ -3,35 +3,147 @@
   "name": "Yankee Springs Golf Course",
   "country": "US",
   "region": "Michigan",
-  "holeCount": 18,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "strokeIndex": [
+    5,
+    6,
+    3,
+    9,
+    1,
+    7,
+    2,
+    4,
+    8,
+    5,
+    2,
+    8,
+    1,
+    3,
+    7,
+    9,
+    6,
+    4,
+    2,
+    8,
+    5,
+    9,
+    1,
+    4,
+    6,
+    7,
+    3
+  ],
+  "loops": [
+    {
+      "id": "red",
+      "name": "Red",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "men",
+          "name": "Men",
+          "par": 36,
+          "distance": 2881
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "par": 36,
+          "distance": 2427
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "men",
+          "name": "Men",
+          "par": 36,
+          "distance": 2946
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "par": 37,
+          "distance": 2396
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "men",
+          "name": "Men",
+          "par": 36,
+          "distance": 2674
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "par": 37,
+          "distance": 2278
+        }
+      ]
+    }
+  ],
   "lat": 42.665463,
   "lon": -85.530938,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.playyankeegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/290070936, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.playyankeegolf.com/wp-content/uploads/sites/8356/2021/11/course_scorecard-6.jpg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.playyankeegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/290070936, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.playyankeegolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

@@ -1,42 +1,116 @@
 {
   "id": "thornberry-creek-country-club",
-  "name": "Thornberry Creek Country Club",
+  "name": "Thornberry Creek Country Club - Legends Course",
+  "club": "Thornberry Creek Country Club",
   "country": "US",
   "region": "Wisconsin",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.4,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6340
+    },
+    {
+      "id": "lpga",
+      "name": "LPGA",
+      "par": 72,
+      "distance": 5945
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.0,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5830
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.1,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5235,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.6,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4666,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    11,
+    7,
+    5,
+    13,
+    9,
+    15,
+    3,
+    16,
+    8,
+    18,
+    14,
+    4,
+    10,
+    12,
+    6,
+    2
+  ],
   "lat": 44.549599,
   "lon": -88.141394,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfthornberry.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/46948629, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfthornberry.com/wp-content/uploads/sites/8826/2023/05/Thornberry-Creek-LEGENDS-WI-2.22.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfthornberry.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/46948629, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.golfthornberry.com/",
     "phone": "+1 920 434 7501"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

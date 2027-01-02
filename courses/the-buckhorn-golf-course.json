@@ -3,35 +3,125 @@
   "name": "The Buckhorn Golf Course",
   "country": "US",
   "region": "Texas",
-  "holeCount": 9,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "forest",
+      "name": "Forest",
+      "courseRating": 71.2,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 6079,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5628,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "courseRating": 65.8,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 5085,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "courseRating": 63.6,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4635,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 106,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 114,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    11,
+    15,
+    17,
+    1,
+    9,
+    7,
+    3,
+    10,
+    4,
+    16,
+    12,
+    8,
+    2,
+    6,
+    18,
+    14
+  ],
   "lat": 29.977874,
   "lon": -98.891773,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.buckhorngolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/339670041, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.buckhorngolfcourse.com/templates/yootheme/cache/21/scorecard-new-219ce1a4.jpeg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.buckhorngolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/339670041, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.buckhorngolfcourse.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

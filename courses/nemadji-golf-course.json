@@ -1,42 +1,135 @@
 {
   "id": "nemadji-golf-course",
-  "name": "Nemadji Golf Course",
+  "name": "Nemadji Golf Course - North/South Course",
+  "club": "Nemadji Golf Course",
   "country": "US",
   "region": "Wisconsin",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69.0,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5651
+    },
+    {
+      "id": "black-white",
+      "name": "Black/White",
+      "courseRating": 67.6,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5408
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.8,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 5227,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 65.1,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4859,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 106,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 63.3,
+      "slopeRating": 100,
+      "par": 71,
+      "distance": 4471,
+      "ratings": {
+        "men": {
+          "courseRating": 63.3,
+          "slopeRating": 100,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    5,
+    9,
+    15,
+    13,
+    7,
+    3,
+    17,
+    16,
+    2,
+    14,
+    6,
+    18,
+    4,
+    8,
+    10,
+    12
+  ],
   "lat": 46.675408,
   "lon": -92.072826,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.nemadjigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13574070, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.nemadjigolf.com/wp-content/uploads/2025/05/2025-scorecard_page-0001-1024x512.jpg, https://www.nemadjigolf.com/wp-content/uploads/2025/05/2025-scorecard_page-0002-1024x512.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.nemadjigolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13574070, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.nemadjigolf.com/",
     "phone": "+1 715 394 0266"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

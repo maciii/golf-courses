@@ -1,38 +1,70 @@
 {
   "id": "des-moines-golf-country-club",
-  "name": "Des Moines Golf & Country Club",
+  "name": "Des Moines Golf & Country Club - North Course",
+  "club": "Des Moines Golf & Country Club",
   "country": "US",
   "region": "Iowa",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [],
+  "strokeIndex": [
+    7,
+    1,
+    15,
+    13,
+    17,
+    11,
+    9,
+    5,
+    3,
+    14,
+    10,
+    18,
+    2,
+    8,
+    12,
+    4,
+    16,
+    6
+  ],
   "lat": 41.593857,
   "lon": -93.818641,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://dmgcc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/66983442, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://dmgcc.org/golf (pary, SI, přečteno okem 2027-01-02); Hřiště podle webu klubu https://dmgcc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/66983442, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://dmgcc.org/",
     "phone": "+1 515 440 7500"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

@@ -3,39 +3,280 @@
   "name": "Oakridge",
   "country": "US",
   "region": "Georgia",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.9,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6212,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 71.1,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5805,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "t-c-combo",
+      "name": "T/C Combo",
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5679,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "courseRating": 69.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5486,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "c-m-combo",
+      "name": "C/M Combo",
+      "courseRating": 68.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5281,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "medal",
+      "name": "Medal",
+      "courseRating": 67.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5044,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "m-o-combo",
+      "name": "M/O Combo",
+      "courseRating": 66.2,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4842,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "oakridge",
+      "name": "Oakridge",
+      "courseRating": 65.2,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4650,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "o-i-combo",
+      "name": "O/I Combo",
+      "courseRating": 64.3,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4395,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "island",
+      "name": "Island",
+      "courseRating": 63.9,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4139,
+      "ratings": {
+        "men": {
+          "courseRating": 63.9,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "i-s-combo",
+      "name": "I/S Combo",
+      "courseRating": 63.0,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 3825,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.3,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "skidaway",
+      "name": "Skidaway",
+      "courseRating": 61.9,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 3522,
+      "ratings": {
+        "men": {
+          "courseRating": 61.9,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 63.9,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    9,
+    15,
+    11,
+    7,
+    13,
+    17,
+    3,
+    4,
+    6,
+    14,
+    12,
+    16,
+    10,
+    18,
+    2,
+    8
+  ],
   "lat": 31.931961,
   "lon": -81.062292,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://thelandings.com/golf-and-athletic-club/golf/oakridge (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4009475, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://thelandings.com/wp-content/uploads/2026/11/Oakridge-Updated-Scorecard-10-31-25.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://thelandings.com/golf-and-athletic-club/golf/oakridge (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4009475, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://thelandings.com/golf-and-athletic-club/golf/oakridge"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

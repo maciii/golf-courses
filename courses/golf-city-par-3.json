@@ -3,39 +3,48 @@
   "name": "Golf City Par 3",
   "country": "US",
   "region": "Oregon",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3
+  ],
+  "tees": [],
+  "strokeIndex": [
+    7,
+    3,
+    9,
+    1,
+    4,
+    5,
+    2,
+    6,
+    8
+  ],
   "lat": 44.589806,
   "lon": -123.228541,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfcitypar3.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1147460359, 2027-01-02",
-  "updatedAt": "2027-01-02T01:30:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://www.golfcitypar3.com (pary, SI, přečteno 2027-01-02); Hřiště podle webu klubu https://www.golfcitypar3.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1147460359, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.golfcitypar3.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     },
     "distance": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }
