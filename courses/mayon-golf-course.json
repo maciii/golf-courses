@@ -8,24 +8,55 @@
   "lat": 13.21857,
   "lon": 123.73994,
   "pars": [4, 3, 5, 4, 4, 4, 3, 5, 4, 4, 3, 4, 4, 4, 5, 3, 4, 5],
+  "strokeIndex": [9, 14, 4, 8, 3, 12, 7, 5, 11, 1, 10, 6, 16, 2, 17, 15, 13, 18],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5811,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5572,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5244,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "hřiště na webu klubu https://mayongolfcourse.com; pary jamek OpenStreetMap contributors (ODbL), součet souhlasí s klubem; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/220338864; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Mayon Golf and Country Club / Mayon Royal Country Club and Resort); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/220338864; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "web": "https://mayongolfcourse.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

@@ -31,30 +31,62 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6396
+      "distance": 6396,
+      "courseRating": 74.4,
+      "slopeRating": 138,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 81.1,
+          "slopeRating": 148
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5867
+      "distance": 5867,
+      "courseRating": 71.8,
+      "slopeRating": 132,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 5283
+      "distance": 5283,
+      "courseRating": 68.8,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 134
+        }
+      }
     }
   ],
   "contact": {
     "web": "http://www.sapporo-gc.or.jp/"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.sapporo-gc.or.jp/yuni/course/hole/1/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; mistni nazev: 札幌ゴルフ倶楽部 由仁コース; pocet jamek a poloha https://www.openstreetmap.org/way/427556350 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "attribution": "Normy, web klubu: https://sapporo-gc.or.jp/yuni/course/ (overeno 2027-01-02); Scorekarta klubu: http://www.sapporo-gc.or.jp/yuni/course/hole/1/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; mistni nazev: 札幌ゴルフ倶楽部 由仁コース; pocet jamek a poloha https://www.openstreetmap.org/way/427556350 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

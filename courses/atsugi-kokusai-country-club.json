@@ -11,33 +11,154 @@
     "web": "http://www.akkgolf.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 厚木国際カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.akkgolf.com/courses/index.html (overeno 2027-01-02); zapadni devitka: delky ke greenu A; delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 厚木国際カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     }
-  }
+  },
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    4,
+    1,
+    9,
+    7,
+    3,
+    6,
+    6,
+    1,
+    2,
+    4,
+    5,
+    9,
+    3,
+    8,
+    7,
+    5,
+    8,
+    1,
+    4,
+    6,
+    3,
+    2,
+    7,
+    9
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "west-out",
+      "name": "West Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3152
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2981
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2569
+        }
+      ]
+    },
+    {
+      "id": "east-out",
+      "name": "East Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2885
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2739
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2168
+        }
+      ]
+    },
+    {
+      "id": "east-in",
+      "name": "East In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3038
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2931
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2377
+        }
+      ]
+    }
+  ]
 }

@@ -4,25 +4,38 @@
   "club": "Bragado Golf Club",
   "country": "AR",
   "region": "Buenos Aires",
-  "holeCount": 9,
+  "holeCount": 18,
+  "physicalHoles": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
   "lat": -35.0915746,
   "lon": -60.4694965,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary a stroke index z turnajové karty klubu https://digitalgolf.pro/bragadogolfclub/; hřiště má 9 jamek, počet jamek: https://argolfreview.com.ar/canchas/bragado-golf-club (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:09:00.000Z",
   "history": {
     "founded": 1989,
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -31,5 +44,25 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    17,
+    9,
+    1,
+    13,
+    3,
+    7,
+    16,
+    14,
+    4,
+    10,
+    12,
+    2,
+    18,
+    8,
+    6
+  ]
 }

@@ -8,25 +8,77 @@
   "lat": 14.55035,
   "lon": 121.04202,
   "pars": [4, 4, 3, 5, 4, 3, 5, 4, 4, 4, 3, 4, 4, 3, 5, 3, 4, 5],
+  "strokeIndex": [13, 1, 11, 5, 15, 17, 7, 3, 9, 16, 18, 6, 8, 12, 2, 14, 4, 10],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 137,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 132,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.5,
+      "slopeRating": 121,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.0,
+      "slopeRating": 121,
+      "par": 71,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "web klubu https://www.manilagolfclub.com (obsah robotům nepřístupný); pary jamek OpenStreetMap contributors (ODbL), neověřené u klubu; klub vede National Golf Association of the Philippines https://ngap.ph/manila-golf-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/8326757; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Manila Golf & Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/8326757; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "web": "https://www.manilagolfclub.com",
     "email": "memberservices@manilagolfclub.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "délky ve svazové kartě nesedí s normou (nejspíš yardy zapsané jako metry)"
     }
   }
 }

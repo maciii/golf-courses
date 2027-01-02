@@ -27,30 +27,101 @@
     5,
     4
   ],
+  "strokeIndex": [
+    6,
+    14,
+    10,
+    2,
+    18,
+    12,
+    8,
+    16,
+    4,
+    13,
+    9,
+    7,
+    17,
+    1,
+    15,
+    5,
+    11,
+    3
+  ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 74.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 6702
+      "distance": 6702,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 6197
+      "distance": 6169,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 5659
+      "distance": 5659,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 63.7,
+      "slopeRating": 102,
       "par": 72,
-      "distance": 5122
+      "distance": 5122,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 102,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
     }
   ],
   "contact": {
@@ -59,17 +130,6 @@
   },
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2013. Jako architekta portál uvádí: Dye Designs.",
   "source": "manual",
-  "attribution": "pary a delky: web klubu http://www.westgolf.com.cn/show_qdsj.asp?classcode=11&keyno=2 (overeno 2027-01-01), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=169 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 海南海口西海岸高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01; kontakt: web klubu http://www.westgolf.com.cn (2027-01-01)",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu ma na prvni devitce index 6 dvakrat a 16 chybi"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
-  "updatedAt": "2027-01-01T18:34:37.000Z"
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/348 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=169 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 海南海口西海岸高尔夫球会; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01; kontakt: web klubu http://www.westgolf.com.cn (2027-01-01)",
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

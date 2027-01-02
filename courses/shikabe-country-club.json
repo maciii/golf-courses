@@ -51,17 +51,70 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6131
+      "distance": 6131,
+      "courseRating": 72.4,
+      "slopeRating": 136,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 79.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5668
+      "distance": 5668,
+      "courseRating": 70.0,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "front",
       "name": "Front",
-      "distance": 4963
+      "distance": 4963,
+      "courseRating": 66.5,
+      "slopeRating": 121,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "distance": 3557,
+      "courseRating": 59.5,
+      "slopeRating": 105,
+      "ratings": {
+        "men": {
+          "courseRating": 59.5,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 63.7,
+          "slopeRating": 107
+        }
+      }
     }
   ],
   "contact": {
@@ -69,11 +122,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.daiwaroyalgolf.jp/shikabe_cc/course.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 鹿部カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

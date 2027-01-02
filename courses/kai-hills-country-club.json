@@ -7,37 +7,75 @@
   "lat": 35.7293,
   "lon": 138.5128,
   "contact": {
-    "web": "http://www.kaihills.jp/",
+    "web": "https://kaihills.chateraisegolf.jp/",
     "phone": "+81 551-23-0222"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.kaihills.jp/ (overeno 2027-01-01); mistni nazev: 甲斐ヒルズカントリー倶楽部; poloha podle mapy na webu klubu 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kaihills.chateraisegolf.jp/course/ (overeno 2027-01-02); delky k turnajovemu greenu; delky prepocteny z yardu; mistni nazev: 甲斐ヒルズカントリー倶楽部; poloha podle mapy na webu klubu 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub uvádí jen Course Rate bez Slope Ratingu."
     }
-  }
+  },
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    17,
+    13,
+    1,
+    7,
+    15,
+    5,
+    11,
+    10,
+    4,
+    16,
+    14,
+    2,
+    8,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6284
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5822
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5240
+    }
+  ]
 }

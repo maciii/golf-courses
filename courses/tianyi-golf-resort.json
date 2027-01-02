@@ -7,20 +7,147 @@
   "lat": 37.09641,
   "lon": 122.44405,
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    1,
+    16,
+    3,
+    17,
+    10,
+    7,
+    8,
+    18,
+    5,
+    13,
+    4,
+    12,
+    9,
+    6,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.2,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6753,
+      "ratings": {
+        "men": {
+          "courseRating": 75.2,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.8,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6468,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6137,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 146,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5781,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.5,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5250,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2007.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=395 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 山东威海天益高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), 2027-01-01",
+  "attribution": "pary, stroke index, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/322 (前9洞+后9洞; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=395 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 山东威海天益高尔夫俱乐部; poloha OpenStreetMap contributors (ODbL), 2027-01-01",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA ani v tabulkach turnaju"
     }
   },
-  "updatedAt": "2027-01-01T22:00:10.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

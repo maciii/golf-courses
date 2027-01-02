@@ -51,27 +51,87 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6353
+      "distance": 6353,
+      "courseRating": 72.9,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 79.4,
+          "slopeRating": 140
+        }
+      }
     },
     {
       "id": "back",
       "name": "Back",
-      "distance": 5930
+      "distance": 5930,
+      "courseRating": 70.9,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5488
+      "distance": 5488,
+      "courseRating": 68.7,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
-      "distance": 5006
+      "distance": 5006,
+      "courseRating": 66.3,
+      "slopeRating": 114,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4447
+      "distance": 4447,
+      "courseRating": 63.7,
+      "slopeRating": 109,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 117
+        }
+      }
     }
   ],
   "contact": {
@@ -80,11 +140,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.goldgolf.co.jp/sano/course.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ゴールド佐野カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

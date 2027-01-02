@@ -7,20 +7,207 @@
   "lat": 36.80487,
   "lon": 120.20061,
   "holeCount": 36,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3411
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3171
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2939
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2374
+        }
+      ]
+    },
+    {
+      "id": "hill",
+      "name": "Hill",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3411
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3167
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2912
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2390
+        }
+      ]
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3300
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3118
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2922
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2377
+        }
+      ]
+    },
+    {
+      "id": "valley",
+      "name": "Valley",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3325
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3101
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2931
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2551
+        }
+      ]
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 2003. Jako architekta portál uvádí: Song Ho.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=313 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 山东青岛云山乡村(凯思乐)高尔夫俱乐部; poloha: bod rezervacniho portalu prepocteny z GCJ-02, mesto nebo okres souhlasi s adresou klubu, presnost stovky metru (2027-01-01)",
+  "attribution": "pary, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/326 (Sky场+Hill场; Lake场+Valley场; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=313 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 山东青岛云山乡村(凯思乐)高尔夫俱乐部; poloha: bod rezervacniho portalu prepocteny z GCJ-02, mesto nebo okres souhlasi s adresou klubu, presnost stovky metru (2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
     },
-    "pars": {
-      "checked": "2027-01-01",
+    "strokeIndex": {
+      "checked": "2027-01-02",
       "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA ani v tabulkach turnaju"
+      "note": "karta svazu CGA stroke index nema vyplneny"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "normy plati pro dvojice devitek, format je neumi; Sky场+Hill场: muzi Black 75.2/135, Blue 73.1/130, White 71.0/126, Red 65.5/113; zeny Blue 80.5/142, White 76.8/135, Red 68.5/119; Lake场+Valley场: muzi Black 74.6/141, Blue 72.6/136, White 71.2/133, Red 66.6/122; zeny Blue 78.9/153, White 76.7/148, Red 70.9/131"
     }
   },
-  "updatedAt": "2027-01-01T22:00:10.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

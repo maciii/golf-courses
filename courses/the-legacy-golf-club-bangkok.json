@@ -6,21 +6,6 @@
   "region": "Bangkok",
   "lat": 13.87369,
   "lon": 100.69901,
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "holeCount": 18,
   "pars": [
     4,
@@ -42,7 +27,87 @@
     3,
     4
   ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.3,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6435,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6077,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 118,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.5,
+      "slopeRating": 124,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4635,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    },
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
   "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/28502714; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/legacy-golf-club-thailand; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 10. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z"
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/28502714; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/legacy-golf-club-thailand; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 10. 2009, přečteno 2. 1. 2027); u bílých a červených odpališť svaz neuvádí délku, u červených má v tabulce prohozený CR a SR",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

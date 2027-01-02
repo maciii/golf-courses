@@ -7,20 +7,167 @@
   "lat": 40.15734,
   "lon": 116.66849,
   "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3353
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3156
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2970
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2650
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3225
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3033
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2859
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2544
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "name": "E",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3363
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3158
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2962
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2704
+        }
+      ]
+    }
+  ],
   "history": "Hřiště se podle rezervačního portálu otevřelo v roce 1988.",
   "source": "manual",
-  "attribution": "provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=222 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 北京乡村高尔夫俱乐部-老场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary, delky a normy: cinsky golfovy svaz CGA https://m.cgahandicap.com/course/207 (AC场; AE场; CE场; BD场; BF场; DF场; datum normy neuvedeno, overeno 2027-01-02), delky prepocet z yardu; provoz: rezervacni portal https://golfreservations.club/Booking/Detail?CourtId=222 nabizi casy na leden 2027 (2027-01-01); mistni nazev: 北京乡村高尔夫俱乐部-老场; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "karta nenalezena v databazi svazu CGA"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "web ani telefon klubu zatim nedohledan"
+    },
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta svazu CGA stroke index nema vyplneny"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "normy plati pro dvojice devitek, format je neumi; AC场: muzi Black 73.6/132, Blue 71.7/127, White 69.7/123, Red 66.5/115; zeny Blue 78.2/138, White 76.0/133, Red 71.8/123; AE场: muzi Black 74.2/131, Blue 72.2/126, White 70.1/121, Red 67.2/114; zeny Blue 78.7/135, White 76.4/130, Red 72.5/123; CE场: muzi Black 73.5/130, Blue 71.5/125, White 69.4/123, Red 66.5/116; zeny Blue 78.1/138, White 75.8/133, Red 71.8/124; BD场: muzi Blue 70.6/127, White 69.2/121, Red 66.8/115; zeny Blue 77.2/139, White 75.0/134, Red 71.9/124; BF场: muzi Blue 70.2/124, White 68.4/117, Red 66.1/112; zeny Blue 76.4/134, White 74.0/129, Red 71.0/118; DF场: muzi Blue 72.3/129, White 70.5/126, Red 68.0/120; zeny Blue 78.9/143, White 77.3/140, Red 73.6/129"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T17:02:05.000Z"
 }

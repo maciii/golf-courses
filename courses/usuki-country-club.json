@@ -51,12 +51,36 @@
     {
       "id": "back",
       "name": "Back",
-      "distance": 6170
+      "distance": 6170,
+      "courseRating": 73.3,
+      "slopeRating": 131,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 146
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5810
+      "distance": 5810,
+      "courseRating": 71.5,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 142
+        }
+      }
     },
     {
       "id": "senior",
@@ -66,7 +90,19 @@
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4360
+      "distance": 4360,
+      "courseRating": 65.8,
+      "slopeRating": 113,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 122
+        }
+      }
     }
   ],
   "contact": {
@@ -74,12 +110,13 @@
     "phone": "+81 972-65-3131"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://usukicc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 臼杵カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Normy, web klubu: https://usukicc.co.jp/course/ (overeno 2027-01-02); normy k greenu bent; Scorekarta klubu: https://usukicc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 臼杵カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Norma na webu klubu chybí nebo je nejasná u: Senior."
     }
   }
 }
