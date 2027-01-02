@@ -5,27 +5,89 @@
   "country": "AR",
   "region": "Neuquén",
   "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    11,
+    13,
+    9,
+    7,
+    5,
+    1,
+    15,
+    6,
+    2,
+    14,
+    8,
+    4,
+    18,
+    16,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5900,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5588
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4930
+    }
+  ],
   "lat": -39.0798027,
   "lon": -68.5692725,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; Karta na webu klubu: https://www.arroyitocountryclub.com.ar/cancha, délky převedeny z yardů; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.arroyitocountryclub.com.ar/",
+    "email": "secretaria@arroyitocountryclub.com.ar",
+    "phone": "+54 299 447 0309"
+  },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Norma chybí jen u části odpališť."
     }
   }
 }

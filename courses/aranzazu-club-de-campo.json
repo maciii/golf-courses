@@ -5,14 +5,46 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 9,
+  "par": 34,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66,
+      "slopeRating": 122,
+      "par": 68,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.4,
+      "slopeRating": 121,
+      "par": 68,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 121
+        }
+      }
+    }
+  ],
   "lat": -34.438496,
   "lon": -58.7287953,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; normy klubový systém Golfistics: https://www.aranzazugolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.clubdecampoaranzazu.com.ar/",
-    "email": "info@clubdecampoaranzazu.com.ar"
+    "email": "info@clubdecampoaranzazu.com.ar",
+    "phone": "+54 3327 45 6575"
   },
   "history": {
     "founded": 1968,
@@ -28,12 +60,8 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

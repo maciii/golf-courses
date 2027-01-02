@@ -5,11 +5,86 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "par": 70,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.2,
+      "slopeRating": 119,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.2,
+      "slopeRating": 121,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66,
+      "slopeRating": 113,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 116,
+      "par": 70,
+      "ratings": {
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 75.5,
+      "slopeRating": 129,
+      "par": 70,
+      "ratings": {
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": -34.5826885,
   "lon": -58.6296618,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.hurlinghamgolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://hurlinghamclub.com.ar/",
     "phone": "+54 11 4662 5510",
@@ -24,12 +99,8 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }
