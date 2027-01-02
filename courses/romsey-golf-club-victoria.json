@@ -7,64 +7,60 @@
   "lat": -37.35291,
   "lon": 144.7527,
   "holeCount": 18,
-  "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    5
-  ],
-  "strokeIndex": [
-    17,
-    3,
-    13,
-    7,
-    9,
-    1,
-    5,
-    11,
-    15,
-    18,
-    2,
-    4,
-    6,
-    14,
-    16,
-    12,
-    10,
-    8
-  ],
+  "physicalHoles": 12,
+  "physicalHoleOrder": null,
+  "pars": [4, 4, 3, 4, 3, 4, 3, 4, 4, 3, 4, 4, 4, 4, 4, 4, 4, 5],
+  "strokeIndex": [17, 3, 13, 7, 9, 1, 5, 11, 15, 18, 2, 4, 6, 14, 16, 12, 10, 8],
   "tees": [
     {
       "id": "white",
       "name": "White",
       "par": 69,
       "distance": 5718
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5924,
+      "courseRating": 72,
+      "slopeRating": 124,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 77,
+          "slopeRating": 129,
+          "par": 76
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 5135,
+      "courseRating": 68,
+      "slopeRating": 114,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
     }
   ],
   "contact": {
     "web": "https://www.romseygolfclub.net/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: průvodce golfem regionu Macedon Ranges (12 jamek, 18 odpališť) https://visitmacedonranges.com/tourism-listing/romsey-golf-club-inc; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/a60bf781-fb07-4531-ad02-85c634d56459 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "hřiště a provoz: průvodce golfem regionu Macedon Ranges (12 jamek, 18 odpališť) https://visitmacedonranges.com/tourism-listing/romsey-golf-club-inc; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/a60bf781-fb07-4531-ad02-85c634d56459 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy web klubu https://www.romseygolfclub.net/the-course/ (klub uvádí 12 jamkovišť, karta je na 18) (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

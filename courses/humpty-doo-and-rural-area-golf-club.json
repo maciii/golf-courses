@@ -7,52 +7,37 @@
   "lat": -12.54412,
   "lon": 131.13903,
   "holeCount": 18,
-  "pars": [
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
-    5,
-    5,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4
-  ],
-  "strokeIndex": [
-    12,
-    16,
-    4,
-    6,
-    8,
-    2,
-    14,
-    18,
-    10,
-    13,
-    5,
-    11,
-    9,
-    7,
-    3,
-    15,
-    17,
-    1
-  ],
+  "physicalHoles": 9,
+  "pars": [5, 3, 4, 4, 4, 3, 4, 4, 5, 5, 3, 4, 5, 4, 3, 4, 4, 4],
+  "strokeIndex": [12, 16, 4, 6, 8, 2, 14, 18, 10, 13, 5, 11, 9, 7, 3, 15, 17, 1],
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
       "par": 72,
-      "distance": 5855
+      "distance": 6025,
+      "courseRating": 71,
+      "slopeRating": 121,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5265,
+      "courseRating": 72,
+      "slopeRating": 119,
+      "ratings": {
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "contact": {
@@ -60,13 +45,7 @@
     "phone": "+61 8 8988 1118",
     "email": "admin@humptydoogolfclub.com.au"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://www.humptydoogolfclub.com.au/; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/d7e05f43-25c7-3544-98ff-5d2cc47d74b3 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://www.humptydoogolfclub.com.au/; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/d7e05f43-25c7-3544-98ff-5d2cc47d74b3 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); hriste ma 9 jamek, karta je na 18, pocet jamek: web klubu https://www.humptydoogolfclub.com.au/ (overeno 2027-01-02); normy web klubu https://www.humptydoogolfclub.com.au/golf (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

@@ -7,32 +7,59 @@
   "lat": -33.97121,
   "lon": 115.0183,
   "holeCount": 18,
-  "pars": [
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    5,
-    3,
-    4,
-    4,
-    4
-  ],
+  "pars": [4, 5, 4, 3, 4, 4, 5, 3, 4, 4, 4, 3, 5, 5, 3, 4, 4, 4],
   "tees": [
     {
       "id": "white",
       "name": "White",
       "par": 72,
-      "distance": 6092
+      "distance": 6092,
+      "courseRating": 70,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "courseRating": 73,
+      "slopeRating": 124,
+      "ratings": {
+        "men": {
+          "courseRating": 73,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "courseRating": 68,
+      "slopeRating": 117,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "contact": {
@@ -44,13 +71,9 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/a3555bd7-28cb-e1f7-ef74-075c30201d71 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/a3555bd7-28cb-e1f7-ef74-075c30201d71 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy web klubu https://www.margaretrivergolfclub.com.au/the-course/ (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

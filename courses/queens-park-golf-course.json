@@ -18,26 +18,36 @@
       "id": "blue",
       "name": "Blue",
       "par": 66,
-      "distance": 4641
+      "distance": 4641,
+      "courseRating": 66,
+      "slopeRating": 113,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 113
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
       "par": 67,
-      "distance": 4501
+      "distance": 4501,
+      "courseRating": 69,
+      "slopeRating": 111,
+      "ratings": {
+        "women": {
+          "courseRating": 69,
+          "slopeRating": 111
+        }
+      }
     }
   ],
   "contact": {
     "web": "https://www.queensparkgolfclub.com.au/",
     "phone": "+61 3 5292 6566"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "karta klubu https://www.queensparkgolfclub.com.au/golf/score-card; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta klubu https://www.queensparkgolfclub.com.au/golf/score-card; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy web klubu https://www.queensparkgolfclub.com.au/play-golf/play-golf-today (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

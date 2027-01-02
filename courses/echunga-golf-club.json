@@ -8,6 +8,75 @@
   "lon": 138.78915,
   "holeCount": 18,
   "pars": [4, 3, 4, 4, 4, 5, 3, 4, 4, 3, 4, 4, 4, 5, 4, 4, 3, 3],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "courseRating": 70,
+      "slopeRating": 116,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "courseRating": 69,
+      "slopeRating": 114,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "courseRating": 68,
+      "slopeRating": 110,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 73,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 64,
+      "courseRating": 60,
+      "slopeRating": 97,
+      "ratings": {
+        "men": {
+          "courseRating": 60,
+          "slopeRating": 97
+        },
+        "women": {
+          "courseRating": 62,
+          "slopeRating": 102,
+          "par": 67
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "http://www.echungagolf.com.au/",
     "phone": "+61 8 8388 8038"
@@ -20,13 +89,9 @@
     "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: web klubu http://www.echungagolf.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: web klubu http://www.echungagolf.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy web klubu http://www.echungagolf.com.au/course.html (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

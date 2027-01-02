@@ -8,6 +8,44 @@
   "lon": 149.75724,
   "holeCount": 9,
   "pars": [4, 4, 3, 5, 4, 3, 4, 4, 5],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 72,
+      "courseRating": 70,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 132
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 72,
+      "courseRating": 67,
+      "slopeRating": 111,
+      "ratings": {
+        "men": {
+          "courseRating": 67,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 72,
+          "slopeRating": 123
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "contact": {
     "web": "https://mallacootagolfclub.com.au/",
     "phone": "+61 3 5158 0277"
@@ -20,13 +58,9 @@
     "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: web klubu https://mallacootagolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: web klubu https://mallacootagolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy web klubu https://mallacootagolfclub.com.au/golf (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }
