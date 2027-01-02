@@ -8,19 +8,14 @@
   "lat": -25.77812,
   "lon": 27.2602,
   "source": "manual",
-  "attribution": "Web resortu, 9 jamek: https://anewhotels.com/hotels/accommodation-in-rustenburg/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2027-01-02",
-  "updatedAt": "2027-01-02T05:28:00.000Z",
+  "attribution": "Web resortu, 9 jamek: https://anewhotels.com/hotels/accommodation-in-rustenburg/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2027-01-02; par 27 a délka 1123 m: https://www.sa-venues.com/golf/hunters-rest-golf-course.php (ověřeno 2027-01-02), z paru 27 na 9 jamek plynou samé pary 3; odpaliště zdroj nepojmenovává",
+  "updatedAt": "2027-01-02T17:02:00.000Z",
   "contact": {
     "web": "https://anewhotels.com/hotels/accommodation-in-rustenburg/",
     "phone": "+27 10 007 0000",
     "email": "reservations@anewhotels.co.za"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "web resortu uvádí jen počet jamek, svaz klub vede bez karty"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
       "reason": "not-published"
@@ -28,10 +23,24 @@
     "ratings": {
       "checked": "2027-01-02",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "not-published"
     }
-  }
+  },
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "distance": 1123
+    }
+  ]
 }

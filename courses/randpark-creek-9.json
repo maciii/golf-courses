@@ -1,7 +1,7 @@
 {
   "id": "randpark-creek-9",
-  "name": "Randpark Creek 9",
-  "club": "Randpark Club",
+  "name": "The Mashie (Creek 9)",
+  "club": "The Mashie",
   "country": "ZA",
   "region": "Gauteng",
   "holeCount": 9,
@@ -19,25 +19,29 @@
   "lat": -26.15108,
   "lon": 27.99216,
   "source": "manual",
-  "attribution": "9 jamek, hřiště par 3, spravuje Randpark Club: https://lastminutegolf.co.za/course/Randpark---Creek-9 a https://portfoliocollection.com/activities/south-africa/johannesburg/creek-9-mashie-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:31:00.000Z",
+  "attribution": "Web hřiště, dřívější Creek 9, 9 jamek par 3 a délky: https://www.themashie.co.za/ a https://www.themashie.co.za/the-course/ (ověřeno 2027-01-02); odpaliště web nepojmenovává; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T17:02:00.000Z",
   "contact": {
-    "web": "https://www.randpark.co.za/",
-    "phone": "+27 11 215 8600",
-    "email": "info@randpark.co.za"
+    "web": "https://www.themashie.co.za/",
+    "email": "info@themashie.co.za"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "web hřiště má index 3 dvakrát (jamky 3 a 5) a index 6 chybí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "par": 27,
+      "distance": 1219
+    }
+  ]
 }

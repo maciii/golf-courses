@@ -20,23 +20,30 @@
   "lat": -24.21206,
   "lon": 28.71609,
   "source": "manual",
-  "attribution": "10 jamek, všechny par 3: https://www.glamour.co.za/lifestyle/the-worlds-most-dramatic-tee-shot-is-back-and-so-is-one-of-golf-travels-great-bucket-list-destinations-9dcc9079-8155-4191-b0b9-b00dae75c754 (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:31:00.000Z",
+  "attribution": "Web klubu, 10 jamek par 3 a délky: https://legendgolf.co.za/tribute-course/ (ověřeno 2027-01-02); odpaliště klub nepojmenovává; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T17:02:00.000Z",
   "contact": {
-    "web": "https://www.legendgolfsafari.com/"
+    "web": "https://legendgolf.co.za/",
+    "phone": "+27 12 443 6700",
+    "email": "reservations@legendlodges.co.za"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "klub uvádí indexy z osmnáctkové stupnice (11, 7, 9, 1, 15, 5, 13, 17, 3, 4), pro 10 jamek nejsou úplná řada"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
+      "checked": "2027-01-02",
+      "reason": "not-published"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "par": 30,
+      "distance": 1503
+    }
+  ]
 }
