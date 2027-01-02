@@ -5,9 +5,29 @@
   "country": "ES",
   "region": "Cataluña",
   "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
   "source": "manual",
-  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); rozestavení EPPA; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště a počet jamek podle katalánské federace pitch and putt: https://pitch.cat/camps/index.php (ověřeno 2027-01-01); rozestavení EPPA; poloha OpenStreetMap contributors (ODbL) 2027-01-01; samé trojky plynou z pravidel pitch and putt (Enciclopèdia Catalana: všechny jamky mají par 3, https://www.enciclopedia.cat/esportpedia/pitch-and-putt) a z členství hřiště v katalánské federaci, kartu s pary klub nezveřejňuje (ověřeno 2027-01-02); osmnáct jamek podle mezinárodní federace https://fippa.org/courses/platja_daro_catalonia",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "lat": 41.81842,
   "lon": 3.05394,
   "contact": {
@@ -16,21 +36,21 @@
     "email": "info@pitchdaro.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unreachable"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unreachable"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unreachable"
     },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unreachable"
     }
+  },
+  "holeCountVerified": {
+    "checked": "2027-01-02",
+    "source": "https://fippa.org/courses/platja_daro_catalonia"
   }
 }
