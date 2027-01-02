@@ -26,50 +26,71 @@
   ],
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
-      "courseRating": 72,
-      "slopeRating": 133,
+      "id": "wheat",
+      "name": "Wheat",
+      "courseRating": 73.4,
+      "slopeRating": 142,
       "par": 72,
-      "distance": 6097,
+      "distance": 6287,
       "ratings": {
         "men": {
-          "courseRating": 72,
-          "slopeRating": 133,
+          "courseRating": 73.4,
+          "slopeRating": 142,
           "par": 72
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 73.5,
-      "slopeRating": 130,
-      "par": 73,
-      "distance": 5197,
+      "id": "back",
+      "name": "Wheat/Navy",
+      "courseRating": 72.5,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6090,
       "ratings": {
-        "women": {
-          "courseRating": 73.5,
-          "slopeRating": 130,
-          "par": 73
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 140,
+          "par": 72
         }
       }
     },
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 70.7,
-      "slopeRating": 131,
+      "id": "navy",
+      "name": "Navy",
+      "courseRating": 71.4,
+      "slopeRating": 138,
       "par": 72,
+      "distance": 5902,
       "ratings": {
         "men": {
-          "courseRating": 70.7,
-          "slopeRating": 131,
+          "courseRating": 71.4,
+          "slopeRating": 138,
           "par": 72
         },
         "women": {
-          "courseRating": 77,
+          "courseRating": 78.2,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "navy-white",
+      "name": "Navy/White",
+      "courseRating": 70.2,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5656,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
           "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -77,14 +98,80 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 67.9,
-      "slopeRating": 122,
+      "courseRating": 69.1,
+      "slopeRating": 131,
       "par": 72,
+      "distance": 5394,
       "ratings": {
         "men": {
-          "courseRating": 67.9,
-          "slopeRating": 122,
+          "courseRating": 69.1,
+          "slopeRating": 131,
           "par": 72
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 66.9,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4957,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 64.5,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4471,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 62.6,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4022,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 114,
+          "par": 71
         }
       }
     }
@@ -112,8 +199,8 @@
   "lat": 40.025579,
   "lon": -75.668627,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 586c9d2d-5392-4d2a-8f85-1fe77e7c2768, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 586c9d2d-5392-4d2a-8f85-1fe77e7c2768, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=129, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.whitfordcc.com",
     "phone": "+1 610 269 2150"

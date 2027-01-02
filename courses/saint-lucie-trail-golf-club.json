@@ -4,35 +4,117 @@
   "country": "US",
   "region": "Florida",
   "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "medal",
+      "name": "Medal",
+      "courseRating": 73.4,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6310
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "par": 72,
+      "distance": 5916
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "courseRating": 69.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5437
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 68.2,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5128,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 65.4,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4583,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    7,
+    13,
+    3,
+    1,
+    17,
+    15,
+    5,
+    12,
+    10,
+    18,
+    14,
+    6,
+    2,
+    8,
+    16,
+    4
+  ],
   "lat": 27.307453,
   "lon": -80.391048,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://stlucietrail.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4060352, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://stlucietrail.com/files/Scorecard2024.png (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů, stroke index mužů ověřen okem 2027-01-02); Hřiště podle webu klubu https://stlucietrail.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4060352, 2027-01-01",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://stlucietrail.com/",
     "phone": "+1 772 340 1444"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

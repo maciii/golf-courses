@@ -29,13 +29,18 @@
       "id": "black",
       "name": "Black",
       "courseRating": 69.7,
-      "slopeRating": 126,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 5667,
+      "distance": 5557,
       "ratings": {
         "men": {
           "courseRating": 69.7,
-          "slopeRating": 126,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 136,
           "par": 71
         }
       }
@@ -43,19 +48,39 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 68.1,
+      "courseRating": 67.2,
       "slopeRating": 122,
       "par": 71,
-      "distance": 5280,
+      "distance": 5126,
       "ratings": {
         "men": {
-          "courseRating": 68.1,
+          "courseRating": 67.2,
           "slopeRating": 122,
           "par": 71
         },
         "women": {
-          "courseRating": 73.4,
-          "slopeRating": 128,
+          "courseRating": 72.7,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 64.7,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4652,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 111,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 123,
           "par": 71
         }
       }
@@ -63,18 +88,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 64.7,
-      "slopeRating": 114,
+      "courseRating": 63.7,
+      "slopeRating": 107,
       "par": 71,
+      "distance": 4436,
       "ratings": {
         "men": {
-          "courseRating": 64.7,
-          "slopeRating": 114,
+          "courseRating": 63.7,
+          "slopeRating": 107,
           "par": 71
         },
         "women": {
-          "courseRating": 69.2,
-          "slopeRating": 118,
+          "courseRating": 68.3,
+          "slopeRating": 120,
           "par": 71
         }
       }
@@ -103,8 +129,8 @@
   "lat": 38.976875,
   "lon": -77.395028,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 57b4cf23-21c1-4c72-a64c-39744a0ca9a8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 57b4cf23-21c1-4c72-a64c-39744a0ca9a8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11846 (norma platná od January 1, 2026), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.herndongolf.com"
   }

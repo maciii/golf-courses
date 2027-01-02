@@ -6,34 +6,53 @@
   "region": "Tochigi",
   "lat": 36.30732,
   "lon": 139.4869,
-  "source": "manual",
-  "attribution": "mistni nazev: 足利渡良瀬ゴルフ場; poloha https://www.openstreetmap.org/way/146329220 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "left",
+      "name": "Left",
+      "distance": 4755
     },
-    "holeCount": {
+    {
+      "id": "right",
+      "name": "Right",
+      "distance": 4646
+    }
+  ],
+  "contact": {
+    "web": "http://ashikaga-watarase-golf.jp/course.html"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://ashikaga-watarase-golf.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 足利渡良瀬ゴルフ場; poloha https://www.openstreetmap.org/way/146329220 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

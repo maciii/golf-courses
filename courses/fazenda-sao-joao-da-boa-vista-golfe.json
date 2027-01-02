@@ -4,7 +4,18 @@
   "club": "Fazenda São João da Boa Vista Golfe",
   "country": "BR",
   "region": "São Paulo",
-  "par": 72,
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "preto",
@@ -74,23 +85,12 @@
   "lat": -22.9206,
   "lon": -46.9603,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek a kontakt: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 30. 4. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "contact": {
+    "phone": "+55 19 3254 7999"
+  },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

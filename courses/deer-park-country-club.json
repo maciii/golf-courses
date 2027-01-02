@@ -7,27 +7,115 @@
   "pars": [
     4,
     4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
-    5,
-    4,
-    4,
     3,
     5,
     4,
     3,
     5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.7,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 6084
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.6,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5677
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.0,
+      "slopeRating": 115,
+      "par": 70,
+      "distance": 5169
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.5,
+      "slopeRating": 107,
+      "par": 70,
+      "distance": 4504,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 107,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 114,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 60.6,
+      "slopeRating": 100,
+      "par": 70,
+      "distance": 3943,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 100,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 64.6,
+          "slopeRating": 107,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    17,
+    9,
+    15,
+    13,
+    5,
+    11,
+    3,
+    10,
+    16,
+    12,
+    2,
+    18,
+    8,
+    4,
+    14,
+    6
+  ],
   "lat": 41.30367,
   "lon": -89.025698,
   "source": "manual",
-  "attribution": "Pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/272806616, 2027-01-01, klubem neověřeno; původní karta z OpenGolfAPI neodpovídala délkám jamek a je odebraná; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T18:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://www.deerparkgc.com/wp-content/uploads/sites/7913/2024/04/Deer-Park-FINAL-SCORECARD-3.5.24-2.png (pary, délky, normy, SI, ověřeno okem 2027-01-02; délky převedeny z yardů); předchozí údaje: Pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/272806616, 2027-01-01, klubem neověřeno; původní karta z OpenGolfAPI neodpovídala délkám jamek a je odebraná; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
+  "contact": {
+    "web": "https://www.deerparkgc.com/"
+  }
 }

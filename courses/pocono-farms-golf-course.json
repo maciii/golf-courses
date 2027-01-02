@@ -26,37 +26,164 @@
   ],
   "tees": [
     {
-      "id": "other",
-      "name": "other",
+      "id": "black",
+      "name": "Black",
       "courseRating": 71.9,
-      "slopeRating": 129,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 6004,
+      "distance": 5891,
       "ratings": {
         "men": {
           "courseRating": 71.9,
-          "slopeRating": 129,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 140,
           "par": 72
         }
       }
     },
     {
       "id": "championship",
-      "name": "championship",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5635
+      "distance": 5635,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "middle",
-      "name": "middle",
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.0,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 5042
+      "distance": 5340,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "forward",
-      "name": "forward",
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 4799
+      "distance": 5160,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 66.9,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5004,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.0,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4618,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red-silver",
+      "name": "Red/Silver",
+      "courseRating": 61.3,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 3869,
+      "ratings": {
+        "men": {
+          "courseRating": 61.3,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.6,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 60.2,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 3605,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.1,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -82,8 +209,8 @@
   "lat": 41.168263,
   "lon": -75.380593,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste db02ed8f-1f78-4ff0-8fd7-b94eeb78d8c0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste db02ed8f-1f78-4ff0-8fd7-b94eeb78d8c0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=291, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.poconofarms.com",
     "phone": "+1 570 894 4435"

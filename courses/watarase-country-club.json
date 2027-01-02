@@ -7,29 +7,78 @@
   "lat": 36.24492,
   "lon": 139.65934,
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    3,
+    5,
+    11,
+    1,
+    17,
+    7,
+    9,
+    10,
+    8,
+    18,
+    6,
+    4,
+    2,
+    12,
+    14,
+    16
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6052
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5686
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "distance": 5044
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4897
+    }
+  ],
+  "contact": {
+    "web": "http://www.watarasecc.com/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 渡良瀬カントリークラブ; pocet jamek a poloha https://www.openstreetmap.org/way/151584998 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.watarasecc.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; mistni nazev: 渡良瀬カントリークラブ; pocet jamek a poloha https://www.openstreetmap.org/way/151584998 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

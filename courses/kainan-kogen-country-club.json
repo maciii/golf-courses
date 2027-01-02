@@ -6,38 +6,224 @@
   "region": "Wakayama",
   "lat": 34.11917,
   "lon": 135.25517,
+  "holeCount": 45,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "kagamiishi-out",
+      "name": "Kagamiishi Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3476
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3315
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 3164
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2766
+        }
+      ]
+    },
+    {
+      "id": "kagamiishi-in",
+      "name": "Kagamiishi In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3127
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3028
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2934
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2444
+        }
+      ]
+    },
+    {
+      "id": "oishi-out",
+      "name": "Oishi Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2967
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2821
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2734
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2423
+        }
+      ]
+    },
+    {
+      "id": "oishi-in",
+      "name": "Oishi In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3103
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2978
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2884
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2454
+        }
+      ]
+    },
+    {
+      "id": "nagamine",
+      "name": "Nagamine",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3129
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2946
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2982
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2492
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "http://www.kainankogen-cc.com/",
     "phone": "+81 73-487-2890"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.kainankogen-cc.com/ (overeno 2027-01-01); mistni nazev: 海南高原カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.kainankogen-cc.com/course/index.html (overeno 2027-01-01); delky prepocteny z yardu; stroke index klub u jamky 5 hriste Oishi neuvadi, proto chybi; Web klubu: http://www.kainankogen-cc.com/ (overeno 2027-01-01); mistni nazev: 海南高原カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

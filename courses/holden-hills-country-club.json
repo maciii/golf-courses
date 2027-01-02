@@ -4,33 +4,63 @@
   "country": "US",
   "region": "Massachusetts",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5567
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5375
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.2,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 4919
+    }
+  ],
   "lat": 42.368678,
   "lon": -71.889355,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.holdenhillsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29758179, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.holdenhillsgolf.com/media/widgetkit/scorecard-1-dc4798cfe792928bcae5d1c72d027976.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.holdenhillsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29758179, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.holdenhillsgolf.com/",
     "phone": "+1 508 829 3129"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

@@ -26,6 +26,14 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.9,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 5537
+    },
+    {
       "id": "middle",
       "name": "Middle",
       "par": 70,
@@ -36,27 +44,41 @@
       "name": "Forward",
       "par": 70,
       "distance": 4399
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 3968
     }
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    1,
+    11,
+    7,
+    3,
+    17,
+    9,
+    5,
+    2,
+    10,
+    16,
+    8,
+    6,
+    12,
+    4,
+    14,
+    18
   ],
   "lat": 42.196796,
   "lon": -86.281438,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 63521d2a-5f27-4df5-9f66-22c298dea705, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.pplgcgolf.com/wp-content/uploads/sites/5490/2015/11/scorecard.pdf (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 63521d2a-5f27-4df5-9f66-22c298dea705, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.pplgcgolf.com/",
     "phone": "+1 269 463 3831"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

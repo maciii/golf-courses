@@ -3,37 +3,78 @@
   "name": "Oyster Creek Golf Club",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 60,
+      "distance": 3636
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 60,
+      "distance": 3150
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 60,
+      "distance": 2788
+    }
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    7,
+    9,
+    17,
+    15,
+    3,
+    11,
+    1,
+    4,
+    8,
+    10,
+    16,
+    6,
+    18,
+    12,
+    14,
+    2
+  ],
   "lat": 26.925341,
   "lon": -82.308879,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.oystercreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4020317, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.oystercreekgolfclub.com/wp-content/uploads/sites/9757/2025/10/9752-02262020-oyster-score.jpg (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.oystercreekgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4020317, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.oystercreekgolfclub.com/",
     "phone": "+1 941 475 0334"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

@@ -5,7 +5,26 @@
   "country": "NL",
   "region": "Noord-Holland",
   "holeCount": 18,
-  "par": 60,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    5,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
   "tees": [
     {
       "id": "yellow",
@@ -45,18 +64,14 @@
   "lat": 52.747162,
   "lon": 5.108667,
   "source": "manual",
-  "attribution": "Tabulky norem klubu, par 60: https://golfbaandevlietlanden.nl/baan/handicaptabellen (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Tabulky norem klubu, par 60: https://golfbaandevlietlanden.nl/baan/handicaptabellen (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30; pary z dat třetí strany, ne z karty klubu (údaje z 14. 12. 2011, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://golfbaandevlietlanden.nl",
     "phone": "+31 228 200 000",
     "email": "info@golfbaandevlietlanden.nl"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

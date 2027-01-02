@@ -27,93 +27,201 @@
   "tees": [
     {
       "id": "black",
-      "name": "Black",
-      "courseRating": 72.6,
-      "slopeRating": 136,
-      "par": 71,
-      "distance": 6249,
+      "name": "Black Upper",
+      "courseRating": 73.3,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6239,
       "ratings": {
         "men": {
-          "courseRating": 72.6,
-          "slopeRating": 136,
-          "par": 71
+          "courseRating": 73.3,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 147,
+          "par": 75
         }
       }
     },
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 71.4,
-      "slopeRating": 133,
+      "id": "black-lower",
+      "name": "Black Lower",
+      "courseRating": 73.0,
+      "slopeRating": 135,
       "par": 71,
-      "distance": 6005,
+      "distance": 6159,
       "ratings": {
         "men": {
-          "courseRating": 71.4,
-          "slopeRating": 133,
+          "courseRating": 73.0,
+          "slopeRating": 135,
           "par": 71
         },
         "women": {
-          "courseRating": 78.2,
-          "slopeRating": 147,
-          "par": 72
+          "courseRating": 79.1,
+          "slopeRating": 145,
+          "par": 74
         }
       }
     },
     {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 70.1,
+      "id": "blue-upper",
+      "name": "Blue Upper",
+      "courseRating": 71.7,
       "slopeRating": 133,
-      "par": 71,
-      "distance": 5761,
+      "par": 72,
+      "distance": 5978,
       "ratings": {
         "men": {
-          "courseRating": 70.1,
-          "slopeRating": 133,
-          "par": 71
-        }
-      }
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "par": 72,
-      "distance": 5269,
-      "ratings": {
-        "women": {
-          "courseRating": 73.8,
+          "courseRating": 71.7,
           "slopeRating": 133,
           "par": 72
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 143,
+          "par": 75
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 71.9,
-      "slopeRating": 131,
-      "par": 72,
-      "distance": 4957,
+      "id": "blue-lower",
+      "name": "Blue Lower",
+      "courseRating": 71.4,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5879,
       "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 132,
+          "par": 71
+        },
         "women": {
-          "courseRating": 71.9,
+          "courseRating": 77.5,
+          "slopeRating": 141,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "white-upper",
+      "name": "White Upper",
+      "courseRating": 69.5,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5500,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 137,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "white-lower",
+      "name": "White Lower",
+      "courseRating": 69.1,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5424,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 135,
+          "par": 74
+        }
+      }
+    },
+    {
+      "id": "green-upper",
+      "name": "Green Upper",
+      "courseRating": 67.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5179,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 133,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "green-lower",
+      "name": "Green Lower",
+      "courseRating": 67.4,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5097,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.7,
           "slopeRating": 131,
-          "par": 72
+          "par": 74
         }
       }
     },
     {
-      "id": "white",
-      "name": "White",
-      "courseRating": 69.4,
-      "slopeRating": 130,
-      "par": 71,
+      "id": "red-upper",
+      "name": "Red Upper",
+      "courseRating": 66.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4831,
       "ratings": {
         "men": {
-          "courseRating": 69.4,
-          "slopeRating": 130,
+          "courseRating": 66.1,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 127,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "red-lower",
+      "name": "Red Lower",
+      "courseRating": 65.7,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4754,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 121,
           "par": 71
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 126,
+          "par": 74
         }
       }
     }
@@ -121,8 +229,8 @@
   "lat": 40.125447,
   "lon": -75.177271,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 51b78461-db66-438f-bb7a-5a64fdb78ebe, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 51b78461-db66-438f-bb7a-5a64fdb78ebe, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=66, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.mg-cc.org",
     "phone": "+1 215 886 3200"

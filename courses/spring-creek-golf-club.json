@@ -29,48 +29,77 @@
       "id": "blue",
       "name": "Blue",
       "courseRating": 71.9,
-      "slopeRating": 125,
+      "slopeRating": 126,
       "par": 72,
       "distance": 6048,
       "ratings": {
         "men": {
           "courseRating": 71.9,
-          "slopeRating": 125,
+          "slopeRating": 126,
           "par": 72
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 134,
+          "par": 73
         }
       }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70,
-      "slopeRating": 121,
+      "courseRating": 70.0,
+      "slopeRating": 122,
       "par": 72,
       "distance": 5692,
       "ratings": {
         "men": {
-          "courseRating": 70,
-          "slopeRating": 121,
+          "courseRating": 70.0,
+          "slopeRating": 122,
           "par": 72
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 129,
+          "par": 73
         }
       }
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 67.0,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 5082
+      "distance": 5082,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 121,
+          "par": 73
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.1,
-      "slopeRating": 117,
-      "par": 73,
+      "courseRating": 65.3,
+      "slopeRating": 111,
+      "par": 72,
       "distance": 4751,
       "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 111,
+          "par": 72
+        },
         "women": {
-          "courseRating": 70.1,
+          "courseRating": 70.0,
           "slopeRating": 117,
           "par": 73
         }
@@ -100,8 +129,8 @@
   "lat": 41.362162,
   "lon": -89.19047,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 52c46111-e772-412d-9821-7cddf7ce8aa3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 52c46111-e772-412d-9821-7cddf7ce8aa3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://springcreek-golfcourse.com/",
     "phone": "+1 815 894 2137"

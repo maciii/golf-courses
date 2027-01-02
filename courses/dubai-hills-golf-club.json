@@ -5,7 +5,26 @@
   "country": "AE",
   "region": "Dubai",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
   "tees": [
     {
       "id": "black",
@@ -76,8 +95,8 @@
   "lat": 25.12227,
   "lon": 55.26951,
   "source": "manual",
-  "attribution": "hriste, par a normy Emirates Golf Federation: https://egfgolf.ae/courses/dubai-hills-golf-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "hriste, par a normy Emirates Golf Federation: https://egfgolf.ae/courses/dubai-hills-golf-club (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 11. 2018, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.dubaihillsgolfclub.com/",
     "phone": "+971 4 362 7555"
@@ -87,10 +106,6 @@
     "source": "https://egfgolf.ae/courses/dubai-hills-golf-club"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "robots-blocked"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "robots-blocked"

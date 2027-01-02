@@ -7,29 +7,138 @@
   "pars": [
     4,
     4,
-    4,
-    3,
-    5,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
     3,
     5,
     4,
     5,
     3,
     4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5940
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.9,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5590,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-black",
+      "name": "White/Black",
+      "courseRating": 67.6,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5133,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 65.5,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4703,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 61.9,
+      "slopeRating": 105,
+      "par": 71,
+      "distance": 3860,
+      "ratings": {
+        "men": {
+          "courseRating": 61.9,
+          "slopeRating": 105,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 110,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    5,
+    9,
+    11,
+    1,
+    7,
+    17,
+    15,
+    14,
+    10,
+    12,
+    16,
+    4,
+    8,
+    18,
+    2,
+    6
+  ],
   "lat": 32.842,
   "lon": -80.073741,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20458489, 2027-01-01, klubem neověřeno; web klubu https://www.shadowmossgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.shadowmossgolf.com/golf/course-information (pary, délky, normy, SI, ověřeno okem 2027-01-02; délky převedeny z yardů); předchozí údaje: Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20458489, 2027-01-01, klubem neověřeno; web klubu https://www.shadowmossgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://www.shadowmossgolf.com/",
     "phone": "+1 843 556 8251"

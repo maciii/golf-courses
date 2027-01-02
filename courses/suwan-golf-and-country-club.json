@@ -4,29 +4,98 @@
   "club": "Suwan Golf & Country Club",
   "country": "TH",
   "region": "Nakhon Pathom",
-  "holeCount": 18,
   "lat": 13.81743,
   "lon": 100.16512,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/suwan-golf-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/152446114; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.0,
+      "slopeRating": 144,
+      "par": 72,
+      "distance": 6423,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 144
+        }
+      }
     },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6023,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5716,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.6,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5120,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 134
+        }
+      }
+    }
+  ],
+  "gaps": {
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
     },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/suwan-golf-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/152446114; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/suwan-golf-country-club; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 3. 2026, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

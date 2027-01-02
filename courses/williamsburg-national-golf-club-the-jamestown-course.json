@@ -3,35 +3,167 @@
   "name": "Williamsburg National Golf Club - The Jamestown Course",
   "country": "US",
   "region": "Virginia",
-  "holeCount": 18,
   "lat": 37.268898,
   "lon": -76.802884,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://wngc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5485377, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://wngc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5485377, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/12011 (norma platná od January 1, 2023), 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 5. 2026, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://wngc.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6336,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5894,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "powhatan-blue-white",
+      "name": "Powhatan (Blue/White)",
+      "courseRating": 69.7,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5680,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5489,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "discovery-white-gold",
+      "name": "Discovery (White/Gold)",
+      "courseRating": 67.3,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5226,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.4,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5027,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.2,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 4620,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 106,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.5,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ]
 }

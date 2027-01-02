@@ -7,33 +7,157 @@
   "lat": 36.52592,
   "lon": 138.91686,
   "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    2,
+    6,
+    3,
+    9,
+    1,
+    7,
+    4,
+    5,
+    2,
+    8,
+    4,
+    1,
+    7,
+    9,
+    3,
+    6,
+    2,
+    5,
+    8,
+    7,
+    1,
+    4,
+    6,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "otowa",
+      "name": "Otowa",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3270
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 3078
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2473
+        }
+      ]
+    },
+    {
+      "id": "aduma",
+      "name": "Aduma",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3306
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 3063
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2478
+        }
+      ]
+    },
+    {
+      "id": "eboshi",
+      "name": "Eboshi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3139
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2887
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2396
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 279-59-3301",
     "web": "http://www.ikaho-gc.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 伊香保ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ikaho-gc.co.jp/course/otowa (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu Akane; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 伊香保ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

@@ -26,16 +26,46 @@
   ],
   "tees": [
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 72.5,
-      "slopeRating": 134,
+      "id": "green",
+      "name": "Green",
+      "courseRating": 73.1,
+      "slopeRating": 136,
       "par": 70,
-      "distance": 5916,
+      "distance": 6225,
       "ratings": {
         "men": {
-          "courseRating": 72.5,
-          "slopeRating": 134,
+          "courseRating": 73.1,
+          "slopeRating": 136,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 132,
+      "par": 70,
+      "distance": 5921,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.7,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5747,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 130,
           "par": 70
         }
       }
@@ -43,62 +73,80 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.8,
-      "slopeRating": 126,
+      "courseRating": 69.1,
+      "slopeRating": 128,
       "par": 70,
-      "distance": 5513,
+      "distance": 5421,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
-          "slopeRating": 126,
+          "courseRating": 69.1,
+          "slopeRating": 128,
           "par": 70
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 140,
+          "par": 73
         }
       }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 67.8,
-      "slopeRating": 122,
+      "courseRating": 67.4,
+      "slopeRating": 124,
       "par": 70,
-      "distance": 5125,
+      "distance": 5084,
       "ratings": {
         "men": {
-          "courseRating": 67.8,
-          "slopeRating": 122,
+          "courseRating": 67.4,
+          "slopeRating": 124,
           "par": 70
         },
         "women": {
-          "courseRating": 73,
-          "slopeRating": 130,
+          "courseRating": 73.7,
+          "slopeRating": 136,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "yellow-black",
+      "name": "Yellow/Black",
+      "courseRating": 64.3,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4450,
+      "ratings": {
+        "men": {
+          "courseRating": 64.3,
+          "slopeRating": 117,
           "par": 70
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 127,
+          "par": 73
         }
       }
     },
     {
       "id": "black",
       "name": "Black",
-      "par": 73,
-      "distance": 3551,
-      "ratings": {
-        "women": {
-          "courseRating": 63.1,
-          "slopeRating": 109,
-          "par": 73
-        }
-      }
-    },
-    {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 74,
-      "slopeRating": 137,
+      "courseRating": 61.3,
+      "slopeRating": 112,
       "par": 70,
+      "distance": 3550,
       "ratings": {
         "men": {
-          "courseRating": 74,
-          "slopeRating": 137,
+          "courseRating": 61.3,
+          "slopeRating": 112,
           "par": 70
+        },
+        "women": {
+          "courseRating": 64.4,
+          "slopeRating": 116,
+          "par": 73
         }
       }
     }
@@ -126,8 +174,8 @@
   "lat": 40.498919,
   "lon": -75.845713,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 19160c42-53cb-4bff-894d-917da3bdce40, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 19160c42-53cb-4bff-894d-917da3bdce40, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=76, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://moselemgolf.com",
     "phone": "+1 610 944 7616"

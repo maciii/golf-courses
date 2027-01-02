@@ -4,32 +4,142 @@
   "country": "US",
   "region": "Ohio",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.8,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6495
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6041,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.0,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5783,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.9,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5513,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.0,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4884,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.4,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4349,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 39.965817,
   "lon": -82.694907,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.cumberlandtgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/233758881, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cumberlandtgc.com/wp-content/uploads/sites/8385/2024/05/CT-Score-Card.png (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.cumberlandtgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/233758881, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.cumberlandtgc.com/",
     "phone": "+1 740 964 9336"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

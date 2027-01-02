@@ -24,10 +24,61 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.0,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6099
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "courseRating": 71.2,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5710
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5385
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.3,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4594
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.9,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4449,
+      "ratings": {
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 115,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 40.751271,
   "lon": -96.42144,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10094361, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://www.woodlandhillsgolf.com/media/attachments/2023/08/01/woodland-hills-golf-course-scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/10094361, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.woodlandhillsgolf.com/"
+  }
 }

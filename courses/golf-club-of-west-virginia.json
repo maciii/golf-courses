@@ -3,22 +3,37 @@
   "name": "Golf Club of West Virginia",
   "country": "US",
   "region": "West Virginia",
-  "holeCount": 18,
   "lat": 39.323983,
   "lon": -81.428076,
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://golfclubwv.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/299394261, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://golfclubwv.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/299394261, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 1. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://golfclubwv.com/",
     "phone": "+1 304 464 4420"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

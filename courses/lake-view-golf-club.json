@@ -7,28 +7,86 @@
   "lat": -33.39175,
   "lon": 117.73586,
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    1,
+    13,
+    17,
+    11,
+    5,
+    7,
+    2,
+    16,
+    4,
+    12,
+    14,
+    18,
+    8,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 6540,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 6309,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 5413
+    }
+  ],
   "contact": {
     "phone": "+61 8 9863 4174"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/24c2d6e8-e41f-4fa4-bebd-61293144b0fb (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

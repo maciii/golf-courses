@@ -6,34 +6,177 @@
   "region": "Shiga",
   "lat": 35.09939,
   "lon": 135.94279,
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    3,
+    8,
+    7,
+    2,
+    9,
+    4,
+    5,
+    1,
+    6,
+    7,
+    2,
+    1,
+    3,
+    4,
+    9,
+    8,
+    5,
+    2,
+    4,
+    1,
+    5,
+    6,
+    9,
+    7,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3020
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2850
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2674
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2320
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2309
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2185
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2088
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 1982
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2397
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2263
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2154
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2057
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://ayahagolf.co.jp/biwako/course/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 琵琶湖レークサイドゴルフコース; poloha https://www.openstreetmap.org/relation/17559332 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://ayahagolf.co.jp/biwako/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 琵琶湖レークサイドゴルフコース; poloha https://www.openstreetmap.org/relation/17559332 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
       "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "note": "Klub uvádí CR a SR jen pro dvojice devítek."
     }
   }
 }

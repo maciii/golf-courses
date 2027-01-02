@@ -6,34 +6,56 @@
   "region": "Niigata",
   "lat": 37.40493,
   "lon": 138.57921,
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    2,
+    9,
+    7,
+    5,
+    1,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "distance": 1899
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 1838
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 1659
+    }
+  ],
+  "contact": {
+    "web": "https://pv-rke.co.jp/business/service/golf.html"
+  },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Niigata: https://www.pref.niigata.lg.jp/uploaded/attachment/505406.pdf (overeno 2027-01-01); mistni nazev: 柏崎シーサイドゴルフクラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://pv-rke.co.jp/business/service/golf.html (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Niigata: https://www.pref.niigata.lg.jp/uploaded/attachment/505406.pdf (overeno 2027-01-01); mistni nazev: 柏崎シーサイドゴルフクラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

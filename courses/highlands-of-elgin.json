@@ -26,34 +26,119 @@
   ],
   "tees": [
     {
-      "id": "black-tees",
-      "name": "Black Tees ❏",
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 6401
+      "distance": 6365,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "black-gold-tees",
-      "name": "Black/Gold Tees ❏",
+      "id": "black-gold",
+      "name": "Black/Gold",
+      "courseRating": 72.8,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 6205
+      "distance": 6181,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 143,
+          "par": 72
+        }
+      }
     },
     {
       "id": "gold-tees",
-      "name": "Gold Tees ❏",
+      "name": "Gold",
+      "courseRating": 71.0,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5820
+      "distance": 5820,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-silver",
+      "name": "Gold/Silver",
+      "courseRating": 69.5,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5522,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
     },
     {
       "id": "silver-tees",
-      "name": "Silver Tees ❏",
+      "name": "Silver",
+      "courseRating": 67.6,
+      "slopeRating": 124,
       "par": 72,
-      "distance": 5144
+      "distance": 5144,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "white-tees",
-      "name": "White Tees ❏",
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.4,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4481
+      "distance": 4498,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -79,8 +164,8 @@
   "lat": 42.016854,
   "lon": -88.303988,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://highlandsofelgin.com/wp-content/uploads/2019/05/Scorecard.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/97717557, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://highlandsofelgin.com/wp-content/uploads/2019/05/Scorecard.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/97717557, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://highlandsofelgin.com/",
     "phone": "+1 847 931 5950"

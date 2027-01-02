@@ -7,32 +7,79 @@
   "lat": 36.1508,
   "lon": 140.45447,
   "holeCount": 18,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ダイヤグリーン倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    1,
+    7,
+    13,
+    5,
+    11,
+    17,
+    10,
+    16,
+    4,
+    8,
+    2,
+    14,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 5955
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5736
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5418
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5046
+    }
+  ],
   "contact": {
-    "phone": "+81 291-33-4182"
+    "phone": "+81 291-33-4182",
+    "web": "http://www.daiyagreen.com/guide/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.daiyagreen.com/guide/index2.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ダイヤグリーン倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

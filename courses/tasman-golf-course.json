@@ -6,18 +6,30 @@
   "region": "Tasmania",
   "lat": -43.1628,
   "lon": 147.86763,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2587
+    }
+  ],
   "contact": {
     "web": "https://tasmangolfclub.com.au/"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -25,13 +37,9 @@
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://tasmangolfclub.com.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://tasmangolfclub.com.au/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/e27d28e8-3408-42e1-8e00-1dc8aa223832 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

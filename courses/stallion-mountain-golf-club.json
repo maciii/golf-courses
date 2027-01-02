@@ -3,37 +3,68 @@
   "name": "Stallion Mountain Golf Club",
   "country": "US",
   "region": "Nevada",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.8,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6511
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "courseRating": 71.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5976,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 36.122608,
   "lon": -115.048582,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.stallionmountaingolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3558655, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://irp.cdn-website.com/4920aa76/files/uploaded/stalliion-scorecard.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.stallionmountaingolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3558655, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.stallionmountaingolf.com/",
     "phone": "+1 702 547 6250"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

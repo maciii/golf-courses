@@ -26,62 +26,82 @@
   ],
   "tees": [
     {
-      "id": "blue",
-      "name": "Blue",
-      "courseRating": 70.1,
-      "slopeRating": 125,
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.2,
+      "slopeRating": 136,
       "par": 70,
-      "distance": 5734,
+      "distance": 5861,
       "ratings": {
         "men": {
-          "courseRating": 70.1,
-          "slopeRating": 125,
+          "courseRating": 72.2,
+          "slopeRating": 136,
           "par": 70
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 134,
+      "par": 70,
+      "distance": 5724,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 134,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 139,
+          "par": 72
         }
       }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.3,
-      "slopeRating": 123,
+      "courseRating": 70.7,
+      "slopeRating": 132,
       "par": 70,
-      "distance": 5583,
+      "distance": 5565,
       "ratings": {
         "men": {
-          "courseRating": 69.3,
-          "slopeRating": 123,
+          "courseRating": 70.7,
+          "slopeRating": 132,
           "par": 70
-        }
-      }
-    },
-    {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 73.1,
-      "slopeRating": 124,
-      "par": 72,
-      "distance": 5221,
-      "ratings": {
+        },
         "women": {
-          "courseRating": 73.1,
-          "slopeRating": 124,
+          "courseRating": 76.1,
+          "slopeRating": 137,
           "par": 72
         }
       }
     },
     {
-      "id": "short-red",
-      "name": "Short Red",
-      "courseRating": 69.1,
-      "slopeRating": 121,
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.1,
+      "slopeRating": 126,
       "par": 70,
-      "distance": 5120,
+      "distance": 5045,
       "ratings": {
         "men": {
-          "courseRating": 69.1,
-          "slopeRating": 121,
+          "courseRating": 68.1,
+          "slopeRating": 126,
           "par": 70
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 131,
+          "par": 72
         }
       }
     }
@@ -109,8 +129,8 @@
   "lat": 41.702574,
   "lon": -87.692578,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f221baf4-9a64-46e4-b7ac-17ed47b29c4d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f221baf4-9a64-46e4-b7ac-17ed47b29c4d, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.ridgecc.org/"
   }

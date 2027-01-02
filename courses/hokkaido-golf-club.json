@@ -7,32 +7,173 @@
   "lat": 42.6358,
   "lon": 141.49963,
   "holeCount": 36,
-  "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 北海道ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    13,
+    7,
+    1,
+    17,
+    5,
+    11,
+    16,
+    4,
+    10,
+    2,
+    8,
+    14,
+    6,
+    18,
+    12,
+    15,
+    9,
+    3,
+    7,
+    1,
+    13,
+    11,
+    17,
+    5,
+    16,
+    4,
+    10,
+    14,
+    8,
+    2,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "eagle-out",
+      "name": "Eagle Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3182
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2979
+        }
+      ]
+    },
+    {
+      "id": "eagle-in",
+      "name": "Eagle In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 2911
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2709
+        }
+      ]
+    },
+    {
+      "id": "lion-out",
+      "name": "Lion Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3054
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2777
+        }
+      ]
+    },
+    {
+      "id": "lion-in",
+      "name": "Lion In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3372
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3084
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 144-67-6811"
+    "phone": "+81 144-67-6811",
+    "web": "http://hgc.classicgolf.jp/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://hgc.classicgolf.jp/contents/course/eagle.html (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 北海道ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

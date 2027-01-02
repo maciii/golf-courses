@@ -4,32 +4,65 @@
   "country": "US",
   "region": "New York",
   "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 3200
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 36,
+      "distance": 3047
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 36,
+      "distance": 2578
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2304
+    }
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    17,
+    9,
+    15,
+    13,
+    1,
+    11,
+    5
+  ],
   "lat": 40.897227,
   "lon": -73.313671,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://northportgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/311794338, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://northportgolfcourse.com/wp-content/uploads/2019/01/scorecard_front.jpg (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://northportgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/311794338, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://northportgolfcourse.com/",
     "phone": "+1 631 261 8000"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

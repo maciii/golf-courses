@@ -27,15 +27,20 @@
   "tees": [
     {
       "id": "black",
-      "name": "Black",
-      "courseRating": 70.3,
-      "slopeRating": 121,
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5777,
+      "distance": 5780,
       "ratings": {
         "men": {
-          "courseRating": 70.3,
-          "slopeRating": 121,
+          "courseRating": 70.7,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -43,29 +48,59 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.8,
-      "slopeRating": 118,
+      "courseRating": 69.2,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5486,
+      "distance": 5483,
       "ratings": {
         "men": {
-          "courseRating": 68.8,
-          "slopeRating": 118,
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 130,
           "par": 72
         }
       }
     },
     {
-      "id": "red",
-      "name": "Red",
-      "courseRating": 68.3,
-      "slopeRating": 112,
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.5,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4545,
+      "distance": 4941,
       "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 115,
+          "par": 72
+        },
         "women": {
-          "courseRating": 68.3,
-          "slopeRating": 112,
+          "courseRating": 71.1,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.6,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4560,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 118,
           "par": 72
         }
       }
@@ -94,8 +129,8 @@
   "lat": 41.826572,
   "lon": -89.629021,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 09ad2f08-6e10-481c-a298-372a3b69cb1f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 09ad2f08-6e10-481c-a298-372a3b69cb1f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.emeraldhillgolf.com/",
     "phone": "+1 815 622 6204"

@@ -19,8 +19,42 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 32.9,
+      "slopeRating": 112,
       "par": 33,
-      "distance": 2481
+      "distance": 2487,
+      "ratings": {
+        "men": {
+          "courseRating": 32.9,
+          "slopeRating": 112,
+          "par": 33
+        },
+        "women": {
+          "courseRating": 35.2,
+          "slopeRating": 115,
+          "par": 33
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 31.9,
+      "slopeRating": 108,
+      "par": 33,
+      "distance": 2390,
+      "ratings": {
+        "men": {
+          "courseRating": 31.9,
+          "slopeRating": 108,
+          "par": 33
+        },
+        "women": {
+          "courseRating": 34.1,
+          "slopeRating": 111,
+          "par": 33
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -37,17 +71,10 @@
   "lat": 41.76983,
   "lon": -87.562979,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0bd89773-9c32-423b-924a-f2f25549f804, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://southshore.cpdgolf.com/wp-content/uploads/sites/9686/2025/08/south-shore-il-9.20.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 0bd89773-9c32-423b-924a-f2f25549f804, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://southshore.cpdgolf.com/",
     "phone": "+1 773 496 5043"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

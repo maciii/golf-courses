@@ -7,28 +7,80 @@
   "lat": -16.51151,
   "lon": 145.46347,
   "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.0,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6261,
+      "ratings": {
+        "men": {
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5822,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.0,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5197,
+      "ratings": {
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
   "contact": {
     "phone": "+61 7 4099 5537"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: přehled hřišť v Australian Golf Digest https://www.australiangolfdigest.com.au/where-we-play-tee-times-in-the-tropics/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: přehled hřišť v Australian Golf Digest https://www.australiangolfdigest.com.au/where-we-play-tee-times-in-the-tropics/; pary, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/3af2597f-2bfb-4048-bbb6-0c5b37a4559f (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

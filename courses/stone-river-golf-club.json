@@ -3,40 +3,79 @@
   "name": "Stone River Golf Club",
   "country": "US",
   "region": "Texas",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.0,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 5370
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.4,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4585,
+      "ratings": {
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    6,
+    14,
+    18,
+    2,
+    16,
+    10,
+    8,
+    12,
+    4,
+    7,
+    17,
+    11,
+    9,
+    3,
+    13,
+    1,
+    15,
+    5
+  ],
   "lat": 32.956903,
   "lon": -96.312085,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.stonerivergc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1097057989, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.stonerivergc.com/golf-course (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.stonerivergc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1097057989, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.stonerivergc.com/",
     "phone": "+1 972 636 2254"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -1,0 +1,63 @@
+{
+  "id": "rosebery-golf-course",
+  "name": "Rosebery Golf Course",
+  "club": "Rosebery Golf Club",
+  "country": "AU",
+  "region": "Tasmania",
+  "lat": -41.78817,
+  "lon": 145.50195,
+  "holeCount": 9,
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    5,
+    3,
+    6,
+    4,
+    7,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 34.5,
+      "slopeRating": 119,
+      "par": 36,
+      "distance": 2825,
+      "ratings": {
+        "men": {
+          "courseRating": 34.5,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 36,
+      "distance": 2410
+    }
+  ],
+  "gaps": {
+    "contact": {
+      "checked": "2027-01-01",
+      "reason": "not-published"
+    }
+  },
+  "source": "manual",
+  "attribution": "hřiště a provoz: adresář obce West Coast https://www.westcoast.tas.gov.au/community/our-community/community-directory/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/0b847133-4d78-42bd-bcbd-b0147f155796 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
+}

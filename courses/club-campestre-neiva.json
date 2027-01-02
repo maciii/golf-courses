@@ -4,36 +4,101 @@
   "club": "Club Campestre de Neiva",
   "country": "CO",
   "region": "Huila",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    1,
+    5,
+    3,
+    15,
+    11,
+    13,
+    7,
+    2,
+    6,
+    16,
+    12,
+    8,
+    14,
+    10,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 72,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 5948,
+      "ratings": {
+        "men": {
+          "courseRating": 72,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 70.5,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5598,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "rojas",
+      "name": "Rojas",
+      "par": 72,
+      "distance": 4976,
+      "ratings": {
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
   "lat": 2.8379,
   "lon": -75.2946,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/cc-neiva/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://clubcampestreneiva.com/",
+    "phone": "+57 608 8736800",
+    "email": "comunicaciones@clubcampestreneiva.com"
   }
 }

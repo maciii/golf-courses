@@ -3,37 +3,88 @@
   "name": "Angels Crossing Golf Course",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6116
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.0,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5047,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 63.4,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4299,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 42.107483,
   "lon": -85.543376,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://golfangelscrossing.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294778884, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfangelscrossing.com/wp-content/uploads/2018/06/Angels-Crossing-Golf-Club-Scorecard-768x566.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golfangelscrossing.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294778884, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://golfangelscrossing.com/",
     "phone": "+1 269 649 2700"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

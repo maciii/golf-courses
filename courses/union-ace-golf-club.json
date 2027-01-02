@@ -6,37 +6,121 @@
   "region": "Saitama",
   "lat": 36.03026,
   "lon": 139.0192,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ユニオンエースゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 494-77-1234"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    9,
+    4,
+    7,
+    1,
+    8,
+    3,
+    6,
+    2,
+    9,
+    1,
+    4,
+    3,
+    8,
+    7,
+    5,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6167,
+      "courseRating": 71.7,
+      "slopeRating": 130
     },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5803,
+      "courseRating": 70.0,
+      "slopeRating": 125
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4394,
+      "courseRating": 68.8,
+      "slopeRating": 117
     }
-  }
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3047
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2874
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2265
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3120
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2929
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2129
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "phone": "+81 494-77-1234",
+    "web": "http://www.union-ace.co.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: http://www.union-ace.co.jp/golf/layout.htm (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: ユニオンエースゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

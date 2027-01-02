@@ -27,55 +27,70 @@
   "tees": [
     {
       "id": "back",
-      "name": "Back",
-      "courseRating": 72.5,
-      "slopeRating": 130,
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 133,
       "par": 72,
       "distance": 5969,
       "ratings": {
         "men": {
-          "courseRating": 72.5,
-          "slopeRating": 130,
+          "courseRating": 72.6,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 141,
           "par": 72
         }
       }
     },
     {
       "id": "middle",
-      "name": "Middle",
-      "courseRating": 70.9,
-      "slopeRating": 128,
+      "name": "White",
+      "courseRating": 71.2,
+      "slopeRating": 129,
       "par": 72,
       "distance": 5679,
       "ratings": {
         "men": {
-          "courseRating": 70.9,
-          "slopeRating": 128,
+          "courseRating": 71.2,
+          "slopeRating": 129,
           "par": 72
         },
         "women": {
-          "courseRating": 77.2,
+          "courseRating": 76.7,
           "slopeRating": 134,
           "par": 72
         }
       }
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "courseRating": 68,
-      "slopeRating": 122,
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.5,
+      "slopeRating": 121,
       "par": 72,
-      "distance": 5107,
+      "distance": 4983,
       "ratings": {
         "men": {
-          "courseRating": 68,
-          "slopeRating": 122,
+          "courseRating": 67.5,
+          "slopeRating": 121,
           "par": 72
-        },
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4983,
+      "ratings": {
         "women": {
-          "courseRating": 73.2,
-          "slopeRating": 126,
+          "courseRating": 72.2,
+          "slopeRating": 125,
           "par": 72
         }
       }
@@ -104,8 +119,8 @@
   "lat": 21.45199,
   "lon": -157.748536,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 22d56b60-24b5-4538-87ab-15c004c3d7c5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 22d56b60-24b5-4538-87ab-15c004c3d7c5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 06-Sep-2020), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://hawaii.usmc-mccs.org/recreation-fitness/recreation/golf-courses",
     "phone": "+1 808 254 2107"

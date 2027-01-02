@@ -19,20 +19,88 @@
     {
       "id": "black",
       "name": "Black",
-      "par": 35,
-      "distance": 2750
+      "courseRating": 69.6,
+      "slopeRating": 124,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5475,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 124,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 133,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2511
+      "courseRating": 67.2,
+      "slopeRating": 118,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4993,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 118,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
-      "par": 35,
-      "distance": 2302
+      "courseRating": 64.8,
+      "slopeRating": 115,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4535,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 115,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 62.6,
+      "slopeRating": 107,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 3455,
+      "ratings": {
+        "women": {
+          "courseRating": 62.6,
+          "slopeRating": 107,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -49,13 +117,6 @@
   "lat": 41.924014,
   "lon": -88.316228,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 66e848aa-f55d-494d-bac1-86d221445019, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  }
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 66e848aa-f55d-494d-bac1-86d221445019, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

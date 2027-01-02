@@ -24,12 +24,61 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.8,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6468
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.0,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4758,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    8,
+    16,
+    10,
+    18,
+    4,
+    6,
+    2,
+    5,
+    11,
+    15,
+    7,
+    1,
+    17,
+    13,
+    3,
+    9
+  ],
   "lat": 39.976283,
   "lon": -86.039872,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13530790, 2027-01-01, klubem neověřeno; web klubu https://www.prairieviewgc.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.prairieviewgc.com/templates/yootheme/cache/de/scorecard-de5bd64f.png (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů, stroke index mužů ověřen okem 2027-01-02); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13530790, 2027-01-01, klubem neověřeno; web klubu https://www.prairieviewgc.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://www.prairieviewgc.com/",
     "phone": "+1 317 816 3100"

@@ -6,34 +6,138 @@
   "region": "Toyama",
   "lat": 36.74486,
   "lon": 136.90218,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    5,
+    8,
+    3,
+    9,
+    1,
+    7,
+    2,
+    4,
+    3,
+    5,
+    7,
+    1,
+    4,
+    9,
+    6,
+    8,
+    2,
+    5,
+    4,
+    9,
+    1,
+    2,
+    7,
+    8,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3061
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2870
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3052
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2911
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3072
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2922
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "http://www.hanao.co.jp/"
+  },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Toyama: https://www.pref.toyama.jp/documents/11828/080401tokutyousya.pdf (overeno 2027-01-01); mistni nazev: 花尾カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.hanao.co.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Toyama: https://www.pref.toyama.jp/documents/11828/080401tokutyousya.pdf (overeno 2027-01-01); mistni nazev: 花尾カントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

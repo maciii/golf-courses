@@ -7,26 +7,103 @@
   "lat": -23.99635,
   "lon": 151.19245,
   "holeCount": 18,
-  "pars": [4, 5, 3, 4, 3, 5, 4, 3, 5, 4, 3, 4, 4, 5, 5, 3, 4, 4],
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    10,
+    6,
+    14,
+    2,
+    3,
+    16,
+    18,
+    11,
+    5,
+    7,
+    4,
+    15,
+    17,
+    13,
+    9,
+    1
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      8,
+      14,
+      9,
+      15,
+      3,
+      12,
+      18,
+      11,
+      4,
+      13,
+      6,
+      2,
+      10,
+      7,
+      17,
+      16,
+      1
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5992,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.0,
+      "slopeRating": 114,
+      "par": 73,
+      "distance": 5247,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://www.calliopegolfclub.com.au/",
     "phone": "+61 7 4975 7454"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "pary web klubu, popis jamek https://www.calliopegolfclub.com.au/course-info/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary web klubu, popis jamek https://www.calliopegolfclub.com.au/course-info/; stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/bb983d92-ff5b-4dd3-b4b7-13f6c0e7c6a1 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

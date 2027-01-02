@@ -4,12 +4,29 @@
   "club": "Thai Country Club",
   "country": "TH",
   "region": "Chachoengsao",
-  "holeCount": 18,
   "lat": 13.58535,
   "lon": 100.91448,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/thai-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1263440289; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
   "contact": {
     "web": "https://www.thaicountryclub.com",
     "phone": "+66 38 562 700",
@@ -20,19 +37,92 @@
     "architect": "Denis Griffiths",
     "source": "https://www.thaicountryclub.com"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6448,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 129
+        }
+      }
     },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5986,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5582,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5229,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4727,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
+  "gaps": {
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
+      "reason": "not-published",
+      "note": "svaz má u části odpališť jen odhad"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/thai-country-club/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1263440289; průvodce LENGOLF https://www.len.golf/golf-courses/bangkok/thai-country-club/; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 15. 11. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

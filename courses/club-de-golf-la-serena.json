@@ -4,7 +4,27 @@
   "club": "Club de Golf La Serena",
   "country": "CL",
   "region": "Coquimbo",
-  "par": 72,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
   "tees": [
     {
       "id": "black",
@@ -13,7 +33,6 @@
       "slopeRating": 127,
       "par": 72,
       "distance": 6564,
-      "holeCount": 18,
       "ratings": {
         "men": {
           "courseRating": 73.3,
@@ -28,7 +47,6 @@
       "slopeRating": 121,
       "par": 72,
       "distance": 5950,
-      "holeCount": 18,
       "ratings": {
         "men": {
           "courseRating": 70.2,
@@ -43,7 +61,6 @@
       "slopeRating": 108,
       "par": 72,
       "distance": 5314,
-      "holeCount": 18,
       "ratings": {
         "men": {
           "courseRating": 67,
@@ -58,7 +75,6 @@
       "slopeRating": 103,
       "par": 72,
       "distance": 4799,
-      "holeCount": 18,
       "ratings": {
         "men": {
           "courseRating": 64.4,
@@ -73,7 +89,6 @@
       "slopeRating": 115,
       "par": 72,
       "distance": 4692,
-      "holeCount": 18,
       "ratings": {
         "women": {
           "courseRating": 68.9,
@@ -85,21 +100,13 @@
   "lat": -29.8321451,
   "lon": -71.2798898,
   "source": "manual",
-  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-La-Serena/id:54579b08-ccac-4df1-b152-35000a6407ac; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-La-Serena/id:54579b08-ccac-4df1-b152-35000a6407ac; délky převedeny z yardů; počet jamek: https://golferos.com/clubes/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 13. 2. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.laserenagolf.cl/",
     "phone": "+56 51 227 6036"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

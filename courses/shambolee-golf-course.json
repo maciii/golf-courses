@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.1,
-      "slopeRating": 119,
+      "courseRating": 71.7,
+      "slopeRating": 124,
       "par": 72,
       "distance": 6170,
       "ratings": {
         "men": {
-          "courseRating": 72.1,
-          "slopeRating": 119,
+          "courseRating": 71.7,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -43,30 +48,60 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.1,
-      "slopeRating": 116,
+      "courseRating": 69.8,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 5823,
+      "distance": 5838,
       "ratings": {
         "men": {
-          "courseRating": 70.1,
-          "slopeRating": 116,
+          "courseRating": 69.8,
+          "slopeRating": 120,
           "par": 72
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.7,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4793,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 116,
+          "par": 71
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 69.1,
-      "slopeRating": 114,
+      "courseRating": 63.7,
+      "slopeRating": 106,
       "par": 72,
-      "distance": 4714,
+      "distance": 4609,
       "ratings": {
-        "women": {
-          "courseRating": 69.1,
-          "slopeRating": 114,
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 106,
           "par": 72
+        },
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 114,
+          "par": 71
         }
       }
     }
@@ -94,8 +129,8 @@
   "lat": 39.982022,
   "lon": -89.870824,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 022d99cb-eca2-4bef-bb97-6836fb917210, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 022d99cb-eca2-4bef-bb97-6836fb917210, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.golfshambolee.com/",
     "phone": "+1 217 632 2140"

@@ -5,7 +5,26 @@
   "country": "BR",
   "region": "Bahia",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
   "tees": [
     {
       "id": "dourado",
@@ -85,19 +104,14 @@
   "lat": -16.5459,
   "lon": -39.0956,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://terravistagolf.com.br/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://terravistagolf.com.br/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 21. 6. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://terravistagolf.com.br/",
     "phone": "+55 73 3018 4072",
     "email": "contato@terravistagolf.com.br"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

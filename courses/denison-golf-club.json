@@ -24,10 +24,85 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.2,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5998
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5678
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.7,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5057,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.8,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4878,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.6,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 4716,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 40.072907,
   "lon": -82.505921,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20395689, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://www.denisongolfclub.com/wp-content/uploads/2019/01/scorecard-1.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20395689, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.denisongolfclub.com/"
+  }
 }

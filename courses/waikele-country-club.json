@@ -27,43 +27,75 @@
   "tees": [
     {
       "id": "championship",
-      "name": "Championship",
-      "courseRating": 71.7,
-      "slopeRating": 126,
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 129,
       "par": 72,
       "distance": 6093,
       "ratings": {
         "men": {
-          "courseRating": 71.7,
-          "slopeRating": 126,
+          "courseRating": 72.6,
+          "slopeRating": 129,
           "par": 72
         }
       }
     },
     {
       "id": "regular",
-      "name": "Regular",
-      "courseRating": 69.9,
-      "slopeRating": 122,
+      "name": "White",
+      "courseRating": 70.4,
+      "slopeRating": 127,
       "par": 72,
       "distance": 5725,
       "ratings": {
         "men": {
-          "courseRating": 69.9,
+          "courseRating": 70.4,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.6,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5321,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
           "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 126,
           "par": 72
         }
       }
     },
     {
       "id": "ladies",
-      "name": "Ladies",
+      "name": "Red",
+      "courseRating": 66.0,
+      "slopeRating": 114,
       "par": 72,
       "distance": 4779,
       "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 114,
+          "par": 72
+        },
         "women": {
-          "courseRating": 70.1,
-          "slopeRating": 119,
+          "courseRating": 70.4,
+          "slopeRating": 120,
           "par": 72
         }
       }
@@ -92,8 +124,8 @@
   "lat": 21.403059,
   "lon": -158.003639,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dddfa8c1-2f65-4ca7-8300-8e118c3ced88, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dddfa8c1-2f65-4ca7-8300-8e118c3ced88, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 27-Nov-2018), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://golfwaikele.com/"
   }

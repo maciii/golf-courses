@@ -4,31 +4,92 @@
   "country": "US",
   "region": "Illinois",
   "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.4,
+      "slopeRating": 128,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5768,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 128,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 133,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 68.5,
+      "slopeRating": 124,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5656,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 124,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 129,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 62.6,
+      "slopeRating": 110,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4250,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 110,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 112,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 41.648788,
   "lon": -87.847398,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.paloscountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/233814620, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.paloscountryclub.com/wp-content/uploads/sites/9517/2024/12/palos-country-club__scorecard.webp (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.paloscountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/233814620, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.paloscountryclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

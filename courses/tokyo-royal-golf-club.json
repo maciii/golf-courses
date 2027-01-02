@@ -6,34 +6,176 @@
   "region": "Kanagawa",
   "lat": 35.54463,
   "lon": 139.30562,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    2,
+    4,
+    1,
+    7,
+    3,
+    9,
+    6,
+    5,
+    8,
+    2,
+    7,
+    4,
+    1,
+    3,
+    9,
+    6,
+    5,
+    8,
+    2,
+    4,
+    1,
+    7,
+    3,
+    6,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3089
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2920
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2720
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2078
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2888
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2725
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2560
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2379
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2846
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2709
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2618
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2284
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.tokyo-royal.jp/"
+  },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Kanagawa: https://www.pref.kanagawa.jp/docs/tz5/golf.html (overeno 2027-01-01); mistni nazev: 東京ロイヤルゴルフ俱楽部; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://tokyo-royal.jp/course-guide (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Kanagawa: https://www.pref.kanagawa.jp/docs/tz5/golf.html (overeno 2027-01-01); mistni nazev: 東京ロイヤルゴルフ俱楽部; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

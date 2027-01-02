@@ -7,33 +7,157 @@
   "lat": 35.22643,
   "lon": 140.29576,
   "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    8,
+    7,
+    1,
+    4,
+    6,
+    9,
+    3,
+    5,
+    8,
+    2,
+    4,
+    1,
+    7,
+    3,
+    9,
+    6,
+    5,
+    8,
+    2,
+    4,
+    1,
+    7,
+    9,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    }
+  ],
+  "loops": [
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3000
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2830
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2331
+        }
+      ]
+    },
+    {
+      "id": "tsutsuji",
+      "name": "Tsutsuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2930
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2758
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2177
+        }
+      ]
+    },
+    {
+      "id": "satsuki",
+      "name": "Satsuki",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2772
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2598
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2151
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 470-77-0121",
     "web": "http://www.katsuuragolf.com/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 勝浦ゴルフ倶楽部; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.katsuuragolf.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 勝浦ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

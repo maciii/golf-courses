@@ -3,22 +3,28 @@
   "name": "Valley Golf Course",
   "country": "US",
   "region": "Minnesota",
-  "holeCount": 9,
   "lat": 45.118458,
   "lon": -95.015437,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://valleygolfwillmar.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/331313065, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://valleygolfwillmar.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/331313065, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 27. 1. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://valleygolfwillmar.com/",
     "phone": "+1 320 235 6790"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

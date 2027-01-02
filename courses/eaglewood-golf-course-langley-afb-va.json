@@ -7,8 +7,8 @@
   "lat": 37.091192,
   "lon": -76.369607,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://jbleforcesupport.com/venue/eaglewood-golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/227990119, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://jbleforcesupport.com/venue/eaglewood-golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/227990119, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11796 (norma platná od January 1, 2019), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://jbleforcesupport.com/venue/eaglewood-golf-course/"
   },
@@ -22,16 +22,89 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "par": 36,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.7,
+      "slopeRating": 133,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 6083,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 133,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.5,
+      "slopeRating": 130,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5817,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 130,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.8,
+      "slopeRating": 124,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5297,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 124,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 133,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.7,
+      "slopeRating": 116,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 4703,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 116,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
 }

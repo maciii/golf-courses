@@ -6,33 +6,98 @@
   "region": "Queensland",
   "lat": -28.02783,
   "lon": 148.58414,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    17,
+    7,
+    9,
+    1,
+    13,
+    12,
+    2,
+    5,
+    16,
+    4,
+    14,
+    8,
+    11,
+    15,
+    3,
+    18,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      2,
+      16,
+      8,
+      6,
+      17,
+      12,
+      10,
+      14,
+      4,
+      13,
+      5,
+      11,
+      1,
+      9,
+      15,
+      7,
+      18,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.0,
+      "slopeRating": 99,
+      "par": 70,
+      "distance": 5852,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 99
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 5246
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: přehled golfových klubů na Wikipedii https://en.wikipedia.org/wiki/Category:Golf_clubs_and_courses_in_Queensland; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: přehled golfových klubů na Wikipedii https://en.wikipedia.org/wiki/Category:Golf_clubs_and_courses_in_Queensland; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/83850dc6-c238-46fa-a992-a96f167faec8 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

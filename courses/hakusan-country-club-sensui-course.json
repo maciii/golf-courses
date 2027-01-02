@@ -7,29 +7,62 @@
   "lat": 36.44248,
   "lon": 136.56164,
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6420
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5928
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5562
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5057
+    }
+  ],
+  "contact": {
+    "web": "https://www.hakusancc.jp/course/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 白山カントリー倶楽部 泉水コース; pocet jamek a poloha https://www.openstreetmap.org/way/479748868 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hakusancc.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 白山カントリー倶楽部 泉水コース; pocet jamek a poloha https://www.openstreetmap.org/way/479748868 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

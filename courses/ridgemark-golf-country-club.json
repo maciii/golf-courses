@@ -28,26 +28,41 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 128,
       "par": 72,
       "distance": 6201
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5783
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 68.7,
+      "slopeRating": 117,
       "par": 72,
       "distance": 5443
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.9,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5163
+      "distance": 5163,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,17 +88,10 @@
   "lat": 36.809429,
   "lon": -121.360746,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7fc60703-1e69-473c-a668-1ddb4843f516, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://ridgemarkgolfclub.com/wp-content/uploads/scorecard2021.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7fc60703-1e69-473c-a668-1ddb4843f516, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://ridgemarkgolfclub.com/",
     "phone": "+1 831 637 8151"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

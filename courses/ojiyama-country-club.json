@@ -6,37 +6,70 @@
   "region": "Shiga",
   "lat": 35.01979,
   "lon": 135.83864,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    7,
+    13,
+    15,
+    5,
+    11,
+    3,
+    1,
+    18,
+    12,
+    10,
+    6,
+    16,
+    2,
+    8,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 4770
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 4453
+    }
+  ],
   "contact": {
-    "phone": "+81 77-522-1629"
+    "phone": "+81 77-522-1629",
+    "web": "https://rfgr.jp/ojiyama/"
   },
   "source": "manual",
-  "attribution": "mistni nazev: 皇子山カントリークラブ; poloha https://www.openstreetmap.org/way/726014515 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rfgr.jp/ojiyama/course/ (overeno 2027-01-01); delky prepocteny z yardu; ostatni odpaliste jsou na webu klubu shodna s klubem Senbadaira, proto chybi; mistni nazev: 皇子山カントリークラブ; poloha https://www.openstreetmap.org/way/726014515 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

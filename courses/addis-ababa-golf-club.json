@@ -7,7 +7,26 @@
   "lat": 9.0015,
   "lon": 38.7259,
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
   "tees": [
     {
       "id": "course",
@@ -17,7 +36,7 @@
     }
   ],
   "source": "manual",
-  "attribution": "Popis klubu, 18 jamek, par 71, 5529 m: https://golfclubaddis.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Popis klubu, 18 jamek, par 71, 5529 m: https://golfclubaddis.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 28. 5. 2025, přečteno 2. 1. 2027)",
   "contact": {
     "web": "https://golfclubaddis.com/"
   },
@@ -26,10 +45,6 @@
     "source": "https://golfclubaddis.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -39,5 +54,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

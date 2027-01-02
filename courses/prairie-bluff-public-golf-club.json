@@ -26,16 +26,41 @@
   ],
   "tees": [
     {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.7,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6407,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71,
-      "slopeRating": 123,
+      "courseRating": 71.2,
+      "slopeRating": 127,
       "par": 72,
       "distance": 5913,
       "ratings": {
         "men": {
-          "courseRating": 71,
-          "slopeRating": 123,
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 133,
           "par": 72
         }
       }
@@ -43,19 +68,34 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.1,
-      "slopeRating": 119,
+      "courseRating": 69.2,
+      "slopeRating": 123,
       "par": 72,
       "distance": 5536,
       "ratings": {
         "men": {
-          "courseRating": 69.1,
-          "slopeRating": 119,
+          "courseRating": 69.2,
+          "slopeRating": 123,
           "par": 72
         },
         "women": {
-          "courseRating": 74.8,
-          "slopeRating": 126,
+          "courseRating": 74.9,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 66.2,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4979,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 116,
           "par": 72
         }
       }
@@ -63,28 +103,14 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.8,
-      "slopeRating": 118,
+      "courseRating": 70.9,
+      "slopeRating": 120,
       "par": 72,
       "distance": 4870,
       "ratings": {
         "women": {
-          "courseRating": 70.8,
-          "slopeRating": 118,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 73.5,
-      "slopeRating": 129,
-      "par": 72,
-      "ratings": {
-        "men": {
-          "courseRating": 73.5,
-          "slopeRating": 129,
+          "courseRating": 70.9,
+          "slopeRating": 120,
           "par": 72
         }
       }
@@ -113,6 +139,6 @@
   "lat": 41.591773,
   "lon": -88.085808,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste edeeba60-2780-467c-89da-e8ebe93a9112, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste edeeba60-2780-467c-89da-e8ebe93a9112, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

@@ -60,7 +60,12 @@ jmenuje jinak a jiné jméno neznamená nové hřiště.
 
 ### 2. Najdi zdroj na webu klubu
 
-- Ověř, že jde o současný web klubu. Staré domény mívají nového majitele.
+- Začni u národního svazu, pokud karty a normy zveřejňuje. Pokryje celou zemi jednou
+  cestou, weby klubů pak slouží k ověření a mají při rozporu přednost.
+- Každou adresu před zápisem otevři a ověř, že stránka mluví o tom klubu. Staré domény
+  mívají nového majitele, často hazard, a uhodnutá adresa může patřit jmenovci v jiné zemi.
+- Ověř, že hřiště hraje. Web zavřeného klubu běží i roky. Nejrychleji to rozhodne hledání
+  „<klub> closed“ v místním jazyce, místní noviny a výsledky turnajů s datem.
 - Hledej scorekartu, birdiebook a zvlášť tabulku norem. Normy bývají na jiné
   stránce než délky: „course rating“, „slope“, „Vorgabentabelle“, „tabela de
   handicaps“, „tabla de slope“, „étalonnage“, „slopetabell“.
@@ -76,7 +81,8 @@ jmenuje jinak a jiné jméno neznamená nové hřiště.
   procházení. Ověření, že nejsi robot, nech na správci. Do `attribution` přidej
   `overeno v prohlizeci`. Bez přístupu k Chromu hřiště přeskoč a uveď ho v pull
   requestu jako „ověřit v Chromu“ s adresou stránky.
-- Když si dva zdroje klubu odporují, platí ten s doloženým novějším datem.
+- Přednost mají stránky klubu. Mezi ostatními zdroji rozhoduje novější karta nebo norma,
+  ne den, kdy jsi ji stáhl. Odporují-li si dva zdroje klubu, platí ten s doloženým novějším datem.
   Bez data hodnotu vynech a rozpor popiš správci.
 - Originál scorekarty ulož mimo repozitář a předej ho správci s cestou
   `<ZEMĚ>/<id>/`. Když soubory předat neumíš, uveď přímé odkazy.
@@ -105,7 +111,9 @@ Nejrychlejší je vyjít z hotového záznamu:
 - **`pars`, `strokeIndex`**: v pořadí jamek 1 až n. Stroke index devítky 1, 3, 5 … 17
   nepřepočítávej. Pary z OpenStreetMap porovnej součtem s klubem nebo svazem. Když součet
   nesedí, pary nezapisuj. Není-li s čím porovnat, připiš do `attribution` „pary neověřené“.
-  Shodný součet nepotvrzuje pořadí jamek, plán klubu má vždy přednost. Zdroj uveď jako
+  Shodný součet nepotvrzuje pořadí jamek: porovnej pary s délkami. Plán klubu má vždy
+  přednost. Neznáš-li pary vůbec, postupuj podle README, oddíl
+  „Hřiště bez parů jamek“. Zdroj uveď jako
   `pary OpenStreetMap contributors (ODbL)`.
 - **Odpaliště**: `id` je anglický název barvy (`white`, `yellow`, `blue`, `red`,
   `black`, `orange`), `name` totéž s velkým písmenem. Odpaliště bez barvy podle
@@ -141,6 +149,12 @@ Tohle `npm run validate` nepozná, udělej to sám u každého hřiště:
   Když ne, přečti kartu znovu. Je-li chyba na kartě, napiš ji do `attribution`.
 - Norma není jen výplň: 54/113, 54/100, 100/100, 1/1 nebo stejné hodnoty
   zkopírované z jiného odpaliště či hřiště do záznamu nepatří.
+- Pary odpovídají délkám. Par 3 nad 260 m nebo par 5 pod 370 m u několika jamek znamená
+  cizí kartu nebo posunuté pořadí.
+- Svaz vede pod jednou tratí i jiné trasy (zimní, dočasné, opačné pořadí devítek, „x 2“).
+  Ber jen řádky, kterým po jamkách sedí délky klubu.
+- Čteš-li karty strojově (OCR), prohlédni vzorek očima. Záměnu 11 za 1 ve stroke indexu
+  ani dámský řádek parů místo mužského součty nezachytí.
 - Stroke index obsahuje přesně čísla 1 až 18 (u devítky 1 až 9, nebo devět různých
   čísel z mateřské osmnáctky).
 - Kratší odpaliště nemá delší jamku ani vyšší CR téhož pohlaví. Dámské CR ze
@@ -259,4 +273,5 @@ určil správce. Odtud se obecné a zemské poznatky přebírají sem.
 
 Dej ji do samostatného pull requestu, ne mezi nová hřiště. Oprav jen to, co doložíš
 kartou klubu, uveď starou a novou hodnotu, přepiš `attribution` a zvyš `updatedAt`.
+U vydaného `id` neměň počet jamek; když klub hřiště přestavěl, navrhni řešení správci.
 Nemaž odpaliště ani údaj jen proto, že na nové kartě chybí; navrhni to správci.

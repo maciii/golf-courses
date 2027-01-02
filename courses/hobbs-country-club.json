@@ -3,37 +3,71 @@
   "name": "Hobbs Country Club",
   "country": "US",
   "region": "New Mexico",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 69.3,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 6087
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 68.4,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5817
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 69.6,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4939,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 32.692751,
   "lon": -103.201526,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.hobbsgolfcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/194729760, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hobbsgolfcc.com/wp-content/uploads/sites/8188/2021/06/score.jpg?w=525 (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.hobbsgolfcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/194729760, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.hobbsgolfcc.com/",
     "phone": "+1 575 393 5212"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

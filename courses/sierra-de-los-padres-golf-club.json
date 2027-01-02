@@ -5,7 +5,46 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    9,
+    13,
+    7,
+    3,
+    15,
+    11,
+    5,
+    18,
+    4,
+    10,
+    14,
+    8,
+    16,
+    6,
+    12,
+    2
+  ],
   "tees": [
     {
       "id": "blue",
@@ -26,6 +65,7 @@
       "courseRating": 69.1,
       "slopeRating": 113,
       "par": 71,
+      "distance": 5678,
       "ratings": {
         "men": {
           "courseRating": 69.1,
@@ -39,6 +79,7 @@
       "courseRating": 72.7,
       "slopeRating": 123,
       "par": 71,
+      "distance": 5247,
       "ratings": {
         "men": {
           "courseRating": 66.5,
@@ -55,21 +96,18 @@
   "lat": -37.9497463,
   "lon": -57.7872013,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; telefon adresář AAG; pary, stroke index a délky průvodce jamkami na webu klubu: https://www.spgc.com.ar/; jamka 17 (483 yardů) je tam par 4, celkový par 71 vychází jen s parem 5; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 223 463 0062",
+    "web": "https://www.spgc.com.ar/"
+  },
   "history": {
     "founded": 1959,
-    "source": "https://www.golfmarysierras.com/clubes"
+    "source": "https://www.golfmarysierras.com/clubes; https://teedel1.com/canchas/sierra-de-los-padres-golf-club",
+    "architect": "Luther Koontz"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"

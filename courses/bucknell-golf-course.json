@@ -3,36 +3,79 @@
   "name": "Bucknell Golf Course",
   "country": "US",
   "region": "Pennsylvania",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5691,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 131,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 138,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "courseRating": 64.1,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4323,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 114,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 118,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 40.947868,
   "lon": -76.894824,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.bucknellgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7213703, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bucknellgolfclub.com/wp-content/uploads/sites/9672/2025/08/scorecard-2023-bucknell.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.bucknellgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7213703, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.bucknellgolfclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

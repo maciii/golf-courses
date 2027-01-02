@@ -7,33 +7,197 @@
   "lat": 34.72879,
   "lon": 135.84872,
   "holeCount": 36,
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    15,
+    3,
+    13,
+    11,
+    7,
+    1,
+    9,
+    4,
+    16,
+    6,
+    12,
+    8,
+    2,
+    18,
+    14,
+    10,
+    9,
+    17,
+    15,
+    1,
+    11,
+    3,
+    7,
+    5,
+    13,
+    8,
+    4,
+    18,
+    16,
+    2,
+    10,
+    6,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "kamo-out",
+      "name": "Kamo Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2910
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2798
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2496
+        }
+      ]
+    },
+    {
+      "id": "kamo-in",
+      "name": "Kamo In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3025
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2934
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2571
+        }
+      ]
+    },
+    {
+      "id": "mikasa-out",
+      "name": "Mikasa Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3316
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3157
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2687
+        }
+      ]
+    },
+    {
+      "id": "mikasa-in",
+      "name": "Mikasa In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2974
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2821
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2561
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 774-72-1221",
     "web": "https://www.mikanohara.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 美加ノ原カンツリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://mikanohara.co.jp/course/kamo_out/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kansai Golf Union: https://www.kgu.gr.jp/accession/ (overeno 2027-01-01); mistni nazev: 美加ノ原カンツリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

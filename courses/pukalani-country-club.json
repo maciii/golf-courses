@@ -27,27 +27,67 @@
   "tees": [
     {
       "id": "blue",
-      "name": "Blue",
-      "courseRating": 73,
+      "name": "Blue 3 High",
+      "courseRating": 73.0,
       "slopeRating": 128,
       "par": 72,
       "distance": 6169,
       "ratings": {
         "men": {
-          "courseRating": 73,
+          "courseRating": 73.0,
           "slopeRating": 128,
           "par": 72
-        },
+        }
+      }
+    },
+    {
+      "id": "blue-high",
+      "name": "Blue High",
+      "courseRating": 79.6,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6169,
+      "ratings": {
         "women": {
           "courseRating": 79.6,
           "slopeRating": 141,
-          "par": 74
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-3-low",
+      "name": "Blue 3 Low",
+      "courseRating": 72.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6146,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-low",
+      "name": "Blue Low",
+      "courseRating": 79.5,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6146,
+      "ratings": {
+        "women": {
+          "courseRating": 79.5,
+          "slopeRating": 139,
+          "par": 72
         }
       }
     },
     {
       "id": "white",
-      "name": "White",
+      "name": "White 3 High",
       "courseRating": 70.3,
       "slopeRating": 118,
       "par": 72,
@@ -61,13 +101,33 @@
         "women": {
           "courseRating": 76.8,
           "slopeRating": 137,
-          "par": 74
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-3-low",
+      "name": "White 3 Low",
+      "courseRating": 70.5,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5738,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 136,
+          "par": 72
         }
       }
     },
     {
       "id": "gold",
-      "name": "Gold",
+      "name": "Gold 3 High",
       "courseRating": 67.5,
       "slopeRating": 110,
       "par": 72,
@@ -77,20 +137,60 @@
           "courseRating": 67.5,
           "slopeRating": 110,
           "par": 72
-        },
+        }
+      }
+    },
+    {
+      "id": "gold-high",
+      "name": "Gold High",
+      "courseRating": 73.5,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5174,
+      "ratings": {
         "women": {
           "courseRating": 73.5,
           "slopeRating": 126,
-          "par": 74
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-3-low",
+      "name": "Gold 3 Low",
+      "courseRating": 67.1,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 5139,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-low",
+      "name": "Gold Low",
+      "courseRating": 73.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5139,
+      "ratings": {
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 125,
+          "par": 72
         }
       }
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 72.4,
-      "slopeRating": 125,
-      "par": 74,
+      "name": "Red 3 High",
+      "courseRating": 66.6,
+      "slopeRating": 108,
+      "par": 72,
       "distance": 4994,
       "ratings": {
         "men": {
@@ -101,7 +201,27 @@
         "women": {
           "courseRating": 72.4,
           "slopeRating": 125,
-          "par": 74
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red-3-low",
+      "name": "Red 3 Low",
+      "courseRating": 66.3,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4953,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 123,
+          "par": 72
         }
       }
     }
@@ -129,8 +249,8 @@
   "lat": 20.831265,
   "lon": -156.346742,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste bb8d2ae8-4bfa-40b8-b67c-96e959254660, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste bb8d2ae8-4bfa-40b8-b67c-96e959254660, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 21-Nov-2023), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.pukalanigolf.com/",
     "phone": "+1 808 572 1314"

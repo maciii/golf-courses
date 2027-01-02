@@ -6,33 +6,66 @@
   "region": "Tasmania",
   "lat": -41.45329,
   "lon": 148.2559,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    4,
+    9,
+    1,
+    3,
+    7,
+    6,
+    5,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 35.0,
+      "slopeRating": 110,
+      "par": 36,
+      "distance": 2821,
+      "ratings": {
+        "men": {
+          "courseRating": 35.0,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 36.5,
+      "slopeRating": 110,
+      "par": 36,
+      "distance": 2662,
+      "ratings": {
+        "women": {
+          "courseRating": 36.5,
+          "slopeRating": 110
+        }
+      }
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: přehled hřišť turistického webu East Coast Tasmania https://eastcoasttasmania.com/2021/03/tee-off-around-east-coast-tassie; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: přehled hřišť turistického webu East Coast Tasmania https://eastcoasttasmania.com/2021/03/tee-off-around-east-coast-tassie; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/0511f761-5621-44a8-90ac-1df326feb6cd (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71,
+      "courseRating": 71.0,
       "slopeRating": 130,
       "par": 72,
       "distance": 5878,
       "ratings": {
         "men": {
-          "courseRating": 71,
+          "courseRating": 71.0,
           "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 138,
           "par": 72
         }
       }
@@ -63,28 +68,28 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 66,
+      "courseRating": 66.0,
       "slopeRating": 119,
       "par": 72,
-      "distance": 4987,
+      "distance": 4864,
       "ratings": {
         "men": {
-          "courseRating": 66,
+          "courseRating": 66.0,
           "slopeRating": 119,
           "par": 72
         },
         "women": {
           "courseRating": 70.4,
           "slopeRating": 125,
-          "par": 72
+          "par": 71
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.8,
-      "slopeRating": 122,
+      "courseRating": 64.7,
+      "slopeRating": 116,
       "par": 71,
       "distance": 4609,
       "ratings": {
@@ -124,8 +129,8 @@
   "lat": 41.913789,
   "lon": -88.769143,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 380bd339-cb18-4268-8407-f169eec51918, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 380bd339-cb18-4268-8407-f169eec51918, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.golfdekalb.com/riverheights/",
     "phone": "+1 815 758 1550"

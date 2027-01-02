@@ -3,39 +3,109 @@
   "name": "Willow Creek Golf Club",
   "country": "US",
   "region": "South Carolina",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.8,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6300
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5760
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.6,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5406,
+      "ratings": {
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 66.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4930
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.5,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4464,
+      "ratings": {
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    18,
+    14,
+    4,
+    10,
+    16,
+    8,
+    2,
+    15,
+    17,
+    13,
+    3,
+    11,
+    5,
+    9,
+    1,
+    7
+  ],
   "lat": 34.81151,
   "lon": -82.145081,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.willow-creekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7207945, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.willow-creekgolf.com/course-info/ (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.willow-creekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7207945, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.willow-creekgolf.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

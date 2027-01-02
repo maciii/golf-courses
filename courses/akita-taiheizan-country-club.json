@@ -7,33 +7,107 @@
   "lat": 39.71761,
   "lon": 140.24309,
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6080,
+      "courseRating": 72.1,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5748,
+      "courseRating": 70.5,
+      "slopeRating": 120,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5500,
+      "courseRating": 69.2,
+      "slopeRating": 118,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4816,
+      "courseRating": 65.9,
+      "slopeRating": 110,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
   "contact": {
     "phone": "+81 18-838-3333",
     "web": "http://www.taiheizan.net"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 秋田太平山カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.taiheizan.net/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Tohoku Golf Association: https://www.tga.gr.jp/reports_membership.php (overeno 2027-01-01); mistni nazev: 秋田太平山カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

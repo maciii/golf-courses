@@ -19,15 +19,47 @@
     4,
     4,
     3,
-    3,
+    4,
     4,
     3,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 6011
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5530
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.8,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5029
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4202
+    }
+  ],
   "lat": 35.687142,
   "lon": -97.434033,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/23183061, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://www.golfedmond.com/wp-content/uploads/2016/06/Scorecard-1-1030x524.png (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); předchozí údaje: Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/23183061, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.golfedmond.com/"
+  }
 }

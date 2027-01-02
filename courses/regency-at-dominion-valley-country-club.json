@@ -28,14 +28,39 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 61,
-      "slopeRating": 109,
+      "courseRating": 60.4,
+      "slopeRating": 110,
       "par": 62,
-      "distance": 3756,
+      "distance": 3705,
       "ratings": {
         "men": {
-          "courseRating": 61,
-          "slopeRating": 109,
+          "courseRating": 60.4,
+          "slopeRating": 110,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 63.3,
+          "slopeRating": 110,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold/Blue",
+      "courseRating": 59.7,
+      "slopeRating": 107,
+      "par": 62,
+      "distance": 3472,
+      "ratings": {
+        "men": {
+          "courseRating": 59.7,
+          "slopeRating": 107,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 62.0,
+          "slopeRating": 106,
           "par": 62
         }
       }
@@ -43,19 +68,39 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 59.3,
+      "courseRating": 59.1,
       "slopeRating": 106,
       "par": 62,
-      "distance": 3293,
+      "distance": 3265,
       "ratings": {
         "men": {
-          "courseRating": 59.3,
+          "courseRating": 59.1,
           "slopeRating": 106,
           "par": 62
         },
         "women": {
-          "courseRating": 60.1,
-          "slopeRating": 115,
+          "courseRating": 60.7,
+          "slopeRating": 104,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 57.9,
+      "slopeRating": 103,
+      "par": 62,
+      "distance": 2959,
+      "ratings": {
+        "men": {
+          "courseRating": 57.9,
+          "slopeRating": 103,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 59.5,
+          "slopeRating": 101,
           "par": 62
         }
       }
@@ -63,14 +108,34 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 58.5,
-      "slopeRating": 97,
+      "courseRating": 57.4,
+      "slopeRating": 102,
       "par": 62,
-      "distance": 2890,
+      "distance": 2811,
       "ratings": {
         "men": {
-          "courseRating": 58.5,
-          "slopeRating": 97,
+          "courseRating": 57.4,
+          "slopeRating": 102,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 58.8,
+          "slopeRating": 100,
+          "par": 62
+        }
+      }
+    },
+    {
+      "id": "ladies-combo",
+      "name": "Ladies Combo",
+      "courseRating": 58.7,
+      "slopeRating": 100,
+      "par": 62,
+      "distance": 2782,
+      "ratings": {
+        "women": {
+          "courseRating": 58.7,
+          "slopeRating": 100,
           "par": 62
         }
       }
@@ -78,14 +143,14 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 56.8,
-      "slopeRating": 99,
+      "courseRating": 58.6,
+      "slopeRating": 100,
       "par": 62,
-      "distance": 2397,
+      "distance": 2773,
       "ratings": {
         "women": {
-          "courseRating": 56.8,
-          "slopeRating": 99,
+          "courseRating": 58.6,
+          "slopeRating": 100,
           "par": 62
         }
       }
@@ -114,8 +179,8 @@
   "lat": 38.846695,
   "lon": -77.645888,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2cb68c74-3a39-4c02-93a8-d38d15664069, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 2cb68c74-3a39-4c02-93a8-d38d15664069, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11793 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://dominionvalleycountryclub.com/golf/regency"
   }

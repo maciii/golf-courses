@@ -7,7 +7,61 @@
   "lat": -41.3581,
   "lon": 146.35013,
   "holeCount": 9,
-  "pars": [4, 3, 4, 3, 4, 3, 4, 4, 5],
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 33.0,
+      "slopeRating": 101,
+      "par": 34,
+      "distance": 2586,
+      "ratings": {
+        "men": {
+          "courseRating": 33.0,
+          "slopeRating": 101
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 33.5,
+      "slopeRating": 117,
+      "par": 34,
+      "distance": 2517,
+      "ratings": {
+        "men": {
+          "courseRating": 33.5,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 35.0,
+      "slopeRating": 110,
+      "par": 34,
+      "distance": 2205,
+      "ratings": {
+        "women": {
+          "courseRating": 35.0,
+          "slopeRating": 110
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://sheffieldgolfclub.net.au",
     "email": "contact@sheffieldgolfclub.net.au"
@@ -16,17 +70,9 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: web klubu https://sheffieldgolfclub.net.au; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: web klubu https://sheffieldgolfclub.net.au; délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/0c06dc23-fd25-4837-a535-a48779c784b1 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

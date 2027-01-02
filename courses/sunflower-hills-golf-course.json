@@ -24,12 +24,109 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6430
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6089
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.8,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5338,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.4,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4821,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 61.9,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4033,
+      "ratings": {
+        "men": {
+          "courseRating": 61.9,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.2,
+          "slopeRating": 105,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    7,
+    17,
+    11,
+    1,
+    5,
+    9,
+    15,
+    18,
+    12,
+    8,
+    14,
+    10,
+    2,
+    4,
+    6,
+    16
+  ],
   "lat": 39.103793,
   "lon": -94.867665,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316101759, 2027-01-01, klubem neověřeno; web klubu http://www.sunflowerhillsgolfcourse.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.sunflowerhillsgolfcourse.com/images/Scorecard-2b.png (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316101759, 2027-01-01, klubem neověřeno; web klubu http://www.sunflowerhillsgolfcourse.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.sunflowerhillsgolfcourse.com/",
     "phone": "+1 913 573 8570"

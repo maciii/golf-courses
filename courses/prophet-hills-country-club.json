@@ -1,0 +1,93 @@
+{
+  "id": "prophet-hills-country-club",
+  "name": "Prophet Hills Country Club",
+  "country": "US",
+  "region": "Illinois",
+  "lat": 41.640176,
+  "lon": -89.940023,
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "source": "manual",
+  "attribution": "Hřiště podle webu klubu https://prophethills.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 11. 1. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "contact": {
+    "web": "https://prophethills.com/",
+    "phone": "+1 815 537 5226"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    }
+  },
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 68.8,
+      "slopeRating": 116,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 5353,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 116,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 123,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.4,
+      "slopeRating": 102,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4336,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 102,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.4,
+      "slopeRating": 110,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4336,
+      "ratings": {
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 110,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
+    }
+  ]
+}

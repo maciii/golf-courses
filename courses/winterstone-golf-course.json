@@ -24,12 +24,64 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.6,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6174
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.7,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5700
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4550,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    5,
+    1,
+    7,
+    15,
+    13,
+    11,
+    3,
+    10,
+    2,
+    18,
+    12,
+    16,
+    8,
+    4,
+    14,
+    6
+  ],
   "lat": 39.125082,
   "lon": -94.378723,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316101761, 2027-01-01, klubem neověřeno; web klubu https://www.winterstonegolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.winterstonegolf.com/docs/scorecard.pdf (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/316101761, 2027-01-01, klubem neověřeno; web klubu https://www.winterstonegolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.winterstonegolf.com/",
     "phone": "+1 816 257 5755"

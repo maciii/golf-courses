@@ -17,10 +17,26 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 36.9,
+      "slopeRating": 135,
+      "par": 36,
+      "distance": 3107
+    },
+    {
       "id": "tips",
       "name": "Tips",
       "par": 36,
       "distance": 3078
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 35.5,
+      "slopeRating": 127,
+      "par": 36,
+      "distance": 2884
     },
     {
       "id": "back",
@@ -33,6 +49,14 @@
       "name": "Middle",
       "par": 36,
       "distance": 2661
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 33.1,
+      "slopeRating": 118,
+      "par": 36,
+      "distance": 2387
     },
     {
       "id": "forward",
@@ -55,16 +79,9 @@
   "lat": 38.949638,
   "lon": -94.808164,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ce407a0c-948b-470c-bc2a-8b685b88c44a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.falconvalleygolf.com/wp-content/uploads/sites/6064/2023/01/Fvalley-scorecard-e1675092618411.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ce407a0c-948b-470c-bc2a-8b685b88c44a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.falconvalleygolf.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

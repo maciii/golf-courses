@@ -26,31 +26,16 @@
   ],
   "tees": [
     {
-      "id": "green",
-      "name": "Green",
-      "courseRating": 70.5,
-      "slopeRating": 127,
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.6,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 5646,
+      "distance": 6102,
       "ratings": {
         "men": {
-          "courseRating": 70.5,
-          "slopeRating": 127,
-          "par": 71
-        }
-      }
-    },
-    {
-      "id": "white",
-      "name": "White",
-      "courseRating": 66.3,
-      "slopeRating": 118,
-      "par": 71,
-      "distance": 5123,
-      "ratings": {
-        "men": {
-          "courseRating": 66.3,
-          "slopeRating": 118,
+          "courseRating": 72.6,
+          "slopeRating": 134,
           "par": 71
         }
       }
@@ -58,27 +43,124 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72,
-      "slopeRating": 130,
+      "courseRating": 71.8,
+      "slopeRating": 133,
       "par": 71,
+      "distance": 5936,
       "ratings": {
         "men": {
-          "courseRating": 72,
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 70.6,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5731,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "orange-green-blend",
+      "name": "Orange/Green Blend",
+      "courseRating": 69.5,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5517,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
           "slopeRating": 130,
           "par": 71
         }
       }
     },
     {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.1,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5308,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 126,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "green-red-combo",
+      "name": "Green/Red Combo",
+      "courseRating": 67.1,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5096,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 122,
+          "par": 73
+        }
+      }
+    },
+    {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.5,
-      "slopeRating": 120,
-      "par": 73,
+      "courseRating": 66.2,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4904,
       "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 122,
+          "par": 71
+        },
         "women": {
-          "courseRating": 70.5,
+          "courseRating": 71.3,
           "slopeRating": 120,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 62.5,
+      "slopeRating": 108,
+      "par": 71,
+      "distance": 4144,
+      "ratings": {
+        "men": {
+          "courseRating": 62.5,
+          "slopeRating": 108,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 116,
           "par": 73
         }
       }
@@ -107,8 +189,8 @@
   "lat": 41.333796,
   "lon": -75.811459,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4df5a69e-7a02-46c7-8ac1-c2adde909b86, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4df5a69e-7a02-46c7-8ac1-c2adde909b86, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=34, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://foxhillcountryclub.net"
   }

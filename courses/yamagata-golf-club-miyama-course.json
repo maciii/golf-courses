@@ -7,32 +7,154 @@
   "lat": 35.58558,
   "lon": 136.74704,
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    3,
+    7,
+    17,
+    11,
+    1,
+    13,
+    12,
+    8,
+    16,
+    2,
+    6,
+    10,
+    18,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "monster",
+      "name": "Monster",
+      "distance": 6861,
+      "courseRating": 76.4,
+      "slopeRating": 140,
+      "ratings": {
+        "men": {
+          "courseRating": 76.4,
+          "slopeRating": 140
+        },
+        "women": {
+          "courseRating": 83.8,
+          "slopeRating": 155
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6507,
+      "courseRating": 74.7,
+      "slopeRating": 137,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 137
+        },
+        "women": {
+          "courseRating": 82.0,
+          "slopeRating": 152
+        }
+      }
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 6136,
+      "courseRating": 72.7,
+      "slopeRating": 136,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 79.6,
+          "slopeRating": 147
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5712,
+      "courseRating": 70.3,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "distance": 5305,
+      "courseRating": 67.7,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4637,
+      "courseRating": 64.6,
+      "slopeRating": 114,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "http://www.yamagatagc.jp/"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.yamagatagc.jp/ (overeno 2027-01-01); mistni nazev: やまがたゴルフ倶楽部 美山コース; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    }
-  }
+  "attribution": "Scorekarta klubu: https://yamagatagc.jp/allcourse (overeno 2027-01-01); hriste ma dva greeny, celkove delky a normy jsou ke greenu A; celkove delky a normy: https://yamagatagc.jp/course-rate/; Web klubu: http://www.yamagatagc.jp/ (overeno 2027-01-01); mistni nazev: やまがたゴルフ倶楽部 美山コース; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

@@ -4,7 +4,27 @@
   "club": "Imperial Golf Club",
   "country": "BR",
   "region": "São Paulo",
-  "par": 72,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
   "tees": [
     {
       "id": "preto",
@@ -66,19 +86,9 @@
   "lat": -22.9628163,
   "lon": -46.6391505,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá; pary z dat třetí strany, ne z karty klubu (údaje z 22. 1. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"

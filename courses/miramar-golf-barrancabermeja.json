@@ -4,36 +4,96 @@
   "club": "Club de Golf Miramar",
   "country": "CO",
   "region": "Santander",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    2,
+    9,
+    1,
+    5,
+    4,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "2666",
+      "name": "2666",
+      "courseRating": 54.6,
+      "slopeRating": 82,
+      "par": 54,
+      "distance": 2438,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 54.6,
+          "slopeRating": 82
+        },
+        "women": {
+          "courseRating": 56.8,
+          "slopeRating": 85
+        }
+      }
+    },
+    {
+      "id": "2450",
+      "name": "2450",
+      "courseRating": 53.8,
+      "slopeRating": 84,
+      "par": 54,
+      "distance": 2240,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 53.8,
+          "slopeRating": 84
+        },
+        "women": {
+          "courseRating": 56,
+          "slopeRating": 78
+        }
+      }
+    },
+    {
+      "id": "2140",
+      "name": "2140",
+      "courseRating": 52.4,
+      "slopeRating": 77,
+      "par": 54,
+      "distance": 1957,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 52.4,
+          "slopeRating": 77
+        },
+        "women": {
+          "courseRating": 55,
+          "slopeRating": 76
+        }
+      }
+    }
+  ],
   "lat": 7.073,
   "lon": -73.8708,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/miramar/ (karta svazu je na dvě kola, stroke index přepočtený na pořadí 1 až 9); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://clubmiramar.com.co/",
+    "phone": "+57 607 6208289",
+    "email": "deportes@clubmiramar.com.co"
   }
 }

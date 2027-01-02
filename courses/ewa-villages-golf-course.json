@@ -28,14 +28,14 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.3,
-      "slopeRating": 127,
+      "courseRating": 73.4,
+      "slopeRating": 126,
       "par": 73,
-      "distance": 6363,
+      "distance": 6329,
       "ratings": {
         "men": {
-          "courseRating": 73.3,
-          "slopeRating": 127,
+          "courseRating": 73.4,
+          "slopeRating": 126,
           "par": 73
         }
       }
@@ -43,14 +43,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.9,
-      "slopeRating": 122,
+      "courseRating": 71.1,
+      "slopeRating": 119,
       "par": 73,
-      "distance": 5902,
+      "distance": 5832,
       "ratings": {
         "men": {
-          "courseRating": 70.9,
-          "slopeRating": 122,
+          "courseRating": 71.1,
+          "slopeRating": 119,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.1,
+      "slopeRating": 114,
+      "par": 73,
+      "distance": 5261,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 114,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 121,
           "par": 73
         }
       }
@@ -58,13 +83,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 73.6,
-      "slopeRating": 124,
+      "courseRating": 66.6,
+      "slopeRating": 112,
       "par": 73,
+      "distance": 5017,
       "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 112,
+          "par": 73
+        },
         "women": {
-          "courseRating": 73.6,
-          "slopeRating": 124,
+          "courseRating": 71.6,
+          "slopeRating": 118,
           "par": 73
         }
       }
@@ -93,8 +124,8 @@
   "lat": 21.344319,
   "lon": -158.039644,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7048116e-8217-47c9-8be3-351a10363f44, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 7048116e-8217-47c9-8be3-351a10363f44, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 10-Jan-2020), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://golf.honolulu.gov/"
   }

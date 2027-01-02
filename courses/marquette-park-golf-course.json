@@ -19,8 +19,70 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 35.5,
+      "slopeRating": 119,
       "par": 36,
-      "distance": 2967
+      "distance": 2968
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 34.7,
+      "slopeRating": 115,
+      "par": 36,
+      "distance": 2798,
+      "ratings": {
+        "men": {
+          "courseRating": 34.7,
+          "slopeRating": 115,
+          "par": 36
+        },
+        "women": {
+          "courseRating": 37.2,
+          "slopeRating": 127,
+          "par": 36
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 33.4,
+      "slopeRating": 109,
+      "par": 36,
+      "distance": 2544,
+      "ratings": {
+        "men": {
+          "courseRating": 33.4,
+          "slopeRating": 109,
+          "par": 36
+        },
+        "women": {
+          "courseRating": 35.7,
+          "slopeRating": 120,
+          "par": 36
+        }
+      }
+    },
+    {
+      "id": "junior",
+      "name": "Junior",
+      "courseRating": 28.0,
+      "slopeRating": 82,
+      "par": 36,
+      "distance": 1452,
+      "ratings": {
+        "men": {
+          "courseRating": 28.0,
+          "slopeRating": 82,
+          "par": 36
+        },
+        "women": {
+          "courseRating": 29.1,
+          "slopeRating": 92,
+          "par": 36
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -37,17 +99,10 @@
   "lat": 41.768516,
   "lon": -87.70744,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3017bb8c-bd76-4167-8603-409526cc9596, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://marquettepark.cpdgolf.com/wp-content/uploads/sites/9683/2025/08/marquette-park-il-3.19.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3017bb8c-bd76-4167-8603-409526cc9596, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://marquettepark.cpdgolf.com/",
     "phone": "+1 773 526 5040"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

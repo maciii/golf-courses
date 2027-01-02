@@ -18,21 +18,72 @@
   "tees": [
     {
       "id": "back-blue",
-      "name": "Back/Blue",
-      "par": 35,
-      "distance": 2208
+      "name": "Back",
+      "courseRating": 63.0,
+      "slopeRating": 100,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4417,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 100,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 111,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "middle-white",
-      "name": "Middle/White",
-      "par": 35,
-      "distance": 2051
+      "name": "Middle",
+      "courseRating": 61.8,
+      "slopeRating": 97,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 4102,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 97,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 65.6,
+          "slopeRating": 107,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "forward-red",
-      "name": "Forward/Red",
-      "par": 35,
-      "distance": 1850
+      "name": "Forward",
+      "courseRating": 60.2,
+      "slopeRating": 95,
+      "par": 70,
+      "holeCount": 18,
+      "distance": 3700,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 95,
+          "par": 70,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 62.8,
+          "slopeRating": 103,
+          "par": 70,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -49,17 +100,10 @@
   "lat": 38.879748,
   "lon": -77.215083,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9a1a6c23-2098-4e2a-9c4e-b0c0db0efdcd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9a1a6c23-2098-4e2a-9c4e-b0c0db0efdcd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11867 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.fairfaxcounty.gov/parks/golf/Jefferson",
     "phone": "+1 703 324 8627"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

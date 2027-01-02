@@ -28,29 +28,59 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71.1,
-      "slopeRating": 125,
+      "courseRating": 71.0,
+      "slopeRating": 129,
       "par": 71,
-      "distance": 5900,
+      "distance": 5874,
       "ratings": {
         "men": {
-          "courseRating": 71.1,
-          "slopeRating": 125,
+          "courseRating": 71.0,
+          "slopeRating": 129,
           "par": 71
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 137,
+          "par": 72
         }
       }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.5,
-      "slopeRating": 122,
+      "courseRating": 69.4,
+      "slopeRating": 125,
       "par": 71,
-      "distance": 5580,
+      "distance": 5558,
       "ratings": {
         "men": {
-          "courseRating": 69.5,
-          "slopeRating": 122,
+          "courseRating": 69.4,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.2,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5121,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 127,
           "par": 71
         }
       }
@@ -58,13 +88,18 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.9,
-      "slopeRating": 120,
+      "courseRating": 64.5,
+      "slopeRating": 114,
       "par": 71,
-      "distance": 5059,
+      "distance": 4569,
       "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 114,
+          "par": 71
+        },
         "women": {
-          "courseRating": 71.9,
+          "courseRating": 68.8,
           "slopeRating": 120,
           "par": 71
         }
@@ -94,8 +129,8 @@
   "lat": 40.102666,
   "lon": -88.262512,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 436c6fbb-ba21-44eb-92af-2463a8e52146, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 436c6fbb-ba21-44eb-92af-2463a8e52146, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.champaigncountryclub.com/",
     "phone": "+1 217 356 1391"

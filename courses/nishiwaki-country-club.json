@@ -6,38 +6,136 @@
   "region": "Hyogo",
   "lat": 35.01267,
   "lon": 135.02109,
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    9,
+    1,
+    8,
+    6,
+    3,
+    7,
+    5,
+    2,
+    5,
+    2,
+    7,
+    1,
+    6,
+    4,
+    9,
+    8,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6318
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 6041
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5700
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4907
+    }
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3168
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3036
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2862
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2419
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3149
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 3006
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2838
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2488
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://nishiwakicc.ne.jp/",
     "phone": "+81 795-22-1251"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://nishiwakicc.ne.jp/ (overeno 2027-01-01); mistni nazev: 西脇カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://nishiwakicc.ne.jp/courseguide/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: https://nishiwakicc.ne.jp/ (overeno 2027-01-01); mistni nazev: 西脇カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

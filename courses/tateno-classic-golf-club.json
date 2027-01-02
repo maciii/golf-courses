@@ -6,37 +6,80 @@
   "region": "Chiba",
   "lat": 35.448,
   "lon": 140.09017,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 立野クラシック・ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    13,
+    17,
+    9,
+    5,
+    1,
+    11,
+    15,
+    4,
+    12,
+    6,
+    14,
+    16,
+    8,
+    18,
+    2,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6375
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5933
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5621
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4899
+    }
+  ],
   "contact": {
-    "phone": "+81 436-95-1111"
+    "phone": "+81 436-95-1111",
+    "web": "https://heiwanosan.co.jp/tateno/about/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://heiwanosan.co.jp/tateno/course/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 立野クラシック・ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

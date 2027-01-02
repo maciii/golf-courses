@@ -28,13 +28,14 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 73.1,
-      "slopeRating": 131,
+      "courseRating": 73.4,
+      "slopeRating": 135,
       "par": 72,
+      "distance": 6350,
       "ratings": {
         "men": {
-          "courseRating": 73.1,
-          "slopeRating": 131,
+          "courseRating": 73.4,
+          "slopeRating": 135,
           "par": 72
         }
       }
@@ -42,13 +43,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 70.9,
-      "slopeRating": 127,
+      "courseRating": 71.4,
+      "slopeRating": 130,
       "par": 72,
+      "distance": 5945,
       "ratings": {
         "men": {
-          "courseRating": 70.9,
-          "slopeRating": 127,
+          "courseRating": 71.4,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 136,
           "par": 72
         }
       }
@@ -56,18 +63,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.8,
-      "slopeRating": 120,
+      "courseRating": 69.1,
+      "slopeRating": 124,
       "par": 72,
+      "distance": 5485,
       "ratings": {
         "men": {
-          "courseRating": 68.8,
+          "courseRating": 69.1,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "military",
+      "name": "Military",
+      "courseRating": 67.3,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5121,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
           "slopeRating": 120,
           "par": 72
         },
         "women": {
-          "courseRating": 73.9,
-          "slopeRating": 126,
+          "courseRating": 73.1,
+          "slopeRating": 125,
           "par": 72
         }
       }
@@ -75,13 +103,14 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 69.3,
-      "slopeRating": 116,
+      "courseRating": 72.0,
+      "slopeRating": 123,
       "par": 72,
+      "distance": 4923,
       "ratings": {
         "women": {
-          "courseRating": 69.3,
-          "slopeRating": 116,
+          "courseRating": 72.0,
+          "slopeRating": 123,
           "par": 72
         }
       }
@@ -110,6 +139,9 @@
   "lat": 41.53494,
   "lon": -87.779521,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 41bb3b01-df2f-46d1-9e45-17b352a408ba, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 41bb3b01-df2f-46d1-9e45-17b352a408ba, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.theodysseyvenue.com/"
+  }
 }

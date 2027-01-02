@@ -29,30 +29,49 @@
       "distance": 1982
     },
     {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 30.4,
+      "slopeRating": 110,
+      "par": 32,
+      "distance": 1839,
+      "ratings": {
+        "men": {
+          "courseRating": 30.4,
+          "slopeRating": 110,
+          "par": 32
+        },
+        "women": {
+          "courseRating": 31.4,
+          "slopeRating": 105,
+          "par": 32
+        }
+      }
+    },
+    {
       "id": "red",
       "name": "Red",
       "par": 32,
       "distance": 1595
     }
   ],
+  "strokeIndex": [
+    8,
+    5,
+    3,
+    1,
+    7,
+    6,
+    4,
+    9,
+    2
+  ],
   "lat": 42.266767,
   "lon": -71.367648,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 21fca76c-5d69-489d-80f7-57c07b7c4ee0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://sassamontrace.com/wp-content/uploads/2021/01/scorecard-1.jpg (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 21fca76c-5d69-489d-80f7-57c07b7c4ee0, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://www.sassamontrace.com/"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

@@ -4,32 +4,105 @@
   "country": "US",
   "region": "Wisconsin",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6058
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5814,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.9,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5407,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.5,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4865,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 43.054163,
   "lon": -88.317216,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://westernlakes.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292388784, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://westernlakes.com/wp-content/uploads/2026/04/WLGC_Scorecard.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://westernlakes.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292388784, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://westernlakes.com/",
     "phone": "+1 262 691 0900"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

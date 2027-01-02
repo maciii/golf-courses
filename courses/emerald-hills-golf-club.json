@@ -3,23 +3,37 @@
   "name": "Emerald Hills Golf Club",
   "country": "US",
   "region": "Iowa",
-  "holeCount": 18,
-  "par": 72,
   "lat": 43.358316,
   "lon": -95.136654,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://golfemeraldhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/297060668, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://golfemeraldhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/297060668, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 15. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://golfemeraldhills.com/",
     "phone": "+1 712 332 7100"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

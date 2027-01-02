@@ -19,14 +19,65 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 36,
-      "distance": 3113
+      "courseRating": 71.6,
+      "slopeRating": 117,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 6225,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 117,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 2626
+      "courseRating": 70.2,
+      "slopeRating": 114,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5949,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 114,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 124,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.8,
+      "slopeRating": 106,
+      "par": 72,
+      "holeCount": 18,
+      "distance": 5252,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 106,
+          "par": 72,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 115,
+          "par": 72,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -43,13 +94,6 @@
   "lat": 41.830458,
   "lon": -87.91298,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c91e475b-78ad-4160-b428-5de6115fda60, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  }
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c91e475b-78ad-4160-b428-5de6115fda60, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z"
 }

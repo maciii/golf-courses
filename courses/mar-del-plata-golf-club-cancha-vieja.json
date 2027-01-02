@@ -5,26 +5,96 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 70,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    1,
+    11,
+    15,
+    7,
+    5,
+    17,
+    9,
+    14,
+    8,
+    16,
+    4,
+    18,
+    6,
+    10,
+    2,
+    12
+  ],
   "tees": [
     {
-      "id": "men",
-      "name": "Men",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.4,
+      "slopeRating": 124,
       "par": 70,
-      "distance": 5534
+      "distance": 5534,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 124
+        }
+      }
     },
     {
-      "id": "women",
-      "name": "Women",
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.9,
+      "slopeRating": 116,
       "par": 70,
-      "distance": 5084
+      "distance": 5241,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5084,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": -38.0352029,
   "lon": -57.5394893,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://mardelplatagolfclub.com.ar/canchas/; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://mardelplatagolfclub.com.ar/canchas/; délky převedeny z yardů; normy klubový systém Golfistics: https://www.mardelplatagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/mar-del-plata-golf-club-playa-grande, ne z karty klubu; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.mardelplatagolfclub.com.ar/",
     "phone": "+54 223 486 2323",
@@ -32,20 +102,7 @@
   },
   "history": {
     "founded": 1900,
-    "source": "https://www.golfmarysierras.com/clubes"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+    "source": "https://www.golfmarysierras.com/clubes; https://teedel1.com/canchas/mar-del-plata-golf-club-playa-grande",
+    "architect": "Thomas Ferguson"
   }
 }

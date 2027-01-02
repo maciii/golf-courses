@@ -28,14 +28,29 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.3,
-      "slopeRating": 135,
+      "courseRating": 72.6,
+      "slopeRating": 137,
       "par": 71,
       "distance": 6180,
       "ratings": {
         "men": {
-          "courseRating": 73.3,
-          "slopeRating": 135,
+          "courseRating": 72.6,
+          "slopeRating": 137,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 72.1,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 6031,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 134,
           "par": 71
         }
       }
@@ -43,14 +58,34 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.9,
+      "courseRating": 71.5,
       "slopeRating": 132,
       "par": 71,
       "distance": 5905,
       "ratings": {
         "men": {
-          "courseRating": 71.9,
+          "courseRating": 71.5,
           "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 70.4,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5687,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 129,
           "par": 71
         }
       }
@@ -58,20 +93,82 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 70.0,
+      "slopeRating": 128,
       "par": 71,
-      "distance": 5541
+      "distance": 5612,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "courseRating": 67.8,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5171,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 66.6,
+      "slopeRating": 116,
       "par": 71,
-      "distance": 4952
+      "distance": 4952,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "orange",
-      "name": "Orange",
+      "id": "red-orange",
+      "name": "Red/Orange",
+      "courseRating": 65.1,
+      "slopeRating": 110,
       "par": 71,
-      "distance": 4630
+      "distance": 4663,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 110,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -97,8 +194,8 @@
   "lat": 38.958345,
   "lon": -77.342585,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dff67774-d636-42d0-a80d-1d4c5720d9b8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste dff67774-d636-42d0-a80d-1d4c5720d9b8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11848 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.hiddencreekcc.com",
     "phone": "+1 703 437 5222"

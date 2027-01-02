@@ -19,20 +19,41 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 36.9,
+      "slopeRating": 126,
       "par": 37,
       "distance": 3159
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 36.1,
+      "slopeRating": 122,
       "par": 37,
       "distance": 2987
     },
     {
-      "id": "red",
-      "name": "Red",
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 35.0,
+      "slopeRating": 121,
       "par": 37,
       "distance": 2807
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 37.9,
+      "slopeRating": 131,
+      "par": 37,
+      "distance": 2807,
+      "ratings": {
+        "women": {
+          "courseRating": 37.9,
+          "slopeRating": 131,
+          "par": 37
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -49,16 +70,9 @@
   "lat": 41.594498,
   "lon": -70.552211,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6e1d2af0-e6e9-4984-8e2e-74824f776d25, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.falmouthcountryclub.com/templates/yootheme/cache/79/scorecard-talon-790d55f1.png (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6e1d2af0-e6e9-4984-8e2e-74824f776d25, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.falmouthcountryclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

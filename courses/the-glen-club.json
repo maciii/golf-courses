@@ -28,14 +28,14 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 74.9,
-      "slopeRating": 141,
+      "courseRating": 75.1,
+      "slopeRating": 143,
       "par": 72,
       "distance": 6556,
       "ratings": {
         "men": {
-          "courseRating": 74.9,
-          "slopeRating": 141,
+          "courseRating": 75.1,
+          "slopeRating": 143,
           "par": 72
         }
       }
@@ -43,14 +43,14 @@
     {
       "id": "blue-gold",
       "name": "Blue/Gold",
-      "courseRating": 73.7,
-      "slopeRating": 138,
+      "courseRating": 73.8,
+      "slopeRating": 140,
       "par": 72,
       "distance": 6316,
       "ratings": {
         "men": {
-          "courseRating": 73.7,
-          "slopeRating": 138,
+          "courseRating": 73.8,
+          "slopeRating": 140,
           "par": 72
         }
       }
@@ -58,14 +58,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.4,
-      "slopeRating": 134,
+      "courseRating": 72.6,
+      "slopeRating": 137,
       "par": 72,
       "distance": 6053,
       "ratings": {
         "men": {
-          "courseRating": 72.4,
-          "slopeRating": 134,
+          "courseRating": 72.6,
+          "slopeRating": 137,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 79.0,
+          "slopeRating": 145,
           "par": 72
         }
       }
@@ -73,14 +78,19 @@
     {
       "id": "silver-blue",
       "name": "Silver/Blue",
-      "courseRating": 71,
-      "slopeRating": 130,
+      "courseRating": 71.3,
+      "slopeRating": 134,
       "par": 72,
       "distance": 5775,
       "ratings": {
         "men": {
-          "courseRating": 71,
-          "slopeRating": 130,
+          "courseRating": 71.3,
+          "slopeRating": 134,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 142,
           "par": 72
         }
       }
@@ -88,19 +98,39 @@
     {
       "id": "silver",
       "name": "Silver",
-      "courseRating": 69.8,
-      "slopeRating": 127,
+      "courseRating": 70.1,
+      "slopeRating": 131,
       "par": 72,
       "distance": 5543,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
+          "courseRating": 70.1,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red-silver",
+      "name": "Red/Silver",
+      "courseRating": 68.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5185,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
           "slopeRating": 127,
           "par": 72
         },
         "women": {
-          "courseRating": 75.7,
-          "slopeRating": 137,
+          "courseRating": 73.8,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -108,14 +138,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.6,
-      "slopeRating": 128,
+      "courseRating": 66.7,
+      "slopeRating": 123,
       "par": 72,
       "distance": 4868,
       "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 123,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.6,
-          "slopeRating": 128,
+          "courseRating": 71.8,
+          "slopeRating": 129,
           "par": 72
         }
       }
@@ -124,6 +159,9 @@
   "lat": 42.085872,
   "lon": -87.826957,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/34249131, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01); odpaliště OpenGolfAPI (https://opengolfapi.org, ODbL 1.0)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/34249131, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01); odpaliště OpenGolfAPI (https://opengolfapi.org, ODbL 1.0); normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.theglenclub.com/"
+  }
 }

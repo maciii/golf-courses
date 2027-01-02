@@ -28,14 +28,19 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 73,
-      "slopeRating": 129,
+      "courseRating": 72.5,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5991,
+      "distance": 6002,
       "ratings": {
         "men": {
-          "courseRating": 73,
-          "slopeRating": 129,
+          "courseRating": 72.5,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.2,
+          "slopeRating": 141,
           "par": 72
         }
       }
@@ -43,14 +48,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.3,
-      "slopeRating": 128,
+      "courseRating": 70.5,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5523,
+      "distance": 5518,
       "ratings": {
         "men": {
-          "courseRating": 70.3,
-          "slopeRating": 128,
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 130,
           "par": 72
         }
       }
@@ -58,15 +68,20 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.7,
-      "slopeRating": 123,
-      "par": 73,
-      "distance": 4818,
+      "courseRating": 66.0,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4753,
       "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 116,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.7,
-          "slopeRating": 123,
-          "par": 73
+          "courseRating": 70.9,
+          "slopeRating": 121,
+          "par": 72
         }
       }
     }
@@ -94,8 +109,8 @@
   "lat": 21.350893,
   "lon": -157.905627,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 376742ec-4e2e-4c2a-ae16-a9f0a9fec18f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 376742ec-4e2e-4c2a-ae16-a9f0a9fec18f, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 12-Jan-2024), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.honolulucountryclub.com/"
   }

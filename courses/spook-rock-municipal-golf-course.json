@@ -28,6 +28,8 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 72.9,
+      "slopeRating": 139,
       "par": 72,
       "distance": 6223
     },
@@ -40,8 +42,22 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 66.7,
+      "slopeRating": 118,
       "par": 72,
-      "distance": 5048
+      "distance": 5048,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
@@ -53,8 +69,8 @@
   "lat": 41.12962,
   "lon": -74.102144,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.spookrockgolfcourse.com/_files/ugd/794e26_ba8bdeade20f49afbd366d5a0670d061.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/59209307, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.spookrockgolfcourse.com/_files/ugd/794e26_ba8bdeade20f49afbd366d5a0670d061.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://www.spookrockgolfcourse.com/_files/ugd/794e26_ba8bdeade20f49afbd366d5a0670d061.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/59209307, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.spookrockgolfcourse.com/"
   }

@@ -24,12 +24,60 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "palmer",
+      "name": "Palmer",
+      "courseRating": 74.2,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6429
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 72.3,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 5987
+    },
+    {
+      "id": "member",
+      "name": "Member",
+      "courseRating": 70.3,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5591
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "courseRating": 68.6,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5222
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "courseRating": 70.1,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4631,
+      "ratings": {
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 35.97818,
   "lon": -86.732751,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12429006, 2027-01-01, klubem neověřeno; web klubu https://www.thegovernorsclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.thegovernorsclub.com/wp-content/uploads/Scorecard-The-Governors-Club-n.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12429006, 2027-01-01, klubem neověřeno; web klubu https://www.thegovernorsclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.thegovernorsclub.com/",
     "phone": "+1 615 776 4311"

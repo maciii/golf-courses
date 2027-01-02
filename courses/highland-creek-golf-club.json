@@ -8,11 +8,6 @@
     4,
     5,
     3,
-    5,
-    4,
-    3,
-    5,
-    4,
     4,
     4,
     3,
@@ -20,16 +15,50 @@
     4,
     4,
     4,
+    3,
+    5,
+    4,
+    4,
+    4,
     4,
     3,
-    4
+    5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5962
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.9,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4645,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 35.386046,
   "lon": -80.764726,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6486625, 2027-01-01, klubem neověřeno; web klubu https://highlandcreekgolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://i0.wp.com/highlandcreekgolfclub.com/wp-content/uploads/Highland-Creek-Scorecard.jpg?fit=1000%2C750&ssl=1 (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); předchozí údaje: Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6486625, 2027-01-01, klubem neověřeno; web klubu https://highlandcreekgolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://highlandcreekgolfclub.com/",
     "phone": "+1 704 875 9000"

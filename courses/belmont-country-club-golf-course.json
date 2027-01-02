@@ -5,38 +5,171 @@
   "region": "Virginia",
   "lat": 39.064808,
   "lon": -77.495936,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.invitedclubs.com/clubs/belmont-country-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3971082, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.invitedclubs.com/clubs/belmont-country-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3971082, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11735 (norma platná od January 1, 2024), 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 27. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.invitedclubs.com/clubs/belmont-country-club",
     "phone": "+1 703 723 5330"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 74.7,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6603,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.4,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6146,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5713,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.3,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5488,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.9,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5202,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "courseRating": 66.5,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4931,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 64.2,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4565,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ]
 }

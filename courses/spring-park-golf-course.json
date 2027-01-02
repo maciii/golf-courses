@@ -7,25 +7,48 @@
   "lat": -37.98727,
   "lon": 145.14223,
   "holeCount": 9,
-  "pars": [4, 4, 3, 4, 3, 5, 3, 4, 3],
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    7,
+    4,
+    3,
+    1,
+    9,
+    8,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 32.0,
+      "slopeRating": 123,
+      "par": 33,
+      "distance": 2205,
+      "ratings": {
+        "men": {
+          "courseRating": 32.0,
+          "slopeRating": 123
+        }
+      }
+    }
+  ],
   "contact": {
     "phone": "+61 3 9551 5123"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, součet odpovídá údaji o hřišti; provoz: přehled hřišť městského průvodce Only Melbourne https://www.onlymelbourne.com.au/melbourne-golf-courses; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, součet odpovídá údaji o hřišti; provoz: přehled hřišť městského průvodce Only Melbourne https://www.onlymelbourne.com.au/melbourne-golf-courses; stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/1321a707-ecef-4c65-8c88-8908e1fe2e18 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

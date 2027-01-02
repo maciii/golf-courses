@@ -1,0 +1,115 @@
+{
+  "id": "sly-fox-golf-club",
+  "name": "Sly Fox Golf Club",
+  "country": "US",
+  "region": "Virginia",
+  "lat": 38.983513,
+  "lon": -78.225376,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "source": "manual",
+  "attribution": "Hřiště podle webu klubu https://slyfoxgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21183304, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11865 (norma platná od January 1, 2021), 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 5. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "contact": {
+    "web": "https://slyfoxgolf.com/",
+    "phone": "+1 540 635 7814"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    }
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5816,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5384,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.9,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4544,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.1,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4083,
+      "ratings": {
+        "men": {
+          "courseRating": 63.1,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ]
+}

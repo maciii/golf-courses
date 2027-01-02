@@ -3,36 +3,75 @@
   "name": "Merrimack Valley Golf Club",
   "country": "US",
   "region": "New Hampshire",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.0,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5501,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 128,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.1,
+      "slopeRating": 112,
+      "par": 70,
+      "distance": 4718,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 112,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4035
+    }
+  ],
   "lat": 42.753785,
   "lon": -71.180252,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://merrimackvalleygolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/844843860, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://merrimackvalleygolfclub.com/assets/images/scorecard-968x750.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://merrimackvalleygolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/844843860, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://merrimackvalleygolfclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

@@ -6,19 +6,37 @@
   "region": "Queensland",
   "lat": -24.95889,
   "lon": 150.10212,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2485
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2395
+    }
+  ],
   "contact": {
     "web": "https://www.theodoregolfclub.com/",
     "phone": "+61 7 4993 1868"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -26,13 +44,9 @@
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://www.theodoregolfclub.com/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://www.theodoregolfclub.com/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/81b17fef-3030-4bbf-9016-c950e67e1161 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

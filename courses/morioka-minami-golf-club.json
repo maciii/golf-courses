@@ -6,38 +6,177 @@
   "region": "Iwate",
   "lat": 39.47465,
   "lon": 141.18978,
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    13,
+    7,
+    1,
+    5,
+    11,
+    17,
+    4,
+    10,
+    16,
+    8,
+    2,
+    14,
+    6,
+    18,
+    12,
+    5,
+    2,
+    8,
+    1,
+    4,
+    7,
+    3,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "south-out",
+      "name": "South Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3254
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2976
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2737
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2364
+        }
+      ]
+    },
+    {
+      "id": "south-in",
+      "name": "South In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3270
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2948
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2716
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2247
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3010
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2814
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2571
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2188
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "http://www.minamigolf.com/",
     "phone": "+81 198-45-5681"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.minamigolf.com/ (overeno 2027-01-01); mistni nazev: 盛岡南ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.minamigolf.com/ (overeno 2027-01-01); delky prepocteny z yardu; Web klubu: http://www.minamigolf.com/ (overeno 2027-01-01); mistni nazev: 盛岡南ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

@@ -6,34 +6,197 @@
   "region": "Hokkaido",
   "lat": 42.77891,
   "lon": 140.965,
+  "holeCount": 36,
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    1,
+    15,
+    3,
+    11,
+    9,
+    5,
+    13,
+    16,
+    2,
+    8,
+    6,
+    12,
+    10,
+    14,
+    4,
+    18,
+    7,
+    1,
+    9,
+    17,
+    13,
+    5,
+    11,
+    15,
+    3,
+    12,
+    4,
+    8,
+    16,
+    2,
+    14,
+    18,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "river-out",
+      "name": "River Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2774
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2600
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2290
+        }
+      ]
+    },
+    {
+      "id": "river-in",
+      "name": "River In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2810
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2600
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2315
+        }
+      ]
+    },
+    {
+      "id": "wood-out",
+      "name": "Wood Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3157
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2973
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2590
+        }
+      ]
+    },
+    {
+      "id": "wood-in",
+      "name": "Wood In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3076
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2881
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2505
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://rusutsu.com/golf/river-course/"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: ルスツリゾートゴルフ72 リバーウッドゴルフコース; poloha https://www.openstreetmap.org/node/8531208887 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rusutsu.com/golf/river-course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: ルスツリゾートゴルフ72 リバーウッドゴルフコース; poloha https://www.openstreetmap.org/node/8531208887 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

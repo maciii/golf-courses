@@ -6,37 +6,156 @@
   "region": "Ibaraki",
   "lat": 35.99823,
   "lon": 140.06184,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 筑波カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "contact": {
-    "phone": "+81 297-58-1515"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    3,
+    13,
+    1,
+    7,
+    11,
+    17,
+    5,
+    10,
+    16,
+    4,
+    8,
+    2,
+    14,
+    6,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6468,
+      "courseRating": 73.1,
+      "slopeRating": 129,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 79.8,
+          "slopeRating": 140
+        }
+      }
     },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6249,
+      "courseRating": 72.0,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 137
+        }
+      }
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5997,
+      "courseRating": 70.7,
+      "slopeRating": 125,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 134
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+    {
+      "id": "brown",
+      "name": "Brown",
+      "distance": 5327,
+      "courseRating": 67.5,
+      "slopeRating": 119,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 126
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+    {
+      "id": "green",
+      "name": "Green",
+      "distance": 4974,
+      "courseRating": 65.9,
+      "slopeRating": 115,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "distance": 4709,
+      "courseRating": 64.6,
+      "slopeRating": 113,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 118
+        }
+      }
     }
-  }
+  ],
+  "contact": {
+    "phone": "+81 297-58-1515",
+    "web": "http://www.tsukuba-cc.co.jp/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://tsukuba-cc.co.jp/course (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu (Mirai); Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 筑波カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

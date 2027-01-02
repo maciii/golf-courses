@@ -26,59 +26,91 @@
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
-      "courseRating": 75.2,
-      "slopeRating": 133,
+      "id": "green",
+      "name": "Green",
+      "courseRating": 73.8,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 6494,
+      "distance": 6427,
       "ratings": {
         "men": {
-          "courseRating": 75.2,
+          "courseRating": 73.8,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.2,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6105,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
           "slopeRating": 133,
           "par": 72
         }
       }
     },
     {
-      "id": "back",
-      "name": "Back",
-      "courseRating": 73.5,
-      "slopeRating": 130,
-      "par": 72,
-      "distance": 6190,
-      "ratings": {
-        "men": {
-          "courseRating": 73.5,
-          "slopeRating": 130,
-          "par": 72
-        }
-      }
-    },
-    {
-      "id": "middle",
-      "name": "Middle",
-      "courseRating": 71.3,
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69.8,
       "slopeRating": 126,
       "par": 72,
-      "distance": 5773,
+      "distance": 5662,
       "ratings": {
         "men": {
-          "courseRating": 71.3,
+          "courseRating": 69.8,
           "slopeRating": 126,
           "par": 72
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 134,
+          "par": 73
         }
       }
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "par": 73,
-      "distance": 4751,
+      "id": "black-white",
+      "name": "Black/White",
+      "courseRating": 67.4,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5133,
       "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 116,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.7,
-          "slopeRating": 126,
+          "courseRating": 73.1,
+          "slopeRating": 127,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.7,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4791,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 123,
           "par": 73
         }
       }
@@ -107,8 +139,8 @@
   "lat": 38.704955,
   "lon": -77.528846,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6738e7b7-0e84-4ddc-8003-ada8b735a6be, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6738e7b7-0e84-4ddc-8003-ada8b735a6be, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11751 (norma platná od January 1, 2025), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.bristowmanorgc.com"
   }

@@ -1,0 +1,196 @@
+{
+  "id": "long-bien-golf-course-b-and-c",
+  "name": "Long Bien Golf Course - B & C",
+  "club": "Long Bien Golf Course",
+  "country": "VN",
+  "region": "Ha Noi",
+  "lat": 21.0372,
+  "lon": 105.8946,
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    8,
+    9,
+    6,
+    4,
+    2,
+    3,
+    1,
+    5,
+    2,
+    8,
+    9,
+    3,
+    7,
+    1,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71,
+      "distance": 5835,
+      "courseRating": 72.1,
+      "slopeRating": 141,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5014,
+      "courseRating": 68.0,
+      "slopeRating": 133,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 134
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4392,
+      "courseRating": 68.6,
+      "slopeRating": 126,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 5972
+    }
+  ],
+  "loops": [
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        7,
+        8,
+        9,
+        6,
+        4,
+        2,
+        3,
+        1
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2564
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2994
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3153
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "holeCount": 9,
+      "strokeIndex": [
+        5,
+        2,
+        8,
+        9,
+        3,
+        7,
+        1,
+        6,
+        4
+      ],
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2442
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2819
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2819
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://longbiengolf.vn/"
+  },
+  "history": {
+    "founded": 2014,
+    "architect": "Nelson & Haworth",
+    "source": "https://www.golfasian.com/golf-courses/vietnam-golf-courses/"
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "norma chybí u části odpališť"
+    }
+  },
+  "source": "manual",
+  "attribution": "karta a normy Vietnam Golf Association (systém VGA Handicap, https://vhandicap.com/) (ověřeno 2027-01-01); délky v yardech převedené na metry; celková délka je ta, pro kterou svaz vydal normu, součet délek jamek se u části odpališť mírně liší; poloha podle odpališť v systému VGA Handicap, ověřeno proti OpenStreetMap",
+  "updatedAt": "2027-01-01T00:00:00.000Z"
+}

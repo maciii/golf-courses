@@ -3,40 +3,88 @@
   "name": "Swiss Fairways Golf Club",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6149
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5778
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.0,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5027
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.2,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4289
+    }
+  ],
+  "strokeIndex": [
+    3,
+    5,
+    1,
+    17,
+    7,
+    13,
+    9,
+    15,
+    11,
+    2,
+    8,
+    16,
+    6,
+    18,
+    10,
+    12,
+    14,
+    4
+  ],
   "lat": 28.534436,
   "lon": -81.826099,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.swiss-fairways.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4040041, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.swiss-fairways.com/wp-content/uploads/sites/6520/2017/07/scorecard.jpg (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.swiss-fairways.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4040041, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.swiss-fairways.com/",
     "phone": "+1 352 429 9065"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

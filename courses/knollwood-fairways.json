@@ -33,13 +33,33 @@
       "name": "Red",
       "par": 35,
       "distance": 2018
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 30.6,
+      "slopeRating": 99,
+      "par": 35,
+      "distance": 1780,
+      "ratings": {
+        "men": {
+          "courseRating": 30.6,
+          "slopeRating": 99,
+          "par": 35
+        },
+        "women": {
+          "courseRating": 31.9,
+          "slopeRating": 107,
+          "par": 35
+        }
+      }
     }
   ],
   "lat": 35.194374,
   "lon": -79.40634,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b556c626-2a29-4b6d-bd82-d1fe1de9e9be, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://knollwood-midland.com/assets/images/knollwood-fairways-score-card.jpg-1440x970.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b556c626-2a29-4b6d-bd82-d1fe1de9e9be, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "http://knollwood-midland.com",
     "phone": "+1 910 692 3572"
@@ -49,11 +69,6 @@
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
     }
   }
 }

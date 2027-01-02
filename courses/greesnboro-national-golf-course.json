@@ -24,12 +24,84 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6223
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5725
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5129,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.4,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4311,
+      "ratings": {
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    9,
+    13,
+    1,
+    7,
+    15,
+    11,
+    5,
+    6,
+    4,
+    12,
+    2,
+    8,
+    10,
+    16,
+    18,
+    14
+  ],
   "lat": 36.258038,
   "lon": -79.825871,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1196861933, 2027-01-01, klubem neověřeno; web klubu https://greensboronational.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://greensboronational.com/wp-content/uploads/sites/148/2024/08/scorecard2-1030x706-1.png (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1196861933, 2027-01-01, klubem neověřeno; web klubu https://greensboronational.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://greensboronational.com/",
     "phone": "+1 336 342 1113"

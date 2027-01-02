@@ -6,38 +6,177 @@
   "region": "Shizuoka",
   "lat": 35.16756,
   "lon": 138.85078,
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    5,
+    9,
+    7,
+    1,
+    8,
+    3,
+    2,
+    6,
+    5,
+    8,
+    7,
+    4,
+    1,
+    2,
+    3,
+    9,
+    8,
+    6,
+    3,
+    7,
+    1,
+    2,
+    5,
+    9,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "ashitaka",
+      "name": "Ashitaka",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3096
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2895
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2552
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2278
+        }
+      ]
+    },
+    {
+      "id": "izu",
+      "name": "Izu",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2993
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2799
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2398
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2310
+        }
+      ]
+    },
+    {
+      "id": "suruga",
+      "name": "Suruga",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2658
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2514
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2207
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2108
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 55-921-0611",
     "web": "https://www.numazugc.co.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 沼津ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://numazugc.co.jp/course/ashitaka/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 沼津ゴルフクラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

@@ -24,12 +24,89 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.0,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5754
+    },
+    {
+      "id": "black-gold",
+      "name": "Black/Gold",
+      "courseRating": 68.3,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5304
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.8,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 5202,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 119,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 126,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 64.8,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4656,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 113,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 118,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 63.7,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 4366,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 111,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 115,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 42.997698,
   "lon": -89.006261,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/774682397, 2027-01-01, klubem neověřeno; web klubu https://lakeripleycc.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lakeripleycc.com/wp-content/uploads/2021/04/scorecard-688x1024.png (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/774682397, 2027-01-01, klubem neověřeno; web klubu https://lakeripleycc.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://lakeripleycc.com/",
     "phone": "+1 608 423 3411"

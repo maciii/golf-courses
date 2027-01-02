@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 68.4,
-      "slopeRating": 116,
+      "courseRating": 70.2,
+      "slopeRating": 123,
       "par": 72,
       "distance": 5724,
       "ratings": {
         "men": {
-          "courseRating": 68.4,
-          "slopeRating": 116,
+          "courseRating": 70.2,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 132,
           "par": 72
         }
       }
@@ -43,14 +48,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 68.6,
-      "slopeRating": 118,
+      "courseRating": 69.2,
+      "slopeRating": 121,
       "par": 72,
       "distance": 5514,
       "ratings": {
         "men": {
-          "courseRating": 68.6,
-          "slopeRating": 118,
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.0,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4742,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 110,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 120,
           "par": 72
         }
       }
@@ -58,13 +88,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 68.1,
-      "slopeRating": 111,
+      "courseRating": 63.7,
+      "slopeRating": 107,
       "par": 72,
+      "distance": 4483,
       "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 107,
+          "par": 72
+        },
         "women": {
-          "courseRating": 68.1,
-          "slopeRating": 111,
+          "courseRating": 67.8,
+          "slopeRating": 117,
           "par": 72
         }
       }
@@ -93,6 +129,9 @@
   "lat": 41.06594,
   "lon": -87.736168,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b79df7b2-9e92-4469-8813-dec7fa3f0f58, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b79df7b2-9e92-4469-8813-dec7fa3f0f58, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://www.oakspringsgolfclub.com/"
+  }
 }

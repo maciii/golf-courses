@@ -24,12 +24,77 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.4,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6555
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 73.3,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6160
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5808
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5338,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.8,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4551,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 40.239126,
   "lon": -96.733093,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/261168037, 2027-01-01, klubem neověřeno; web klubu https://www.beatricecc.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.beatricecc.com/images/pictures/scorecard.jpg (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/261168037, 2027-01-01, klubem neověřeno; web klubu https://www.beatricecc.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.beatricecc.com/",
     "phone": "+1 402 223 2710"

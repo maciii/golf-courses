@@ -1,0 +1,135 @@
+{
+  "id": "winton-country-club",
+  "name": "Winton Country Club",
+  "country": "US",
+  "region": "Virginia",
+  "lat": 37.639024,
+  "lon": -79.022675,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "source": "manual",
+  "attribution": "Hřiště podle webu klubu https://wintonfarm.co/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/12017 (norma platná od January 1, 2019), 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 16. 9. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "contact": {
+    "web": "https://wintonfarm.co/",
+    "phone": "+1 434 946 7336"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    }
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.7,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 6200,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 136,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.3,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5900,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 133,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 137,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.0,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5644,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 130,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 134,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 65.5,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4763,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 123,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 64.2,
+      "slopeRating": 110,
+      "par": 73,
+      "distance": 3755,
+      "ratings": {
+        "women": {
+          "courseRating": 64.2,
+          "slopeRating": 110,
+          "par": 73
+        }
+      }
+    }
+  ]
+}

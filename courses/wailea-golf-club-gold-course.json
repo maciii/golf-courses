@@ -28,14 +28,19 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 74.5,
+      "courseRating": 74.6,
       "slopeRating": 138,
       "par": 72,
       "distance": 6472,
       "ratings": {
         "men": {
-          "courseRating": 74.5,
+          "courseRating": 74.6,
           "slopeRating": 138,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 81.0,
+          "slopeRating": 155,
           "par": 72
         }
       }
@@ -43,14 +48,39 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.1,
-      "slopeRating": 136,
+      "courseRating": 72.4,
+      "slopeRating": 133,
       "par": 72,
       "distance": 6084,
       "ratings": {
         "men": {
-          "courseRating": 72.1,
-          "slopeRating": 136,
+          "courseRating": 72.4,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.8,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5784,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 140,
           "par": 72
         }
       }
@@ -58,14 +88,49 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70,
-      "slopeRating": 130,
+      "courseRating": 69.8,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5625,
+      "distance": 5557,
       "ratings": {
         "men": {
-          "courseRating": 70,
-          "slopeRating": 130,
+          "courseRating": 69.8,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-red-combo",
+      "name": "white/red combo",
+      "courseRating": 67.7,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5231,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 73.1,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5231,
+      "ratings": {
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 133,
           "par": 72
         }
       }
@@ -73,13 +138,50 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 65.3,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 4976,
+      "distance": 4862,
       "ratings": {
         "men": {
-          "courseRating": 65.7,
-          "slopeRating": 120,
+          "courseRating": 65.3,
+          "slopeRating": 114,
           "par": 72
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow-tempo",
+      "name": "Yellow Tempo",
+      "courseRating": 56.6,
+      "slopeRating": 87,
+      "par": 72,
+      "distance": 2776,
+      "ratings": {
+        "men": {
+          "courseRating": 56.6,
+          "slopeRating": 87,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 58.7,
+      "slopeRating": 86,
+      "par": 58,
+      "distance": 2776,
+      "ratings": {
+        "women": {
+          "courseRating": 58.7,
+          "slopeRating": 86,
+          "par": 58
         }
       }
     }
@@ -107,8 +209,8 @@
   "lat": 20.661385,
   "lon": -156.436657,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste de420874-d5ff-4eaf-b94c-c47645473dc8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste de420874-d5ff-4eaf-b94c-c47645473dc8, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 23-Dec-2023), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.waileagolf.com/"
   }

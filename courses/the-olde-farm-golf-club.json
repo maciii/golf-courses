@@ -28,14 +28,14 @@
     {
       "id": "championship",
       "name": "Championship",
-      "courseRating": 74.5,
-      "slopeRating": 141,
+      "courseRating": 75.0,
+      "slopeRating": 143,
       "par": 71,
       "distance": 6510,
       "ratings": {
         "men": {
-          "courseRating": 74.5,
-          "slopeRating": 141,
+          "courseRating": 75.0,
+          "slopeRating": 143,
           "par": 71
         }
       }
@@ -43,14 +43,14 @@
     {
       "id": "medal",
       "name": "Medal",
-      "courseRating": 72,
-      "slopeRating": 135,
+      "courseRating": 72.7,
+      "slopeRating": 138,
       "par": 71,
       "distance": 6043,
       "ratings": {
         "men": {
-          "courseRating": 72,
-          "slopeRating": 135,
+          "courseRating": 72.7,
+          "slopeRating": 138,
           "par": 71
         }
       }
@@ -58,14 +58,19 @@
     {
       "id": "member",
       "name": "Member",
-      "courseRating": 70.2,
-      "slopeRating": 132,
+      "courseRating": 69.9,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 5561,
+      "distance": 5532,
       "ratings": {
         "men": {
-          "courseRating": 70.2,
-          "slopeRating": 132,
+          "courseRating": 69.9,
+          "slopeRating": 134,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 135,
           "par": 71
         }
       }
@@ -73,19 +78,44 @@
     {
       "id": "senior",
       "name": "Senior",
-      "courseRating": 67.9,
-      "slopeRating": 123,
+      "courseRating": 66.9,
+      "slopeRating": 127,
       "par": 71,
-      "distance": 5016,
+      "distance": 4918,
       "ratings": {
         "men": {
-          "courseRating": 67.9,
-          "slopeRating": 123,
+          "courseRating": 66.9,
+          "slopeRating": 127,
           "par": 71
-        },
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.7,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 4918,
+      "ratings": {
         "women": {
-          "courseRating": 72.6,
-          "slopeRating": 131,
+          "courseRating": 71.7,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "super-senior",
+      "name": "Super Senior",
+      "courseRating": 65.6,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 4658,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 125,
           "par": 71
         }
       }
@@ -93,12 +123,29 @@
     {
       "id": "forward",
       "name": "Forward",
+      "courseRating": 63.8,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4364,
+      "distance": 4312,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.7,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4312,
       "ratings": {
         "women": {
-          "courseRating": 67.6,
-          "slopeRating": 121,
+          "courseRating": 67.7,
+          "slopeRating": 120,
           "par": 71
         }
       }
@@ -127,8 +174,8 @@
   "lat": 36.639628,
   "lon": -82.070533,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ca7ab0c2-a14e-4238-8a35-7ca1adcd4023, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ca7ab0c2-a14e-4238-8a35-7ca1adcd4023, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11920 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.theoldefarm.com"
   }

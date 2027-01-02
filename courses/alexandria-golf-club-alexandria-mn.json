@@ -1,0 +1,121 @@
+{
+  "id": "alexandria-golf-club-alexandria-mn",
+  "name": "Alexandria Golf Club",
+  "country": "US",
+  "region": "Minnesota",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "resorters",
+      "name": "Resorters",
+      "courseRating": 72.2,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 6137
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.7,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5832
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "courseRating": 68.2,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5308,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 117,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.2,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4909,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 113,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "courseRating": 64.9,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4661,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 111,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "lat": 45.917839,
+  "lon": -95.375199,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.alexandriagolfclub.com/images/2026/03/06/2026-scorecard.jpg (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.alexandriagolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7873853, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://www.alexandriagolfclub.com/",
+    "phone": "+1 320 763 3605"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    }
+  }
+}

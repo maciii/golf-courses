@@ -7,7 +7,17 @@
   "lat": 23.17109,
   "lon": 72.53067,
   "holeCount": 9,
-  "par": 36,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "course",
@@ -17,7 +27,7 @@
     }
   ],
   "source": "manual",
-  "attribution": "Web klubu: https://ahmedabad.belvedereclub.in/; adresář indických hřišť gradygolf.in (ověřeno tam 21. srpna 2026): https://gradygolf.in/where-to-play/belvedere-golf-and-country-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Web klubu: https://ahmedabad.belvedereclub.in/; adresář indických hřišť gradygolf.in (ověřeno tam 21. srpna 2026): https://gradygolf.in/where-to-play/belvedere-golf-and-country-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 4. 2015, přečteno 2. 1. 2027)",
   "contact": {
     "web": "https://ahmedabad.belvedereclub.in/",
     "phone": "+91 79665 15151",
@@ -29,10 +39,6 @@
     "source": "https://gradygolf.in/where-to-play/belvedere-golf-and-country-club"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -42,5 +48,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

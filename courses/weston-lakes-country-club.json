@@ -4,34 +4,70 @@
   "country": "US",
   "region": "Texas",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 74.6,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6493
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.5,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5970
+    }
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    16,
+    10,
+    6,
+    8,
+    18,
+    2,
+    4,
+    9,
+    7,
+    1,
+    15,
+    13,
+    3,
+    17,
+    5,
+    11
+  ],
   "lat": 29.669131,
   "lon": -95.934409,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.westonlakes.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/18943474, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.westonlakes.net/wp-content/uploads/2019/02/Score-Card-2019-Back.png (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.westonlakes.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/18943474, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.westonlakes.net/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

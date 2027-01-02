@@ -24,12 +24,80 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.7,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6605
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.8,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6190
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5870
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.5,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5482
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4734,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    5,
+    1,
+    15,
+    3,
+    7,
+    13,
+    11,
+    4,
+    10,
+    8,
+    14,
+    16,
+    2,
+    12,
+    18,
+    6
+  ],
   "lat": 43.990777,
   "lon": -89.951471,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3833656, 2027-01-01, klubem neověřeno; web klubu https://www.northernbayresort.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://d270wihol39gim.cloudfront.net/general-uploads/NorthernBay2022.pdf (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů, stroke index mužů ověřen okem 2027-01-02); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3833656, 2027-01-01, klubem neověřeno; web klubu https://www.northernbayresort.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://www.northernbayresort.com/"
   }

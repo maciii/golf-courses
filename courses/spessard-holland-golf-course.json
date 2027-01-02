@@ -24,10 +24,97 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.4,
+      "slopeRating": 120,
+      "par": 67,
+      "distance": 4609
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 63.7,
+      "slopeRating": 117,
+      "par": 67,
+      "distance": 4192,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 117,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 121,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 62.2,
+      "slopeRating": 113,
+      "par": 67,
+      "distance": 3852,
+      "ratings": {
+        "men": {
+          "courseRating": 62.2,
+          "slopeRating": 113,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 117,
+          "par": 67
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 63.2,
+      "slopeRating": 112,
+      "par": 67,
+      "distance": 3478,
+      "ratings": {
+        "women": {
+          "courseRating": 63.2,
+          "slopeRating": 112,
+          "par": 67
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    3,
+    15,
+    1,
+    17,
+    9,
+    11,
+    5,
+    10,
+    4,
+    12,
+    14,
+    8,
+    2,
+    16,
+    6,
+    18
+  ],
   "lat": 28.049169,
   "lon": -80.551538,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2070501, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "Scorekarta klubu: https://images.squarespace-cdn.com/content/v1/5e7a6bf095bc3643e73a4d89/42538622-0edc-4b1d-9917-87928f926b29/spessard_inside_scorecard_online.png (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2070501, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "contact": {
+    "web": "https://brevard.golf/"
+  }
 }

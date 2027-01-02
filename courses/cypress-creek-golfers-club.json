@@ -3,36 +3,153 @@
   "name": "Cypress Creek Golfers' Club",
   "country": "US",
   "region": "Virginia",
-  "holeCount": 18,
   "lat": 36.961001,
   "lon": -76.627071,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.cypresscreekgolfersclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11810101, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.cypresscreekgolfersclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11810101, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11787 (norma platná od January 1, 2019), 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 11. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.cypresscreekgolfersclub.com/",
     "phone": "+1 757 365 4774"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.8,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6444,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5993,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5504,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.3,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4965,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.9,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4675,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "courseRating": 60.9,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 3754,
+      "ratings": {
+        "men": {
+          "courseRating": 60.9,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.0,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ]
 }

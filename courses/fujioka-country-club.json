@@ -7,33 +7,58 @@
   "lat": 35.14826,
   "lon": 137.18924,
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6250
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5803
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4925
+    }
+  ],
   "contact": {
     "web": "http://www.fujioka-cc.jp/",
     "phone": "+81 565-76-2331"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.fujioka-cc.jp/ (overeno 2027-01-01); mistni nazev: 藤岡カントリークラブ; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.fujioka-cc.jp/ (overeno 2027-01-01); delky prepocteny z yardu; 12. jamka ma dva greeny, delky jsou ke greenu Thomson; Web klubu: http://www.fujioka-cc.jp/ (overeno 2027-01-01); mistni nazev: 藤岡カントリークラブ; pocet jamek a poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

@@ -6,34 +6,151 @@
   "region": "Hyogo",
   "lat": 34.83464,
   "lon": 135.00127,
-  "source": "manual",
-  "attribution": "mistni nazev: マスターズゴルフ倶楽部; poloha https://www.openstreetmap.org/node/8017926558 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
     },
-    "holeCount": {
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3068
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2885
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2710
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2463
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3162
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2971
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2727
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2471
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3175
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2929
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2729
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2452
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.nobuta123.co.jp/masters/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://www.nobuta123.co.jp/masters/course/east/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; mistni nazev: マスターズゴルフ倶楽部; poloha https://www.openstreetmap.org/node/8017926558 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "gaps": {
+    "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     },
     "strokeIndex": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

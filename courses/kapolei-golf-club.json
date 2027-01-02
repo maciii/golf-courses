@@ -29,13 +29,13 @@
       "id": "gold",
       "name": "Gold",
       "courseRating": 74.3,
-      "slopeRating": 136,
+      "slopeRating": 137,
       "par": 72,
       "distance": 6402,
       "ratings": {
         "men": {
           "courseRating": 74.3,
-          "slopeRating": 136,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -43,14 +43,14 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 71.9,
-      "slopeRating": 132,
+      "courseRating": 72.6,
+      "slopeRating": 134,
       "par": 72,
       "distance": 6022,
       "ratings": {
         "men": {
-          "courseRating": 71.9,
-          "slopeRating": 132,
+          "courseRating": 72.6,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -58,14 +58,29 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.4,
-      "slopeRating": 125,
+      "courseRating": 70.3,
+      "slopeRating": 129,
       "par": 72,
       "distance": 5611,
       "ratings": {
         "men": {
-          "courseRating": 69.4,
-          "slopeRating": 125,
+          "courseRating": 70.3,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-2",
+      "name": "white",
+      "courseRating": 76.5,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5611,
+      "ratings": {
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 137,
           "par": 72
         }
       }
@@ -73,14 +88,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 72.4,
-      "slopeRating": 127,
+      "courseRating": 66.9,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 5020,
+      "distance": 4966,
       "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 117,
+          "par": 72
+        },
         "women": {
-          "courseRating": 72.4,
-          "slopeRating": 127,
+          "courseRating": 72.5,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -109,8 +129,8 @@
   "lat": 21.342038,
   "lon": -158.064369,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6d0219a8-413f-4cd8-84a8-e21b2fe9743a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6d0219a8-413f-4cd8-84a8-e21b2fe9743a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Hawaii State Golf Association (muži, ženy viz https://www.hawaiistategolf.org/course-ratings) https://www.hawaiistategolf.org/files/MenRatings10.09.2025.pdf (norma platná od 26-May-2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://kapoleigolf.com/"
   }

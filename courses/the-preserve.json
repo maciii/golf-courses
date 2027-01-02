@@ -34,6 +34,8 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 134,
       "par": 72,
       "distance": 5833
     },
@@ -46,14 +48,25 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 68.3,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5176
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 68.6,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 4371
+      "distance": 4371,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -79,8 +92,8 @@
   "lat": 46.567479,
   "lon": -94.282467,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://assets.milestoneinternet.com/cote-family-companies-parent/grand-view/pdf/preservescorecard.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/931180690, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://assets.milestoneinternet.com/cote-family-companies-parent/grand-view/pdf/preservescorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Scorekarta klubu: https://assets.milestoneinternet.com/cote-family-companies-parent/grand-view/pdf/preservescorecard.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/931180690, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.grandviewlodge.com/courses/the-preserve"
   }

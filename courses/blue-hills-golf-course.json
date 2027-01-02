@@ -28,12 +28,14 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.6,
+      "slopeRating": 126,
       "par": 71,
       "distance": 5901,
       "ratings": {
         "men": {
-          "courseRating": 70.1,
-          "slopeRating": 120,
+          "courseRating": 70.6,
+          "slopeRating": 126,
           "par": 71
         }
       }
@@ -41,19 +43,19 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 67.7,
-      "slopeRating": 116,
+      "courseRating": 68.6,
+      "slopeRating": 124,
       "par": 71,
       "distance": 5489,
       "ratings": {
         "men": {
-          "courseRating": 67.7,
-          "slopeRating": 116,
+          "courseRating": 68.6,
+          "slopeRating": 124,
           "par": 71
         },
         "women": {
-          "courseRating": 73.5,
-          "slopeRating": 125,
+          "courseRating": 74.5,
+          "slopeRating": 131,
           "par": 71
         }
       }
@@ -61,19 +63,19 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 65,
-      "slopeRating": 110,
+      "courseRating": 65.7,
+      "slopeRating": 117,
       "par": 71,
       "distance": 4948,
       "ratings": {
         "men": {
-          "courseRating": 65,
-          "slopeRating": 110,
+          "courseRating": 65.7,
+          "slopeRating": 117,
           "par": 71
         },
         "women": {
-          "courseRating": 70.4,
-          "slopeRating": 118,
+          "courseRating": 71.2,
+          "slopeRating": 124,
           "par": 71
         }
       }
@@ -81,18 +83,59 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 63,
-      "slopeRating": 104,
+      "courseRating": 62.8,
+      "slopeRating": 113,
       "par": 71,
+      "distance": 4369,
       "ratings": {
         "men": {
-          "courseRating": 63,
-          "slopeRating": 104,
+          "courseRating": 62.8,
+          "slopeRating": 113,
           "par": 71
         },
         "women": {
-          "courseRating": 67.9,
-          "slopeRating": 113,
+          "courseRating": 67.5,
+          "slopeRating": 116,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 60.4,
+      "slopeRating": 105,
+      "par": 71,
+      "distance": 3734,
+      "ratings": {
+        "men": {
+          "courseRating": 60.4,
+          "slopeRating": 105,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 63.4,
+          "slopeRating": 106,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "courseRating": 58.2,
+      "slopeRating": 101,
+      "par": 71,
+      "distance": 3127,
+      "ratings": {
+        "men": {
+          "courseRating": 58.2,
+          "slopeRating": 101,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 59.5,
+          "slopeRating": 97,
           "par": 71
         }
       }
@@ -121,8 +164,8 @@
   "lat": 37.31123,
   "lon": -79.907817,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 38fa51c3-d95f-43c9-b5a5-e091c959dcbb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 38fa51c3-d95f-43c9-b5a5-e091c959dcbb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11741 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.bluehillsgc.com"
   }

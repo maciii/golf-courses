@@ -6,38 +6,139 @@
   "region": "Osaka",
   "lat": 34.5171,
   "lon": 135.58651,
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    7,
+    4,
+    9,
+    5,
+    3,
+    1,
+    8,
+    6,
+    5,
+    7,
+    9,
+    2,
+    4,
+    6,
+    1,
+    8,
+    3,
+    8,
+    2,
+    4,
+    1,
+    7,
+    5,
+    3,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3198
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2923
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3016
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2770
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2882
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2547
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.seikyu-cc.com/",
     "phone": "+81 721-25-2955"
   },
   "source": "manual",
-  "attribution": "Web klubu: https://www.seikyu-cc.com/ (overeno 2027-01-01); mistni nazev: 聖丘カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.seikyu-cc.com/seikyu/course/higashi/ (overeno 2027-01-01); delky prepocteny z yardu; klub upozornuje, ze se usporadani nekterych jamek zmenilo; Web klubu: https://www.seikyu-cc.com/ (overeno 2027-01-01); mistni nazev: 聖丘カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "reason": "not-published"
     }
   }
 }

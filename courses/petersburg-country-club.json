@@ -26,14 +26,16 @@
   ],
   "tees": [
     {
-      "id": "red",
-      "name": "Red",
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.4,
+      "slopeRating": 141,
       "par": 72,
-      "distance": 4810,
+      "distance": 6468,
       "ratings": {
         "men": {
-          "courseRating": 70.2,
-          "slopeRating": 132,
+          "courseRating": 73.4,
+          "slopeRating": 141,
           "par": 72
         }
       }
@@ -41,13 +43,29 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 73.9,
-      "slopeRating": 134,
+      "courseRating": 71.5,
+      "slopeRating": 136,
       "par": 72,
+      "distance": 6078,
       "ratings": {
         "men": {
-          "courseRating": 73.9,
-          "slopeRating": 134,
+          "courseRating": 71.5,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.0,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5810,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 135,
           "par": 72
         }
       }
@@ -55,27 +73,109 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.7,
-      "slopeRating": 130,
+      "courseRating": 69.3,
+      "slopeRating": 133,
       "par": 72,
+      "distance": 5665,
       "ratings": {
         "men": {
-          "courseRating": 71.7,
-          "slopeRating": 130,
+          "courseRating": 69.3,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 136,
           "par": 72
         }
       }
     },
     {
-      "id": "gold",
-      "name": "Gold",
-      "courseRating": 68.8,
-      "slopeRating": 124,
+      "id": "white-silver",
+      "name": "White/Silver",
+      "courseRating": 67.5,
+      "slopeRating": 126,
       "par": 72,
+      "distance": 5273,
       "ratings": {
         "men": {
-          "courseRating": 68.8,
-          "slopeRating": 124,
+          "courseRating": 67.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 66.3,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4992,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.9,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4709,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-light-blue",
+      "name": "Green/Light Blue",
+      "courseRating": 66.5,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 4266,
+      "ratings": {
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "courseRating": 60.7,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 3819,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 63.5,
+          "slopeRating": 109,
           "par": 72
         }
       }
@@ -104,8 +204,8 @@
   "lat": 37.166998,
   "lon": -77.392362,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 91186b93-a990-4825-ad22-f65f7f34560b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 91186b93-a990-4825-ad22-f65f7f34560b, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11780 (norma platná od January 1, 2022), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.countryclubofpetersburg.com"
   }

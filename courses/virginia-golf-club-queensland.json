@@ -6,33 +6,104 @@
   "region": "Queensland",
   "lat": -27.37366,
   "lon": 153.06791,
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    9,
+    7,
+    4,
+    1,
+    6,
+    2,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      9,
+      4,
+      8,
+      2,
+      6,
+      3,
+      5,
+      1,
+      7
+    ],
+    "pars": [
+      4,
+      4,
+      3,
+      5,
+      3,
+      4,
+      5,
+      4,
+      5
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 36.5,
+      "slopeRating": 121,
+      "par": 36,
+      "distance": 3067,
+      "ratings": {
+        "men": {
+          "courseRating": 36.5,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 36.0,
+      "slopeRating": 119,
+      "par": 36,
+      "distance": 2976,
+      "ratings": {
+        "men": {
+          "courseRating": 36.0,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 37.0,
+      "slopeRating": 125,
+      "par": 37,
+      "distance": 2654,
+      "ratings": {
+        "women": {
+          "courseRating": 37.0,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: seznam sportovních klubů vlády Queenslandu https://www.qld.gov.au/recreation/sports/funding/playon/find-provider; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: seznam sportovních klubů vlády Queenslandu https://www.qld.gov.au/recreation/sports/funding/playon/find-provider; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/2684f31b-5b91-4bfe-b0e8-9dfe5d61a158 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

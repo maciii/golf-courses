@@ -24,12 +24,121 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5878
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5458,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 142,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 66.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4995,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.8,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4633,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.4,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4127,
+      "ratings": {
+        "men": {
+          "courseRating": 62.4,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    17,
+    3,
+    13,
+    1,
+    7,
+    15,
+    5,
+    2,
+    10,
+    16,
+    14,
+    8,
+    6,
+    4,
+    12,
+    18
+  ],
   "lat": 43.470866,
   "lon": -71.553882,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/288078941, 2027-01-01, klubem neověřeno; web klubu https://lochmeregolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lochmeregolf.com/wp-content/uploads/2026/08/Screenshot-2026-08-10-at-7.44.08-AM.png (normy a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/288078941, 2027-01-01, klubem neověřeno; web klubu https://lochmeregolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://lochmeregolf.com/",
     "phone": "+1 603 528 4653"

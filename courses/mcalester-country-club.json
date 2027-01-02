@@ -4,31 +4,82 @@
   "country": "US",
   "region": "Oklahoma",
   "holeCount": 18,
+  "pars": [
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "champ",
+      "name": "Champ",
+      "par": 70,
+      "distance": 5553
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 70,
+      "distance": 5114
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 70,
+      "distance": 4653
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "par": 70,
+      "distance": 4065
+    }
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    18,
+    12,
+    2,
+    10,
+    4,
+    16,
+    8,
+    7,
+    5,
+    1,
+    15,
+    13,
+    9,
+    3,
+    11,
+    17
+  ],
   "lat": 34.905818,
   "lon": -95.750203,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://mcalestercountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/244137638, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://mcalestercountryclub.com/golf/course/ (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://mcalestercountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/244137638, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://mcalestercountryclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

@@ -27,15 +27,15 @@
   "tees": [
     {
       "id": "boom-boom",
-      "name": "Boom-Boom",
-      "courseRating": 73.3,
-      "slopeRating": 139,
+      "name": "Boom Boom",
+      "courseRating": 73.4,
+      "slopeRating": 141,
       "par": 71,
       "distance": 6307,
       "ratings": {
         "men": {
-          "courseRating": 73.3,
-          "slopeRating": 139,
+          "courseRating": 73.4,
+          "slopeRating": 141,
           "par": 71
         }
       }
@@ -43,14 +43,14 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 71.2,
-      "slopeRating": 134,
+      "courseRating": 71.6,
+      "slopeRating": 137,
       "par": 71,
       "distance": 5940,
       "ratings": {
         "men": {
-          "courseRating": 71.2,
-          "slopeRating": 134,
+          "courseRating": 71.6,
+          "slopeRating": 137,
           "par": 71
         }
       }
@@ -58,14 +58,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.1,
-      "slopeRating": 129,
+      "courseRating": 69.5,
+      "slopeRating": 132,
       "par": 71,
       "distance": 5517,
       "ratings": {
         "men": {
-          "courseRating": 69.1,
-          "slopeRating": 129,
+          "courseRating": 69.5,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 137,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 68.1,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5234,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 128,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 132,
           "par": 71
         }
       }
@@ -73,11 +98,18 @@
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 66.2,
+      "slopeRating": 123,
       "par": 71,
       "distance": 4866,
       "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 123,
+          "par": 71
+        },
         "women": {
-          "courseRating": 70.8,
+          "courseRating": 71.0,
           "slopeRating": 127,
           "par": 71
         }
@@ -86,14 +118,19 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 66.8,
-      "slopeRating": 119,
+      "courseRating": 63.2,
+      "slopeRating": 115,
       "par": 71,
       "distance": 4203,
       "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 115,
+          "par": 71
+        },
         "women": {
-          "courseRating": 66.8,
-          "slopeRating": 119,
+          "courseRating": 66.9,
+          "slopeRating": 120,
           "par": 71
         }
       }
@@ -122,8 +159,8 @@
   "lat": 38.795147,
   "lon": -77.422532,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 385cc1ab-eec8-4869-82b3-7c31bf75ad66, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 385cc1ab-eec8-4869-82b3-7c31bf75ad66, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/12005 (norma platná od January 1, 2018), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.westfieldsgolf.com",
     "phone": "+1 703 631 3300"

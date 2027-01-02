@@ -5,7 +5,17 @@
   "country": "CL",
   "region": "Bío-Bío",
   "holeCount": 9,
-  "par": 36,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "blue",
@@ -56,17 +66,14 @@
   "lat": -37.4531999,
   "lon": -72.295576,
   "source": "manual",
-  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-7-Rios/id:54578524-ff54-4e70-a4d9-7aa40a6407ac; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-7-Rios/id:54578524-ff54-4e70-a4d9-7aa40a6407ac; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 12. 6. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "phone": "+56 43 231 7747",
-    "email": "clubdegolf7rios@gmail.com"
+    "email": "clubdegolf7rios@gmail.com",
+    "web": "https://clubdegolf7rios.cl/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -29,13 +29,28 @@
       "id": "black",
       "name": "Black",
       "courseRating": 75.5,
-      "slopeRating": 138,
+      "slopeRating": 144,
       "par": 70,
-      "distance": 6645,
+      "distance": 6687,
       "ratings": {
         "men": {
           "courseRating": 75.5,
-          "slopeRating": 138,
+          "slopeRating": 144,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 73.4,
+      "slopeRating": 140,
+      "par": 70,
+      "distance": 6265,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 140,
           "par": 70
         }
       }
@@ -43,44 +58,119 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.2,
-      "slopeRating": 130,
+      "courseRating": 71.9,
+      "slopeRating": 137,
       "par": 70,
       "distance": 5963,
       "ratings": {
         "men": {
-          "courseRating": 72.2,
-          "slopeRating": 130,
+          "courseRating": 71.9,
+          "slopeRating": 137,
           "par": 70
+        },
+        "women": {
+          "courseRating": 78.4,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.5,
+      "slopeRating": 134,
+      "par": 70,
+      "distance": 5706,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 134,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 141,
+          "par": 72
         }
       }
     },
     {
       "id": "white",
       "name": "White",
-      "courseRating": 69.7,
-      "slopeRating": 125,
+      "courseRating": 69.3,
+      "slopeRating": 131,
       "par": 70,
-      "distance": 5491,
+      "distance": 5477,
       "ratings": {
         "men": {
-          "courseRating": 69.7,
-          "slopeRating": 125,
+          "courseRating": 69.3,
+          "slopeRating": 131,
           "par": 70
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 68.0,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5232,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 128,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 135,
+          "par": 72
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.6,
-      "slopeRating": 132,
-      "par": 72,
+      "courseRating": 66.3,
+      "slopeRating": 123,
+      "par": 70,
       "distance": 4909,
       "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 123,
+          "par": 70
+        },
         "women": {
-          "courseRating": 71.6,
-          "slopeRating": 132,
+          "courseRating": 72.1,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 63.2,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4316,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 117,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 125,
           "par": 72
         }
       }
@@ -109,8 +199,8 @@
   "lat": 40.008346,
   "lon": -75.410048,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8a4f4a46-75ff-4727-b825-8c4295fc7b48, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8a4f4a46-75ff-4727-b825-8c4295fc7b48, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=4, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.aronimink.org"
   }

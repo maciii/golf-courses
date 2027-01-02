@@ -47,25 +47,73 @@
       4
     ]
   },
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 72.2,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 6218,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 77.7,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 70.9,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5994,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "rojo",
+      "name": "Rojo",
+      "courseRating": 66.6,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5221,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
   "lat": 10.2802,
   "lon": -67.5775,
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/23; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

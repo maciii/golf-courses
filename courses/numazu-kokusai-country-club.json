@@ -7,33 +7,157 @@
   "lat": 35.17881,
   "lon": 138.84121,
   "holeCount": 27,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    4,
+    1,
+    9,
+    6,
+    5,
+    2,
+    7,
+    8,
+    7,
+    9,
+    6,
+    4,
+    5,
+    2,
+    3,
+    1,
+    8,
+    8,
+    3,
+    9,
+    5,
+    4,
+    2,
+    6,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "fuji",
+      "name": "Fuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3116
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2907
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2420
+        }
+      ]
+    },
+    {
+      "id": "hakone",
+      "name": "Hakone",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3071
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2858
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2336
+        }
+      ]
+    },
+    {
+      "id": "amagi",
+      "name": "Amagi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2932
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2725
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2267
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 55-923-3222",
     "web": "https://nkcc.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 沼津国際カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://nkcc.jp/course/fuji/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 沼津国際カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }

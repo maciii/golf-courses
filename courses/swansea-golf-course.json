@@ -7,30 +7,77 @@
   "lat": -42.12615,
   "lon": 148.08143,
   "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    7,
+    2,
+    4,
+    3,
+    9,
+    8,
+    6,
+    5
+  ],
+  "women": {
+    "strokeIndex": [
+      1,
+      7,
+      4,
+      9,
+      3,
+      8,
+      6,
+      5,
+      2
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 30.0,
+      "slopeRating": 92,
+      "par": 31,
+      "distance": 1912,
+      "ratings": {
+        "men": {
+          "courseRating": 30.0,
+          "slopeRating": 92
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 30.5,
+      "slopeRating": 88,
+      "par": 31,
+      "distance": 1740,
+      "ratings": {
+        "women": {
+          "courseRating": 30.5,
+          "slopeRating": 88
+        }
+      }
+    }
+  ],
   "contact": {
     "web": "https://swanseagolfclubtas.org.au/",
     "phone": "+61 3 6257 8262",
     "email": "swanseagolfclub1@bigpond.com"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://swanseagolfclubtas.org.au/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://swanseagolfclubtas.org.au/; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/409ec4d1-7af2-41da-9554-6c8e70fafda4 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

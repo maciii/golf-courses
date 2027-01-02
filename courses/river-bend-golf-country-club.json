@@ -28,14 +28,29 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 74.2,
-      "slopeRating": 139,
+      "courseRating": 73.9,
+      "slopeRating": 142,
       "par": 71,
       "distance": 6340,
       "ratings": {
         "men": {
-          "courseRating": 74.2,
-          "slopeRating": 139,
+          "courseRating": 73.9,
+          "slopeRating": 142,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 72.6,
+      "slopeRating": 141,
+      "par": 71,
+      "distance": 6068,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 141,
           "par": 71
         }
       }
@@ -43,14 +58,14 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.1,
-      "slopeRating": 135,
+      "courseRating": 71.8,
+      "slopeRating": 137,
       "par": 71,
       "distance": 5916,
       "ratings": {
         "men": {
-          "courseRating": 72.1,
-          "slopeRating": 135,
+          "courseRating": 71.8,
+          "slopeRating": 137,
           "par": 71
         }
       }
@@ -58,19 +73,39 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71,
-      "slopeRating": 133,
+      "courseRating": 70.7,
+      "slopeRating": 134,
       "par": 71,
       "distance": 5685,
       "ratings": {
         "men": {
-          "courseRating": 71,
-          "slopeRating": 133,
+          "courseRating": 70.7,
+          "slopeRating": 134,
           "par": 71
         },
         "women": {
-          "courseRating": 76.7,
-          "slopeRating": 138,
+          "courseRating": 76.9,
+          "slopeRating": 137,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 70.1,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5551,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 132,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 135,
           "par": 71
         }
       }
@@ -78,34 +113,79 @@
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 69.8,
-      "slopeRating": 130,
+      "courseRating": 69.1,
+      "slopeRating": 129,
       "par": 71,
       "distance": 5368,
       "ratings": {
         "men": {
-          "courseRating": 69.8,
-          "slopeRating": 130,
+          "courseRating": 69.1,
+          "slopeRating": 129,
           "par": 71
         },
         "women": {
-          "courseRating": 74.7,
-          "slopeRating": 134,
+          "courseRating": 75.0,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green-gold",
+      "name": "Green/Gold",
+      "courseRating": 67.2,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 4983,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 132,
           "par": 71
         }
       }
     },
     {
       "id": "red",
-      "name": "Red",
-      "courseRating": 71.2,
+      "name": "Gold",
+      "courseRating": 66.2,
       "slopeRating": 123,
       "par": 71,
       "distance": 4763,
       "ratings": {
-        "women": {
-          "courseRating": 71.2,
+        "men": {
+          "courseRating": 66.2,
           "slopeRating": 123,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 125,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 63.6,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4161,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 121,
           "par": 71
         }
       }
@@ -134,8 +214,8 @@
   "lat": 39.017071,
   "lon": -77.287697,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a577dc38-e15c-4d5f-b8d1-4eb34db891c7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a577dc38-e15c-4d5f-b8d1-4eb34db891c7, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11953 (norma platná od January 1, 2019), 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.rbgcc.org",
     "phone": "+1 703 759 3030"

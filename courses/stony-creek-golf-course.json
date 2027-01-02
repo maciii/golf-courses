@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 63.3,
-      "slopeRating": 108,
+      "courseRating": 63.4,
+      "slopeRating": 110,
       "par": 65,
-      "distance": 4576,
+      "distance": 4446,
       "ratings": {
         "men": {
-          "courseRating": 63.3,
-          "slopeRating": 108,
+          "courseRating": 63.4,
+          "slopeRating": 110,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 113,
           "par": 65
         }
       }
@@ -43,14 +48,19 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 61.2,
-      "slopeRating": 103,
+      "courseRating": 61.4,
+      "slopeRating": 105,
       "par": 65,
       "distance": 4045,
       "ratings": {
         "men": {
-          "courseRating": 61.2,
-          "slopeRating": 103,
+          "courseRating": 61.4,
+          "slopeRating": 105,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 65.2,
+          "slopeRating": 108,
           "par": 65
         }
       }
@@ -58,12 +68,19 @@
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 58.5,
+      "slopeRating": 91,
       "par": 65,
       "distance": 3264,
       "ratings": {
         "men": {
-          "courseRating": 60.1,
-          "slopeRating": 95,
+          "courseRating": 58.5,
+          "slopeRating": 91,
+          "par": 65
+        },
+        "women": {
+          "courseRating": 60.5,
+          "slopeRating": 98,
           "par": 65
         }
       }
@@ -92,8 +109,8 @@
   "lat": 41.708415,
   "lon": -87.771109,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9a0a5794-3589-41b7-88f2-b679ae8c8640, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9a0a5794-3589-41b7-88f2-b679ae8c8640, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.golfstonycreek.com/",
     "phone": "+1 708 857 2433"

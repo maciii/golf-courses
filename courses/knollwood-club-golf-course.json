@@ -28,29 +28,69 @@
     {
       "id": "back",
       "name": "Back",
-      "courseRating": 75.5,
-      "slopeRating": 142,
+      "courseRating": 74.5,
+      "slopeRating": 138,
       "par": 72,
-      "distance": 6586,
+      "distance": 6487,
       "ratings": {
         "men": {
-          "courseRating": 75.5,
-          "slopeRating": 142,
+          "courseRating": 74.5,
+          "slopeRating": 138,
           "par": 72
         }
       }
     },
     {
-      "id": "member",
-      "name": "Member",
+      "id": "back-alison",
+      "name": "Back / Alison",
       "courseRating": 73.1,
-      "slopeRating": 136,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 6110,
+      "distance": 6231,
       "ratings": {
         "men": {
           "courseRating": 73.1,
-          "slopeRating": 136,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "alison",
+      "name": "Alison",
+      "courseRating": 72.1,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6063,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "alison-middle",
+      "name": "Alison / Middle",
+      "courseRating": 70.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5676,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 141,
           "par": 72
         }
       }
@@ -58,14 +98,39 @@
     {
       "id": "middle",
       "name": "Middle",
-      "courseRating": 69.7,
-      "slopeRating": 127,
+      "courseRating": 69.2,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5426,
+      "distance": 5445,
       "ratings": {
         "men": {
-          "courseRating": 69.7,
-          "slopeRating": 127,
+          "courseRating": 69.2,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "middle-front",
+      "name": "Middle / Front",
+      "courseRating": 67.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5142,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -73,13 +138,19 @@
     {
       "id": "front",
       "name": "Front",
-      "courseRating": 73.6,
-      "slopeRating": 136,
+      "courseRating": 65.2,
+      "slopeRating": 115,
       "par": 72,
+      "distance": 4632,
       "ratings": {
         "men": {
-          "courseRating": 73.6,
-          "slopeRating": 136,
+          "courseRating": 65.2,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 128,
           "par": 72
         }
       }
@@ -108,8 +179,8 @@
   "lat": 42.274318,
   "lon": -87.882519,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a0fa7a08-eaa8-4fa6-b24b-ec4bfd6bd0ba, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste a0fa7a08-eaa8-4fa6-b24b-ec4bfd6bd0ba, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.knollwoodclub.org/",
     "phone": "+1 847 234 1600"

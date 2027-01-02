@@ -4,29 +4,107 @@
   "club": "Best Ocean Golf",
   "country": "TH",
   "region": "Samut Sakhon",
-  "holeCount": 18,
   "lat": 13.54403,
   "lon": 100.32677,
-  "source": "manual",
-  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/best-ocean-golf-hotel/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/4270654; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.3,
+      "slopeRating": 139,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73.3,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 131,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5423,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 5021
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.1,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4491,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 112
+        }
+      }
+    }
+  ],
   "gaps": {
-    "pars": {
+    "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "strokeIndex": {
+    "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "svaz TGA normu vydal, zapíše se, až bude znám par"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "reason": "not-published",
+      "note": "svaz má u části odpališť jen odhad"
     }
-  }
+  },
+  "source": "manual",
+  "attribution": "hřiště a norma Thailand Golf Association https://www.tga.or.th/tga2024/course-slope-rating/best-ocean-golf-hotel/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/relation/4270654; rezervační portál Golfdigg, časy na leden 2027 https://golfdigg.com/en/courses/best-ocean-golf-club; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 14. 10. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

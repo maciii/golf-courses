@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.1,
+      "courseRating": 72.0,
       "slopeRating": 129,
       "par": 72,
-      "distance": 6120,
+      "distance": 6088,
       "ratings": {
         "men": {
-          "courseRating": 72.1,
+          "courseRating": 72.0,
           "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.3,
+          "slopeRating": 139,
           "par": 72
         }
       }
@@ -43,28 +48,80 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.7,
-      "slopeRating": 126,
+      "courseRating": 70.6,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5834,
+      "distance": 5802,
       "ratings": {
         "men": {
-          "courseRating": 70.7,
-          "slopeRating": 126,
+          "courseRating": 70.6,
+          "slopeRating": 125,
           "par": 72
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 135,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "courseRating": 69.0,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5479,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.7,
+          "slopeRating": 131,
+          "par": 75
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 67.8,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5255,
+      "distance": 5223,
       "ratings": {
         "men": {
           "courseRating": 67.8,
           "slopeRating": 119,
           "par": 72
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 128,
+          "par": 75
+        }
+      }
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "courseRating": 66.8,
+      "slopeRating": 117,
+      "par": 68,
+      "distance": 5031,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 117,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 125,
+          "par": 75
         }
       }
     }
@@ -92,8 +149,8 @@
   "lat": 42.155673,
   "lon": -87.973319,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 201a872f-0338-47f9-abea-5c1e650b0a6a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 201a872f-0338-47f9-abea-5c1e650b0a6a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.buffalogrovegolf.com/",
     "phone": "+1 847 459 5520"

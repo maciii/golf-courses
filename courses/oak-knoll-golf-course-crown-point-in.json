@@ -3,22 +3,37 @@
   "name": "Oak Knoll Golf Course",
   "country": "US",
   "region": "Indiana",
-  "holeCount": 18,
   "lat": 41.4167,
   "lon": -87.391045,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfoakknoll.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295416986, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.golfoakknoll.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295416986, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 3. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.golfoakknoll.net/",
     "phone": "+1 219 663 3349"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

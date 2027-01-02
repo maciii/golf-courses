@@ -28,14 +28,29 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.9,
+      "courseRating": 73.3,
       "slopeRating": 134,
       "par": 71,
-      "distance": 6083,
+      "distance": 6126,
       "ratings": {
         "men": {
-          "courseRating": 72.9,
+          "courseRating": 73.3,
           "slopeRating": 134,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 72.8,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 6026,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 133,
           "par": 71
         }
       }
@@ -43,55 +58,100 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 71.8,
+      "courseRating": 71.9,
       "slopeRating": 131,
       "par": 71,
       "distance": 5852,
       "ratings": {
         "men": {
-          "courseRating": 71.8,
+          "courseRating": 71.9,
           "slopeRating": 131,
           "par": 71
         },
         "women": {
-          "courseRating": 77.4,
-          "slopeRating": 139,
-          "par": 74
+          "courseRating": 77.3,
+          "slopeRating": 141,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 69.9,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5445,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 136,
+          "par": 73
         }
       }
     },
     {
       "id": "green",
       "name": "Green",
-      "courseRating": 69.3,
-      "slopeRating": 125,
+      "courseRating": 68.3,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 5343,
+      "distance": 5121,
       "ratings": {
         "men": {
-          "courseRating": 69.3,
-          "slopeRating": 125,
+          "courseRating": 68.3,
+          "slopeRating": 122,
           "par": 71
         },
         "women": {
-          "courseRating": 74.3,
+          "courseRating": 72.8,
           "slopeRating": 132,
-          "par": 74
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "green-red",
+      "name": "Green/Red",
+      "courseRating": 66.7,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4791,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 128,
+          "par": 73
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 73.6,
-      "slopeRating": 131,
-      "par": 74,
-      "distance": 5228,
+      "courseRating": 65.5,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 4545,
       "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 115,
+          "par": 71
+        },
         "women": {
-          "courseRating": 73.6,
-          "slopeRating": 131,
-          "par": 74
+          "courseRating": 69.3,
+          "slopeRating": 125,
+          "par": 73
         }
       }
     }
@@ -119,8 +179,8 @@
   "lat": 42.202871,
   "lon": -88.139106,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 38d0749b-2783-4062-9845-d06db92cc43e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 38d0749b-2783-4062-9845-d06db92cc43e, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.biltmore-cc.com/",
     "phone": "+1 847 381 1960"

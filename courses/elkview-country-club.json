@@ -28,13 +28,13 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.1,
+      "courseRating": 72.4,
       "slopeRating": 128,
       "par": 72,
-      "distance": 6032,
+      "distance": 6062,
       "ratings": {
         "men": {
-          "courseRating": 72.1,
+          "courseRating": 72.4,
           "slopeRating": 128,
           "par": 72
         }
@@ -43,14 +43,14 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 70.5,
-      "slopeRating": 124,
+      "courseRating": 70.6,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5647,
+      "distance": 5739,
       "ratings": {
         "men": {
-          "courseRating": 70.5,
-          "slopeRating": 124,
+          "courseRating": 70.6,
+          "slopeRating": 122,
           "par": 72
         }
       }
@@ -58,14 +58,19 @@
     {
       "id": "gold",
       "name": "Gold",
-      "courseRating": 67.1,
-      "slopeRating": 117,
+      "courseRating": 66.7,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 5073,
+      "distance": 5043,
       "ratings": {
         "men": {
-          "courseRating": 67.1,
-          "slopeRating": 117,
+          "courseRating": 66.7,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 119,
           "par": 72
         }
       }
@@ -73,13 +78,39 @@
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 71.9,
-      "slopeRating": 123,
+      "courseRating": 64.8,
+      "slopeRating": 110,
       "par": 72,
+      "distance": 4807,
       "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 110,
+          "par": 72
+        },
         "women": {
-          "courseRating": 71.9,
-          "slopeRating": 123,
+          "courseRating": 70.1,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 61.1,
+      "slopeRating": 102,
+      "par": 72,
+      "distance": 3682,
+      "ratings": {
+        "men": {
+          "courseRating": 61.1,
+          "slopeRating": 102,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 62.7,
+          "slopeRating": 100,
           "par": 72
         }
       }
@@ -108,8 +139,8 @@
   "lat": 41.634164,
   "lon": -75.538012,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e2986aca-bbef-49e8-8232-da05579834b4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e2986aca-bbef-49e8-8232-da05579834b4, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; normy a délky odpališť Pennsylvania Golf Association https://www.pagolf.org/golf-membership/clubs.asp?cid=424, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "http://www.elkviewgolf.com",
     "phone": "+1 570 222 3080"

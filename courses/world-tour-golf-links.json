@@ -4,32 +4,107 @@
   "country": "US",
   "region": "South Carolina",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.8,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5966
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.3,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5682,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 68.1,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5327,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.1,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4510,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 33.735353,
   "lon": -78.909576,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.theworldtourgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/449459652, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://admin.theworldtourgolf.com/wp-content/uploads/2026/12/World-Tour-Golf-Links-Scorecard.pdf (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.theworldtourgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/449459652, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.theworldtourgolf.com/",
     "phone": "+1 843 236 2000"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

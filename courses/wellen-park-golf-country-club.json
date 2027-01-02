@@ -4,32 +4,68 @@
   "country": "US",
   "region": "Florida",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "i",
+      "name": "I",
+      "par": 72,
+      "distance": 6372
+    },
+    {
+      "id": "ii",
+      "name": "II",
+      "par": 72,
+      "distance": 5740
+    },
+    {
+      "id": "iv",
+      "name": "IV",
+      "par": 72,
+      "distance": 4566
+    },
+    {
+      "id": "v",
+      "name": "V",
+      "par": 72,
+      "distance": 4013
+    }
+  ],
   "lat": 27.011703,
   "lon": -82.32669,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.wellenparkflgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1235702604, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.wellenparkflgc.com/course (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.wellenparkflgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1235702604, 2027-01-01",
+  "updatedAt": "2027-01-01T22:00:00.000Z",
   "contact": {
     "web": "https://www.wellenparkflgc.com/",
     "phone": "+1 941 406 9200"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"

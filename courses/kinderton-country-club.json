@@ -1,0 +1,160 @@
+{
+  "id": "kinderton-country-club",
+  "name": "Kinderton Country Club",
+  "country": "US",
+  "region": "Virginia",
+  "lat": 36.614435,
+  "lon": -78.547606,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "source": "manual",
+  "attribution": "Hřiště podle webu klubu https://kindertoncountryclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; normy a délky odpališť Virginia State Golf Association https://vsga.org/courselisting/11874 (norma platná od January 1, 2022), 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 31. 10. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "contact": {
+    "web": "https://kindertoncountryclub.com/",
+    "phone": "+1 434 374 8822"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-01",
+      "reason": "unclear",
+      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    }
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5899,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 130,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5613,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 66.6,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5057,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 64.9,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4686,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.8,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4476,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 111,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 61.2,
+      "slopeRating": 107,
+      "par": 71,
+      "distance": 3824,
+      "ratings": {
+        "men": {
+          "courseRating": 61.2,
+          "slopeRating": 107,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 64.7,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ]
+}

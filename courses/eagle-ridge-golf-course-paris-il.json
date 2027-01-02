@@ -28,14 +28,19 @@
     {
       "id": "blue",
       "name": "Blue",
-      "courseRating": 72.2,
-      "slopeRating": 124,
+      "courseRating": 72.0,
+      "slopeRating": 125,
       "par": 72,
       "distance": 6025,
       "ratings": {
         "men": {
-          "courseRating": 72.2,
-          "slopeRating": 124,
+          "courseRating": 72.0,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 134,
           "par": 72
         }
       }
@@ -44,29 +49,59 @@
       "id": "white",
       "name": "White",
       "courseRating": 70.2,
-      "slopeRating": 119,
+      "slopeRating": 122,
       "par": 72,
       "distance": 5705,
       "ratings": {
         "men": {
           "courseRating": 70.2,
-          "slopeRating": 119,
+          "slopeRating": 122,
           "par": 72
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 66.0,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4857,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 123,
+          "par": 73
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.6,
-      "slopeRating": 117,
-      "par": 73,
+      "courseRating": 65.0,
+      "slopeRating": 108,
+      "par": 72,
       "distance": 4775,
       "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 108,
+          "par": 72
+        },
         "women": {
           "courseRating": 70.6,
-          "slopeRating": 117,
-          "par": 73
+          "slopeRating": 120,
+          "par": 71
         }
       }
     }
@@ -94,8 +129,8 @@
   "lat": 39.615932,
   "lon": -87.664979,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ec9f7071-466d-46b1-ba5d-83e582e69e51, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ec9f7071-466d-46b1-ba5d-83e582e69e51, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.eagleridgeparis.com/",
     "phone": "+1 217 463 3434"

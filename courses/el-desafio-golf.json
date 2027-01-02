@@ -4,29 +4,68 @@
   "club": "El Desafío Golf",
   "country": "AR",
   "region": "Neuquén",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "pro",
+      "name": "Pro",
+      "par": 36,
+      "distance": 3317
+    },
+    {
+      "id": "el-desafio",
+      "name": "El Desafío",
+      "par": 36,
+      "distance": 3101
+    },
+    {
+      "id": "member",
+      "name": "Member",
+      "par": 36,
+      "distance": 2948
+    },
+    {
+      "id": "alternate",
+      "name": "Alternate",
+      "par": 36,
+      "distance": 2612
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 36,
+      "distance": 2139
+    }
+  ],
   "lat": -40.1423658,
   "lon": -71.1900037,
   "source": "manual",
-  "attribution": "Hřiště doloženo: GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; karta klubu: https://eldesafioresort.com/club-de-golf/, hraje se prvních devět jamek, délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://eldesafioresort.com/club-de-golf/"
+  },
+  "history": {
+    "architect": "Greg Norman",
+    "source": "https://eldesafioresort.com/club-de-golf/"
+  },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

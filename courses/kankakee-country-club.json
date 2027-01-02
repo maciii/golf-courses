@@ -28,14 +28,34 @@
     {
       "id": "black",
       "name": "Black",
-      "courseRating": 69.2,
-      "slopeRating": 128,
+      "courseRating": 68.8,
+      "slopeRating": 124,
       "par": 70,
-      "distance": 5352,
+      "distance": 5326,
       "ratings": {
         "men": {
-          "courseRating": 69.2,
-          "slopeRating": 128,
+          "courseRating": 68.8,
+          "slopeRating": 124,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 133,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "blended",
+      "name": "Blended",
+      "courseRating": 68.1,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 5197,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 122,
           "par": 70
         }
       }
@@ -43,30 +63,80 @@
     {
       "id": "white",
       "name": "White",
-      "courseRating": 67.9,
-      "slopeRating": 125,
+      "courseRating": 67.6,
+      "slopeRating": 121,
       "par": 70,
-      "distance": 5098,
+      "distance": 5101,
       "ratings": {
         "men": {
-          "courseRating": 67.9,
-          "slopeRating": 125,
+          "courseRating": 67.6,
+          "slopeRating": 121,
           "par": 70
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.2,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4811,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 117,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red-2",
+      "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 125,
+      "par": 73,
+      "distance": 4708,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 125,
+          "par": 73
         }
       }
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 70.5,
-      "slopeRating": 129,
-      "par": 73,
-      "distance": 4734,
+      "courseRating": 63.7,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 4274,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 111,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 67.6,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 4274,
       "ratings": {
         "women": {
-          "courseRating": 70.5,
-          "slopeRating": 129,
-          "par": 73
+          "courseRating": 67.6,
+          "slopeRating": 119,
+          "par": 70
         }
       }
     }
@@ -94,8 +164,8 @@
   "lat": 41.104386,
   "lon": -87.839492,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3ae236a0-e5f3-4616-a880-9cd7992f18b9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 3ae236a0-e5f3-4616-a880-9cd7992f18b9, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
   "contact": {
     "web": "https://www.kankakeecountryclub.com/"
   }

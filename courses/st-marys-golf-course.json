@@ -6,33 +6,58 @@
   "region": "Tasmania",
   "lat": -41.58493,
   "lon": 148.18599,
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    6,
+    4,
+    7,
+    2,
+    9,
+    8,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 32.5,
+      "slopeRating": 115,
+      "par": 34,
+      "distance": 2433,
+      "ratings": {
+        "men": {
+          "courseRating": 32.5,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 34,
+      "distance": 2342
+    }
+  ],
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: přehled hřišť turistického webu East Coast Tasmania https://eastcoasttasmania.com/2021/03/tee-off-around-east-coast-tassie; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: přehled hřišť turistického webu East Coast Tasmania https://eastcoasttasmania.com/2021/03/tee-off-around-east-coast-tassie; pary, stroke index, délky a normy: GolfingRecord https://www.golfingrecord.com/golf-scorecard/1fe1d5e9-a978-4c16-9f11-61365579a8e2 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-01T20:30:00.000Z"
 }

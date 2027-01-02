@@ -3,40 +3,112 @@
   "name": "Chardon Lakes Golf Course",
   "country": "US",
   "region": "Ohio",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6135
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 71.3,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5639
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.8,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 5061,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 114,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 129,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 64.0,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4447,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    7,
+    9,
+    3,
+    1,
+    11,
+    17,
+    5,
+    14,
+    18,
+    10,
+    8,
+    12,
+    16,
+    2,
+    6,
+    4
+  ],
   "lat": 41.569288,
   "lon": -81.206495,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.chardonlakes.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/306062894, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.chardonlakes.com/wp-content/uploads/sites/5420/2026/01/scorecard-1.png (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů, stroke index mužů ověřen okem 2027-01-02); Hřiště podle webu klubu https://www.chardonlakes.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/306062894, 2027-01-01",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://www.chardonlakes.com/",
     "phone": "+1 440 285 4653"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

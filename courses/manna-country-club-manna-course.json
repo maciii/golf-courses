@@ -6,34 +6,176 @@
   "region": "Chiba",
   "lat": 35.47426,
   "lon": 140.26123,
+  "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    1,
+    4,
+    7,
+    3,
+    9,
+    6,
+    5,
+    8,
+    2,
+    4,
+    1,
+    7,
+    6,
+    3,
+    9,
+    8,
+    5,
+    2,
+    7,
+    4,
+    1,
+    9,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "orange",
+      "name": "Orange"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "kobushi",
+      "name": "Kobushi",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2992
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2791
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "distance": 2649
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2546
+        }
+      ]
+    },
+    {
+      "id": "tsutsuji",
+      "name": "Tsutsuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3057
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2784
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "distance": 2633
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2367
+        }
+      ]
+    },
+    {
+      "id": "kusunoki",
+      "name": "Kusunoki",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 2993
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2769
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "distance": 2579
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2326
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.mannacc.com/course"
+  },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Chiba: https://www.pref.chiba.lg.jp/zeimu/aramashi/shurui/documents/tokutyousyaitirann7.pdf (overeno 2027-01-01); mistni nazev: 真名カントリークラブ 真名コース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.mannacc.com/course/manna-course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu Bent; Uredni seznam hrist prefektury Chiba: https://www.pref.chiba.lg.jp/zeimu/aramashi/shurui/documents/tokutyousyaitirann7.pdf (overeno 2027-01-01); mistni nazev: 真名カントリークラブ 真名コース; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

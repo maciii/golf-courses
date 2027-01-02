@@ -4,35 +4,95 @@
   "country": "US",
   "region": "New York",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.1,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 5985
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.9,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5778
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "courseRating": 68.3,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5141
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.6,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4855
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.9,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4376
+    }
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    11,
+    13,
+    1,
+    17,
+    9,
+    15,
+    5,
+    8,
+    16,
+    6,
+    10,
+    4,
+    12,
+    18,
+    2,
+    14
+  ],
   "lat": 42.461633,
   "lon": -79.103409,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://tricountycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/136101493, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://tricountycountryclub.com/img_8652/ (normy, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů, stroke index mužů ověřen okem 2027-01-02); Hřiště podle webu klubu https://tricountycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/136101493, 2027-01-01",
+  "updatedAt": "2027-01-02T00:30:00.000Z",
   "contact": {
     "web": "https://tricountycountryclub.com/",
     "phone": "+1 716 965 2053"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

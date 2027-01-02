@@ -6,34 +6,79 @@
   "region": "Chiba",
   "lat": 35.86618,
   "lon": 140.40875,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    1,
+    11,
+    7,
+    13,
+    5,
+    17,
+    10,
+    16,
+    6,
+    14,
+    2,
+    8,
+    4,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6046
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5682
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5230
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "distance": 4524
+    }
+  ],
+  "contact": {
+    "web": "https://akatonbo-cc.com/"
+  },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Chiba: https://www.pref.chiba.lg.jp/zeimu/aramashi/shurui/documents/tokutyousyaitirann7.pdf (overeno 2027-01-01); mistni nazev: 赤とんぼカントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://akatonbo-cc.com/course.html (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Chiba: https://www.pref.chiba.lg.jp/zeimu/aramashi/shurui/documents/tokutyousyaitirann7.pdf (overeno 2027-01-01); mistni nazev: 赤とんぼカントリークラブ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je v úředním seznamu provozovaných hřišť prefektury."
+      "reason": "not-published"
     }
   }
 }

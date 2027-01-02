@@ -26,16 +26,121 @@
   ],
   "tees": [
     {
-      "id": "middle",
-      "name": "Middle",
-      "courseRating": 69.6,
-      "slopeRating": 112,
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.0,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5715,
+      "distance": 6326,
       "ratings": {
         "men": {
-          "courseRating": 69.6,
-          "slopeRating": 112,
+          "courseRating": 73.0,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 80.0,
+          "slopeRating": 146,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5909,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5689,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5404,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 66.1,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4948,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.7,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 4671,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 124,
           "par": 72
         }
       }
@@ -64,6 +169,9 @@
   "lat": 45.248494,
   "lon": -84.852448,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 57b04f1d-3c43-4cbd-93c8-33b7f2459a54, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 57b04f1d-3c43-4cbd-93c8-33b7f2459a54, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; normy a délky odpališť Chicago District Golf Association https://www.cdga.org/golf-clubs/ratings.asp, 2027-01-01",
+  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "contact": {
+    "web": "https://springbrookgolf.com/"
+  }
 }

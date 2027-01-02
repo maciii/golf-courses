@@ -7,29 +7,156 @@
   "lat": 43.27615,
   "lon": 141.44619,
   "holeCount": 27,
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    1,
+    7,
+    9,
+    8,
+    6,
+    4,
+    3,
+    5,
+    2,
+    8,
+    6,
+    3,
+    7,
+    4,
+    9,
+    1,
+    4,
+    5,
+    2,
+    7,
+    3,
+    8,
+    9,
+    1,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3203
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2948
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2366
+        }
+      ]
+    },
+    {
+      "id": "suzuran",
+      "name": "Suzuran",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3227
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2933
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2379
+        }
+      ]
+    },
+    {
+      "id": "hamanasu",
+      "name": "Hamanasu",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3260
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2975
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2373
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.taiheiyoclub.co.jp/course/sapporo/information.html"
+  },
   "source": "manual",
-  "attribution": "mistni nazev: 太平洋クラブ 札幌コース; pocet jamek a poloha https://www.openstreetmap.org/way/646454566 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.taiheiyoclub.co.jp/course/sapporo/information.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 太平洋クラブ 札幌コース; pocet jamek a poloha https://www.openstreetmap.org/way/646454566 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+      "reason": "not-published"
     }
   }
 }

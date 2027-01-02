@@ -7,32 +7,157 @@
   "lat": 35.18224,
   "lon": 138.57155,
   "holeCount": 27,
-  "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: リバー富士カントリークラブ; poloha a pocet jamek OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    8,
+    1,
+    5,
+    3,
+    9,
+    2,
+    7,
+    7,
+    3,
+    6,
+    2,
+    9,
+    5,
+    1,
+    4,
+    8,
+    6,
+    9,
+    4,
+    8,
+    2,
+    7,
+    1,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "fuji",
+      "name": "Fuji",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2945
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2755
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2368
+        }
+      ]
+    },
+    {
+      "id": "kai",
+      "name": "Kai",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3112
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2873
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2569
+        }
+      ]
+    },
+    {
+      "id": "suruga",
+      "name": "Suruga",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3018
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2786
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2340
+        }
+      ]
+    }
+  ],
   "contact": {
-    "phone": "+81 545-85-3371"
+    "phone": "+81 545-85-3371",
+    "web": "https://rfcc.tatemono-golf.com/guide/"
   },
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://rfcc.tatemono-golf.com/guide/ (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: リバー富士カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Klubový web zatím nebyl projitý."
+      "reason": "not-published"
     }
   }
 }

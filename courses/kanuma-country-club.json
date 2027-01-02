@@ -7,33 +7,237 @@
   "lat": 36.49937,
   "lon": 139.77852,
   "holeCount": 45,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    1,
+    7,
+    13,
+    17,
+    11,
+    5,
+    10,
+    4,
+    16,
+    2,
+    8,
+    14,
+    18,
+    12,
+    6,
+    9,
+    3,
+    15,
+    13,
+    1,
+    7,
+    17,
+    11,
+    5,
+    4,
+    10,
+    16,
+    8,
+    2,
+    14,
+    18,
+    12,
+    6,
+    2,
+    5,
+    7,
+    9,
+    1,
+    4,
+    6,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north-out",
+      "name": "North Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3026
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2855
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2444
+        }
+      ]
+    },
+    {
+      "id": "north-in",
+      "name": "North In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2910
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2750
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2295
+        }
+      ]
+    },
+    {
+      "id": "south-out",
+      "name": "South Out",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2960
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2786
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2432
+        }
+      ]
+    },
+    {
+      "id": "south-in",
+      "name": "South In",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3076
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2947
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2564
+        }
+      ]
+    },
+    {
+      "id": "kogane",
+      "name": "Kogane",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3040
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2880
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2546
+        }
+      ]
+    }
+  ],
   "contact": {
     "phone": "+81 289-75-2131",
     "web": "http://www.kcc45.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鹿沼カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kcc45.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou ke greenu A; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 鹿沼カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T20:30:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
       "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "reason": "not-published"
     }
   }
 }
