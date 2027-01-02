@@ -4,49 +4,91 @@
   "club": "Beverly Place Golf Club",
   "country": "PH",
   "region": "Pampanga",
+  "holeCount": 18,
   "lat": 15.07251,
   "lon": 120.68624,
-  "holeCount": 18,
-  "pars": [
-    5,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    5,
-    5
+  "pars": [5, 3, 4, 3, 4, 4, 4, 3, 4, 4, 4, 3, 4, 5, 3, 4, 5, 5],
+  "strokeIndex": [6, 16, 12, 14, 2, 10, 8, 18, 4, 7, 5, 17, 3, 9, 15, 11, 1, 13],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.4,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5766,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.2,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5296,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 64.8,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 4724,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.0,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4500,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.6,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4211,
+      "ratings": {
+        "women": {
+          "courseRating": 65.6,
+          "slopeRating": 112
+        }
+      }
+    }
   ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1572091319; overeno 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 12. 11. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Beverly Place Golf & Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1572091319; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 45 436 1860",
     "email": "beverlyplacereg@yahoo.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

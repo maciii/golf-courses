@@ -7,27 +7,64 @@
   "holeCount": 18,
   "lat": 10.82071,
   "lon": 122.52251,
-  "pars": [4, 4, 4, 5, 3, 4, 4, 4, 4, 3, 4, 5, 3, 5, 4, 3, 4, 4],
+  "pars": [4, 4, 4, 5, 3, 4, 4, 4, 4, 3, 4, 4, 3, 5, 4, 3, 4, 4],
+  "strokeIndex": [5, 3, 7, 9, 17, 15, 11, 1, 13, 14, 6, 12, 16, 2, 4, 18, 8, 10],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 5524,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.9,
+      "slopeRating": 127,
+      "par": 70,
+      "distance": 5273,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.1,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 4941,
+      "ratings": {
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 126
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "pary jamek OpenStreetMap contributors (ODbL), neověřené u klubu; klub vede National Golf Association of the Philippines https://ngap.ph/iloilo-golf-country-club-inc/; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/167420206; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Iloilo Golf & Country Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/167420206; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 33 523 9778",
     "email": "iloilogolf@yahoo.com"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",

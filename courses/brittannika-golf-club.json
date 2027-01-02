@@ -4,35 +4,48 @@
   "club": "Brittannika Golf Club",
   "country": "PH",
   "region": "South Cotabato",
+  "holeCount": 18,
   "lat": 6.38118,
   "lon": 124.9795,
+  "pars": [3, 4, 4, 4, 4, 3, 4, 4, 3, 4, 3, 3, 3, 4, 4, 3, 3, 4],
+  "strokeIndex": [18, 2, 1, 4, 6, 7, 16, 9, 10, 17, 8, 5, 3, 14, 11, 12, 15, 13],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 62.0,
+      "slopeRating": 110,
+      "par": 64,
+      "distance": 4037,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.0,
+      "slopeRating": 102,
+      "par": 64,
+      "distance": 3373,
+      "ratings": {
+        "women": {
+          "courseRating": 60.0,
+          "slopeRating": 102
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "klub vede National Golf Association of the Philippines https://www.ngap.ph; poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1587877712; overeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "karta a normy National Golf Association of the Philippines https://www.ngapwhs.com/find-a-club (Brittannika Golf Club); poloha OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/way/1587877712; overeno 2027-01-02",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "phone": "+63 82 222 1200"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published",
