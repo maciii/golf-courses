@@ -88,25 +88,129 @@
       "id": "east-out",
       "name": "East Out",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3191
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3083
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2903
+        },
+        {
+          "id": "senior",
+          "name": "Senior",
+          "distance": 2679
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2409
+        }
+      ]
     },
     {
       "id": "east-in",
       "name": "East In",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3109
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3001
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2839
+        },
+        {
+          "id": "senior",
+          "name": "Senior",
+          "distance": 2711
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2374
+        }
+      ]
     },
     {
       "id": "west-out",
       "name": "West Out",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3063
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3017
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2862
+        },
+        {
+          "id": "senior",
+          "name": "Senior",
+          "distance": 2673
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2407
+        }
+      ]
     },
     {
       "id": "west-in",
       "name": "West In",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3123
+        },
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3050
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2908
+        },
+        {
+          "id": "senior",
+          "name": "Senior",
+          "distance": 2760
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2412
+        }
+      ]
     }
   ],
   "contact": {
@@ -114,16 +218,34 @@
     "phone": "+81 436-95-1816"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://nanso-cc.com/course/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 南総カントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://nanso-cc.com/course/ (overeno 2027-01-01); klub na vychodnim hristi nazyva odpaliste Champion Tournament; delky prepocteny z yardu; mistni nazev: 南総カントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "senior",
+      "name": "Senior"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ]
 }

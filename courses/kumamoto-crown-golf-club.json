@@ -51,17 +51,65 @@
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 6475
+      "distance": 6475,
+      "courseRating": 74.0,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 74.0,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6112,
+      "courseRating": 72.4,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
-      "distance": 5813
+      "distance": 5813,
+      "courseRating": 70.4,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "distance": 5198,
+      "courseRating": 67.6,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 4832
+      "distance": 4832,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "contact": {
@@ -70,11 +118,5 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: https://www.crowngolf.jp/course.html (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; Clensky seznam Golf Union of Kyushu: https://www.guk.jp/club/430 (overeno 2027-01-01); mistni nazev: 熊本クラウンゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }

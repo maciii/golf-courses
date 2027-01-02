@@ -8,36 +8,157 @@
   "lon": 139.27686,
   "contact": {
     "phone": "+81 428-22-0261",
-    "web": "https://www.omegc.co.jp/"
+    "web": "https://omegolfclub.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 青梅ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://omegolfclub.jp/course/east/ (overeno 2027-01-02); delky k novemu greenu; delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 青梅ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     }
-  }
+  },
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    8,
+    1,
+    4,
+    7,
+    9,
+    6,
+    3,
+    5,
+    2,
+    8,
+    7,
+    1,
+    4,
+    6,
+    3,
+    9,
+    5,
+    2,
+    8,
+    1,
+    4,
+    7,
+    9,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3061
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2894
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2593
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3113
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2982
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2703
+        }
+      ]
+    },
+    {
+      "id": "center",
+      "name": "Center",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 2991
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2851
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2393
+        }
+      ]
+    }
+  ]
 }

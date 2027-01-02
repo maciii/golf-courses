@@ -32,8 +32,8 @@
     "phone": "+81 58-231-2286"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.nagaragawacc.jp/ (overeno 2027-01-01); mistni nazev: 長良川カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 12. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.nagaragawacc.jp/course.html (overeno 2027-01-02); delky prepocteny z yardu; Web klubu: http://www.nagaragawacc.jp/ (overeno 2027-01-01); mistni nazev: 長良川カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 12. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "strokeIndex": {
       "checked": "2027-01-01",
@@ -44,11 +44,23 @@
       "checked": "2027-01-01",
       "reason": "unreachable",
       "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 3859
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 3607
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 3269
+    }
+  ]
 }

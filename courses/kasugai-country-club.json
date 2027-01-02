@@ -50,25 +50,119 @@
       "id": "east-out",
       "name": "East Out",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3257
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3061
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2825
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2499
+        },
+        {
+          "id": "lavender",
+          "name": "Lavender",
+          "distance": 2201
+        }
+      ]
     },
     {
       "id": "east-in",
       "name": "East In",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "distance": 3189
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3004
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2753
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "distance": 2425
+        },
+        {
+          "id": "lavender",
+          "name": "Lavender",
+          "distance": 2192
+        }
+      ]
     },
     {
       "id": "west-out",
       "name": "West Out",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3165
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2972
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2803
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2622
+        }
+      ]
     },
     {
       "id": "west-in",
       "name": "West In",
       "holeCount": 9,
-      "tees": []
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3132
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2940
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2780
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2601
+        }
+      ]
     }
   ],
   "contact": {
@@ -76,21 +170,56 @@
     "phone": "+81 568-88-0555"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://kasugai-cc.jp/course/east_detail (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 春日井カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kasugai-cc.jp/course/west_detail (overeno 2027-01-02); delky zapadniho hriste ke greenu L; Scorekarta klubu: https://kasugai-cc.jp/course/east_detail (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 春日井カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "Klub uvádí normy jen za celých 18 jamek, ne po devítkách."
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "Indexy na kartě se opakují nebo některý chybí."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
+      "note": "Klub uvádí indexy jen u západního hřiště, u východního chybí."
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender"
+    },
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ]
 }

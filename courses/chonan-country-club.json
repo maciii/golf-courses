@@ -47,22 +47,39 @@
     18,
     6
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6223
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5952
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "distance": 5637
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 4700
+    }
+  ],
   "contact": {
     "phone": "+81 475-46-2311",
     "web": "http://www.chonan-cc.com/"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.chonan-cc.com/courses (overeno 2027-01-01); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 長南カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.chonan-cc.com/courses (overeno 2027-01-01); delky ke greenu bent; delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ a Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 長南カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
     }
   }
 }

@@ -31,27 +31,87 @@
     {
       "id": "champion",
       "name": "Champion",
-      "distance": 6464
+      "distance": 6464,
+      "courseRating": 74.8,
+      "slopeRating": 142,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 142
+        },
+        "women": {
+          "courseRating": 82.3,
+          "slopeRating": 154
+        }
+      }
     },
     {
       "id": "back",
       "name": "Back",
-      "distance": 5998
+      "distance": 5998,
+      "courseRating": 72.3,
+      "slopeRating": 138,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 79.3,
+          "slopeRating": 147
+        }
+      }
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5606
+      "distance": 5606,
+      "courseRating": 71.2,
+      "slopeRating": 132,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 5256
+      "distance": 5256,
+      "courseRating": 69.0,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 74.5,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 5005
+      "distance": 5005,
+      "courseRating": 65.9,
+      "slopeRating": 121,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "contact": {
@@ -60,12 +120,8 @@
   },
   "source": "manual",
   "attribution": "Scorekarta klubu: http://www.suonada-cc.co.jp/course/index.html (overeno 2027-01-01); delky prepocteny z yardu; hriste ma dva greeny, delky jsou k prvnimu uvedenemu; mistni nazev: 周防灘カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
