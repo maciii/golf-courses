@@ -24,21 +24,53 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.0,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6229
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.8,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5754
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.3,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5407,
+      "ratings": {
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
-    9,
-    13,
+    3,
+    15,
     17,
     7,
-    11,
-    3,
+    13,
+    9,
     5,
-    15,
+    11,
     1,
-    8,
+    10,
     6,
     18,
-    10,
+    8,
     4,
     2,
     14,
@@ -48,8 +80,8 @@
   "lat": 40.436859,
   "lon": -79.219548,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.chestnutridgeresort.com/images/galleries/toms-run/Toms-Run-2-page-scorecard-scan-2.jpg (SI, strojově přečteno a ověřeno součty 2027-01-01); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/436164564, 2027-01-01, klubem neověřeno; web klubu https://www.chestnutridgeresort.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.chestnutridgeresort.com/images/galleries/toms-run/Toms-Run-2-page-scorecard-scan-2.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.chestnutridgeresort.com/images/galleries/toms-run/Toms-Run-2-page-scorecard-scan-2.jpg (SI, strojově přečteno a ověřeno součty 2027-01-01); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/436164564, 2027-01-01, klubem neověřeno; web klubu https://www.chestnutridgeresort.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.chestnutridgeresort.com/",
     "phone": "+1 724 459 7191"

@@ -15,13 +15,86 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.6,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 6017,
+      "holeCount": 18
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5814,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 5346,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.8,
+      "slopeRating": 93,
+      "par": 72,
+      "distance": 4173,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 93,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 100,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "lat": 47.384224,
   "lon": -102.742057,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/692423732, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://medicineholegolfcourse.com/wp-content/uploads/2025/03/Scorecard.webp (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/692423732, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://medicineholegolfcourse.com/"
+  },
+  "strokeIndex": [
+    11,
+    13,
+    15,
+    1,
+    9,
+    5,
+    17,
+    7,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      4,
+      8,
+      6,
+      2,
+      7,
+      3,
+      9,
+      5,
+      1
+    ]
   }
 }

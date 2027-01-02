@@ -19,20 +19,52 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 3022
+      "courseRating": 71.2,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 6044,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2801
+      "courseRating": 69.1,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5602,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2327
+      "courseRating": 70.5,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 4654,
+      "ratings": {
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 70.1,
+      "slopeRating": 124,
+      "par": 70,
+      "holeCount": 18
+    },
+    {
+      "id": "red-white",
+      "name": "Red/White",
+      "courseRating": 72.9,
+      "slopeRating": 131,
+      "par": 70,
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -49,17 +81,23 @@
   "lat": 35.097241,
   "lon": -106.620748,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c7b71123-4161-496f-8403-0cc68e2b5d34, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://unmgolf.unm.edu/wp-content/uploads/2018/02/2017-UNM-North-Course.pdf (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c7b71123-4161-496f-8403-0cc68e2b5d34, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.unmgolf.com",
     "phone": "+1 505 277 4546"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "women": {
+    "strokeIndex": [
+      1,
+      8,
+      7,
+      3,
+      5,
+      4,
+      6,
+      9,
+      2
+    ]
   }
 }

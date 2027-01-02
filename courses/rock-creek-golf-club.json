@@ -24,14 +24,133 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tee-1",
+      "name": "#1",
+      "courseRating": 72.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6323
+    },
+    {
+      "id": "tee-2",
+      "name": "#2",
+      "courseRating": 69.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5801
+    },
+    {
+      "id": "tee-3",
+      "name": "#3",
+      "courseRating": 67.9,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5416,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tee-4",
+      "name": "#4",
+      "courseRating": 66.7,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5179,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tee-5",
+      "name": "#5",
+      "courseRating": 63.0,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 4511,
+      "ratings": {
+        "men": {
+          "courseRating": 63.0,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 30.571475,
   "lon": -87.889339,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3998674, 2027-01-01, klubem neověřeno; web klubu https://rockcreekgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rockcreekgolf.com/wp-content/uploads/2021/05/Rock-Creek-Scorecard.webp (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3998674, 2027-01-01, klubem neověřeno; web klubu https://rockcreekgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://rockcreekgolf.com/",
     "phone": "+1 251 928 4223"
+  },
+  "strokeIndex": [
+    11,
+    1,
+    17,
+    3,
+    9,
+    7,
+    15,
+    13,
+    5,
+    18,
+    14,
+    8,
+    16,
+    6,
+    10,
+    12,
+    2,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      1,
+      17,
+      13,
+      15,
+      7,
+      11,
+      9,
+      3,
+      14,
+      10,
+      16,
+      12,
+      8,
+      4,
+      18,
+      2,
+      6
+    ]
   }
 }

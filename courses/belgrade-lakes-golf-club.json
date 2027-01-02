@@ -28,14 +28,53 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 72.5,
+      "slopeRating": 137,
       "par": 71,
       "distance": 6148
     },
     {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.0,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5714
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.4,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5307,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
       "id": "red",
       "name": "Red",
+      "courseRating": 68.8,
+      "slopeRating": 122,
       "par": 71,
-      "distance": 4726
+      "distance": 4726,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -61,17 +100,10 @@
   "lat": 44.515044,
   "lon": -69.878998,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://belgradelakesgolf.com/wp-content/uploads/2020/06/scorecard-2019-1030x796.jpg (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://belgradelakesgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/380005343, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://belgradelakesgolf.com/wp-content/uploads/2020/06/scorecard-2019-1030x796.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://belgradelakesgolf.com/wp-content/uploads/2020/06/scorecard-2019-1030x796.jpg (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://belgradelakesgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/380005343, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://belgradelakesgolf.com/",
     "phone": "+1 207 495 9253"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

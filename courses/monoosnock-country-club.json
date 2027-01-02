@@ -19,34 +19,68 @@
     {
       "id": "white-blue",
       "name": "White/Blue",
-      "par": 35,
-      "distance": 2790
+      "courseRating": 69.6,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5379,
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.4,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 4901,
+      "holeCount": 18
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "courseRating": 72.5,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 4963,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 128,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
+    9,
+    5,
     3,
+    15,
+    17,
     1,
     7,
     13,
-    11,
-    9,
-    15,
-    17,
-    5
+    11
   ],
   "lat": 42.54694,
   "lon": -71.734603,
   "source": "opengolfapi",
-  "attribution": "Scorekarta klubu: https://monoosnockcountryclub.com/wp-content/uploads/2021/02/Monoosnock-Electronic-Scorecard.png (SI, strojově přečteno a ověřeno součty 2027-01-01); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d3589ad9-7bd4-45e3-80b6-b3733d4dc7cc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://monoosnockcountryclub.com/wp-content/uploads/2023/02/Scorecard.pdf (SI, dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://monoosnockcountryclub.com/wp-content/uploads/2021/02/Monoosnock-Electronic-Scorecard.png (SI, strojově přečteno a ověřeno součty 2027-01-01); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d3589ad9-7bd4-45e3-80b6-b3733d4dc7cc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://monoosnockcountryclub.com/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "women": {
+    "pars": [
+      4,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4
+    ]
   }
 }

@@ -19,20 +19,36 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2398
+      "courseRating": 65.4,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4795,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2280
+      "courseRating": 64.7,
+      "slopeRating": 112,
+      "par": 70,
+      "distance": 4559,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2094
+      "courseRating": 64.8,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4188,
+      "ratings": {
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 117,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -49,16 +65,9 @@
   "lat": 38.616081,
   "lon": -122.855913,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 222c145b-041d-419d-ac86-84b3895fb326, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.healdsburggolfclub.com/wp-content/uploads/2015/12/Healdsburg-at-Tayman-Park-Score-Card-1030x351.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 222c145b-041d-419d-ac86-84b3895fb326, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.healdsburggolfclub.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

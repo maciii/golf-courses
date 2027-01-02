@@ -18,26 +18,43 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://decaturgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/473933702, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 11. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: http://decaturgolfclub.com/wp-content/uploads/2020/03/scorecard.jpg (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://decaturgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/473933702, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 11. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://decaturgolfclub.com/"
   },
+  "strokeIndex": [
+    7,
+    13,
+    3,
+    15,
+    11,
+    1,
+    17,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Men's",
+      "par": 72,
+      "distance": 5511,
+      "holeCount": 18
+    },
+    {
+      "id": "seniors-black",
+      "name": "Seniors Black",
+      "par": 72,
+      "distance": 4744,
+      "holeCount": 18
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

@@ -24,14 +24,112 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "knight",
+      "name": "Knight",
+      "courseRating": 74.4,
+      "slopeRating": 142,
+      "par": 72,
+      "distance": 6531
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6081
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.5,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5791
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5500
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.3,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5133
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4872,
+      "ratings": {
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 28.646189,
   "lon": -81.171778,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4053235, 2027-01-01, klubem neověřeno; web klubu https://www.twinriversgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.twinriversgolf.com/wp-content/uploads/sites/8927/2023/06/twin_rivers_scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4053235, 2027-01-01, klubem neověřeno; web klubu https://www.twinriversgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.twinriversgolf.com/",
     "phone": "+1 407 366 1211"
+  },
+  "strokeIndex": [
+    6,
+    10,
+    16,
+    12,
+    4,
+    2,
+    18,
+    14,
+    8,
+    1,
+    13,
+    15,
+    5,
+    11,
+    17,
+    7,
+    3,
+    9
+  ],
+  "women": {
+    "strokeIndex": [
+      6,
+      16,
+      18,
+      10,
+      4,
+      2,
+      14,
+      12,
+      8,
+      13,
+      7,
+      17,
+      3,
+      5,
+      15,
+      9,
+      1,
+      11
+    ]
   }
 }

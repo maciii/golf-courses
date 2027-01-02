@@ -15,31 +15,139 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "courseRating": 77.2,
+      "slopeRating": 147,
+      "par": 72,
+      "distance": 6911,
+      "ratings": {
+        "men": {
+          "courseRating": 77.2,
+          "slopeRating": 147,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 74.8,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6470,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 143,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.3,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 5991,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 138,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.8,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5731,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 134,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5509,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 128,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 138,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5009,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 122,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.4,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 4557,
+      "ratings": {
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "lat": 34.194858,
   "lon": -84.293503,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://echelongolf.com/ (ověřeno 2027-01-01); poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/143018, 2027-01-01, pary klubem neověřeno",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://echelongolf.com/wp-content/uploads/2026/03/Echelon-rev-scorecard.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://echelongolf.com/ (ověřeno 2027-01-01); poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/143018, 2027-01-01, pary klubem neověřeno",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://echelongolf.com/",
     "phone": "+1 770 888 4653"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

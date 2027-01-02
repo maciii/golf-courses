@@ -17,30 +17,51 @@
   ],
   "tees": [
     {
-      "id": "front",
-      "name": "Front",
-      "par": 32,
-      "distance": 1935
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 63.5,
+      "slopeRating": 123,
+      "par": 64,
+      "distance": 3926,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 123,
+          "par": 64
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white-red-ladies",
+      "name": "White/Red Ladies",
+      "courseRating": 66.5,
+      "slopeRating": 112,
+      "par": 67,
+      "distance": 3922,
+      "ratings": {
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 112,
+          "par": 67
+        }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 41.131494,
   "lon": -73.782567,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 64d8cc65-71de-4a97-890f-d526fd7d4432, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.pleasantvillecountryclub.com/wp-content/uploads/2019/01/pcc-scorecard5664.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 64d8cc65-71de-4a97-890f-d526fd7d4432, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://pleasantvillecountryclub.com"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

@@ -27,27 +27,69 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.proctor-pittsford.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/319269453, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 4. 8. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.proctor-pittsford.com/Scorecard-web.pdf (dámské pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.proctor-pittsford.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/319269453, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 4. 8. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.proctor-pittsford.com/",
     "phone": "+1 802 483 9379"
   },
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5576
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5257
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 70,
+      "distance": 3814
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

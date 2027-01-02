@@ -17,28 +17,36 @@
   ],
   "tees": [
     {
-      "id": "blue-back",
-      "name": "Blue-Back",
-      "par": 36,
-      "distance": 2896
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 70.3,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5760,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "white-front",
-      "name": "White-Front",
-      "par": 36,
-      "distance": 2864
-    },
-    {
-      "id": "yellow-front",
-      "name": "Yellow-Front",
-      "par": 36,
-      "distance": 2541
-    },
-    {
-      "id": "red-back",
-      "name": "Red-Back",
-      "par": 36,
-      "distance": 2517
+      "id": "yellow-red",
+      "name": "Yellow/Red",
+      "courseRating": 72.2,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5058,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 124,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -55,16 +63,22 @@
   "lat": 40.505773,
   "lon": -122.319868,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 57b99101-fcbb-442b-924d-4a25d636e015, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://images.squarespace-cdn.com/content/v1/5efa11d2ae759750f46e2d4e/1593455293906-1F7NXKV6ADQMEUR0EG4Y/Churn-Creek-Golf-Course-Redding-California-Score-Card.png (dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 57b99101-fcbb-442b-924d-4a25d636e015, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.churncreekgolf.com/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "women": {
+    "pars": [
+      4,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      5
+    ]
   }
 }

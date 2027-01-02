@@ -17,16 +17,62 @@
   ],
   "tees": [
     {
-      "id": "men-s",
-      "name": "Men's",
-      "par": 35,
-      "distance": 2848
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 71.0,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5697,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 128,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 135,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "senior",
-      "name": "Senior",
-      "par": 35,
-      "distance": 2691
+      "id": "green-gold",
+      "name": "Green/Gold",
+      "courseRating": 68.8,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5086,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 124,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 131,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 70.6,
+      "slopeRating": 128,
+      "par": 74,
+      "distance": 4738,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 128,
+          "par": 74
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -43,16 +89,9 @@
   "lat": 42.752769,
   "lon": -70.892274,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c0d61e65-4a24-48b5-9890-a7fff082c566, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://ouldnewbury.com/wp-content/uploads/2025/02/Scorecard-Inside-Transparent.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste c0d61e65-4a24-48b5-9890-a7fff082c566, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.ouldnewbury.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

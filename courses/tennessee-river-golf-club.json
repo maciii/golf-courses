@@ -27,27 +27,58 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.tennesseerivergolfclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 8. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://irp.cdn-website.com//6dfda5be/dms3rep/multi/opt/ScoreCard+4-1920w.jpg, https://irp.cdn-website.com//6dfda5be/dms3rep/multi/opt/ScoreCard+1-1920w.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.tennesseerivergolfclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 8. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.tennesseerivergolfclub.com/",
     "phone": "+1 731 852 2582"
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5902
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5518
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.6,
+      "slopeRating": 105,
+      "par": 71,
+      "distance": 4872
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.4,
+      "slopeRating": 108,
+      "par": 71,
+      "distance": 4382,
+      "ratings": {
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 108,
+          "par": 71
+        }
+      }
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

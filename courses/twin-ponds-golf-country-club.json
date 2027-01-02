@@ -27,27 +27,63 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.twinpondsgolf.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/126309897, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 12. 5. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.twinpondsgolf.net/wp-content/uploads/2020/09/Twin-Ponds-Scorecard.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.twinpondsgolf.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/126309897, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 12. 5. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.twinpondsgolf.net/",
     "phone": "+1 315 736 9303"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    7,
+    3,
+    5,
+    1,
+    15,
+    17,
+    11,
+    13,
+    9,
+    10,
+    4,
+    14,
+    12,
+    2,
+    18,
+    6,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 5719
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5343
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.9,
+      "slopeRating": 109,
+      "par": 70,
+      "distance": 4353,
+      "ratings": {
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 109,
+          "par": 70
+        }
+      }
     }
-  }
+  ]
 }

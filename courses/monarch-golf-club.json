@@ -27,27 +27,105 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.monarchgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16841053, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 9. 12. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.monarchgolfclub.com/wp-content/uploads/sites/9520/2026/03/Scoarecard-Back-Monarch-at-Royal-FL2.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.monarchgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16841053, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 9. 12. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.monarchgolfclub.com/",
     "phone": "+1 352 314 9000"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    13,
+    5,
+    11,
+    15,
+    1,
+    7,
+    3,
+    17,
+    9,
+    12,
+    18,
+    6,
+    10,
+    8,
+    4,
+    2,
+    16,
+    14
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      3,
+      5,
+      17,
+      1,
+      11,
+      7,
+      15,
+      9,
+      14,
+      18,
+      4,
+      16,
+      12,
+      6,
+      2,
+      10,
+      8
+    ]
+  },
+  "tees": [
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "courseRating": 68.9,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5494
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "courseRating": 66.6,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5023
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "master",
+      "name": "Master",
+      "courseRating": 65.0,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4705,
+      "ratings": {
+        "men": {
+          "courseRating": 65.0,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "classic",
+      "name": "Classic",
+      "courseRating": 64.6,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 3955,
+      "ratings": {
+        "women": {
+          "courseRating": 64.6,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

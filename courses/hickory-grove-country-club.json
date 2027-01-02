@@ -18,27 +18,57 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://hickorygrovegolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292500419, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 11. 1. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://hickorygrovegolfcourse.com/wp-content/uploads/2020/06/hickory-grove-golf-score-card.gif, https://hickorygrovegolfcourse.com/wp-content/uploads/2020/06/Hickory-Grove-Golf-Course-score-card.pdf (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://hickorygrovegolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292500419, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 11. 1. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://hickorygrovegolfcourse.com/",
     "phone": "+1 608 822 3314"
   },
+  "strokeIndex": [
+    5,
+    3,
+    9,
+    15,
+    11,
+    1,
+    13,
+    17,
+    7
+  ],
+  "women": {
+    "strokeIndex": [
+      6,
+      1,
+      4,
+      8,
+      5,
+      2,
+      7,
+      9,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5830,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5293,
+      "holeCount": 18
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

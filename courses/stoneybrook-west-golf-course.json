@@ -15,14 +15,62 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6493,
+      "holeCount": 18
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6100,
+      "holeCount": 18
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 72,
+      "distance": 5770,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5502,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4730,
+      "holeCount": 18
+    }
+  ],
   "lat": 28.520708,
   "lon": -81.607746,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1576437912, 2027-01-01, klubem neověřeno; web klubu https://stoneybrookwestgolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://stoneybrookwestgolfclub.com/wp-content/uploads/2026/11/sbw-145-Stoneybrook-West-4pg.pdf (délky, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1576437912, 2027-01-01, klubem neověřeno; web klubu https://stoneybrookwestgolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://stoneybrookwestgolfclub.com/",
     "phone": "+1 407 395 3591"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

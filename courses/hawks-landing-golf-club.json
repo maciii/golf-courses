@@ -28,14 +28,98 @@
     {
       "id": "maroon",
       "name": "Maroon",
+      "courseRating": 75.1,
+      "slopeRating": 136,
       "par": 72,
       "distance": 6623
     },
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.1,
+      "slopeRating": 131,
       "par": 72,
       "distance": 6207
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5797,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5455,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "courseRating": 67.9,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5166,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.3,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4850,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -61,10 +145,32 @@
   "lat": 43.035701,
   "lon": -89.545992,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.hawkslandinggolfclub.com/default.aspx?p=TrackHyperlink&URL=https%3a%2f%2fwww.hawkslandinggolfclub.com%2ffiles%2fHawks%2520Landing%2520SC%25202024.pdf&ssid=112364696845&fid=13988759383 (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hawkslandinggolfclub.com/default.aspx?p=TrackHyperlink&URL=https%3a%2f%2fwww.hawkslandinggolfclub.com%2ffiles%2fHawks%2520Landing%2520SC%25202024.pdf&ssid=112364696845&fid=13988759383 (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.hawkslandinggolfclub.com/default.aspx?p=TrackHyperlink&URL=https%3a%2f%2fwww.hawkslandinggolfclub.com%2ffiles%2fHawks%2520Landing%2520SC%25202024.pdf&ssid=112364696845&fid=13988759383 (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://hawkslandinggolfclub.com/",
     "phone": "+1 608 848 4295"
+  },
+  "women": {
+    "strokeIndex": [
+      13,
+      3,
+      7,
+      15,
+      5,
+      11,
+      9,
+      17,
+      1,
+      4,
+      8,
+      12,
+      18,
+      14,
+      6,
+      16,
+      10,
+      2
+    ]
   }
 }

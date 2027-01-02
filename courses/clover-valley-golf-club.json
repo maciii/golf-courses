@@ -6,6 +6,10 @@
   "lat": 40.175466,
   "lon": -82.727298,
   "holeCount": 18,
+  "holeCountVerified": {
+    "checked": "2027-01-02",
+    "source": "https://www.clovervalleygolfclub.com/wp-content/uploads/sites/8866/2023/05/clovervalleyscorecard.pdf"
+  },
   "pars": [
     4,
     4,
@@ -27,27 +31,144 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.clovervalleygolfclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 8. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.clovervalleygolfclub.com/wp-content/uploads/sites/8866/2023/05/clovervalleyscorecard.pdf (SI, dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.clovervalleygolfclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 8. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.clovervalleygolfclub.com/",
     "phone": "+1 740 966 5533"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    11,
+    9,
+    15,
+    5,
+    1,
+    7,
+    13,
+    17,
+    3,
+    10,
+    12,
+    18,
+    2,
+    6,
+    14,
+    4,
+    16,
+    8
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      5,
+      3,
+      5,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 73.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6539,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 71.3,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6043,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 69.9,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5761,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 68.7,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5492,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 65.8,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5024,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

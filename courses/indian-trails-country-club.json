@@ -26,10 +26,43 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 5769
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.7,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5532
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.9,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4960
+    },
+    {
       "id": "red",
       "name": "Red",
-      "par": 71,
-      "distance": 4908
+      "courseRating": 71.7,
+      "slopeRating": 121,
+      "par": 73,
+      "distance": 4908,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 121,
+          "par": 73
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -55,17 +88,52 @@
   "lat": 41.906713,
   "lon": -96.820928,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://indiantrailsclub.com/wp-content/uploads/2026/01/ITCC-Scorecard.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.indiantrailsclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/62789958, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://indiantrailsclub.com/wp-content/uploads/2026/01/ITCC-Scorecard.pdf (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://indiantrailsclub.com/wp-content/uploads/2026/01/ITCC-Scorecard.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.indiantrailsclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/62789958, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.indiantrailsclub.com/",
     "phone": "+1 402 528 3404"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
+  "women": {
+    "strokeIndex": [
+      2,
+      10,
+      8,
+      12,
+      6,
+      16,
+      14,
+      18,
+      4,
+      11,
+      13,
+      9,
+      3,
+      7,
+      17,
+      15,
+      1,
+      5
+    ],
+    "pars": [
+      5,
+      3,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      3,
+      3,
+      5,
+      5
+    ]
   }
 }

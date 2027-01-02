@@ -27,27 +27,154 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://shadowridgecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/183811343, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://shadowridgecountryclub.com/wp-content/uploads/2025/04/2025-SRCC-Scorecard.jpg.webp, https://shadowridgecountryclub.com/wp-content/uploads/2020/10/Scorecard.png.webp (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://shadowridgecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/183811343, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://shadowridgecountryclub.com/",
     "phone": "+1 402 333 4020"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    13,
+    5,
+    17,
+    11,
+    1,
+    15,
+    7,
+    9,
+    3,
+    8,
+    6,
+    14,
+    16,
+    18,
+    2,
+    12,
+    10,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      7,
+      11,
+      15,
+      1,
+      13,
+      17,
+      9,
+      3,
+      12,
+      6,
+      8,
+      16,
+      18,
+      2,
+      10,
+      14,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "tee-1",
+      "name": "1",
+      "courseRating": 74.5,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6473,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "tee-1-2",
+      "name": "1/2",
+      "courseRating": 73.2,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6211,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "tee-2",
+      "name": "2",
+      "courseRating": 72.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5992,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tee-2-3",
+      "name": "2/3",
+      "courseRating": 70.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5703,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tee-3",
+      "name": "3",
+      "courseRating": 68.7,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5337,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tee-4",
+      "name": "4",
+      "courseRating": 64.2,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4417,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

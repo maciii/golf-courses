@@ -19,53 +19,89 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 36,
-      "distance": 2733
+      "courseRating": 68.6,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5466,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 2591
+      "courseRating": 67.4,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5183,
+      "holeCount": 18
     },
     {
       "id": "gold",
       "name": "Gold",
-      "par": 36,
-      "distance": 2293
+      "courseRating": 64.4,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4587,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 36,
-      "distance": 1994
+      "courseRating": 66.2,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 3989,
+      "ratings": {
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 120,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    12,
     6,
-    10,
-    4,
-    14,
+    3,
+    5,
     2,
+    7,
+    1,
+    4,
     8,
-    16,
-    18
+    9
   ],
   "lat": 41.456782,
   "lon": -91.712121,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 98a10edc-c26c-4b85-b82b-f334a8522dcc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://kalonagolfclub.com/wp-content/uploads/2020/07/kalona-golf-course-kalona-iowa-9-hole-course-scorecard.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 98a10edc-c26c-4b85-b82b-f334a8522dcc, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://kalonagolfclub.com/",
     "phone": "+1 319 656 3844"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "women": {
+    "strokeIndex": [
+      1,
+      7,
+      5,
+      9,
+      6,
+      2,
+      3,
+      8,
+      4
+    ],
+    "pars": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      5,
+      5,
+      3,
+      4
+    ]
   }
 }

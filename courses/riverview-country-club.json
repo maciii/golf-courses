@@ -27,27 +27,79 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.riverviewcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/211016503, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.riverviewcountryclub.com/images/scorecard.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.riverviewcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/211016503, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.riverviewcountryclub.com/",
     "phone": "+1 610 559 9700"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    13,
+    3,
+    7,
+    17,
+    11,
+    1,
+    10,
+    8,
+    14,
+    2,
+    16,
+    6,
+    12,
+    4,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.4,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5948
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5710
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.5,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5477
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.6,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4892
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "courseRating": 69.8,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4727,
+      "ratings": {
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

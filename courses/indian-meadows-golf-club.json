@@ -44,17 +44,34 @@
   "lat": 42.288521,
   "lon": -71.648227,
   "source": "opengolfapi",
-  "attribution": "Scorekarta klubu: https://www.indianmeadowsgolfclub.com/wp-content/uploads/sites/7/2020/06/indianmeadows-scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4edb8b94-92e6-495f-8b1c-55d869f7f9bb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.indianmeadowsgolfclub.com/wp-content/uploads/sites/7/2020/06/indianmeadows-scorecard.pdf (SI, dámské pary, přečteno okem 2027-01-02); Scorekarta klubu: https://www.indianmeadowsgolfclub.com/wp-content/uploads/sites/7/2020/06/indianmeadows-scorecard.pdf (normy, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 4edb8b94-92e6-495f-8b1c-55d869f7f9bb, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://indianmeadowsgolfclub.com/",
     "phone": "+1 508 836 5460"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    }
+  "strokeIndex": [
+    5,
+    15,
+    1,
+    13,
+    17,
+    7,
+    3,
+    11,
+    9
+  ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4
+    ]
   }
 }

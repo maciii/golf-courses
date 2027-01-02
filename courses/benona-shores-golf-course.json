@@ -27,27 +27,92 @@
     3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://benonashores.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12300845, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 9. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://benonashores.com/wp-content/uploads/2021/03/Benona_ScoreCard_Web.pdf, https://benonashores.com/wp-content/uploads/2026/03/Benona-Scorecard-2026.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://benonashores.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12300845, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 9. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://benonashores.com/",
     "phone": "+1 866 252 6840"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    4,
+    18,
+    6,
+    10,
+    2,
+    16,
+    14,
+    8,
+    12,
+    13,
+    7,
+    17,
+    5,
+    3,
+    9,
+    15,
+    1,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 61.7,
+      "slopeRating": 103,
+      "par": 60,
+      "distance": 3935,
+      "ratings": {
+        "men": {
+          "courseRating": 61.7,
+          "slopeRating": 103,
+          "par": 60
+        },
+        "women": {
+          "courseRating": 65.3,
+          "slopeRating": 106,
+          "par": 60
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "tan",
+      "name": "Tan",
+      "courseRating": 60.7,
+      "slopeRating": 99,
+      "par": 60,
+      "distance": 3488,
+      "ratings": {
+        "men": {
+          "courseRating": 60.7,
+          "slopeRating": 99,
+          "par": 60
+        },
+        "women": {
+          "courseRating": 63.1,
+          "slopeRating": 102,
+          "par": 60
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 59.2,
+      "slopeRating": 93,
+      "par": 60,
+      "distance": 2924,
+      "ratings": {
+        "men": {
+          "courseRating": 59.2,
+          "slopeRating": 93,
+          "par": 60
+        },
+        "women": {
+          "courseRating": 60.3,
+          "slopeRating": 96,
+          "par": 60
+        }
+      }
     }
-  }
+  ]
 }

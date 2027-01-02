@@ -18,26 +18,81 @@
     3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golflongmont.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/553179379, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 10. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golflongmont.com/images/documents/Twin_Peaks_GC_Scorecard_BACK-merged.pdf, https://www.golflongmont.com/images/SunsetGolfCourse_BenchCraftCompany_SC.pdf (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.golflongmont.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/553179379, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 10. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.golflongmont.com/"
   },
+  "strokeIndex": [
+    11,
+    15,
+    5,
+    1,
+    7,
+    9,
+    3,
+    13,
+    17
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      7,
+      3,
+      1,
+      8,
+      4,
+      2,
+      6,
+      9
+    ],
+    "pars": [
+      4,
+      4,
+      4,
+      5,
+      3,
+      4,
+      5,
+      4,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 68,
+      "distance": 5455,
+      "holeCount": 18
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "par": 68,
+      "distance": 5369,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 68,
+      "distance": 5283,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 68,
+      "distance": 4971,
+      "holeCount": 18
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

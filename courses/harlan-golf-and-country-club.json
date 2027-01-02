@@ -15,14 +15,61 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6200,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5850,
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 5152,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4898,
+      "holeCount": 18
+    }
+  ],
   "lat": 41.642972,
   "lon": -95.330522,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/297132030, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfharlan.com/_files/ugd/373483_39856a3683b2470f8e8601137b766108.pdf (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/297132030, 2027-01-01, klubem neověřeno; hřiště vede i OpenGolfAPI (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.golfharlan.com/",
     "phone": "+1 712 755 5951"
+  },
+  "strokeIndex": [
+    11,
+    5,
+    17,
+    9,
+    15,
+    1,
+    13,
+    3,
+    7
+  ],
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

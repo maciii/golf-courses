@@ -17,55 +17,107 @@
   ],
   "tees": [
     {
-      "id": "gold",
-      "name": "Gold",
-      "par": 35,
-      "distance": 2781
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.2,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5629,
+      "holeCount": 18
     },
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2696
+      "courseRating": 69.0,
+      "slopeRating": 127,
+      "par": 70,
+      "distance": 5391,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2593
+      "courseRating": 68.0,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 5186,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2288
+      "courseRating": 70.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4682,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 125,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "courseRating": 68.6,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 4347,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 122,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    18,
-    4,
-    10,
-    12,
-    8,
-    16,
-    2,
-    6,
-    14
+    13,
+    11,
+    9,
+    1,
+    7,
+    17,
+    5,
+    15,
+    3
   ],
   "lat": 42.345263,
   "lon": -72.695836,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ae686e1d-fa47-4259-8af4-edbfd93d7726, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://hampgolf.com/wp-content/uploads/2024/06/ncc-score-card.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste ae686e1d-fa47-4259-8af4-edbfd93d7726, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.hampgolf.com/",
     "phone": "+1 413 586 1898"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "women": {
+    "strokeIndex": [
+      2,
+      7,
+      3,
+      1,
+      5,
+      9,
+      8,
+      6,
+      4
+    ],
+    "pars": [
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4
+    ]
   }
 }

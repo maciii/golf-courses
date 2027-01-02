@@ -17,21 +17,107 @@
     4,
     4,
     3,
-    3,
+    4,
     4,
     4,
     3,
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.8,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 5504
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 70.9,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 4834,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 42.650363,
   "lon": -87.86723,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/84735139, 2027-01-01, klubem neověřeno; web klubu https://www.petrifyingspringsgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.petrifyingspringsgolf.com/images/scorecard-2.png (pary, SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/84735139, 2027-01-01, klubem neověřeno; web klubu https://www.petrifyingspringsgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.petrifyingspringsgolf.com/",
     "phone": "+1 262 697 4653"
+  },
+  "strokeIndex": [
+    5,
+    13,
+    9,
+    15,
+    17,
+    11,
+    7,
+    1,
+    3,
+    12,
+    10,
+    18,
+    8,
+    14,
+    16,
+    6,
+    4,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      13,
+      11,
+      15,
+      17,
+      9,
+      7,
+      1,
+      3,
+      12,
+      10,
+      18,
+      8,
+      14,
+      16,
+      6,
+      4,
+      2
+    ],
+    "pars": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      5
+    ]
   }
 }

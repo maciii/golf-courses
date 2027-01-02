@@ -27,26 +27,110 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://riversedgegolfbend.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/818894228, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 11. 2025, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://riversedgegolfbend.com/wp-content/uploads/2025/04/Rivers-Edge-Scorecard-Inside-scaled.jpg (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://riversedgegolfbend.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/818894228, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 11. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://riversedgegolfbend.com/"
   },
+  "strokeIndex": [
+    10,
+    14,
+    8,
+    18,
+    2,
+    4,
+    12,
+    16,
+    6,
+    1,
+    9,
+    5,
+    15,
+    17,
+    3,
+    13,
+    7,
+    11
+  ],
+  "women": {
+    "strokeIndex": [
+      8,
+      10,
+      12,
+      18,
+      2,
+      4,
+      14,
+      16,
+      6,
+      1,
+      9,
+      5,
+      15,
+      17,
+      7,
+      11,
+      3,
+      13
+    ],
+    "pars": [
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      5,
+      4,
+      4,
+      3,
+      5,
+      3,
+      5,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6000
+    },
+    {
+      "id": "edge-combo",
+      "name": "Edge Combo",
+      "par": 72,
+      "distance": 5777
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5594
+    },
+    {
+      "id": "river-combo",
+      "name": "River Combo",
+      "par": 72,
+      "distance": 5209
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4751
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

@@ -18,39 +18,59 @@
     4,
     4,
     4,
-    4,
+    3,
     5,
     3,
-    4,
+    5,
     4
   ],
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.5,
+      "slopeRating": 125,
       "par": 72,
       "distance": 5760
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.8,
+      "slopeRating": 121,
       "par": 72,
       "distance": 5419
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 71.7,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 4874
+      "distance": 4874,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 35.472775,
   "lon": -120.643626,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://chalkmountaingolf.com/rates-fees/ (ověřeno 2027-01-01); odpaliště OpenGolfAPI (https://opengolfapi.org, ODbL 1.0); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://chalkmountaingolf.com/wp-content/uploads/2026/02/GolfScoreCard_Chalk.pdf, https://chalkmountaingolf.com/wp-content/uploads/2026/02/GolfScoreCard_Chalk.webp (pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://chalkmountaingolf.com/rates-fees/ (ověřeno 2027-01-01); odpaliště OpenGolfAPI (https://opengolfapi.org, ODbL 1.0); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.chalkmountaingolf.com/",
     "phone": "+1 454 964 8505"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

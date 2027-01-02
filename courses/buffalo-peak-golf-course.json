@@ -28,20 +28,41 @@
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 72.1,
+      "slopeRating": 130,
       "par": 72,
       "distance": 5913
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 123,
       "par": 72,
       "distance": 5531
     },
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.6,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5119
+    },
+    {
       "id": "red",
       "name": "Red",
+      "courseRating": 66.5,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4241
+      "distance": 4241,
+      "ratings": {
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -67,16 +88,9 @@
   "lat": 45.197842,
   "lon": -117.856915,
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://cdn.cybergolf.com/images/2051/scorecard2.png (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.buffalopeakgolf.com/-home (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/512168089, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://cdn.cybergolf.com/images/2051/scorecard2.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: http://cdn.cybergolf.com/images/2051/scorecard2.png (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.buffalopeakgolf.com/-home (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/512168089, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.buffalopeakgolf.com/-home"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

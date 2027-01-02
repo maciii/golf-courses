@@ -27,27 +27,57 @@
     3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.presidentsgc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/311302004, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 6. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.presidentsgc.org/wp-content/uploads/sites/7480/2019/05/presidentsscorecard.jpg (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.presidentsgc.org/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/311302004, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 6. 2011, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.presidentsgc.org/",
     "phone": "+1 617 328 3444"
   },
+  "strokeIndex": [
+    6,
+    18,
+    10,
+    14,
+    4,
+    2,
+    16,
+    8,
+    12,
+    15,
+    11,
+    3,
+    13,
+    5,
+    1,
+    9,
+    7,
+    17
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 70,
+      "distance": 5258
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "par": 70,
+      "distance": 4810
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 70,
+      "distance": 4046
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

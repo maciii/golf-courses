@@ -27,27 +27,103 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://pearlandgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17047914, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 3. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://pearlandgolfclub.com/wp-content/uploads/2025/04/Pearland_TX_2.25.pdf (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://pearlandgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17047914, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 3. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://pearlandgolfclub.com/",
     "phone": "+1 713 773 9603"
   },
+  "strokeIndex": [
+    11,
+    1,
+    15,
+    9,
+    17,
+    3,
+    13,
+    7,
+    5,
+    4,
+    16,
+    12,
+    8,
+    14,
+    18,
+    2,
+    10,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      1,
+      15,
+      11,
+      17,
+      3,
+      13,
+      5,
+      9,
+      4,
+      18,
+      12,
+      8,
+      14,
+      16,
+      2,
+      10,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6077
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold/Blue",
+      "par": 72,
+      "distance": 5936
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5755
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "par": 72,
+      "distance": 5546
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5357
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 4922
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4439
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

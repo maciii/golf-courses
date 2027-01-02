@@ -27,27 +27,91 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.newberlinhillsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/184854550, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 8. 2025, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.newberlinhillsgolf.com/wp-content/uploads/sites/9046/2024/05/NBH-Scorecard.pdf (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.newberlinhillsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/184854550, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 8. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.newberlinhillsgolf.com/",
     "phone": "+1 262 780 5200"
   },
+  "strokeIndex": [
+    3,
+    17,
+    9,
+    11,
+    13,
+    1,
+    15,
+    7,
+    5,
+    4,
+    8,
+    12,
+    10,
+    14,
+    6,
+    16,
+    18,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      15,
+      7,
+      9,
+      11,
+      1,
+      17,
+      13,
+      5,
+      4,
+      16,
+      12,
+      8,
+      10,
+      6,
+      14,
+      18,
+      2
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 71,
+      "distance": 5959
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5614
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 4918
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4351
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 75,
+      "distance": 4265
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

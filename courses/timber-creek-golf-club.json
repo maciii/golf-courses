@@ -26,36 +26,58 @@
   ],
   "tees": [
     {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.6,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6446
+    },
+    {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5955
     },
     {
-      "id": "green-green",
-      "name": "Green Green",
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.1,
+      "slopeRating": 111,
       "par": 72,
       "distance": 5003
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.2,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4590,
+      "ratings": {
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 30.669467,
   "lon": -87.86338,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golftimbercreek.com/wp-content/uploads/2025/12/Screenshot-2025-12-09-at-1.27.03-PM.png (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golftimbercreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2624314, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golftimbercreek.com/wp-content/uploads/2025/12/Screenshot-2025-12-09-at-1.27.03-PM.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://golftimbercreek.com/wp-content/uploads/2025/12/Screenshot-2025-12-09-at-1.27.03-PM.png (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golftimbercreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2624314, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://golftimbercreek.com/"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

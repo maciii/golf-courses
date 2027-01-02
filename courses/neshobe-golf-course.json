@@ -27,27 +27,120 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://neshobe.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/468500702, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 6. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://neshobe.com/wp-content/uploads/Neshobe-Scorecard-925x1024.png, https://neshobe.com/wp-content/uploads/Neshobe-Scorecard.png (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://neshobe.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/468500702, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 6. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://neshobe.com/",
     "phone": "+1 802 247 3611"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    11,
+    15,
+    5,
+    1,
+    7,
+    17,
+    3,
+    9,
+    13,
+    10,
+    8,
+    16,
+    4,
+    2,
+    6,
+    14,
+    18,
+    12
+  ],
+  "women": {
+    "strokeIndex": [
+      15,
+      9,
+      11,
+      5,
+      3,
+      17,
+      7,
+      1,
+      13,
+      12,
+      10,
+      16,
+      8,
+      2,
+      6,
+      4,
+      18,
+      14
+    ],
+    "pars": [
+      4,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4,
+      5,
+      4,
+      4,
+      5,
+      3,
+      4,
+      5,
+      4,
+      4,
+      3,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5789
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5245
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.6,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4637,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 63.6,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 3568,
+      "ratings": {
+        "women": {
+          "courseRating": 63.6,
+          "slopeRating": 106,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

@@ -19,26 +19,45 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 36,
-      "distance": 3098
+      "courseRating": 72.8,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6196,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 2902
+      "courseRating": 71.4,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5805,
+      "holeCount": 18
     },
     {
       "id": "black",
       "name": "Black",
-      "par": 36,
-      "distance": 2604
+      "courseRating": 67.8,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5208,
+      "holeCount": 18
     },
     {
       "id": "red-yellow",
       "name": "Red/Yellow",
-      "par": 36,
-      "distance": 2426
+      "courseRating": 71.2,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4852,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -55,16 +74,9 @@
   "lat": 37.651263,
   "lon": -91.558593,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.scgcgolf.com/wp-content/uploads/2026/05/Scorecard-1-rotated.jpg (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Missouri Golf Association https://www.mogolf.org/member-clubs/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/595995187, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.scgcgolf.com/wp-content/uploads/2026/05/Scorecard-2-rotated.jpg, https://www.scgcgolf.com/wp-content/uploads/2026/05/Scorecard-1-rotated.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.scgcgolf.com/wp-content/uploads/2026/05/Scorecard-1-rotated.jpg (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Missouri Golf Association https://www.mogolf.org/member-clubs/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/595995187, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.scgcgolf.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

@@ -28,32 +28,92 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 72.7,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 6265
+      "distance": 6265,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5889
+      "distance": 5889,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 5418
+      "distance": 5418,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 65.4,
+      "slopeRating": 107,
       "par": 72,
-      "distance": 4874
+      "distance": 4874,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 107,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 67.2,
+      "slopeRating": 110,
       "par": 72,
-      "distance": 4265
+      "distance": 4265,
+      "ratings": {
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-red",
+      "name": "Green/Red",
+      "courseRating": 64.4,
+      "slopeRating": 104,
+      "par": 72,
+      "distance": 3804,
+      "ratings": {
+        "women": {
+          "courseRating": 64.4,
+          "slopeRating": 104,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -79,16 +139,9 @@
   "lat": 34.855629,
   "lon": -87.627375,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.blackberrytrailgc.com/wp-content/uploads/2026/01/scorecard-blackberry-trail.png (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.blackberrytrailgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/204782565, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.blackberrytrailgc.com/wp-content/uploads/2026/01/scorecard-blackberry-trail.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.blackberrytrailgc.com/wp-content/uploads/2026/01/scorecard-blackberry-trail.png (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.blackberrytrailgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/204782565, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.blackberrytrailgc.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

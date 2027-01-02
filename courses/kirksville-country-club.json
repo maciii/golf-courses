@@ -27,27 +27,121 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://kirksvillecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/385798307, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 8. 12. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://kirksvillecountryclub.com/wp-content/uploads/2019/09/2019-09-24-15.50.28.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://kirksvillecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/385798307, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 8. 12. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://kirksvillecountryclub.com/",
     "phone": "+1 660 665 5335"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    5,
+    17,
+    15,
+    9,
+    13,
+    11,
+    7,
+    1,
+    3,
+    2,
+    12,
+    16,
+    10,
+    14,
+    4,
+    6,
+    18,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      3,
+      15,
+      13,
+      9,
+      1,
+      17,
+      11,
+      5,
+      10,
+      14,
+      12,
+      6,
+      16,
+      8,
+      4,
+      18,
+      2
+    ],
+    "pars": [
+      5,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      3,
+      4,
+      5,
+      3,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5869
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 70.3,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5495
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5305
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.3,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4603
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.0,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4184,
+      "ratings": {
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

@@ -27,27 +27,93 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.chapelhillgolf.net/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 5. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.chapelhillgolf.net/wp-content/uploads/sites/6034/2016/09/Chapelhillscorecard-1024x764.jpg (SI, dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.chapelhillgolf.net/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 5. 2026, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.chapelhillgolf.net/",
     "phone": "+1 610 775 8815"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    9,
+    12,
+    14,
+    16,
+    2,
+    6,
+    18,
+    8,
+    4,
+    10,
+    5,
+    3,
+    7,
+    11,
+    15,
+    1,
+    13,
+    17
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      5,
+      3,
+      5,
+      3,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5538
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.4,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5058
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.3,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 4410
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.5,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 3920,
+      "ratings": {
+        "women": {
+          "courseRating": 65.5,
+          "slopeRating": 113,
+          "par": 70
+        }
+      }
     }
-  }
+  ]
 }

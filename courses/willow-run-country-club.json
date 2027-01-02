@@ -17,16 +17,52 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 5384,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 116,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2606
+      "courseRating": 67.6,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 5115,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 111,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2293
+      "courseRating": 69.2,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4583,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 111,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -43,17 +79,23 @@
   "lat": 42.673742,
   "lon": -92.322808,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e94aaaa1-6aad-49e2-ae5f-450dfa863fbd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://willowruncountryclub.com/wp-content/uploads/2025/12/ScoreCard-Front-1024x348.png, https://willowruncountryclub.com/wp-content/uploads/2025/12/ScoreCard-Back-1024x356.png (dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste e94aaaa1-6aad-49e2-ae5f-450dfa863fbd, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://willowruncountryclub.com/",
     "phone": "+1 319 984 5762"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "women": {
+    "pars": [
+      5,
+      3,
+      4,
+      5,
+      3,
+      5,
+      3,
+      4,
+      4
+    ]
   }
 }

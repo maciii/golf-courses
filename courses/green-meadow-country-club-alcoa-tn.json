@@ -27,27 +27,105 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.greenmeadowcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/497726668, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 1. 2. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/66cea6_4159b4242f9b4cefacc36e9506ccbe61~mv2.jpg/v1/fill/w_973,h_726,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/gmccscorecard_JPG.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.greenmeadowcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/497726668, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 1. 2. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.greenmeadowcc.com/",
     "phone": "+1 865 982 8783"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    2,
+    10,
+    4,
+    18,
+    12,
+    14,
+    8,
+    16,
+    6,
+    15,
+    5,
+    1,
+    17,
+    11,
+    13,
+    7,
+    9,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      2,
+      6,
+      18,
+      8,
+      16,
+      14,
+      4,
+      12,
+      10,
+      5,
+      1,
+      3,
+      13,
+      9,
+      17,
+      11,
+      15,
+      7
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 5975
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5604
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.7,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5010,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.4,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4321,
+      "ratings": {
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

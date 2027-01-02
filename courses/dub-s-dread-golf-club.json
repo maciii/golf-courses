@@ -16,7 +16,7 @@
     4,
     4,
     3,
-    4,
+    5,
     4,
     4,
     4,
@@ -24,14 +24,106 @@
     5,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "jugs",
+      "name": "Jug's",
+      "par": 72,
+      "distance": 6595
+    },
+    {
+      "id": "gold-black",
+      "name": "Gold/Black",
+      "par": 72,
+      "distance": 6362
+    },
+    {
+      "id": "jacks",
+      "name": "Jack's",
+      "par": 72,
+      "distance": 6163
+    },
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "par": 72,
+      "distance": 5941
+    },
+    {
+      "id": "arnies",
+      "name": "Arnie's",
+      "par": 72,
+      "distance": 5605
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "par": 72,
+      "distance": 5193
+    },
+    {
+      "id": "byrons",
+      "name": "Byron's",
+      "par": 72,
+      "distance": 4743
+    }
+  ],
   "lat": 39.168549,
   "lon": -94.87529,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/505160823, 2027-01-01, klubem neověřeno; web klubu https://dubsdreadgolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://dubsdreadgolfclub.com/wp-content/uploads/2024/01/DDGC_Scorecard-2.pdf (pary, SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/505160823, 2027-01-01, klubem neověřeno; web klubu https://dubsdreadgolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://dubsdreadgolfclub.com/",
     "phone": "+1 913 871 7616"
+  },
+  "strokeIndex": [
+    3,
+    11,
+    1,
+    13,
+    9,
+    15,
+    7,
+    17,
+    5,
+    6,
+    14,
+    10,
+    2,
+    12,
+    4,
+    16,
+    18,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      13,
+      1,
+      11,
+      15,
+      7,
+      5,
+      17,
+      9,
+      16,
+      8,
+      10,
+      14,
+      12,
+      4,
+      18,
+      2,
+      6
+    ]
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

@@ -24,14 +24,104 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.1,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 6399
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 6009
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5455
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.3,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4682
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.2,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4420,
+      "ratings": {
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 40.119884,
   "lon": -86.049737,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1081529942, 2027-01-01, klubem neověřeno; web klubu https://www.bearslide.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bearslide.com/images/Bear-Slide-Golf-Club_Course-Scorecard_2023-Bear-Slide-Golf-Club-Course-Scorecard_2023-Bear-Slide-Golf-Club-Back-Nine-Scorecard.jpg, https://www.bearslide.com/images/Bear-Slide-Golf-Club_Course-Scorecard_2023-Bear-Slide-Golf-Club-Course-Scorecard_2023-Bear-Slide-Golf-Club-Front-Nine-Scorecard.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1081529942, 2027-01-01, klubem neověřeno; web klubu https://www.bearslide.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.bearslide.com/",
     "phone": "+1 317 984 3837"
+  },
+  "strokeIndex": [
+    3,
+    13,
+    17,
+    7,
+    5,
+    11,
+    9,
+    15,
+    1,
+    4,
+    16,
+    10,
+    6,
+    12,
+    14,
+    18,
+    8,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      3,
+      5,
+      17,
+      1,
+      15,
+      11,
+      7,
+      9,
+      2,
+      12,
+      6,
+      10,
+      16,
+      14,
+      18,
+      8,
+      4
+    ]
   }
 }

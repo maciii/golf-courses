@@ -27,27 +27,186 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.taoscountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/267266530, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.taoscountryclub.com/images/pictures/scorecard-new.png (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.taoscountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/267266530, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.taoscountryclub.com/",
     "phone": "+1 575 758 7300"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    17,
+    13,
+    3,
+    5,
+    9,
+    7,
+    15,
+    1,
+    11,
+    10,
+    18,
+    4,
+    12,
+    2,
+    8,
+    14,
+    16,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      9,
+      13,
+      1,
+      5,
+      3,
+      15,
+      7,
+      17,
+      12,
+      18,
+      8,
+      10,
+      2,
+      4,
+      16,
+      14,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.1,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6677
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 72.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6415
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6233
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.2,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5913
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5599,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.6,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 66.5,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5186,
+      "ratings": {
+        "men": {
+          "courseRating": 66.5,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 63.6,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 4879,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green-silver",
+      "name": "Green/Silver",
+      "courseRating": 61.3,
+      "slopeRating": 96,
+      "par": 72,
+      "distance": 4366,
+      "ratings": {
+        "men": {
+          "courseRating": 61.3,
+          "slopeRating": 96,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 65.3,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 60.6,
+      "slopeRating": 96,
+      "par": 72,
+      "distance": 4097,
+      "ratings": {
+        "men": {
+          "courseRating": 60.6,
+          "slopeRating": 96,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 64.1,
+          "slopeRating": 112,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

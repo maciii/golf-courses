@@ -26,31 +26,80 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.1,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6007
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5650
+    },
+    {
       "id": "blue-white",
       "name": "Blue/White",
+      "courseRating": 68.3,
+      "slopeRating": 126,
       "par": 72,
       "distance": 5303
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.6,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4960
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.2,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4309,
+      "ratings": {
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 44.725542,
   "lon": -85.687906,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfthecrown.com/wp-content/uploads/2025/04/2025-scorecard.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golfthecrown.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/18610148, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfthecrown.com/wp-content/uploads/2025/04/2025-scorecard.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://golfthecrown.com/wp-content/uploads/2025/04/2025-scorecard.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://golfthecrown.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/18610148, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://golfthecrown.com/",
     "phone": "+1 231 946 2975"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
-  }
+  "strokeIndex": [
+    7,
+    13,
+    15,
+    3,
+    5,
+    1,
+    9,
+    11,
+    17,
+    6,
+    2,
+    16,
+    12,
+    4,
+    14,
+    18,
+    8,
+    10
+  ]
 }

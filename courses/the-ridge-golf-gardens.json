@@ -27,27 +27,93 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Ohio Golf Association https://www.ohiogolf.org/clubs/the-ridge-golf-gardens-marysville-oh (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1154538066, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 16. 7. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://theridgegolf.com/wp-content/uploads/2025/10/TheRidgeGolf-ScoreCard2025.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Ohio Golf Association https://www.ohiogolf.org/clubs/the-ridge-golf-gardens-marysville-oh (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1154538066, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 16. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://theridgegolf.com",
     "phone": "+1 937 642 6516"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    10,
+    4,
+    14,
+    12,
+    16,
+    2,
+    8,
+    18,
+    6,
+    13,
+    9,
+    11,
+    17,
+    15,
+    1,
+    5,
+    3,
+    7
+  ],
+  "women": {
+    "strokeIndex": [
+      10,
+      4,
+      8,
+      12,
+      14,
+      2,
+      18,
+      16,
+      6,
+      11,
+      15,
+      9,
+      17,
+      13,
+      3,
+      5,
+      7,
+      1
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6198
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5742
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.3,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 5261
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.7,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4757,
+      "ratings": {
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

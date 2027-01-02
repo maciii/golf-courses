@@ -27,27 +27,83 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.heritagelinks.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/491030579, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 7. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.heritagelinks.com/wp-content/uploads/sites/7668/2019/10/course_scorecard.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.heritagelinks.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/491030579, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.heritagelinks.com/",
     "phone": "+1 952 440 4656"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    16,
+    4,
+    2,
+    18,
+    12,
+    10,
+    8,
+    14,
+    6,
+    11,
+    15,
+    1,
+    13,
+    17,
+    7,
+    9,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.0,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 6101
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.4,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5779
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5421,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 122,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.3,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4705,
+      "ratings": {
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

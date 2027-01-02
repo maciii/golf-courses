@@ -3,17 +3,8 @@
   "name": "Mountaineer Golf Country Club",
   "country": "US",
   "region": "West Virginia",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
     4,
     4,
     4,
@@ -38,13 +29,15 @@
           "slopeRating": 113,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "gold",
       "name": "Gold",
       "par": 72,
-      "distance": 4815
+      "distance": 4815,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -57,7 +50,8 @@
           "slopeRating": 102,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -69,22 +63,13 @@
     13,
     3,
     17,
-    5,
-    10,
-    12,
-    16,
-    2,
-    8,
-    14,
-    4,
-    18,
-    6
+    5
   ],
   "lat": 39.698191,
   "lon": -80.034839,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 87acacc6-9827-4c93-8299-23192bd58687, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 87acacc6-9827-4c93-8299-23192bd58687, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://mountaineergolfcou.wixsite.com/mountaineer-golf-cou (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.mountaineergolf.com"
   }

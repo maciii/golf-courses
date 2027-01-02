@@ -24,7 +24,50 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "four-hawk",
+      "name": "Four Hawk",
+      "par": 71,
+      "distance": 6360
+    },
+    {
+      "id": "four-hawk-three-hawk",
+      "name": "Four Hawk/Three Hawk",
+      "par": 71,
+      "distance": 6159
+    },
+    {
+      "id": "three-hawk",
+      "name": "Three Hawk",
+      "par": 71,
+      "distance": 5920
+    },
+    {
+      "id": "three-hawk-two-hawk",
+      "name": "Three Hawk/Two Hawk",
+      "par": 71,
+      "distance": 5561
+    },
+    {
+      "id": "two-hawk",
+      "name": "Two Hawk",
+      "par": 71,
+      "distance": 5216
+    },
+    {
+      "id": "two-hawk-one-hawk",
+      "name": "Two Hawk/One Hawk",
+      "par": 71,
+      "distance": 4714
+    },
+    {
+      "id": "one-hawk",
+      "name": "One Hawk",
+      "par": 71,
+      "distance": 4388
+    }
+  ],
   "strokeIndex": [
     9,
     3,
@@ -48,22 +91,39 @@
   "lat": 39.71803,
   "lon": -120.545784,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://whitehawkranch.com/wp-content/uploads/sites/88/2025/03/score-card-inside-copy-1030x773-1.jpg (SI a pary, strojově přečteno a ověřeno součty 2027-01-01); Hřiště podle webu klubu https://whitehawkranch.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4069656, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://whitehawkranch.com/wp-content/uploads/sites/88/2025/03/score-card-inside-copy-1030x773-1.jpg (dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://whitehawkranch.com/wp-content/uploads/sites/88/2025/03/score-card-inside-copy-1030x773-1.jpg (SI a pary, strojově přečteno a ověřeno součty 2027-01-01); Hřiště podle webu klubu https://whitehawkranch.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4069656, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://whitehawkranch.com/",
     "phone": "+1 800 332 4295"
   },
+  "women": {
+    "strokeIndex": [
+      7,
+      5,
+      17,
+      1,
+      13,
+      11,
+      15,
+      3,
+      9,
+      8,
+      16,
+      12,
+      4,
+      14,
+      2,
+      18,
+      10,
+      6
+    ]
+  },
   "gaps": {
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

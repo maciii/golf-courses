@@ -17,43 +17,67 @@
   ],
   "tees": [
     {
-      "id": "white",
-      "name": "White",
-      "par": 35,
-      "distance": 2812
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 69.6,
+      "slopeRating": 129,
+      "par": 70,
+      "distance": 5539,
+      "holeCount": 18
     },
     {
-      "id": "blue",
-      "name": "Blue",
-      "par": 35,
-      "distance": 2728
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.6,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4912,
+      "holeCount": 18
     },
     {
-      "id": "red",
-      "name": "Red",
-      "par": 35,
-      "distance": 2491
+      "id": "red-gold",
+      "name": "Red/Gold",
+      "courseRating": 71.4,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4863,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 121,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 42.362992,
   "lon": -72.526627,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 14525827-690f-43e7-a9a2-569f146cf5f5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://amherstgolfclub.org/wp-content/uploads/2025/09/2025-Updated-Scorecard.jpg, https://amherstgolfclub.org/wp-content/uploads/2025/09/2025-Updated-Scorecard-1024x688.jpg (dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 14525827-690f-43e7-a9a2-569f146cf5f5, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://amherstgolfclub.org/",
     "phone": "+1 413 256 6894"
   },
+  "women": {
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      5,
+      4,
+      3
+    ]
+  },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

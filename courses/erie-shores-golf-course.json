@@ -4,36 +4,153 @@
   "country": "US",
   "region": "Ohio",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.8,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5397,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.6,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5135,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 115,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-yellow",
+      "name": "White/Yellow",
+      "courseRating": 66.2,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4897,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 113,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 62.9,
+      "slopeRating": 105,
+      "par": 71,
+      "distance": 4189,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 105,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 66.1,
+          "slopeRating": 107,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    7,
+    17,
+    5,
+    1,
+    15,
+    13,
+    9,
+    14,
+    8,
+    12,
+    2,
+    16,
+    18,
+    6,
+    4,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      5,
+      11,
+      17,
+      1,
+      7,
+      9,
+      15,
+      3,
+      10,
+      6,
+      16,
+      2,
+      8,
+      18,
+      4,
+      12,
+      14
+    ]
+  },
   "lat": 41.835164,
   "lon": -81.02651,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.lakemetroparks.com/parks-trails/erie-shores-golf-course/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1414697552, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.lakemetroparks.com/wp-content/uploads/2022/08/2026-PR-score-card_8x6.pdf (pary, SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.lakemetroparks.com/parks-trails/erie-shores-golf-course/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1414697552, 2027-01-02",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.lakemetroparks.com/parks-trails/erie-shores-golf-course/",
     "phone": "+1 440 428 3164",
     "email": "golf@lakemetroparks.com"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

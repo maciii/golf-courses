@@ -27,27 +27,110 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://shepardhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/136629928, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 6. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://shepardhills.com/post/_photos/course_scorecard01.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://shepardhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/136629928, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 6. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://shepardhills.com/",
     "phone": "+1 607 565 9500"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    6,
+    4,
+    16,
+    8,
+    10,
+    14,
+    18,
+    2,
+    12,
+    1,
+    17,
+    9,
+    11,
+    5,
+    3,
+    15,
+    13,
+    7
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      11,
+      15,
+      3,
+      7,
+      9,
+      17,
+      1,
+      5,
+      10,
+      16,
+      6,
+      2,
+      12,
+      4,
+      18,
+      14,
+      8
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5795
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5610
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5253,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.9,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4721,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

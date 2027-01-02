@@ -24,14 +24,145 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.5,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5748
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.2,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5553,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.0,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5122,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.6,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 4471,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 40.978158,
   "lon": -81.531106,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295376533, 2027-01-01, klubem neověřeno; web klubu https://www.turkeyfootgolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.turkeyfootgolf.com/wp-content/uploads/sites/8969/2025/04/New-Scorecard-2025_Page_2.jpg?w=800 (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295376533, 2027-01-01, klubem neověřeno; web klubu https://www.turkeyfootgolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.turkeyfootgolf.com/",
     "phone": "+1 330 644 5971"
+  },
+  "strokeIndex": [
+    17,
+    11,
+    3,
+    1,
+    15,
+    13,
+    5,
+    9,
+    7,
+    16,
+    4,
+    14,
+    12,
+    2,
+    18,
+    10,
+    8,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      17,
+      13,
+      1,
+      7,
+      11,
+      5,
+      3,
+      15,
+      9,
+      14,
+      16,
+      4,
+      18,
+      2,
+      10,
+      6,
+      12,
+      8
+    ],
+    "pars": [
+      4,
+      3,
+      4,
+      5,
+      4,
+      5,
+      5,
+      3,
+      4,
+      4,
+      3,
+      5,
+      3,
+      5,
+      4,
+      4,
+      4,
+      3
+    ]
   }
 }

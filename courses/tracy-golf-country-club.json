@@ -27,27 +27,142 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://tracycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2258296, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 27. 6. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://tracycountryclub.com/wp-content/uploads/2025/12/scorecard-2.webp (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://tracycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2258296, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 27. 6. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://tracycountryclub.com/",
     "phone": "+1 209 835 9320"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    1,
+    13,
+    11,
+    5,
+    17,
+    9,
+    7,
+    15,
+    3,
+    16,
+    10,
+    4,
+    12,
+    14,
+    2,
+    18,
+    6,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      9,
+      13,
+      11,
+      15,
+      1,
+      17,
+      3,
+      5,
+      7,
+      10,
+      16,
+      6,
+      18,
+      8,
+      4,
+      14,
+      12,
+      2
+    ],
+    "pars": [
+      5,
+      4,
+      4,
+      3,
+      5,
+      3,
+      4,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      5
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6265
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6051
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "combo",
+      "name": "Combo",
+      "par": 72,
+      "distance": 5857
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5680,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5301
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.6,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4673,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

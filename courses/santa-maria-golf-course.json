@@ -28,24 +28,59 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 132,
       "par": 72,
       "distance": 6328
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5825
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 5304
+      "distance": 5304,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.0,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4744,
+      "ratings": {
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 64.9,
+      "slopeRating": 110,
       "par": 72,
       "distance": 4525
     }
@@ -73,10 +108,32 @@
   "lat": 30.341451,
   "lon": -91.00656,
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://golf.brec.org/wp-content/uploads/2020/07/Santa_ScoreCard_2020.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4002698, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://golf.brec.org/wp-content/uploads/2020/07/Santa_ScoreCard_2020.pdf (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: http://golf.brec.org/wp-content/uploads/2020/07/Santa_ScoreCard_2020.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4002698, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://golf.brec.org/courses/santamaria/",
     "phone": "+1 225 752 9667"
+  },
+  "women": {
+    "strokeIndex": [
+      6,
+      16,
+      2,
+      8,
+      18,
+      12,
+      4,
+      10,
+      14,
+      9,
+      17,
+      5,
+      13,
+      7,
+      1,
+      11,
+      15,
+      3
+    ]
   }
 }

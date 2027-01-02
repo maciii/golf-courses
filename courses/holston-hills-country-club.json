@@ -26,14 +26,58 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 6426
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 72.6,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6233
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5850
+    },
+    {
       "id": "blue-white",
-      "name": "Blue White",
+      "name": "Blue/White",
+      "courseRating": 69.4,
+      "slopeRating": 123,
       "par": 72,
       "distance": 5656
     },
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5486
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.8,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5169
+    },
+    {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 65.5,
+      "slopeRating": 113,
       "par": 72,
       "distance": 4875
     }
@@ -41,9 +85,29 @@
   "lat": 35.992764,
   "lon": -83.842453,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.holstonhills.com/files/HolstonHillsCC-Score%20Card-Mens-2017-FINAL.pdf (délky, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/835796616, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.holstonhills.com/files/HolstonHillsCC-Score%20Card-Mens-2017-FINAL.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.holstonhills.com/files/HolstonHillsCC-Score%20Card-Mens-2017-FINAL.pdf (délky, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/835796616, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.holstonhills.com/"
-  }
+  },
+  "strokeIndex": [
+    5,
+    7,
+    9,
+    11,
+    1,
+    15,
+    17,
+    13,
+    3,
+    8,
+    12,
+    2,
+    4,
+    10,
+    14,
+    18,
+    16,
+    6
+  ]
 }

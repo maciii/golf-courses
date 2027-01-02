@@ -18,27 +18,66 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://beloitcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/228040721, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 10. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://beloitcountryclub.com/wp-content/uploads/2025/05/BCC-Scorecard.png (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://beloitcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/228040721, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 10. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://beloitcountryclub.com/",
     "phone": "+1 785 738 3184"
   },
+  "strokeIndex": [
+    16,
+    2,
+    6,
+    14,
+    12,
+    8,
+    18,
+    10,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      7,
+      3,
+      4,
+      8,
+      2,
+      9,
+      6,
+      1
+    ],
+    "pars": [
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "par": 35,
+      "distance": 2607
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 36,
+      "distance": 2447
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

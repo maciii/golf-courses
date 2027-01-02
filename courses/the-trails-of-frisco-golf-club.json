@@ -27,27 +27,64 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/274445699, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 5. 6. 2025, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.thetrailsoffriscogc.com/wp-content/uploads/sites/6806/2023/01/2023-01-20-1-1.png?w=1024 (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/274445699, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 5. 6. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://thetrailsoffriscogc.com/",
     "phone": "+1 972 668 4653"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    13,
+    3,
+    17,
+    11,
+    15,
+    5,
+    12,
+    18,
+    4,
+    16,
+    8,
+    2,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.0,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 6363
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5776
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 5282
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.0,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4667
     }
-  }
+  ]
 }

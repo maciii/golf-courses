@@ -11,34 +11,61 @@
     3,
     4,
     3,
-    4,
+    3,
     4,
     4,
     5,
     3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.hiddenacresgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296975103, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 9. 6. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/6e5ce5_47e26bc47f9c4a109e486aa4a36ad395~mv2.jpg/v1/fill/w_533,h_368,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/HA%20scorecard%20for%20website2021.jpg (pary, SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.hiddenacresgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296975103, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 9. 6. 2026, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.hiddenacresgolf.com/",
     "phone": "+1 712 239 9942"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    5,
+    7,
+    6,
+    4,
+    9,
+    1,
+    2,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.8,
+      "slopeRating": 125,
+      "par": 68,
+      "distance": 5766,
+      "holeCount": 18
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "par": 34,
+      "distance": 2598
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.6,
+      "slopeRating": 111,
+      "par": 68,
+      "distance": 4435,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 111,
+          "par": 68
+        }
+      }
     }
-  }
+  ]
 }

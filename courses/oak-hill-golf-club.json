@@ -24,13 +24,65 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5975
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5518
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4577,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 45.698457,
   "lon": -94.16568,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1587740698, 2027-01-01, klubem neověřeno; web klubu https://oakhillgolfclub.com/contact/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://oakhillgolfclub.com/wp-content/uploads/2017/10/oakhill-scorecard.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1587740698, 2027-01-01, klubem neověřeno; web klubu https://oakhillgolfclub.com/contact/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://oakhillgolfclub.com/contact/"
-  }
+  },
+  "strokeIndex": [
+    18,
+    16,
+    6,
+    12,
+    4,
+    14,
+    10,
+    8,
+    2,
+    7,
+    9,
+    17,
+    11,
+    5,
+    3,
+    15,
+    1,
+    13
+  ]
 }

@@ -27,27 +27,162 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://heronlakescountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/242415710, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 4. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://heronlakescountryclub.com/wp-content/uploads/2021/07/image.jpeg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://heronlakescountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/242415710, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 4. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://heronlakescountryclub.com/",
     "phone": "+1 251 666 7040"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    5,
+    9,
+    1,
+    13,
+    3,
+    17,
+    7,
+    11,
+    15,
+    8,
+    6,
+    12,
+    14,
+    4,
+    16,
+    2,
+    18,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      9,
+      1,
+      15,
+      5,
+      17,
+      13,
+      11,
+      3,
+      10,
+      2,
+      14,
+      16,
+      8,
+      4,
+      6,
+      18,
+      12
+    ]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6273
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5919,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5663,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5443,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.5,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4907,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.0,
+      "slopeRating": 103,
+      "par": 72,
+      "distance": 4535,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 103,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

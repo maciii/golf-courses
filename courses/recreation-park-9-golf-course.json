@@ -19,14 +19,44 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 31,
-      "distance": 1813
+      "courseRating": 60.2,
+      "slopeRating": 96,
+      "par": 62,
+      "distance": 3627,
+      "ratings": {
+        "men": {
+          "courseRating": 60.2,
+          "slopeRating": 96,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 62.8,
+          "slopeRating": 98,
+          "par": 62
+        }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 31,
-      "distance": 1579
+      "courseRating": 57.8,
+      "slopeRating": 90,
+      "par": 62,
+      "distance": 3158,
+      "ratings": {
+        "men": {
+          "courseRating": 57.8,
+          "slopeRating": 90,
+          "par": 62
+        },
+        "women": {
+          "courseRating": 60.0,
+          "slopeRating": 92,
+          "par": 62
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -43,17 +73,10 @@
   "lat": 33.773424,
   "lon": -118.132872,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d058c87d-3a65-49e5-b019-d6e14aedd632, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.recpark9.com/wp-content/uploads/sites/34/2025/02/back-rec-9.jpg, https://www.recpark9.com/wp-content/uploads/sites/34/2025/02/AGC-Recreation-Park-9-10-25scorecard.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d058c87d-3a65-49e5-b019-d6e14aedd632, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.recpark9.com/",
     "phone": "+1 562 438 4012"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

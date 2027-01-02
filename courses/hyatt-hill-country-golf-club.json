@@ -26,31 +26,71 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6338
+    },
+    {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 130,
       "par": 72,
       "distance": 5875
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5260
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4516,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "fam1",
+      "name": "Fam1",
+      "par": 72,
+      "distance": 3420
+    },
+    {
+      "id": "fam2",
+      "name": "Fam2",
+      "par": 72,
+      "distance": 1993
     }
   ],
   "lat": 29.45751,
   "lon": -98.677966,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.hyatthillcountrygolf.com/wp-content/uploads/sites/9106/2023/07/Scorecard-HHCG.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20802735, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hyatthillcountrygolf.com/wp-content/uploads/sites/9106/2023/07/Scorecard-HHCG.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.hyatthillcountrygolf.com/wp-content/uploads/sites/9106/2023/07/Scorecard-HHCG.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/20802735, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.hyatthillcountrygolf.com/",
     "phone": "+1 210 520 4040"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

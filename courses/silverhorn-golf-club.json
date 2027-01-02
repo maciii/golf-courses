@@ -24,14 +24,127 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 73.4,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6329,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5791,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 68.3,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5332,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 120,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 65.7,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4820,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 29.569685,
   "lon": -98.505033,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21038991, 2027-01-01, klubem neověřeno; web klubu https://www.silverhorngolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://irp-cdn.multiscreensite.com/7dcf0f86/files/uploaded/SilverHorn%20Scorecard2020.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21038991, 2027-01-01, klubem neověřeno; web klubu https://www.silverhorngolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.silverhorngolfclub.com/",
     "phone": "+1 210 545 5300"
+  },
+  "strokeIndex": [
+    13,
+    5,
+    7,
+    1,
+    11,
+    9,
+    17,
+    15,
+    3,
+    4,
+    8,
+    10,
+    18,
+    16,
+    2,
+    12,
+    6,
+    14
+  ],
+  "women": {
+    "strokeIndex": [
+      1,
+      9,
+      5,
+      15,
+      17,
+      3,
+      13,
+      7,
+      11,
+      4,
+      16,
+      8,
+      14,
+      12,
+      2,
+      18,
+      10,
+      6
+    ]
   }
 }

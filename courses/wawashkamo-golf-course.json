@@ -17,16 +17,67 @@
   ],
   "tees": [
     {
-      "id": "regular",
-      "name": "Regular",
-      "par": 36,
-      "distance": 2742
+      "id": "green-white",
+      "name": "Green/White",
+      "courseRating": 68.6,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5440,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 130,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "par": 36,
-      "distance": 2176
+      "id": "blue-yellow",
+      "name": "Blue/Yellow",
+      "courseRating": 64.9,
+      "slopeRating": 112,
+      "par": 73,
+      "distance": 4739,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 112,
+          "par": 73
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 121,
+          "par": 73
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.6,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4353,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 119,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -43,16 +94,9 @@
   "lat": 45.870142,
   "lon": -84.634582,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9310d029-9f51-414b-b7df-95bb28d91202, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://wawashkamo.com/wp-content/uploads/2020/05/score-card.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9310d029-9f51-414b-b7df-95bb28d91202, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://wawashkamo.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

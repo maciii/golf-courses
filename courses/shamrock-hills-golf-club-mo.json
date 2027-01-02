@@ -26,16 +26,43 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.9,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5818
+    },
+    {
       "id": "white",
       "name": "White",
+      "courseRating": 67.8,
+      "slopeRating": 114,
       "par": 71,
       "distance": 5398
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 67.0,
+      "slopeRating": 108,
       "par": 71,
       "distance": 5186
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.8,
+      "slopeRating": 106,
+      "par": 73,
+      "distance": 4724,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 106,
+          "par": 73
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -61,9 +88,51 @@
   "lat": 38.863543,
   "lon": -94.366559,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.shamrockhills.com/_next/image?url=%2Fimages%2Fshamrock-hills%2Fshamrock-hills-scorecard.png&w=3840&q=100&dpl=dpl_HgZE9HzQPum5tGRjfZ7BygQYUdPZ (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1209250489, 2027-01-01, klubem neověřeno; web klubu https://www.shamrockhills.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.shamrockhills.com/images/shamrock-hills/shamrock-hills-scorecard.png (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.shamrockhills.com/_next/image?url=%2Fimages%2Fshamrock-hills%2Fshamrock-hills-scorecard.png&w=3840&q=100&dpl=dpl_HgZE9HzQPum5tGRjfZ7BygQYUdPZ (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1209250489, 2027-01-01, klubem neověřeno; web klubu https://www.shamrockhills.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.shamrockhills.com/"
+  },
+  "women": {
+    "strokeIndex": [
+      17,
+      9,
+      7,
+      3,
+      11,
+      13,
+      1,
+      15,
+      5,
+      6,
+      16,
+      2,
+      8,
+      14,
+      10,
+      18,
+      12,
+      4
+    ],
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      4,
+      3,
+      5,
+      4,
+      5,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      5
+    ]
   }
 }

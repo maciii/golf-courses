@@ -27,26 +27,59 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.thornapplegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/42709452, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 6. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.thornapplegolf.com/templates/yootheme/cache/96/scorecard-back-96613f95.png (délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.thornapplegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/42709452, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 6. 2026, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.thornapplegolf.com/"
   },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6495
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6180
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5786
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "par": 72,
+      "distance": 5434
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 5070
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "par": 72,
+      "distance": 4487
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

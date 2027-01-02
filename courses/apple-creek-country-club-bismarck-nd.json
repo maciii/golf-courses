@@ -8,7 +8,7 @@
   "holeCount": 18,
   "pars": [
     4,
-    4,
+    5,
     4,
     3,
     4,
@@ -27,27 +27,99 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://applecreekcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/48057195, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 28. 7. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://applecreekcountryclub.com/wp-content/uploads/2019/04/scorecard.jpg (pary, SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://applecreekcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/48057195, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 28. 7. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://applecreekcountryclub.com/",
     "phone": "+1 701 258 5234"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    5,
+    11,
+    7,
+    15,
+    3,
+    13,
+    17,
+    9,
+    1,
+    10,
+    2,
+    16,
+    4,
+    18,
+    12,
+    14,
+    8,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      5,
+      3,
+      7,
+      15,
+      13,
+      9,
+      17,
+      11,
+      1,
+      2,
+      10,
+      16,
+      12,
+      18,
+      8,
+      14,
+      6,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6224
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 71.5,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5914
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5619
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.2,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5054
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4804,
+      "ratings": {
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

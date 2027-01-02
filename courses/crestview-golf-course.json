@@ -27,27 +27,78 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://crestviewgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293718183, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 25. 9. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://crestviewgolf.com/dev/wp-content/uploads/2022/04/scorecard2022-1.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://crestviewgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293718183, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 25. 9. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://crestviewgolf.com/",
     "phone": "+1 616 875 8101"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    12,
+    6,
+    16,
+    18,
+    8,
+    10,
+    14,
+    4,
+    2,
+    11,
+    17,
+    1,
+    15,
+    7,
+    3,
+    5,
+    9,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5531
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5274
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.6,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4581,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.0,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4486,
+      "ratings": {
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

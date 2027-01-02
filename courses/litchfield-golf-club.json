@@ -27,27 +27,91 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.litchfieldgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/590544250, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 6. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.litchfieldgolfcourse.com/images/documents/Litchfield-Golf-Course_Golf-Course_2023-Litchfield-Golf-Course-Golf-Course_2023-Litchfield-Golf-Course-18-Hole-Course-Scorecard.pdf (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.litchfieldgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/590544250, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 6. 2011, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.litchfieldgolfcourse.com/",
     "phone": "+1 320 693 6059"
   },
+  "strokeIndex": [
+    3,
+    5,
+    17,
+    15,
+    11,
+    13,
+    9,
+    1,
+    7,
+    10,
+    8,
+    14,
+    18,
+    2,
+    16,
+    4,
+    12,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      7,
+      17,
+      15,
+      11,
+      13,
+      9,
+      1,
+      5,
+      10,
+      8,
+      14,
+      18,
+      2,
+      16,
+      4,
+      12,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5850
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5565
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "par": 70,
+      "distance": 5163
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 70,
+      "distance": 4856
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4569
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

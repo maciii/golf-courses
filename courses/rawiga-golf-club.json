@@ -24,13 +24,131 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.7,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 6137,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5815,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.3,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.1,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5221,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.5,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4518,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 40.992075,
   "lon": -81.810856,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/331702968, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.rawigacc.com/wp-content/uploads/sites/4874/2015/04/2013-scorecard.png (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/331702968, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.rawigacc.com/"
+  },
+  "strokeIndex": [
+    4,
+    16,
+    8,
+    2,
+    12,
+    10,
+    14,
+    18,
+    3,
+    15,
+    17,
+    11,
+    5,
+    9,
+    13,
+    1,
+    7,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      6,
+      18,
+      14,
+      10,
+      8,
+      2,
+      4,
+      12,
+      9,
+      13,
+      11,
+      7,
+      1,
+      15,
+      17,
+      5,
+      3,
+      16
+    ]
   }
 }

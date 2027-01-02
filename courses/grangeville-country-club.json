@@ -17,16 +17,46 @@
   ],
   "tees": [
     {
-      "id": "white",
-      "name": "White",
-      "par": 35,
-      "distance": 2734
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 69.0,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5569,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 125,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.0,
+          "slopeRating": 137,
+          "par": 71
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "red",
-      "name": "Red",
-      "par": 35,
-      "distance": 2549
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 65.3,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4989,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "par": 71
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -43,16 +73,9 @@
   "lat": 45.912236,
   "lon": -116.160346,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1a6e9f77-cec4-4522-9461-a2909a9b729a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://grangevillegolf.com/wp-content/uploads/2024/03/GCC-Score-Card.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1a6e9f77-cec4-4522-9461-a2909a9b729a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://grangevillegolf.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

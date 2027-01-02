@@ -18,27 +18,122 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.peninsulagolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1185599287, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 29. 9. 2014, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.peninsulagolfcourse.com/wp-content/uploads/sites/6943/2025/07/PGC-Scorecard.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.peninsulagolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1185599287, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 29. 9. 2014, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.peninsulagolfcourse.com/",
     "phone": "+1 360 642 4653"
   },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 66,
+      "distance": 4217,
+      "holeCount": 18
+    },
+    {
+      "id": "blue-gold",
+      "name": "Blue/Gold",
+      "courseRating": 62.3,
+      "slopeRating": 97,
+      "par": 66,
+      "ratings": {
+        "men": {
+          "courseRating": 62.3,
+          "slopeRating": 97,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 112,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 62.0,
+      "slopeRating": 96,
+      "par": 66,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 96,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 109,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 66,
+      "distance": 3950,
+      "holeCount": 18
+    },
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 61.7,
+      "slopeRating": 94,
+      "par": 66,
+      "ratings": {
+        "men": {
+          "courseRating": 61.7,
+          "slopeRating": 94,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 63.6,
+          "slopeRating": 107,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 66,
+      "distance": 3670,
+      "holeCount": 18
+    },
+    {
+      "id": "red-white",
+      "name": "Red/White",
+      "courseRating": 61.9,
+      "slopeRating": 94,
+      "par": 66,
+      "ratings": {
+        "women": {
+          "courseRating": 61.9,
+          "slopeRating": 94,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 66,
+      "distance": 3146,
+      "holeCount": 18
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

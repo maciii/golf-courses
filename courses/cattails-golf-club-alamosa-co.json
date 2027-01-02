@@ -27,26 +27,112 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/399008223, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 12. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.alamosacattails.com/wp-content/uploads/2025/05/cattails-scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/399008223, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 12. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.alamosacattails.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    13,
+    9,
+    3,
+    17,
+    1,
+    11,
+    5,
+    7,
+    15,
+    4,
+    8,
+    6,
+    16,
+    12,
+    18,
+    2,
+    10,
+    14
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      7,
+      3,
+      17,
+      1,
+      15,
+      5,
+      9,
+      13,
+      4,
+      6,
+      8,
+      18,
+      12,
+      16,
+      2,
+      10,
+      14
+    ],
+    "pars": [
+      4,
+      4,
+      5,
+      3,
+      5,
+      3,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      4,
+      3,
+      5,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.1,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 6042
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.6,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5479
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.1,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 5058
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.9,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4671,
+      "ratings": {
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

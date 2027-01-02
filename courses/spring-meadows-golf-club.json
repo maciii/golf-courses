@@ -28,47 +28,82 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 71.8,
+      "slopeRating": 128,
       "par": 71,
       "distance": 6086
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 120,
       "par": 71,
       "distance": 5546
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 66.2,
+      "slopeRating": 112,
       "par": 71,
-      "distance": 4897
+      "distance": 4897,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 112,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 68.1,
+      "slopeRating": 110,
       "par": 71,
-      "distance": 4303
+      "distance": 4303,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 110,
+          "par": 71
+        }
+      }
     }
   ],
   "lat": 43.901013,
   "lon": -70.333613,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://irp.cdn-website.com/e2cb90fe/files/uploaded/scorecard.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.springmeadowsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/318896357, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://irp.cdn-website.com/e2cb90fe/files/uploaded/scorecard.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://irp.cdn-website.com/e2cb90fe/files/uploaded/scorecard.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.springmeadowsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/318896357, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.springmeadowsgolf.com/",
     "phone": "+1 207 657 2586"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
-  }
+  "strokeIndex": [
+    3,
+    13,
+    1,
+    15,
+    9,
+    11,
+    17,
+    5,
+    7,
+    10,
+    8,
+    14,
+    16,
+    12,
+    4,
+    18,
+    2,
+    6
+  ]
 }

@@ -26,16 +26,69 @@
   ],
   "tees": [
     {
-      "id": "championship",
-      "name": "Championship",
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 74.8,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 5975
+      "distance": 6423,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
     },
     {
-      "id": "regular",
-      "name": "Regular",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.7,
+      "slopeRating": 136,
       "par": 72,
-      "distance": 5496
+      "distance": 5975,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 136,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5496,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 133,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.6,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 4712,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -61,16 +114,31 @@
   "lat": 47.533987,
   "lon": -122.142013,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://newcastlegolf.com/wp-content/uploads/2021/01/NC-Scorecard-CoalCreek-19.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://newcastlegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/54453779, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://newcastlegolf.com/wp-content/uploads/2021/01/NC-Scorecard-ChinaCreek-19.pdf, https://newcastlegolf.com/wp-content/uploads/2021/01/NC-Scorecard-CoalCreek-19.pdf (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://newcastlegolf.com/wp-content/uploads/2021/01/NC-Scorecard-CoalCreek-19.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://newcastlegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/54453779, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://newcastlegolf.com/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
+  "women": {
+    "strokeIndex": [
+      9,
+      13,
+      7,
+      17,
+      11,
+      5,
+      1,
+      15,
+      3,
+      10,
+      12,
+      14,
+      2,
+      6,
+      8,
+      18,
+      16,
+      4
+    ]
   }
 }
