@@ -27,27 +27,113 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.shorecliffsgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2955020, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 8. 12. 2025, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.shorecliffsgolfclub.com/wp-content/uploads/sites/9186/2026/04/Shorecliffs-Golf-Club-SC-18H-PROOF-3-2.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.shorecliffsgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/2955020, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 8. 12. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.shorecliffsgolfclub.com/",
     "phone": "+1 949 492 1177"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    15,
+    1,
+    7,
+    3,
+    17,
+    11,
+    5,
+    9,
+    13,
+    4,
+    18,
+    10,
+    12,
+    6,
+    16,
+    14,
+    2,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      3,
+      13,
+      5,
+      15,
+      17,
+      1,
+      7,
+      9,
+      14,
+      8,
+      4,
+      6,
+      12,
+      18,
+      16,
+      2,
+      10
+    ],
+    "pars": [
+      4,
+      5,
+      4,
+      3,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5229
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.5,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 4934
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.8,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4396
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.8,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 4229,
+      "ratings": {
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
     }
-  }
+  ]
 }

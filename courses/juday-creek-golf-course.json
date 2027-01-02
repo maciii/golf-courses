@@ -27,27 +27,83 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.judaycreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/298809597, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 5. 2013, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.judaycreek.com/images/stories/documents/2014_Scorecard.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.judaycreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/298809597, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 5. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.judaycreek.com/",
     "phone": "+1 574 277 4653"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    9,
+    1,
+    11,
+    17,
+    15,
+    3,
+    7,
+    5,
+    13,
+    14,
+    18,
+    16,
+    2,
+    8,
+    12,
+    10,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.7,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6346
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5877
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.9,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5202
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4572,
+      "ratings": {
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "par": 72,
+      "distance": 3757
+    },
+    {
+      "id": "the-little-creek",
+      "name": "The Little Creek",
+      "par": 72,
+      "distance": 988
     }
-  }
+  ]
 }

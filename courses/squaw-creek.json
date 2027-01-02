@@ -26,37 +26,138 @@
   ],
   "tees": [
     {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.6,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 6362,
+      "ratings": {
+        "men": {
+          "courseRating": 74.6,
+          "slopeRating": 137,
+          "par": 71
+        }
+      }
+    },
+    {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 134,
       "par": 71,
-      "distance": 5863
+      "distance": 5863,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 134,
+          "par": 71
+        }
+      }
     },
     {
       "id": "member",
       "name": "Member",
+      "courseRating": 70.3,
+      "slopeRating": 131,
       "par": 71,
-      "distance": 5645
+      "distance": 5645,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5231,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 127,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "senior-member",
+      "name": "Senior Member",
+      "courseRating": 66.3,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4759,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.8,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4479,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 119,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
     }
   ],
   "lat": 32.758021,
   "lon": -97.645202,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/6ac6a5_4727df34fe024908be4500e38138bad6~mv2.jpg/v1/fill/w_1154,h_573,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/scorecard.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.squawcreekgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3987832, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/6ac6a5_4727df34fe024908be4500e38138bad6~mv2.jpg/v1/fill/w_1154,h_573,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/scorecard.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://static.wixstatic.com/media/6ac6a5_4727df34fe024908be4500e38138bad6~mv2.jpg/v1/fill/w_1154,h_573,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/scorecard.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.squawcreekgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/3987832, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.squawcreekgolfcourse.com/",
     "phone": "+1 817 441 8185"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
-  }
+  "strokeIndex": [
+    17,
+    1,
+    5,
+    13,
+    7,
+    15,
+    3,
+    11,
+    9,
+    12,
+    18,
+    4,
+    10,
+    16,
+    8,
+    2,
+    6,
+    14
+  ]
 }

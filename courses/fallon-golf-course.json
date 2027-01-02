@@ -17,36 +17,103 @@
   ],
   "tees": [
     {
-      "id": "white",
-      "name": "White",
-      "par": 36,
-      "distance": 2818
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 70.4,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5791,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 118,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 135,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "red",
-      "name": "Red",
-      "par": 36,
-      "distance": 2377
+      "id": "combined",
+      "name": "Combined",
+      "courseRating": 68.0,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 5490,
+      "ratings": {
+        "men": {
+          "courseRating": 68.0,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 125,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "sr-combined",
+      "name": "Sr. Combined",
+      "courseRating": 67.0,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 5309,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 106,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 122,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 65.3,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 4827,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 108,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 124,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 39.485006,
   "lon": -118.812126,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d39473d6-7cc1-43eb-9885-159c488649d3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  },
+  "attribution": "Scorekarta klubu: https://fallongolfcourse.com/wp-content/uploads/2026/12/Fallon-Scorecard-Scores.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d39473d6-7cc1-43eb-9885-159c488649d3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://fallongolfcourse.com/"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

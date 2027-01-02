@@ -19,14 +19,20 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 36,
-      "distance": 3165
+      "courseRating": 73.6,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 6329,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 36,
-      "distance": 3004
+      "courseRating": 72.9,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 6008,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -37,8 +43,18 @@
     {
       "id": "red",
       "name": "Red",
-      "par": 36,
-      "distance": 2353
+      "courseRating": 70.6,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4706,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -55,10 +71,23 @@
   "lat": 38.974533,
   "lon": -97.035188,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.indianhillgc.com/rates-scorecard/ (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/146313015, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.indianhillgc.com/wp-content/uploads/sites/8802/2023/04/Scorecard1-e1680805133180.jpeg (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.indianhillgc.com/rates-scorecard/ (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/146313015, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.indianhillgc.com/",
     "phone": "+1 785 922 6203"
+  },
+  "women": {
+    "strokeIndex": [
+      5,
+      1,
+      9,
+      3,
+      6,
+      2,
+      7,
+      8,
+      4
+    ]
   }
 }

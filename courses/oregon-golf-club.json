@@ -24,13 +24,165 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.8,
+      "slopeRating": 153,
+      "par": 72,
+      "distance": 6465
+    },
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 74.4,
+      "slopeRating": 147,
+      "par": 72
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.1,
+      "slopeRating": 144,
+      "par": 72,
+      "distance": 6062
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 72.1,
+      "slopeRating": 144,
+      "par": 72
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 5560,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 139,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 67.8,
+      "slopeRating": 136,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 136,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 4858,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 132,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 62.6,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 3844,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 45.329118,
   "lon": -122.670918,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11815308, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://oregongolfclub.com/files/Oregon%20Golf%20Club%209.8.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11815308, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://oregongolfclub.com/"
+  },
+  "strokeIndex": [
+    3,
+    15,
+    11,
+    17,
+    5,
+    1,
+    7,
+    13,
+    9,
+    18,
+    8,
+    16,
+    12,
+    10,
+    6,
+    4,
+    14,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      1,
+      15,
+      11,
+      17,
+      5,
+      3,
+      7,
+      13,
+      9,
+      18,
+      10,
+      14,
+      4,
+      16,
+      2,
+      6,
+      12,
+      8
+    ]
   }
 }

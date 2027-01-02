@@ -17,54 +17,83 @@
   ],
   "tees": [
     {
-      "id": "blue",
-      "name": "Blue",
-      "par": 36,
-      "distance": 2843
+      "id": "blue-gold",
+      "name": "Blue/Gold",
+      "par": 72,
+      "distance": 5592,
+      "holeCount": 18
     },
     {
-      "id": "gold",
-      "name": "Gold",
-      "par": 36,
-      "distance": 2837
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5550,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 134,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "white",
-      "name": "White",
-      "par": 36,
-      "distance": 2708
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 68.2,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5347,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 120,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "red",
-      "name": "Red",
-      "par": 36,
-      "distance": 2640
-    },
-    {
-      "id": "yellow",
-      "name": "Yellow",
-      "par": 36,
-      "distance": 2328
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4968,
+      "ratings": {
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 42.274019,
   "lon": -71.216933,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste eb9f804e-cc38-4ddf-95c5-95f5a7415ec2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.needhamgolfclub.com/documents/20124/110138/NEEDHAM_2026.pdf/, https://www.needhamgolfclub.com/documents/20124/62076/Scorecard.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste eb9f804e-cc38-4ddf-95c5-95f5a7415ec2, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.needhamgolfclub.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI uvádí stroke index neúplný nebo s chybou"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
-  }
+  "strokeIndex": [
+    9,
+    11,
+    13,
+    5,
+    7,
+    1,
+    17,
+    15,
+    3
+  ]
 }

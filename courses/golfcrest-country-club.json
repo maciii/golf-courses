@@ -27,27 +27,115 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.golfcrestcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/105241412, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 8. 2024, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfcrestcountryclub.com/files/scorecard.pdf (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfcrestcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/105241412, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 8. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.golfcrestcountryclub.com/",
     "phone": "+1 281 485 4323"
   },
+  "strokeIndex": [
+    13,
+    1,
+    7,
+    11,
+    17,
+    3,
+    5,
+    15,
+    9,
+    12,
+    8,
+    18,
+    4,
+    10,
+    2,
+    16,
+    14,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      3,
+      1,
+      11,
+      17,
+      5,
+      9,
+      15,
+      13,
+      2,
+      10,
+      18,
+      12,
+      4,
+      8,
+      16,
+      14,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6732
+    },
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "par": 72,
+      "distance": 6455
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6222
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "par": 72,
+      "distance": 5970
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5841
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "par": 72,
+      "distance": 5581
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5369
+    },
+    {
+      "id": "gold-green",
+      "name": "Gold/Green",
+      "par": 72,
+      "distance": 5079
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4738
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

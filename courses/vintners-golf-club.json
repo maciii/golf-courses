@@ -18,27 +18,64 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.vintnersgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/15962615, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2025, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.vintnersgolfclub.com/wp-content/uploads/sites/8887/2023/06/course_scorecard.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.vintnersgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/15962615, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.vintnersgolfclub.com/",
     "phone": "+1 707 944 1992"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    1,
+    9,
+    17,
+    7,
+    15,
+    3,
+    13,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "par": 68,
+      "distance": 5357,
+      "holeCount": 18
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 66.3,
+      "slopeRating": 121,
+      "par": 68,
+      "distance": 5155,
+      "holeCount": 18
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.0,
+      "slopeRating": 118,
+      "par": 68,
+      "distance": 4604,
+      "holeCount": 18
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.8,
+      "slopeRating": 108,
+      "par": 68,
+      "distance": 3925,
+      "ratings": {
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 108,
+          "par": 68
+        }
+      },
+      "holeCount": 18
     }
-  }
+  ]
 }

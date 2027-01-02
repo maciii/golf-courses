@@ -18,26 +18,47 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.marcelinegolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1189758606, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 7. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/4a9d79_ba756c9c95614d22a6554099c11c54f0~mv2.png/v1/fill/w_717,h_430,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4a9d79_ba756c9c95614d22a6554099c11c54f0~mv2.png (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.marcelinegolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1189758606, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.marcelinegolfclub.com/"
   },
+  "strokeIndex": [
+    1,
+    17,
+    9,
+    15,
+    13,
+    11,
+    7,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 35,
+      "distance": 2835
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 35,
+      "distance": 2633
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 35,
+      "distance": 2209
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

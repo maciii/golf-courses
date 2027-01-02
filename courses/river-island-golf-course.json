@@ -18,26 +18,41 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.riverislandgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11372030, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 3. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.riverislandgolf.com/wp-content/uploads/sites/6445/2017/05/scorecard.jpg (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.riverislandgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11372030, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 3. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.riverislandgolf.com/"
   },
+  "strokeIndex": [
+    9,
+    3,
+    7,
+    15,
+    11,
+    13,
+    1,
+    17,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2765
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2269
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

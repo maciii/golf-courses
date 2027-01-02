@@ -19,47 +19,65 @@
     {
       "id": "blue",
       "name": "Blue",
-      "par": 35,
-      "distance": 2767
+      "courseRating": 67.6,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5296,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
-      "par": 35,
-      "distance": 2605
+      "courseRating": 66.4,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 5047,
+      "holeCount": 18
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.6,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4706,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "par": 35,
-      "distance": 2335
+      "courseRating": 67.8,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4404,
+      "ratings": {
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 114,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    6,
-    2,
-    9,
-    7,
-    1,
-    4,
-    5,
+    11,
     3,
-    8
+    17,
+    13,
+    1,
+    7,
+    9,
+    5,
+    15
   ],
   "lat": 43.923088,
   "lon": -93.077409,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f0421ef3-e703-4519-9f9b-e06666e91f30, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bpcountryclub.com/s/BPCC-Scorecard-2023.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste f0421ef3-e703-4519-9f9b-e06666e91f30, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.bpcountryclub.com/",
     "phone": "+1 507 583 2887"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

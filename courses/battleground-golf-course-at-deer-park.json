@@ -27,27 +27,110 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://battlegroundgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/51383790, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 1. 2026, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://battlegroundgolfcourse.com/wp-content/uploads/2025/01/battleground-golf-course-score-card.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://battlegroundgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/51383790, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 1. 2026, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://battlegroundgolfcourse.com/",
     "phone": "+1 281 478 4653"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    18,
+    4,
+    16,
+    2,
+    10,
+    12,
+    8,
+    14,
+    6,
+    17,
+    5,
+    11,
+    9,
+    1,
+    7,
+    15,
+    13,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      7,
+      17,
+      5,
+      1,
+      15,
+      11,
+      9,
+      3,
+      2,
+      8,
+      14,
+      18,
+      10,
+      12,
+      6,
+      16,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.5,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6348
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 70.5,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5763
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 67.1,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5053,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 63.6,
+      "slopeRating": 103,
+      "par": 72,
+      "distance": 4370,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 103,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

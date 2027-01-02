@@ -28,38 +28,107 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 140,
       "par": 72,
-      "distance": 6274
+      "distance": 6274,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 72.2,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 6032
+      "distance": 6032,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
     },
     {
       "id": "member",
       "name": "Member",
+      "courseRating": 71.1,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5824
+      "distance": 5824,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 5537
+      "distance": 5537,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 67.5,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4922
+      "distance": 4922,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 64.9,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 4527
+      "distance": 4527,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -85,9 +154,31 @@
   "lat": 47.887879,
   "lon": -122.308943,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://harbourpointegolf.com/hpn-scorecards-18-1-8-1/ (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/296832, 2027-01-01, klubem neověřeno; web klubu https://harbourpointegolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://harbourpointegolf.com/hpn-scorecards-18-1-8-1/ (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://harbourpointegolf.com/hpn-scorecards-18-1-8-1/ (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/296832, 2027-01-01, klubem neověřeno; web klubu https://harbourpointegolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://harbourpointegolf.com/"
+  },
+  "women": {
+    "strokeIndex": [
+      9,
+      11,
+      17,
+      5,
+      3,
+      1,
+      13,
+      15,
+      7,
+      14,
+      12,
+      18,
+      8,
+      6,
+      4,
+      16,
+      2,
+      10
+    ]
   }
 }

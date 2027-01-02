@@ -27,26 +27,58 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.ridgeviewgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/265723972, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ridgeviewgolf.com/wp-content/uploads/sites/9922/2026/05/Scorecard2-1_ed0e6a.jpg, https://www.ridgeviewgolf.com/wp-content/uploads/sites/9922/2026/05/RIDGEVIEW_Scorecard1_75eab8.jpg (SI, přečteno okem 2027-01-02); Hřiště podle webu klubu https://www.ridgeviewgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/265723972, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.ridgeviewgolf.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    6,
+    2,
+    18,
+    8,
+    16,
+    12,
+    10,
+    4,
+    14,
+    15,
+    5,
+    17,
+    1,
+    11,
+    13,
+    3,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 71
     },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "par": 71
+    }
+  ],
+  "gaps": {
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

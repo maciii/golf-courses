@@ -18,20 +18,106 @@
     4,
     4,
     4,
-    4,
+    3,
     5,
     3,
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 70,
+      "distance": 5971
+    },
+    {
+      "id": "black-white",
+      "name": "Black/White",
+      "par": 70,
+      "distance": 5670
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5298
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "par": 70,
+      "distance": 4951
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 70,
+      "distance": 4797
+    },
+    {
+      "id": "maroon",
+      "name": "Maroon",
+      "par": 70,
+      "distance": 3832
+    }
+  ],
   "lat": 44.201498,
   "lon": -88.338669,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/218397417, 2027-01-01, klubem neověřeno; web klubu https://nsgolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://nsgolfclub.com/wp-content/uploads/2025/05/North-Shore-Golf-Club-Score-Card-2025.pdf (pary, SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/218397417, 2027-01-01, klubem neověřeno; web klubu https://nsgolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://nsgolfclub.com/",
     "phone": "+1 920 739 2386"
+  },
+  "strokeIndex": [
+    3,
+    5,
+    1,
+    15,
+    7,
+    13,
+    17,
+    11,
+    9,
+    10,
+    8,
+    6,
+    2,
+    16,
+    4,
+    18,
+    12,
+    14
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      5,
+      1,
+      13,
+      11,
+      15,
+      17,
+      3,
+      9,
+      6,
+      2,
+      12,
+      4,
+      16,
+      14,
+      18,
+      8,
+      10
+    ]
+  },
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

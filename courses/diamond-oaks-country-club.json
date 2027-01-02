@@ -27,27 +27,174 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.diamondoaksclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/28618564, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 2. 2023, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.diamondoaksclub.com/documents/20124/46552/Scorecard-02.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.diamondoaksclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/28618564, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 2. 2023, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.diamondoaksclub.com/",
     "phone": "+1 817 834 6261"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    9,
+    13,
+    5,
+    11,
+    7,
+    1,
+    17,
+    15,
+    3,
+    8,
+    4,
+    16,
+    2,
+    18,
+    10,
+    14,
+    6,
+    12
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      17,
+      9,
+      5,
+      15,
+      13,
+      1,
+      11,
+      7,
+      4,
+      8,
+      12,
+      10,
+      2,
+      18,
+      16,
+      6,
+      14
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.5,
+      "slopeRating": 130,
+      "par": 70,
+      "distance": 6138,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 130,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 133,
+          "par": 70
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "players-course",
+      "name": "Player's Course",
+      "courseRating": 71.8,
+      "slopeRating": 127,
+      "par": 70,
+      "distance": 6011,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 78.6,
+          "slopeRating": 133,
+          "par": 70
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.3,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5905,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 124,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 131,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5548,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 121,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 75.7,
+          "slopeRating": 127,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.6,
+      "slopeRating": 116,
+      "par": 70,
+      "distance": 5007,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 116,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 121,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.6,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 4599,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 111,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 116,
+          "par": 70
+        }
+      }
     }
-  }
+  ]
 }

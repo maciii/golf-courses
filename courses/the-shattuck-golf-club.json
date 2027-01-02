@@ -28,8 +28,50 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 142,
       "par": 72,
       "distance": 5589
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 4987,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 130,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.0,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4010,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -55,8 +97,8 @@
   "lat": 42.83717,
   "lon": -72.066671,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://shattuckgolf.com/wp-content/uploads/2020/05/150173ProofV8-no-die-line.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1208921125, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://shattuckgolf.com/wp-content/uploads/2020/05/150173ProofV8-no-die-line.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://shattuckgolf.com/wp-content/uploads/2020/05/150173ProofV8-no-die-line.pdf (ověřeno 2027-01-01); délky převedeny z yardů; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1208921125, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://shattuckgolf.com/",
     "phone": "+1 603 532 4300"

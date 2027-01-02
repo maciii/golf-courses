@@ -27,27 +27,99 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.tarponwoodsgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16185292, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 3. 2014, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/4935b5_21a7ff7a4f39477684a022d2a1db4381~mv2_d_1200_1656_s_2.jpg/v1/fill/w_600,h_828,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Scorecard%20Site.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.tarponwoodsgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16185292, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 3. 2014, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.tarponwoodsgc.com/",
     "phone": "+1 727 784 7606"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    7,
+    15,
+    1,
+    11,
+    9,
+    3,
+    5,
+    17,
+    13,
+    12,
+    10,
+    18,
+    2,
+    14,
+    8,
+    4,
+    16,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      13,
+      5,
+      15,
+      7,
+      9,
+      1,
+      17,
+      11,
+      10,
+      12,
+      18,
+      4,
+      8,
+      14,
+      6,
+      16,
+      2
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.4,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6222
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5835
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.8,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5407
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.8,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5010,
+      "ratings": {
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "par": 72,
+      "distance": 4047
     }
-  }
+  ]
 }

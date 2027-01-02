@@ -26,31 +26,124 @@
   ],
   "tees": [
     {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5908
+    },
+    {
       "id": "blue-white",
       "name": "Blue/White",
+      "courseRating": 71.0,
+      "slopeRating": 126,
       "par": 71,
       "distance": 5740
     },
     {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5583
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "courseRating": 72.2,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5099,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    },
+    {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4741
+      "distance": 4741,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 69.6,
+      "slopeRating": 121,
       "par": 71,
-      "distance": 4632
+      "distance": 4632,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
     }
   ],
   "lat": 38.698994,
   "lon": -90.299695,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gecc.org/default.aspx?p=TrackHyperlink&URL=https%3a%2f%2fwww.gecc.org%2ffiles%2fScorecard%2520Edit%2520Spirits.pdf&ssid=136316284309&fid=14268418660 (délky, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/151230738, 2027-01-01, klubem neověřeno; web klubu https://www.gecc.org/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gecc.org/default.aspx?p=TrackHyperlink&URL=https%3a%2f%2fwww.gecc.org%2ffiles%2fScorecard%2520Edit%2520Spirits.pdf&ssid=136316284309&fid=14268418660 (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.gecc.org/default.aspx?p=TrackHyperlink&URL=https%3a%2f%2fwww.gecc.org%2ffiles%2fScorecard%2520Edit%2520Spirits.pdf&ssid=136316284309&fid=14268418660 (délky, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/151230738, 2027-01-01, klubem neověřeno; web klubu https://www.gecc.org/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.gecc.org/",
     "phone": "+1 314 383 1500"
+  },
+  "strokeIndex": [
+    7,
+    3,
+    11,
+    5,
+    15,
+    13,
+    1,
+    9,
+    17,
+    10,
+    8,
+    4,
+    14,
+    18,
+    12,
+    2,
+    16,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      11,
+      7,
+      5,
+      17,
+      13,
+      9,
+      1,
+      15,
+      6,
+      18,
+      8,
+      14,
+      16,
+      12,
+      4,
+      10,
+      2
+    ]
   }
 }

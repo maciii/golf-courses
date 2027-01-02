@@ -28,35 +28,91 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 74.4,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 6492
+      "distance": 6492,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 6152
+      "distance": 6152,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5812,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5079,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 39.76045,
   "lon": -75.070107,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.wedgwoodcc.com/wp-content/uploads/sites/6256/2017/02/scorecard-1-1.png (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.wedgwoodcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11045950, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.wedgwoodcc.com/wp-content/uploads/sites/6256/2017/02/WWCC-Scorecard-Info.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.wedgwoodcc.com/wp-content/uploads/sites/6256/2017/02/scorecard-1-1.png (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.wedgwoodcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11045950, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.wedgwoodcc.com/",
     "phone": "+1 856 227 5522"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
-  }
+  "strokeIndex": [
+    2,
+    8,
+    4,
+    18,
+    14,
+    12,
+    10,
+    16,
+    6,
+    3,
+    9,
+    13,
+    1,
+    17,
+    11,
+    15,
+    7,
+    5
+  ]
 }

@@ -27,27 +27,110 @@
     3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.fairview.distinctgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/42691298, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.fairview.distinctgolf.com/wp-content/uploads/sites/8766/2023/04/Untitled-design-1.jpg?w=1024, https://www.fairview.distinctgolf.com/wp-content/uploads/sites/8766/2023/04/Untitled-design-1.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.fairview.distinctgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/42691298, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.fairview.distinctgolf.com/",
     "phone": "+1 717 273 3411"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    17,
+    15,
+    1,
+    5,
+    7,
+    11,
+    9,
+    3,
+    13,
+    14,
+    4,
+    2,
+    18,
+    6,
+    8,
+    12,
+    10,
+    16
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      13,
+      5,
+      3,
+      7,
+      15,
+      1,
+      9,
+      17,
+      12,
+      10,
+      8,
+      18,
+      4,
+      14,
+      6,
+      2,
+      16
+    ],
+    "pars": [
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      3,
+      4,
+      5,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue-back",
+      "name": "Blue/Back",
+      "courseRating": 69.1,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5765
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white-middle",
+      "name": "White/Middle",
+      "courseRating": 67.3,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5496
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold-front",
+      "name": "Gold/Front",
+      "courseRating": 64.1,
+      "slopeRating": 107,
+      "par": 71,
+      "distance": 4624,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 107,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

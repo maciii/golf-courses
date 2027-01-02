@@ -27,26 +27,56 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://playdiamondbackgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/427272166, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 4. 2025, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://playdiamondbackgolf.com/wp-content/uploads/2021/10/Diamondback-Scorecard-Back-scaled.jpg (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://playdiamondbackgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/427272166, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 4. 2025, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://playdiamondbackgolf.com/"
   },
+  "strokeIndex": [
+    15,
+    5,
+    11,
+    13,
+    3,
+    1,
+    7,
+    9,
+    17,
+    2,
+    10,
+    18,
+    14,
+    8,
+    4,
+    6,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "copperhead",
+      "name": "Copperhead",
+      "par": 72,
+      "distance": 5051
+    },
+    {
+      "id": "coral-snake",
+      "name": "Coral Snake",
+      "par": 72,
+      "distance": 4312
+    },
+    {
+      "id": "garter-snake",
+      "name": "Garter Snake",
+      "par": 72,
+      "distance": 4011
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

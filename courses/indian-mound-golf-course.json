@@ -28,29 +28,84 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.7,
+      "slopeRating": 113,
       "par": 70,
       "distance": 5189
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 66.1,
+      "slopeRating": 112,
       "par": 70,
       "distance": 4901
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 67.5,
+      "slopeRating": 117,
       "par": 70,
-      "distance": 4310
+      "distance": 4310,
+      "ratings": {
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 117,
+          "par": 70
+        }
+      }
     }
   ],
   "lat": 43.776702,
   "lon": -71.160935,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.indianmoundgc.com/images/scorecard20.pdf (délky, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17174831, 2027-01-01, klubem neověřeno; web klubu https://www.indianmoundgc.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.indianmoundgc.com/images/scorecard20.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.indianmoundgc.com/images/scorecard20.pdf (délky, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17174831, 2027-01-01, klubem neověřeno; web klubu https://www.indianmoundgc.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.indianmoundgc.com/",
     "phone": "+1 603 539 7733"
+  },
+  "strokeIndex": [
+    16,
+    6,
+    2,
+    14,
+    8,
+    18,
+    10,
+    12,
+    4,
+    5,
+    15,
+    11,
+    1,
+    7,
+    3,
+    17,
+    9,
+    13
+  ],
+  "women": {
+    "strokeIndex": [
+      16,
+      4,
+      2,
+      18,
+      10,
+      12,
+      8,
+      14,
+      6,
+      3,
+      15,
+      11,
+      1,
+      5,
+      9,
+      17,
+      7,
+      13
+    ]
   }
 }

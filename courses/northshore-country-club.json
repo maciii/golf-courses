@@ -27,27 +27,84 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 12. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://northshoretx.com/wp-content/uploads/2025/06/NorthShore-Scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 12. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.northshoretx.com/",
     "phone": "+1 361 643 2798"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    15,
+    13,
+    5,
+    1,
+    9,
+    17,
+    11,
+    3,
+    7,
+    8,
+    18,
+    2,
+    16,
+    6,
+    12,
+    14,
+    4,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      17,
+      5,
+      9,
+      1,
+      13,
+      15,
+      3,
+      7,
+      8,
+      16,
+      6,
+      18,
+      2,
+      12,
+      14,
+      10,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.6,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6073
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 5607
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5085
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4455
     }
-  }
+  ]
 }

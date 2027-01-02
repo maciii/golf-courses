@@ -7,13 +7,13 @@
   "pars": [
     5,
     4,
+    4,
+    4,
     3,
+    4,
     5,
     4,
-    4,
-    4,
     3,
-    4,
     4,
     3,
     4,
@@ -24,31 +24,152 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5846,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5502,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.9,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 4908,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 110,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.2,
+      "slopeRating": 111,
+      "par": 73,
+      "distance": 4572,
+      "ratings": {
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 111,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 58.0,
+      "slopeRating": 89,
+      "par": 73,
+      "distance": 2892,
+      "ratings": {
+        "women": {
+          "courseRating": 58.0,
+          "slopeRating": 89,
+          "par": 73
+        }
+      }
+    }
+  ],
   "lat": 41.289438,
   "lon": -90.189594,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.valleyviewclub.org/ (ověřeno 2027-01-02), klubem neověřeno; poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/169405613, 2027-01-02, pary klubem neověřeno",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.valleyviewclub.org/upload/2024_scorecard.png, https://www.valleyviewclub.org/upload/2024_scorecard.pdf (pary, SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.valleyviewclub.org/ (ověřeno 2027-01-02), klubem neověřeno; poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/169405613, 2027-01-02, pary klubem neověřeno",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.valleyviewclub.org/",
     "phone": "+1 309 937 3938"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
+  "strokeIndex": [
+    15,
+    1,
+    17,
+    9,
+    7,
+    11,
+    13,
+    5,
+    3,
+    10,
+    16,
+    6,
+    18,
+    12,
+    2,
+    14,
+    8,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      1,
+      15,
+      7,
+      17,
+      5,
+      3,
+      11,
+      9,
+      6,
+      16,
+      2,
+      18,
+      12,
+      4,
+      10,
+      8,
+      14
+    ],
+    "pars": [
+      5,
+      5,
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      3,
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      5
+    ]
   }
 }

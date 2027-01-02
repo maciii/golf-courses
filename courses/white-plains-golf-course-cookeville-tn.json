@@ -15,14 +15,81 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.6,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5783,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.5,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5389,
+      "holeCount": 18
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.0,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 4659,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.8,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 4199,
+      "ratings": {
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 105,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 64.6,
+      "slopeRating": 102,
+      "par": 72,
+      "distance": 3658,
+      "ratings": {
+        "women": {
+          "courseRating": 64.6,
+          "slopeRating": 102,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "lat": 36.182584,
   "lon": -85.429945,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7314808, 2027-01-01, klubem neověřeno; web klubu https://whiteplainsgolfcourse.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://whiteplainsgolfcourse.com/wp-content/uploads/Score-Card-Front.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7314808, 2027-01-01, klubem neověřeno; web klubu https://whiteplainsgolfcourse.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://whiteplainsgolfcourse.com/",
     "phone": "+1 931 537 6397"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

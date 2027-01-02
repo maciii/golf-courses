@@ -28,59 +28,119 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 74.3,
+      "slopeRating": 138,
       "par": 72,
       "distance": 6436
     },
     {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 72.3,
+      "slopeRating": 134,
+      "par": 72,
+      "distance": 6050
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5790
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 70.6,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5638
+    },
+    {
       "id": "white",
       "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 128,
       "par": 72,
       "distance": 5497
     },
     {
       "id": "white-gold",
       "name": "White/Gold",
+      "courseRating": 68.0,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5189
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 66.9,
+      "slopeRating": 124,
       "par": 72,
       "distance": 4994
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.6,
+      "slopeRating": 120,
       "par": 72,
-      "distance": 4589
+      "distance": 4589,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red-green",
       "name": "Red/Green",
+      "courseRating": 66.7,
+      "slopeRating": 114,
       "par": 72,
-      "distance": 4228
+      "distance": 4228,
+      "ratings": {
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 114,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 66.0,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4039,
+      "ratings": {
+        "women": {
+          "courseRating": 66.0,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 26.231315,
   "lon": -81.807976,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://clubpelicanbay.com/files/Scorecard.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://clubpelicanbay.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/141494098, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://clubpelicanbay.com/files/Scorecard.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://clubpelicanbay.com/files/Scorecard.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://clubpelicanbay.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/141494098, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://clubpelicanbay.com/",
     "phone": "+1 239 597 1183"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

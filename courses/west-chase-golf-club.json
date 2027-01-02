@@ -27,27 +27,105 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.west-chasegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295505715, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.west-chasegolf.com/images/rotated.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.west-chasegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/295505715, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.west-chasegolf.com/",
     "phone": "+1 317 892 2888"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    17,
+    11,
+    5,
+    7,
+    15,
+    9,
+    13,
+    1,
+    3,
+    10,
+    14,
+    8,
+    16,
+    4,
+    6,
+    12,
+    18,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      15,
+      5,
+      1,
+      17,
+      7,
+      11,
+      9,
+      3,
+      2,
+      6,
+      18,
+      10,
+      14,
+      12,
+      8,
+      16,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.1,
+      "slopeRating": 134,
+      "par": 71,
+      "distance": 6126
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.0,
+      "slopeRating": 130,
+      "par": 71,
+      "distance": 5705
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 68.8,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5262,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 126,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "courseRating": 68.8,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4425,
+      "ratings": {
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

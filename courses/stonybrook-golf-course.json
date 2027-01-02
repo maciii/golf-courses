@@ -17,16 +17,83 @@
   ],
   "tees": [
     {
-      "id": "gold",
-      "name": "Gold",
-      "par": 35,
-      "distance": 2334
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.2,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5481,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 125,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "red",
-      "name": "Red",
-      "par": 35,
-      "distance": 2334
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.8,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5300,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 121,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 128,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5018,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 121,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 124,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.6,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4464,
+      "ratings": {
+        "men": {
+          "courseRating": 65.6,
+          "slopeRating": 114,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 117,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -43,16 +110,22 @@
   "lat": 41.756916,
   "lon": -73.234503,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d15d6360-084c-48eb-8b1b-081b42a86fc3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/f4b621_16e6c5f7fca54a978d304e9c0e629c5e~mv2.png/v1/fill/w_478,h_292,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/scorecard%20front.png (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste d15d6360-084c-48eb-8b1b-081b42a86fc3, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.stonybrookgolfct.com/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
+  "women": {
+    "strokeIndex": [
+      2,
+      8,
+      9,
+      5,
+      4,
+      7,
+      1,
+      3,
+      6
+    ]
   }
 }

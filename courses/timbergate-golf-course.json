@@ -20,18 +20,61 @@
     5,
     3,
     4,
-    4,
+    5,
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6369
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5989
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5586
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5062
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "par": 72,
+      "distance": 4615
+    }
+  ],
   "lat": 39.354236,
   "lon": -85.949586,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5886075, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://timbergate.com/wp-content/uploads/sites/282/2023/08/Screenshot-2023-08-22-at-4.10.56-PM.png, https://timbergate.com/wp-content/uploads/sites/282/2023/08/Screenshot-2023-08-22-at-4.10.40-PM.png (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5886075, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://timbergate.com/",
     "phone": "+1 812 526 3523"
+  },
+  "gaps": {
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
+    }
   }
 }

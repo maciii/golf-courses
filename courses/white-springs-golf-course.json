@@ -18,26 +18,47 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://whitespringsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/392162060, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 11. 6. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: http://whitespringsgolf.com/wp-content/uploads/2019/08/OrderNo_110018.pdf, http://whitespringsgolf.com/wp-content/uploads/2019/08/OrderNo_110017.pdf (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://whitespringsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/392162060, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 11. 6. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://whitespringsgolf.com/"
   },
+  "strokeIndex": [
+    3,
+    13,
+    1,
+    5,
+    15,
+    17,
+    9,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2849
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2778
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2481
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

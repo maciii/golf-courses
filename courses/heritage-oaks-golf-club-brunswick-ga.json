@@ -28,26 +28,77 @@
     {
       "id": "black",
       "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 137,
       "par": 72,
-      "distance": 6307
+      "distance": 6307,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5895
+      "distance": 5895,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 68.4,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5322
+      "distance": 5322,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 66.0,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 4803
+      "distance": 4803,
+      "ratings": {
+        "men": {
+          "courseRating": 66.0,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.7,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 3954,
+      "ratings": {
+        "women": {
+          "courseRating": 65.7,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,17 +124,32 @@
   "lat": 31.229821,
   "lon": -81.580774,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.heritageoaksgolfclub.com/wp-content/uploads/sites/8422/2022/02/SC1.jpg?w=1024 (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.heritageoaksgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4007876, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.heritageoaksgolfclub.com/wp-content/uploads/sites/8422/2022/02/SCHoles.jpg?w=1024, https://www.heritageoaksgolfclub.com/wp-content/uploads/sites/8422/2022/02/SC1.jpg?w=1024 (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.heritageoaksgolfclub.com/wp-content/uploads/sites/8422/2022/02/SC1.jpg?w=1024 (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.heritageoaksgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4007876, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.heritageoaksgolfclub.com/",
     "phone": "+1 912 280 9525"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
+  "women": {
+    "strokeIndex": [
+      1,
+      7,
+      11,
+      17,
+      5,
+      9,
+      13,
+      15,
+      3,
+      14,
+      6,
+      12,
+      18,
+      8,
+      10,
+      16,
+      2,
+      4
+    ]
   }
 }

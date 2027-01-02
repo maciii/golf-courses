@@ -18,27 +18,75 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.castinegolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16812377, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 1. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.castinegolfclub.com/castine-scorecard-proof/ (SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.castinegolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16812377, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 1. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.castinegolfclub.com/",
     "phone": "+1 207 326 8844"
   },
+  "strokeIndex": [
+    3,
+    15,
+    1,
+    17,
+    9,
+    11,
+    7,
+    13,
+    5
+  ],
+  "women": {
+    "strokeIndex": [
+      2,
+      8,
+      4,
+      9,
+      3,
+      7,
+      1,
+      6,
+      5
+    ],
+    "pars": [
+      5,
+      3,
+      4,
+      3,
+      4,
+      4,
+      5,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "tee-1-tee-box",
+      "name": "#1 Tee Box",
+      "par": 70,
+      "distance": 5428,
+      "holeCount": 18
+    },
+    {
+      "id": "tee-2-tee-box",
+      "name": "#2 Tee Box",
+      "par": 70,
+      "distance": 4843,
+      "holeCount": 18
+    },
+    {
+      "id": "tee-3-tee-box",
+      "name": "#3 Tee Box",
+      "par": 70,
+      "distance": 3537,
+      "holeCount": 18
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

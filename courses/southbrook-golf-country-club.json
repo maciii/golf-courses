@@ -27,27 +27,86 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://southbrookgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/19235089, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 7. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.southbrookgolf.com/wp-content/uploads/2019/05/Scorecard2.jpg, https://www.southbrookgolf.com/wp-content/uploads/2019/05/Scorecard1.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://southbrookgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/19235089, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://southbrookgolf.com/",
     "phone": "+1 320 274 2341"
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 126,
+      "par": 72
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.6,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5596,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.2,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5101,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.6,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4633,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

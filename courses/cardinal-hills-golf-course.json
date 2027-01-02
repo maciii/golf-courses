@@ -27,27 +27,41 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.cardinalhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/363313167, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 12. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/096e22_5d33dfcc2a6e4abf9a2ac22181122a7f~mv2.png/v1/fill/w_1074,h_440,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Scorecard%20-%20Front%202023.png, https://static.wixstatic.com/media/096e22_5c04f184faad4d83a8f1dcf16a6d8073~mv2.png/v1/fill/w_1080,h_440,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Scorecard%20-%20Back%202023.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.cardinalhills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/363313167, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 12. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.cardinalhills.com/",
     "phone": "+1 765 288 2731"
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5843
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.3,
+      "slopeRating": 109,
+      "par": 71,
+      "distance": 5105
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 71,
+      "distance": 4150
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

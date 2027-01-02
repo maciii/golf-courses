@@ -24,14 +24,93 @@
     5,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back-teal",
+      "name": "Back Teal",
+      "courseRating": 71.2,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 6053
+    },
+    {
+      "id": "middle-white",
+      "name": "Middle White",
+      "courseRating": 69.0,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 5624
+    },
+    {
+      "id": "forward-gold",
+      "name": "Forward Gold",
+      "courseRating": 67.0,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 5273,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 110,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 73.0,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 34.026429,
   "lon": -117.603223,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/41442233, 2027-01-01, klubem neověřeno; web klubu https://golfwl.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfwl.com/wp-content/uploads/2025/02/whispering-lakes-scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/41442233, 2027-01-01, klubem neověřeno; web klubu https://golfwl.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://golfwl.com/",
     "phone": "+1 909 923 3673"
+  },
+  "strokeIndex": [
+    16,
+    2,
+    6,
+    18,
+    14,
+    8,
+    10,
+    12,
+    4,
+    3,
+    15,
+    1,
+    17,
+    5,
+    11,
+    13,
+    9,
+    7
+  ],
+  "women": {
+    "strokeIndex": [
+      12,
+      2,
+      6,
+      4,
+      16,
+      14,
+      18,
+      10,
+      8,
+      1,
+      11,
+      13,
+      17,
+      9,
+      7,
+      15,
+      5,
+      3
+    ]
   }
 }

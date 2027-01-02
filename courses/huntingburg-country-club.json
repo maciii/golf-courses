@@ -15,31 +15,69 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 68.7,
+      "slopeRating": 125,
+      "par": 70,
+      "distance": 5463,
+      "holeCount": 18
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 64.8,
+      "slopeRating": 115,
+      "par": 70,
+      "distance": 4843,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.0,
+      "slopeRating": 116,
+      "par": 74,
+      "distance": 4482,
+      "ratings": {
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 116,
+          "par": 74
+        }
+      },
+      "holeCount": 18
+    }
+  ],
   "lat": 38.294851,
   "lon": -86.972771,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://huntingburgcountryclub.com/wp-content/uploads/2023/04/HCC-Scorecard-2023.pdf (pary, strojově přečteno a ověřeno součty 2027-01-01); Hřiště podle webu klubu https://huntingburgcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/481898417, 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://huntingburgcountryclub.com/ (overeno 2027-01-02)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://huntingburgcountryclub.com/wp-content/uploads/2023/04/HCC-Scorecard-2023.pdf (dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://huntingburgcountryclub.com/wp-content/uploads/2023/04/HCC-Scorecard-2023.pdf (pary, strojově přečteno a ověřeno součty 2027-01-01); Hřiště podle webu klubu https://huntingburgcountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/481898417, 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://huntingburgcountryclub.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://huntingburgcountryclub.com/",
     "phone": "+1 812 683 3376"
   },
+  "women": {
+    "pars": [
+      5,
+      4,
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      3
+    ]
+  },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

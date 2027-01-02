@@ -27,27 +27,63 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.hiddenhavengolfclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 29. 5. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://images.squarespace-cdn.com/content/v1/5d9645f5ff28ce3aa442a021/1570151504018-PPPOX7D263XJRV04ZV6M/Scorecard+Hidden-Haven.png (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.hiddenhavengolfclub.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 29. 5. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.hiddenhavengolfclub.com/",
     "phone": "+1 763 434 4626"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    7,
+    1,
+    17,
+    5,
+    13,
+    9,
+    11,
+    3,
+    15,
+    6,
+    16,
+    18,
+    10,
+    4,
+    14,
+    12,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5446
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.1,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5294
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.2,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4583,
+      "ratings": {
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

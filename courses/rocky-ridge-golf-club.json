@@ -28,41 +28,108 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 126,
       "par": 72,
-      "distance": 5744
+      "distance": 5744,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 122,
       "par": 72,
-      "distance": 5486
+      "distance": 5486,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 65.8,
+      "slopeRating": 113,
       "par": 72,
-      "distance": 4782
+      "distance": 4782,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 44.369231,
   "lon": -73.132481,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://rockyridge.com/wp-content/uploads/scorecard-rocky-ridge-1024x791.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://rockyridge.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1372400930, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rockyridge.com/wp-content/uploads/scorecard-rocky-ridge.jpg, https://rockyridge.com/wp-content/uploads/scorecard-rocky-ridge-1024x791.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://rockyridge.com/wp-content/uploads/scorecard-rocky-ridge-1024x791.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://rockyridge.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1372400930, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://rockyridge.com/",
     "phone": "+1 802 482 2191"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
+  "strokeIndex": [
+    15,
+    1,
+    7,
+    3,
+    13,
+    9,
+    17,
+    11,
+    5,
+    8,
+    14,
+    10,
+    4,
+    16,
+    12,
+    6,
+    18,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      17,
+      3,
+      15,
+      9,
+      7,
+      5,
+      11,
+      13,
+      1,
+      6,
+      18,
+      16,
+      2,
+      14,
+      10,
+      8,
+      12,
+      4
+    ]
   }
 }

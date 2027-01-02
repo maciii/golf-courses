@@ -27,26 +27,97 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.willowcreekgolfohio.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/259650479, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 30. 7. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.willowcreekgolfohio.com/wp-content/uploads/sites/5890/2016/06/scorecard.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.willowcreekgolfohio.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/259650479, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 30. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.willowcreekgolfohio.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    5,
+    7,
+    1,
+    15,
+    9,
+    11,
+    17,
+    13,
+    3,
+    6,
+    14,
+    10,
+    12,
+    4,
+    16,
+    8,
+    18,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      15,
+      7,
+      1,
+      9,
+      5,
+      3,
+      17,
+      11,
+      13,
+      10,
+      18,
+      12,
+      4,
+      8,
+      16,
+      6,
+      14,
+      2
+    ],
+    "pars": [
+      5,
+      4,
+      4,
+      3,
+      5,
+      5,
+      3,
+      4,
+      5,
+      5,
+      3,
+      4,
+      5,
+      5,
+      3,
+      5,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.1,
+      "slopeRating": 108,
+      "par": 72,
+      "distance": 5812
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.2,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 5447
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.0,
+      "slopeRating": 111,
+      "par": 76,
+      "distance": 4955
     }
-  }
+  ]
 }

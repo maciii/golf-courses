@@ -15,31 +15,75 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 36,
+      "distance": 2894
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 2672
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "par": 36,
+      "distance": 2489
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2366
+    },
+    {
+      "id": "white-red",
+      "name": "White/Red",
+      "par": 36,
+      "distance": 2245
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2095
+    },
+    {
+      "id": "red-green",
+      "name": "Red/Green",
+      "par": 36,
+      "distance": 1926
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 36,
+      "distance": 1718
+    }
+  ],
   "lat": 26.32351,
   "lon": -81.79411,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.spanishwellscountryclub.com/ (ověřeno 2027-01-01); poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16872592, 2027-01-01, pary klubem neověřeno",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.spanishwellscountryclub.com/wp-content/uploads/sites/9743/2026/05/May-2026-Scorecard.pdf (délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.spanishwellscountryclub.com/ (ověřeno 2027-01-01); poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16872592, 2027-01-01, pary klubem neověřeno",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.spanishwellscountryclub.com/",
     "phone": "+1 239 992 5100"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

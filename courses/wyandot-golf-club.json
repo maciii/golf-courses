@@ -17,7 +17,7 @@
     3,
     4,
     5,
-    3,
+    4,
     4,
     3,
     4,
@@ -27,26 +27,62 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://wyandotgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1587434520, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://wyandotgc.com/wp-content/uploads/2026/09/Screenshot-2026-09-08-at-8.45.33-AM.png (pary, SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://wyandotgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1587434520, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://wyandotgc.com/"
   },
+  "strokeIndex": [
+    9,
+    6,
+    5,
+    12,
+    15,
+    18,
+    7,
+    11,
+    4,
+    16,
+    14,
+    3,
+    13,
+    10,
+    8,
+    1,
+    17,
+    2
+  ],
+  "tees": [
+    {
+      "id": "hawk",
+      "name": "Hawk",
+      "par": 72,
+      "distance": 5452
+    },
+    {
+      "id": "deer",
+      "name": "Deer",
+      "par": 72,
+      "distance": 5218
+    },
+    {
+      "id": "snake",
+      "name": "Snake",
+      "par": 72,
+      "distance": 4542
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "par": 72,
+      "distance": 3961
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

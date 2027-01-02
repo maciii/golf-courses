@@ -27,26 +27,104 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Golf Association of Philadelphia https://gapgolf.org/play/club-directory/westover-golf-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/89844166, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 4. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://westovergc.com/wp-content/uploads/2025/11/Scorecard-Scan-9.20.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Golf Association of Philadelphia https://gapgolf.org/play/club-directory/westover-golf-club/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/89844166, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 6. 4. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.westovergc.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    17,
+    5,
+    1,
+    13,
+    11,
+    9,
+    7,
+    15,
+    3,
+    10,
+    16,
+    2,
+    14,
+    8,
+    6,
+    12,
+    18,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      10,
+      2,
+      4,
+      18,
+      8,
+      14,
+      6,
+      16,
+      12,
+      9,
+      11,
+      7,
+      13,
+      15,
+      3,
+      5,
+      17,
+      1
+    ],
+    "pars": [
+      4,
+      5,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5675
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.8,
+      "slopeRating": 121,
+      "par": 70,
+      "distance": 5352
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.0,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 4612
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.2,
+      "slopeRating": 117,
+      "par": 70
     }
-  }
+  ]
 }

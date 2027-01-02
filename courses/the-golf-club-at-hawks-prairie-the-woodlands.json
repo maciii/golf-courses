@@ -27,26 +27,143 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://hawksprairiegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/420287, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 4. 6. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://hawksprairiegolf.com/hps-thelinksscorecard-19/, https://hawksprairiegolf.com/hps-thewoodlandsscorecard-19/ (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://hawksprairiegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/420287, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 4. 6. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://hawksprairiegolf.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    18,
+    12,
+    6,
+    16,
+    2,
+    4,
+    14,
+    8,
+    10,
+    9,
+    15,
+    11,
+    1,
+    7,
+    13,
+    5,
+    17,
+    3
+  ],
+  "women": {
+    "strokeIndex": [
+      12,
+      10,
+      14,
+      18,
+      2,
+      8,
+      16,
+      6,
+      4,
+      7,
+      17,
+      9,
+      1,
+      13,
+      15,
+      5,
+      11,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.5,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6556,
+      "ratings": {
+        "men": {
+          "courseRating": 75.5,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.1,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6107,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.6,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5632,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "long-red",
+      "name": "Long Red",
+      "courseRating": 68.9,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5218,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "short-red",
+      "name": "Short Red",
+      "courseRating": 67.3,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4969,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

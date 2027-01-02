@@ -27,27 +27,55 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://mullenhurstgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/281565274, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 16. 7. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://mullenhurstgolfcourse.com/wp-content/uploads/2021/02/148073908_250994413096151_5939628152457041988_n.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://mullenhurstgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/281565274, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 16. 7. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://mullenhurstgolfcourse.com/",
     "phone": "+1 269 623 8383"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    18,
+    2,
+    10,
+    17,
+    3,
+    14,
+    4,
+    13,
+    16,
+    8,
+    15,
+    1,
+    9,
+    7,
+    5,
+    11,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.3,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4773
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.0,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 4106,
+      "ratings": {
+        "women": {
+          "courseRating": 66.0,
+          "slopeRating": 111,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

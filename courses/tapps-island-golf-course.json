@@ -17,16 +17,46 @@
   ],
   "tees": [
     {
-      "id": "middle",
-      "name": "Middle",
-      "par": 35,
-      "distance": 2431
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 67.4,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5039,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 131,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 140,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "par": 35,
-      "distance": 2217
+      "id": "red-gold",
+      "name": "Red/Gold",
+      "courseRating": 64.8,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4452,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 117,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 128,
+          "par": 70
+        }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -43,17 +73,10 @@
   "lat": 47.229635,
   "lon": -122.159461,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6719f891-1c27-495d-b0b9-9306e0e5cf3c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://i0.wp.com/www.tappsislandgolf.com/wp-content/uploads/sites/9620/2026/06/Scorecard-1.png?ssl=1 (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 6719f891-1c27-495d-b0b9-9306e0e5cf3c, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.tappsislandgolf.com",
     "phone": "+1 253 862 7011"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

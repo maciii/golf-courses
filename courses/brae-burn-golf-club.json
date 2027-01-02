@@ -27,27 +27,139 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.braeburngc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294895578, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 30. 11. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.braeburngc.com/wp-content/uploads/sites/6208/2025/03/Image-3-27-25-at-5.56 AM.jpg?w=1024, https://www.braeburngc.com/wp-content/uploads/sites/6208/2025/03/80131-134069-Brae-Burn-Golf-Club2.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.braeburngc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/294895578, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 30. 11. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.braeburngc.com/",
     "phone": "+1 734 453 1900"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    14,
+    10,
+    18,
+    12,
+    6,
+    4,
+    8,
+    16,
+    2,
+    11,
+    15,
+    3,
+    1,
+    17,
+    7,
+    5,
+    13,
+    9
+  ],
+  "women": {
+    "strokeIndex": [
+      14,
+      10,
+      18,
+      12,
+      6,
+      2,
+      8,
+      16,
+      4,
+      11,
+      17,
+      3,
+      1,
+      15,
+      7,
+      5,
+      13,
+      9
+    ],
+    "pars": [
+      4,
+      4,
+      3,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4,
+      3,
+      5,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69.2,
+      "slopeRating": 123,
+      "par": 70,
+      "distance": 5954,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 123,
+          "par": 70
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 119,
+      "par": 70,
+      "distance": 5616,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "par": 70
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 66.3,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 5067,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 114,
+          "par": 70
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 133,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "courseRating": 68.1,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 4306,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

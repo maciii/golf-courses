@@ -17,23 +17,45 @@
   ],
   "tees": [
     {
-      "id": "back-red-front",
-      "name": "Back-Red Front",
-      "par": 36,
-      "distance": 2853
+      "id": "back",
+      "name": "Back",
+      "courseRating": 70.4,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5765,
+      "holeCount": 18
     },
     {
-      "id": "middle-black-front",
-      "name": "Middle-Black Front",
-      "par": 36,
-      "distance": 2503
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 66.9,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5081,
+      "holeCount": 18
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 68.9,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4595,
+      "ratings": {
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 119,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 29.70336,
   "lon": -96.767715,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://weimargolfcourse.com/images/stories/com_form2content/p12/f36/ScoreCardSide2.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.weimargolfcourse.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://weimargolfcourse.com/images/stories/com_form2content/p12/f36/ScoreCardSide1.jpg, https://weimargolfcourse.com/images/stories/com_form2content/p12/f36/ScoreCardSide2.jpg (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://weimargolfcourse.com/images/stories/com_form2content/p12/f36/ScoreCardSide2.jpg (délky a pary, strojově přečteno a ověřeno součty 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.weimargolfcourse.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.weimargolfcourse.com/",
     "phone": "+1 979 725 8624"
@@ -41,13 +63,8 @@
   "gaps": {
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

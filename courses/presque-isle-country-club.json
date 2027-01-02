@@ -27,27 +27,42 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu http://picountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1278326192, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: http://picountryclub.com/wp-content/uploads/2020/11/scorecard-side-2-scaled.jpg, http://picountryclub.com/scorecard.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu http://picountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1278326192, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://picountryclub.com/",
     "phone": "+1 207 764 0430"
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.4,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 6173
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5685
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 67.2,
+      "slopeRating": 112,
+      "par": 72
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

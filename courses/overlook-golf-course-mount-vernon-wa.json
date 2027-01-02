@@ -18,27 +18,50 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Washington Golf https://wagolf.org/courses/overlook-golf-course (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2014, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.overlookgc.com/wp-content/uploads/2018/03/ogc_scorecard.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Washington Golf https://wagolf.org/courses/overlook-golf-course (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2014, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.overlookgc.com/",
     "phone": "+1 360 422 6444"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    5,
+    3,
+    15,
+    17,
+    1,
+    13,
+    11,
+    7,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 61.4,
+      "slopeRating": 93,
+      "par": 68,
+      "distance": 4135,
+      "holeCount": 18
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 60.4,
+      "slopeRating": 91,
+      "par": 68,
+      "distance": 3851,
+      "holeCount": 18
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.2,
+      "slopeRating": 92,
+      "par": 68,
+      "distance": 3392,
+      "holeCount": 18
     }
-  }
+  ]
 }

@@ -24,7 +24,68 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6280,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5932,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.5,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5421,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.7,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4844,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    }
+  ],
   "strokeIndex": [
     11,
     3,
@@ -48,10 +109,32 @@
   "lat": 46.88166,
   "lon": -97.066938,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://maplerivergolfclub.com/wp-content/uploads/sites/137/2025/06/maple-river-golf-club-mapleton-nd-19.webp (SI, strojově přečteno a ověřeno součty 2027-01-01); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/1711846, 2027-01-01, klubem neověřeno; web klubu https://maplerivergolfclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://maplerivergolfclub.com/wp-content/uploads/sites/137/2025/06/maple-river-golf-club-mapleton-nd-19.webp (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://maplerivergolfclub.com/wp-content/uploads/sites/137/2025/06/maple-river-golf-club-mapleton-nd-19.webp (SI, strojově přečteno a ověřeno součty 2027-01-01); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/1711846, 2027-01-01, klubem neověřeno; web klubu https://maplerivergolfclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://maplerivergolfclub.com/",
     "phone": "+1 701 282 5415"
+  },
+  "women": {
+    "strokeIndex": [
+      5,
+      9,
+      15,
+      7,
+      3,
+      1,
+      11,
+      17,
+      13,
+      2,
+      16,
+      8,
+      4,
+      14,
+      18,
+      10,
+      12,
+      6
+    ]
   }
 }

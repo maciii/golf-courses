@@ -26,37 +26,143 @@
   ],
   "tees": [
     {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71.7,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5857
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.9,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5101,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 64.8,
+      "slopeRating": 101,
       "par": 72,
-      "distance": 4458
+      "distance": 4458,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 101,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 63.7,
+      "slopeRating": 99,
+      "par": 72,
+      "distance": 4239,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 99,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 115,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 62.2,
+      "slopeRating": 97,
       "par": 72,
-      "distance": 3659
+      "distance": 3659,
+      "ratings": {
+        "men": {
+          "courseRating": 62.2,
+          "slopeRating": 97,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 63.9,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 29.209767,
   "lon": -82.209563,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://ocalapalmsgolf.com/wp-content/uploads/2017/01/Ocala-Palms-Scorecard.png (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://ocalapalmsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4012045, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://ocalapalmsgolf.com/wp-content/uploads/2017/01/Ocala-Palms-Scorecard.png (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://ocalapalmsgolf.com/wp-content/uploads/2017/01/Ocala-Palms-Scorecard.png (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://ocalapalmsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4012045, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://ocalapalmsgolf.com/",
     "phone": "+1 352 732 4653"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
+  "strokeIndex": [
+    11,
+    1,
+    3,
+    7,
+    9,
+    17,
+    13,
+    15,
+    5,
+    10,
+    4,
+    16,
+    8,
+    14,
+    18,
+    12,
+    6,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      1,
+      5,
+      13,
+      3,
+      17,
+      9,
+      15,
+      7,
+      8,
+      2,
+      16,
+      10,
+      12,
+      18,
+      14,
+      4,
+      6
+    ]
   }
 }

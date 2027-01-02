@@ -7,38 +7,89 @@
   "lon": -84.51287,
   "holeCount": 9,
   "pars": [
-    4,
+    5,
     4,
     4,
     4,
     3,
     4,
-    5,
+    4,
     3,
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.mullettlakecc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292966246, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 2. 2015, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://irp.cdn-website.com//f0cc5b58/dms3rep/multi/opt/MLCC+Scorecard-1920w.png (pary, SI, dámský SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.mullettlakecc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292966246, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 2. 2015, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.mullettlakecc.com/",
     "phone": "+1 231 627 5971"
   },
+  "strokeIndex": [
+    4,
+    3,
+    7,
+    8,
+    9,
+    1,
+    2,
+    6,
+    5
+  ],
+  "women": {
+    "strokeIndex": [
+      4,
+      2,
+      5,
+      6,
+      8,
+      1,
+      7,
+      9,
+      3
+    ],
+    "pars": [
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      5,
+      3,
+      5
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 36,
+      "distance": 3029
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2813
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 36,
+      "distance": 2382
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 36,
+      "distance": 2285
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

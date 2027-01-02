@@ -18,27 +18,58 @@
     3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.wymorecountryclub.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/445604592, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 1. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.wymorecountryclub.net/wp-content/uploads/2015/05/Scorecard2.pdf (dámské pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.wymorecountryclub.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/445604592, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 1. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.wymorecountryclub.net/",
     "phone": "+1 402 806 1217"
   },
+  "women": {
+    "pars": [
+      5,
+      4,
+      6,
+      3,
+      3,
+      4,
+      5,
+      5,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 70,
+      "distance": 5223,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 5027,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 70,
+      "distance": 4513,
+      "holeCount": 18
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

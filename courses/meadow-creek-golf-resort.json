@@ -27,27 +27,122 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://meadowcreekgolfresort.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 30. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://meadowcreekgolfresort.com/wp-content/uploads/2024/02/scorecard2.png (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://meadowcreekgolfresort.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 30. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://meadowcreekgolfresort.com/",
     "phone": "+1 208 347 2555"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    13,
+    15,
+    1,
+    17,
+    9,
+    11,
+    3,
+    5,
+    7,
+    14,
+    10,
+    2,
+    16,
+    4,
+    12,
+    6,
+    18,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      1,
+      5,
+      17,
+      13,
+      3,
+      7,
+      15,
+      9,
+      12,
+      14,
+      4,
+      16,
+      6,
+      8,
+      10,
+      18,
+      2
+    ]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.0,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6009
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5579,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.0,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.7,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5029,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.4,
+      "slopeRating": 98,
+      "par": 72,
+      "distance": 4457,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 98,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 116,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

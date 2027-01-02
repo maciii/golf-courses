@@ -27,27 +27,116 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://westbendcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292388782, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://westbendcc.com/wp-content/uploads/2024/03/WestBendCountryClub-Scorecard-2024.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://westbendcc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292388782, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://westbendcc.com/",
     "phone": "+1 262 334 9541"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    13,
+    11,
+    3,
+    15,
+    9,
+    1,
+    7,
+    17,
+    5,
+    12,
+    4,
+    8,
+    18,
+    14,
+    2,
+    10,
+    16,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      9,
+      5,
+      15,
+      11,
+      7,
+      1,
+      17,
+      3,
+      14,
+      8,
+      10,
+      18,
+      4,
+      6,
+      2,
+      16,
+      12
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6297
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6015
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.9,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5676
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5217
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4912,
+      "ratings": {
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 68.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4402,
+      "ratings": {
+        "women": {
+          "courseRating": 68.1,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

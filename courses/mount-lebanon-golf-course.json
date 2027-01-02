@@ -10,7 +10,7 @@
     3,
     4,
     4,
-    5,
+    4,
     3,
     4,
     4,
@@ -18,27 +18,86 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://mtlebanon.org/parks-recreation/facilities/golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/317784556, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 8. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://mtlebanon.org/wp-content/uploads/2026/01/LeboGC-Scorecard-1.jpg (pary, SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://mtlebanon.org/parks-recreation/facilities/golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/317784556, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 8. 2011, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://mtlebanon.org/parks-recreation/facilities/golf-course/",
     "phone": "+1 412 561 9761"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    8,
+    4,
+    5,
+    2,
+    6,
+    7,
+    3,
+    1,
+    9
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      1,
+      2,
+      4,
+      9,
+      3,
+      5,
+      6,
+      8
+    ],
+    "pars": [
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      5,
+      5,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 34.3,
+      "slopeRating": 118,
+      "par": 34,
+      "distance": 2713
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 33.7,
+      "slopeRating": 113,
+      "par": 34,
+      "distance": 2563
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 32.6,
+      "slopeRating": 111,
+      "par": 34,
+      "distance": 2376
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 35.2,
+      "slopeRating": 118,
+      "par": 34,
+      "distance": 2353,
+      "ratings": {
+        "women": {
+          "courseRating": 35.2,
+          "slopeRating": 118,
+          "par": 34
+        }
+      }
     }
-  }
+  ]
 }

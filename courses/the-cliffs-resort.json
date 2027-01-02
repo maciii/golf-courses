@@ -27,27 +27,110 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 11. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://ddresorts.com/the-cliffs/wp-content/uploads/sites/5/cliffs-score-card-2.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Texas Golf Association https://txga.org/find-a-club/ (ověřeno 2027-01-01); poloha klubu podle adresy, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 11. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://ddresorts.com/the-cliffs/",
     "phone": "+1 940 779 4520"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    11,
+    9,
+    5,
+    1,
+    15,
+    17,
+    3,
+    7,
+    13,
+    16,
+    6,
+    18,
+    4,
+    2,
+    10,
+    8,
+    12,
+    14
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      11,
+      5,
+      1,
+      15,
+      17,
+      9,
+      3,
+      13,
+      14,
+      10,
+      18,
+      6,
+      2,
+      16,
+      4,
+      12,
+      8
+    ]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.6,
+      "slopeRating": 137,
+      "par": 71,
+      "distance": 6214
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 5905
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5414,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 138,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.6,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4460,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 120,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

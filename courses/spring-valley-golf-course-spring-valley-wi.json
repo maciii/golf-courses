@@ -27,27 +27,93 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.playspringvalleygolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/779097021, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://images.squarespace-cdn.com/content/v1/62d4b29080cc8a12da485108/e279e859-f0f1-4417-a10f-5b8a8bd19f80/course_scorecard.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.playspringvalleygolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/779097021, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.playspringvalleygolf.com/",
     "phone": "+1 715 778 5513"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    13,
+    3,
+    11,
+    9,
+    17,
+    1,
+    15,
+    7,
+    5,
+    12,
+    4,
+    2,
+    14,
+    8,
+    16,
+    6,
+    18,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      3,
+      11,
+      13,
+      15,
+      1,
+      17,
+      5,
+      9,
+      12,
+      6,
+      2,
+      14,
+      8,
+      16,
+      4,
+      18,
+      10
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.1,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5535
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5225
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.5,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5015
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.5,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4357,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

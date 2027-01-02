@@ -12,41 +12,110 @@
     3,
     4,
     4,
+    4,
     5,
     4,
     3,
-    4,
+    5,
     4,
     4,
     3,
     5,
+    4,
+    4,
     3,
-    4,
-    4,
-    4,
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/458176922, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 7. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfgrandjunction.net/wp-content/uploads/2022/02/TiaraRado-Scorecard.jpeg (pary, SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Colorado Golf Association https://www.coloradogolf.org/course-directory (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/458176922, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 7. 2011, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.golfgrandjunction.net/tiara-rado"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    13,
+    3,
+    15,
+    11,
+    7,
+    9,
+    5,
+    1,
+    17,
+    6,
+    12,
+    10,
+    18,
+    4,
+    14,
+    2,
+    16,
+    8
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      3,
+      15,
+      11,
+      9,
+      5,
+      1,
+      7,
+      17,
+      4,
+      12,
+      6,
+      18,
+      2,
+      14,
+      8,
+      16,
+      10
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.8,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6375
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "dark-green",
+      "name": "Dark Green",
+      "courseRating": 71.0,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5912
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "grey",
+      "name": "Grey",
+      "courseRating": 68.2,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5295,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "light-green",
+      "name": "Light Green",
+      "par": 72,
+      "distance": 4894
     }
-  }
+  ]
 }

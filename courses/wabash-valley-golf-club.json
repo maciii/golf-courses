@@ -12,10 +12,6 @@
     3,
     4,
     4,
-    3,
-    4,
-    5,
-    3,
     4,
     4,
     5,
@@ -24,29 +20,99 @@
     5,
     3,
     4,
-    4
+    4,
+    3,
+    4,
+    5,
+    3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.wabashvalleygolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/482887114, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 2. 2015, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/7d08c1_14db2b9d8adc4c45891d55f88a3c275e~mv2.jpg/v1/fill/w_952,h_347,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Scorecard_edited_edited.jpg (pary, SI, dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.wabashvalleygolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/482887114, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 20. 2. 2015, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.wabashvalleygolfcourse.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    10,
+    14,
+    5,
+    16,
+    2,
+    8,
+    12,
+    6,
+    18,
+    3,
+    11,
+    17,
+    13,
+    7,
+    15,
+    1,
+    9,
+    4
+  ],
+  "women": {
+    "pars": [
+      4,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      3,
+      4,
+      5,
+      3,
+      4,
+      5,
+      3,
+      4,
+      5,
+      3
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5891
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5486
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.4,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4554,
+      "ratings": {
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 109,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.5,
+      "slopeRating": 104,
+      "par": 72,
+      "distance": 4366
     }
-  }
+  ]
 }

@@ -27,26 +27,84 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://thevalleycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1033562173, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 7. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://thevalleycountryclub.com/wp-content/uploads/2017/06/Scorecard-2.jpg (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://thevalleycountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1033562173, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://thevalleycountryclub.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    1,
+    13,
+    9,
+    7,
+    15,
+    5,
+    11,
+    3,
+    17,
+    2,
+    10,
+    18,
+    14,
+    6,
+    4,
+    12,
+    8,
+    16
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      13,
+      11,
+      3,
+      17,
+      5,
+      9,
+      1,
+      15,
+      8,
+      14,
+      18,
+      10,
+      4,
+      6,
+      16,
+      2,
+      12
+    ]
+  },
+  "tees": [
+    {
+      "id": "members",
+      "name": "Members",
+      "courseRating": 70.0,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5686
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "mens-senior",
+      "name": "Men's Senior",
+      "courseRating": 66.8,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 4967
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 69.7,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 4669,
+      "ratings": {
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 117,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

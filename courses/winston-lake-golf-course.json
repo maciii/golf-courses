@@ -27,27 +27,100 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.winstonlakegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/281576350, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.winstonlakegolf.com/wp-content/uploads/sites/9497/2024/11/WL-scorecard-2020_3dc7bc.pdf (SI, dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.winstonlakegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/281576350, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 19. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.winstonlakegolf.com/",
     "phone": "+1 336 727 2703"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    3,
+    11,
+    7,
+    13,
+    5,
+    17,
+    9,
+    15,
+    1,
+    4,
+    6,
+    12,
+    10,
+    2,
+    18,
+    16,
+    14,
+    8
+  ],
+  "women": {
+    "pars": [
+      5,
+      3,
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "courseRating": 70.6,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5682
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 68.8,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5342
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "courseRating": 66.3,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4015,
+      "ratings": {
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "courseRating": 63.5,
+      "slopeRating": 102,
+      "par": 71,
+      "distance": 3902,
+      "ratings": {
+        "women": {
+          "courseRating": 63.5,
+          "slopeRating": 102,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

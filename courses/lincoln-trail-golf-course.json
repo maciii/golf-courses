@@ -27,26 +27,92 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://lincolntrailgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1053211934, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 29. 9. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://lincolntrailgolfcourse.com/wp-content/uploads/scorecard_1_1.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://lincolntrailgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1053211934, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 29. 9. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://lincolntrailgolfcourse.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+  "strokeIndex": [
+    2,
+    13,
+    11,
+    14,
+    4,
+    17,
+    6,
+    9,
+    7,
+    15,
+    5,
+    3,
+    1,
+    12,
+    10,
+    8,
+    18,
+    16
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      14,
+      17,
+      6,
+      12,
+      10,
+      2,
+      15,
+      7,
+      8,
+      4,
+      1,
+      11,
+      16,
+      13,
+      9,
+      18,
+      5
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5970
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5678
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.4,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5294
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.6,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4812,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

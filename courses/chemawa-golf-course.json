@@ -24,14 +24,100 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 65.1,
+      "slopeRating": 113,
+      "par": 68,
+      "distance": 4833
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 63.5,
+      "slopeRating": 110,
+      "par": 68,
+      "distance": 4493,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 110,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 114,
+          "par": 68
+        }
+      }
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "courseRating": 64.6,
+      "slopeRating": 109,
+      "par": 68,
+      "distance": 3994,
+      "ratings": {
+        "women": {
+          "courseRating": 64.6,
+          "slopeRating": 109,
+          "par": 68
+        }
+      }
+    }
+  ],
   "lat": 41.941844,
   "lon": -71.370194,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29776812, 2027-01-01, klubem neověřeno; web klubu https://www.chemawagolf.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.chemawagolf.com/wp-content/uploads/2019/02/Scorecard2-new.jpg, https://www.chemawagolf.com/wp-content/uploads/2019/02/Scorecard1.jpg (SI, dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29776812, 2027-01-01, klubem neověřeno; web klubu https://www.chemawagolf.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.chemawagolf.com/",
     "phone": "+1 508 399 7330"
+  },
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    13,
+    7,
+    1,
+    5,
+    17,
+    11,
+    6,
+    12,
+    8,
+    14,
+    4,
+    10,
+    18,
+    16,
+    2
+  ],
+  "women": {
+    "pars": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      3,
+      4,
+      3,
+      4,
+      5
+    ]
   }
 }

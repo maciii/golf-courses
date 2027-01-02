@@ -24,14 +24,116 @@
     4,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5834
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5505
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.1,
+      "slopeRating": 126,
+      "par": 73,
+      "distance": 5165,
+      "ratings": {
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 126,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 67.0,
+      "slopeRating": 116,
+      "par": 73,
+      "distance": 5024
+    }
+  ],
   "lat": 41.662232,
   "lon": -71.427437,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11621156, 2027-01-01, klubem neověřeno; web klubu https://potowomut.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://potowomut.com/assets/potowomut-scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/11621156, 2027-01-01, klubem neověřeno; web klubu https://potowomut.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://potowomut.com/",
     "phone": "+1 401 885 8700"
+  },
+  "strokeIndex": [
+    3,
+    9,
+    17,
+    15,
+    1,
+    11,
+    13,
+    7,
+    5,
+    6,
+    16,
+    12,
+    14,
+    10,
+    2,
+    18,
+    8,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      1,
+      15,
+      13,
+      9,
+      17,
+      11,
+      3,
+      5,
+      8,
+      10,
+      16,
+      12,
+      14,
+      2,
+      18,
+      4,
+      6
+    ],
+    "pars": [
+      5,
+      4,
+      3,
+      4,
+      5,
+      3,
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      4,
+      4,
+      5,
+      3,
+      4,
+      4
+    ]
   }
 }

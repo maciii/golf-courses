@@ -17,22 +17,29 @@
   ],
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
-      "par": 36,
-      "distance": 2848
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5668,
+      "holeCount": 18
     },
     {
-      "id": "middle",
-      "name": "Middle",
-      "par": 36,
-      "distance": 2468
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.2,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5097,
+      "holeCount": 18
     },
     {
-      "id": "forward",
-      "name": "Forward",
-      "par": 36,
-      "distance": 2190
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4394,
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -49,17 +56,10 @@
   "lat": 41.470225,
   "lon": -70.614424,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1fd04d19-f26e-433f-b817-c50247f3fc34, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.minkmeadowsgc.com/wp-content/uploads/2025/08/scorecard-695x1024.png, https://www.minkmeadowsgc.com/wp-content/uploads/2025/08/scorecard-scaled.png (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 1fd04d19-f26e-433f-b817-c50247f3fc34, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.minkmeadowsgc.com/",
     "phone": "+1 508 693 0600"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
-    }
   }
 }

@@ -24,13 +24,141 @@
     3,
     4
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.8,
+      "slopeRating": 132,
+      "par": 71,
+      "distance": 6150,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.9,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5791,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 127,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 68.3,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 5441,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 122,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.2,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5090,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.4,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4916,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 126,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 39.36472,
   "lon": -76.57616,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/9352295, 2027-01-01, klubem neověřeno; web klubu https://classic5golf.com/mount-pleasant/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://classic5golf.com/wp-content/uploads/2026/12/BMGC-MountPleasant-2026.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/9352295, 2027-01-01, klubem neověřeno; web klubu https://classic5golf.com/mount-pleasant/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://classic5golf.com/mount-pleasant/"
+  },
+  "strokeIndex": [
+    3,
+    13,
+    11,
+    7,
+    5,
+    17,
+    9,
+    15,
+    1,
+    8,
+    6,
+    12,
+    14,
+    4,
+    2,
+    16,
+    10,
+    18
+  ],
+  "women": {
+    "strokeIndex": [
+      1,
+      15,
+      7,
+      9,
+      3,
+      17,
+      13,
+      11,
+      5,
+      2,
+      8,
+      10,
+      14,
+      4,
+      6,
+      12,
+      18,
+      16
+    ]
   }
 }

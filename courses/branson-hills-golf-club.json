@@ -27,26 +27,63 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://bransonhillsgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21490027, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 10. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://bransonhillsgolfclub.com/wp-content/uploads/2024/02/GolfNow-Scorecard-back.png (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://bransonhillsgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/21490027, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 24. 10. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://bransonhillsgolfclub.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    5,
+    7,
+    15,
+    11,
+    3,
+    9,
+    17,
+    13,
+    1,
+    4,
+    6,
+    14,
+    18,
+    16,
+    12,
+    10,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 75.1,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6697
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 73.9,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6443
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.6,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6164
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 70.2,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5760
     }
-  }
+  ]
 }

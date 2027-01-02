@@ -27,26 +27,100 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.plumcreekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/650962096, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 5. 2013, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.plumcreekgolf.com/templates/yootheme/cache/a0/scorecard-a08a5dab.png (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.plumcreekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/650962096, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 5. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.plumcreekgolf.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    13,
+    1,
+    11,
+    15,
+    9,
+    3,
+    7,
+    17,
+    5,
+    16,
+    6,
+    12,
+    18,
+    2,
+    10,
+    4,
+    8,
+    14
+  ],
+  "women": {
+    "strokeIndex": [
+      10,
+      6,
+      8,
+      14,
+      12,
+      4,
+      16,
+      18,
+      2,
+      15,
+      1,
+      5,
+      17,
+      11,
+      3,
+      9,
+      13,
+      7
+    ]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 73.0,
+      "slopeRating": 136,
+      "par": 71,
+      "distance": 6321
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "forest",
+      "name": "Forest",
+      "courseRating": 70.3,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5840
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5579
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "courseRating": 66.7,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4985
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "courseRating": 65.2,
+      "slopeRating": 101,
+      "par": 71,
+      "distance": 3940,
+      "ratings": {
+        "women": {
+          "courseRating": 65.2,
+          "slopeRating": 101,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

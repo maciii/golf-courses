@@ -18,27 +18,48 @@
     3
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Washington Golf https://wagolf.org/courses/harrington-golf-country-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/299135530, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 12. 8. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfharrington.com/wp-content/uploads/2023/02/brochure.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Washington Golf https://wagolf.org/courses/harrington-golf-country-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/299135530, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 12. 8. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://golfharrington.com/",
     "phone": "+1 509 253 4308"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    5,
+    2,
+    6,
+    8,
+    3,
+    1,
+    9,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 70.2,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5805,
+      "holeCount": 18
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 74.3,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5475,
+      "ratings": {
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 131,
+          "par": 72
+        }
+      },
+      "holeCount": 18
     }
-  }
+  ]
 }

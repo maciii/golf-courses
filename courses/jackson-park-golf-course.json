@@ -15,12 +15,31 @@
     4,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2764
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 35,
+      "distance": 2565
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2388
+    }
+  ],
   "lat": 39.791281,
   "lon": -91.531185,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.jacksonparkgolf.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1337005246, 2027-01-02, pary klubem neověřeno",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://irp.cdn-website.com/6adbe845/dms3rep/multi/opt/course+scorecard-772w.jpg (délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.jacksonparkgolf.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha a pary jamek OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1337005246, 2027-01-02, pary klubem neověřeno",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.jacksonparkgolf.com/",
     "phone": "+1 573 769 3000"
@@ -28,18 +47,13 @@
   "gaps": {
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

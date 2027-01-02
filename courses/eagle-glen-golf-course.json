@@ -26,16 +26,84 @@
   ],
   "tees": [
     {
-      "id": "white-white",
-      "name": "White White",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.9,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5574
+      "distance": 6001,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 131,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.8,
+          "slopeRating": 141,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5574,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 67.0,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5078
+      "distance": 5078,
+      "ratings": {
+        "men": {
+          "courseRating": 67.0,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.4,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4450,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -61,10 +129,32 @@
   "lat": 43.852097,
   "lon": -84.874902,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfeagleglen.biz/wp-content/uploads/sites/7262/2026/08/Eagle-Glen-Golf-Course-Scorecard-2026.pdf (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293247454, 2027-01-01, klubem neověřeno; web klubu https://www.golfeagleglen.biz/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfeagleglen.biz/wp-content/uploads/sites/7262/2026/08/Eagle-Glen-Golf-Course-Scorecard-2026.pdf (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.golfeagleglen.biz/wp-content/uploads/sites/7262/2026/08/Eagle-Glen-Golf-Course-Scorecard-2026.pdf (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/293247454, 2027-01-01, klubem neověřeno; web klubu https://www.golfeagleglen.biz/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.golfeagleglen.biz/",
     "phone": "+1 989 588 4424"
+  },
+  "women": {
+    "strokeIndex": [
+      9,
+      11,
+      3,
+      15,
+      5,
+      17,
+      1,
+      7,
+      13,
+      4,
+      12,
+      10,
+      2,
+      14,
+      8,
+      18,
+      6,
+      16
+    ]
   }
 }

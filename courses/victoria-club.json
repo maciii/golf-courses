@@ -28,26 +28,82 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 5996
+      "distance": 5996,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 129,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 78.5,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.0,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5691
+      "distance": 5691,
+      "ratings": {
+        "men": {
+          "courseRating": 70.0,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.6,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 67.6,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 5228
+      "distance": 5228,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 129,
+          "par": 72
+        }
+      }
     },
     {
       "id": "gold",
       "name": "Gold",
+      "courseRating": 64.5,
+      "slopeRating": 111,
       "par": 72,
-      "distance": 4625
+      "distance": 4625,
+      "ratings": {
+        "men": {
+          "courseRating": 64.5,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 121,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -73,10 +129,52 @@
   "lat": 33.961884,
   "lon": -117.359994,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.victoriaclub.com/wp-content/uploads/VC-Scorecard.pdf (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/125367071, 2027-01-01, klubem neověřeno; web klubu https://www.victoriaclub.com/ (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.victoriaclub.com/wp-content/uploads/VC-Scorecard.pdf, https://www.victoriaclub.com/wp-content/uploads/victoria-club-gold-scorecard.png (dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.victoriaclub.com/wp-content/uploads/VC-Scorecard.pdf (délky a SI, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/125367071, 2027-01-01, klubem neověřeno; web klubu https://www.victoriaclub.com/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.victoriaclub.com/",
     "phone": "+1 951 683 5323"
+  },
+  "women": {
+    "strokeIndex": [
+      11,
+      9,
+      3,
+      1,
+      17,
+      13,
+      7,
+      15,
+      5,
+      6,
+      16,
+      4,
+      18,
+      12,
+      2,
+      14,
+      8,
+      10
+    ],
+    "pars": [
+      4,
+      4,
+      4,
+      5,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      3,
+      5,
+      5,
+      3,
+      5,
+      5
+    ]
   }
 }

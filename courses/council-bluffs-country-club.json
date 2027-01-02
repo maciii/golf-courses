@@ -27,26 +27,116 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Iowa Golf Association https://iowagolf.org/?page_id=747 (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/191873625, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 8. 2013, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: http://cbcountryclub.com/wp-content/uploads/2026/05/2025Scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Iowa Golf Association https://iowagolf.org/?page_id=747 (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/191873625, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 8. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://www.cbcountryclub.com"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    11,
+    1,
+    7,
+    15,
+    17,
+    3,
+    18,
+    4,
+    8,
+    16,
+    6,
+    14,
+    2,
+    12,
+    10
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      9,
+      3,
+      11,
+      1,
+      7,
+      17,
+      15,
+      5,
+      16,
+      4,
+      10,
+      14,
+      2,
+      18,
+      8,
+      12,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 70.7,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5821
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.1,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5505,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.9,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4733,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.9,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4569,
+      "ratings": {
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

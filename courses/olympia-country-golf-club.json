@@ -27,27 +27,150 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Washington Golf https://wagolf.org/courses/olympia-country-golf-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/632748518, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 3. 6. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.olygolfclub.com/wp-content/uploads/2021/04/Score-Card.png (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Washington Golf https://wagolf.org/courses/olympia-country-golf-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/632748518, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 3. 6. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.olygolfclub.com/",
     "phone": "+1 360 866 7121"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+  "strokeIndex": [
+    14,
+    18,
+    6,
+    2,
+    8,
+    4,
+    10,
+    12,
+    16,
+    11,
+    3,
+    1,
+    17,
+    5,
+    13,
+    9,
+    15,
+    7
+  ],
+  "women": {
+    "strokeIndex": [
+      10,
+      16,
+      2,
+      12,
+      4,
+      8,
+      6,
+      14,
+      18,
+      15,
+      11,
+      1,
+      17,
+      3,
+      7,
+      9,
+      13,
+      5
+    ],
+    "pars": [
+      4,
+      3,
+      4,
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      3,
+      4,
+      4,
+      3,
+      5,
+      5,
+      4,
+      3,
+      5
+    ]
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.5,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 5587,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 124,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 77.0,
+          "slopeRating": 139,
+          "par": 71
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5342,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 121,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+    {
+      "id": "combo",
+      "name": "Combo",
+      "par": 71,
+      "distance": 4870
+    },
+    {
+      "id": "ladies-green",
+      "name": "Ladies Green",
+      "courseRating": 71.8,
+      "slopeRating": 124,
+      "par": 71,
+      "distance": 4672,
+      "ratings": {
+        "women": {
+          "courseRating": 71.8,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 65.5,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4586,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 114,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

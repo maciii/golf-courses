@@ -27,27 +27,87 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.royalscotgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292010201, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 6. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.royalscotgolfclub.com/wp-content/uploads/sites/9082/2023/07/Scorecard2018.png, https://www.royalscotgolfclub.com/wp-content/uploads/sites/9082/2023/07/Scorecard2018.pdf (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.royalscotgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292010201, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 18. 6. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.royalscotgolfclub.com/",
     "phone": "+1 920 866 2356"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    7,
+    3,
+    17,
+    11,
+    13,
+    1,
+    12,
+    10,
+    14,
+    2,
+    8,
+    16,
+    4,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.2,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6220
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5933
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5662
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold",
+      "courseRating": 66.6,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5120
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 65.8,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 4962
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.3,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4779,
+      "ratings": {
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

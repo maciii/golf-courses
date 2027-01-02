@@ -27,26 +27,42 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Iowa Golf Association https://iowagolf.org/dir-bunker-hill/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/48272363, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 28. 8. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cityofdubuque.org/DocumentCenter/View/1095/BHGC-Scorecard (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle seznamu Iowa Golf Association https://iowagolf.org/dir-bunker-hill/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/48272363, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 28. 8. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "http://golfbunkerhill.com"
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 66.2,
+      "slopeRating": 114,
+      "par": 69,
+      "distance": 4875
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.4,
+      "slopeRating": 111,
+      "par": 69,
+      "distance": 4542
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 60.7,
+      "slopeRating": 102,
+      "par": 69,
+      "distance": 3653
+    }
+  ],
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

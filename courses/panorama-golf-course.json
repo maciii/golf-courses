@@ -27,26 +27,91 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.panoramagolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/895729220, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 8. 2013, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/8dd48f_0647371110e945f0b4f65a4740bb8e7c~mv2.png/v1/fill/w_936,h_403,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Panorama%20Graphics.png (SI, dámské pary, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.panoramagolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/895729220, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 13. 8. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.panoramagolfcourse.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    13,
+    17,
+    4,
+    16,
+    18,
+    11,
+    9,
+    10,
+    7,
+    6,
+    14,
+    12,
+    5,
+    8,
+    3,
+    15,
+    2,
+    1
+  ],
+  "women": {
+    "pars": [
+      5,
+      3,
+      5,
+      4,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4,
+      5,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.3,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6488
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.1,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5870
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5259
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.4,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4724
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4125
     }
-  }
+  ]
 }

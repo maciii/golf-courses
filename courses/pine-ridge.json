@@ -24,14 +24,74 @@
     4,
     5
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5524
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.3,
+      "slopeRating": 117,
+      "par": 71,
+      "distance": 5274
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.5,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4956
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.6,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4876,
+      "ratings": {
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 116,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 42.187651,
   "lon": -71.904731,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1236112107, 2027-01-01, klubem neověřeno; web klubu https://pineridgegolf.net/ (2027-01-01)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://pineridgegolf.net/wp-content/uploads/2021/09/5168-11112020-pine-ridge-cc-scorecard-ma-golf-critique-1.webp (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1236112107, 2027-01-01, klubem neověřeno; web klubu https://pineridgegolf.net/ (2027-01-01)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://pineridgegolf.net/",
     "phone": "+1 348 229 2885"
-  }
+  },
+  "strokeIndex": [
+    13,
+    17,
+    1,
+    11,
+    3,
+    9,
+    5,
+    7,
+    15,
+    18,
+    14,
+    8,
+    2,
+    6,
+    16,
+    12,
+    10,
+    4
+  ]
 }

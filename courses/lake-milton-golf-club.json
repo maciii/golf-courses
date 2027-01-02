@@ -28,20 +28,33 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.9,
+      "slopeRating": 113,
       "par": 72,
       "distance": 5509
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 65.2,
+      "slopeRating": 106,
       "par": 72,
       "distance": 5031
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 67.6,
+      "slopeRating": 111,
       "par": 72,
-      "distance": 4521
+      "distance": 4521,
+      "ratings": {
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 111,
+          "par": 72
+        }
+      }
     }
   ],
   "strokeIndex": [
@@ -67,18 +80,11 @@
   "lat": 41.084948,
   "lon": -80.970181,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.lakemiltongolfclub.com/wp-content/uploads/sites/9903/2026/04/Scorecard_21353a.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.lakemiltongolfclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/457111759, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.lakemiltongolfclub.com/wp-content/uploads/sites/9903/2026/04/Scorecard_21353a.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://www.lakemiltongolfclub.com/wp-content/uploads/sites/9903/2026/04/Scorecard_21353a.pdf (délky, SI a pary, strojově přečteno a ověřeno součty 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.lakemiltongolfclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/457111759, 2027-01-02",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.lakemiltongolfclub.com/",
     "phone": "+1 330 557 1077",
     "email": "info@lakemiltongolfclub.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

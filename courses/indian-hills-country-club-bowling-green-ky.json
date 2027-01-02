@@ -27,27 +27,147 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.indianhills-bgky.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/456240791, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 7. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.indianhills-bgky.com/wp-content/uploads/2023/04/2023-Golf-Scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.indianhills-bgky.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/456240791, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 7. 2009, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.indianhills-bgky.com/",
     "phone": "+1 270 842 0041"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    7,
+    1,
+    17,
+    5,
+    15,
+    9,
+    3,
+    13,
+    11,
+    16,
+    18,
+    4,
+    10,
+    6,
+    12,
+    8,
+    14,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      7,
+      5,
+      17,
+      9,
+      15,
+      11,
+      3,
+      13,
+      1,
+      18,
+      14,
+      10,
+      2,
+      8,
+      16,
+      6,
+      12,
+      4
+    ],
+    "pars": [
+      4,
+      5,
+      3,
+      4,
+      3,
+      4,
+      5,
+      3,
+      5,
+      3,
+      4,
+      4,
+      5,
+      4,
+      3,
+      5,
+      4,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 72.6,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 6105
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5743
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.0,
+      "slopeRating": 118,
+      "par": 71,
+      "distance": 5282,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 118,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "courseRating": 66.1,
+      "slopeRating": 116,
+      "par": 71
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.6,
+      "slopeRating": 120,
+      "par": 71,
+      "distance": 4568,
+      "ratings": {
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 120,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 65.7,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 3855,
+      "ratings": {
+        "women": {
+          "courseRating": 65.7,
+          "slopeRating": 112,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

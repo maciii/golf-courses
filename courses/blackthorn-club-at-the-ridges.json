@@ -26,37 +26,133 @@
   ],
   "tees": [
     {
-      "id": "member",
-      "name": "Member",
+      "id": "blackthorn-black",
+      "name": "Blackthorn (Black)",
+      "courseRating": 74.5,
+      "slopeRating": 144,
+      "par": 72,
+      "distance": 6535
+    },
+    {
+      "id": "shillelagh-orange",
+      "name": "Shillelagh (Orange)",
+      "courseRating": 72.7,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6156
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "courseRating": 71.8,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5986
+    },
+    {
+      "id": "member-blue",
+      "name": "Member (Blue)",
+      "courseRating": 70.8,
+      "slopeRating": 133,
       "par": 72,
       "distance": 5766
     },
     {
-      "id": "mixed",
-      "name": "Mixed",
+      "id": "sr-combo",
+      "name": "Sr. Combo",
+      "courseRating": 70.2,
+      "slopeRating": 129,
       "par": 72,
-      "distance": 4771
+      "distance": 5652
+    },
+    {
+      "id": "club-green",
+      "name": "Club (Green)",
+      "courseRating": 68.9,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5309
+    },
+    {
+      "id": "mixed-gold",
+      "name": "Mixed (Gold)",
+      "courseRating": 71.0,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4771,
+      "ratings": {
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "forward-purple",
+      "name": "Forward (Purple)",
+      "courseRating": 69.3,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4431,
+      "ratings": {
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 36.345963,
   "lon": -82.465111,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://cdn.prod.website-files.com/6aa172f70b029cac61afc938/6aac2b57cc39342395eea2e6_f0e503dd4c17352b1fe480a0da137091_BlackthornClub_Scorecard.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.blackthornclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://cdn.prod.website-files.com/6aa172f70b029cac61afc938/6aac2b57cc39342395eea2e6_f0e503dd4c17352b1fe480a0da137091_BlackthornClub_Scorecard.pdf (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://cdn.prod.website-files.com/6aa172f70b029cac61afc938/6aac2b57cc39342395eea2e6_f0e503dd4c17352b1fe480a0da137091_BlackthornClub_Scorecard.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.blackthornclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.blackthornclub.com/",
     "phone": "+1 423 913 3164"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
+  "strokeIndex": [
+    11,
+    15,
+    13,
+    7,
+    9,
+    3,
+    17,
+    5,
+    1,
+    6,
+    10,
+    18,
+    16,
+    14,
+    4,
+    8,
+    2,
+    12
+  ],
+  "women": {
+    "strokeIndex": [
+      11,
+      15,
+      13,
+      5,
+      9,
+      7,
+      17,
+      1,
+      3,
+      4,
+      10,
+      18,
+      16,
+      8,
+      6,
+      14,
+      2,
+      12
+    ]
   }
 }

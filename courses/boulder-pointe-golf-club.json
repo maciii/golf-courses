@@ -28,47 +28,74 @@
     {
       "id": "green",
       "name": "Green",
+      "courseRating": 72.2,
+      "slopeRating": 131,
       "par": 72,
       "distance": 6080
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 69.7,
+      "slopeRating": 124,
       "par": 72,
       "distance": 5649
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67.4,
+      "slopeRating": 111,
       "par": 72,
-      "distance": 5073
+      "distance": 5073,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.6,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
     },
     {
       "id": "silver",
       "name": "Silver",
+      "courseRating": 64.6,
+      "slopeRating": 105,
       "par": 72,
-      "distance": 4651
+      "distance": 4651,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 105,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.0,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
     }
   ],
   "lat": 42.836996,
   "lon": -83.280102,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://boulderpointe.net/wp-content/uploads/2025/04/Scorecard-digital.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://boulderpointe.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/9646157, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://boulderpointe.net/wp-content/uploads/2025/04/Scorecard-digital.pdf (délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Scorekarta klubu: https://boulderpointe.net/wp-content/uploads/2025/04/Scorecard-digital.pdf (délky a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://boulderpointe.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/9646157, 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://boulderpointe.net/",
     "phone": "+1 248 969 1500"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

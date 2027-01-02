@@ -27,27 +27,103 @@
     5
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://thebarngolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/240401, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 7. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://thebarngolfclub.com/wp-content/uploads/2021/02/course_scorecard-1.webp (SI, dámský SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://thebarngolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/240401, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 21. 7. 2011, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://thebarngolfclub.com/",
     "phone": "+1 801 782 7320"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    7,
+    11,
+    5,
+    13,
+    1,
+    17,
+    3,
+    15,
+    9,
+    6,
+    10,
+    14,
+    12,
+    18,
+    4,
+    8,
+    16,
+    2
+  ],
+  "women": {
+    "strokeIndex": [
+      3,
+      11,
+      1,
+      13,
+      9,
+      17,
+      7,
+      15,
+      5,
+      12,
+      6,
+      14,
+      10,
+      18,
+      4,
+      8,
+      16,
+      2
+    ],
+    "pars": [
+      5,
+      4,
+      5,
+      3,
+      4,
+      3,
+      5,
+      3,
+      5,
+      3,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      5
+    ]
+  },
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 71,
+      "distance": 5606
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 67.3,
+      "slopeRating": 111,
+      "par": 71,
+      "distance": 5324
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 68.5,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4660,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 113,
+          "par": 71
+        }
+      }
     }
-  }
+  ]
 }

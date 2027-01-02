@@ -27,26 +27,141 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://eaglecrestresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/179465058, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 27. 9. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://eaglecrestresort.com/wp-content/uploads/2020/08/2021-Eagle-Crest-Scorecard-Scorecard-Yardage-1024x512.jpg (SI, délky, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://eaglecrestresort.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/179465058, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 27. 9. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://eaglecrestresort.com/"
   },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+  "strokeIndex": [
+    6,
+    4,
+    14,
+    8,
+    2,
+    10,
+    16,
+    18,
+    12,
+    7,
+    15,
+    9,
+    3,
+    17,
+    5,
+    1,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.4,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6243,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 139,
+          "par": 72
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 71.4,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5871,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 135,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 77.4,
+          "slopeRating": 145,
+          "par": 72
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+    {
+      "id": "green-white",
+      "name": "Green/White",
+      "courseRating": 69.9,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5638,
+      "ratings": {
+        "men": {
+          "courseRating": 69.9,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5381,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gray",
+      "name": "White/Gray",
+      "courseRating": 66.9,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5005,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 116,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 130,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "courseRating": 64.7,
+      "slopeRating": 109,
+      "par": 72,
+      "distance": 4600,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 109,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
     }
-  }
+  ]
 }

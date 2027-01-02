@@ -18,26 +18,50 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://sheldongolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/37291526, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 1. 2. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Scorekarta klubu: https://sheldongolf.com/wp-content/uploads/2023/04/SGC-Score-Card-2.jpg (SI, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://sheldongolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/37291526, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 1. 2. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://sheldongolf.com/"
   },
+  "strokeIndex": [
+    15,
+    5,
+    13,
+    7,
+    1,
+    17,
+    9,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5898,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5585,
+      "holeCount": 18
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red",
+      "par": 72,
+      "distance": 4877,
+      "holeCount": 18
+    }
+  ],
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }
