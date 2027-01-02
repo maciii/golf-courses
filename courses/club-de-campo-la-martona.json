@@ -5,14 +5,115 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.3,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6162,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.1,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5933,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5603,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.9,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 5276,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4758,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 70,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
   "lat": -34.9812962,
   "lon": -58.6714149,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.lamartonagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; délky web klubu: http://www.lamartona.com.ar/, převedeny z yardů; telefon adresář AAG; dámská norma White 67,4/113 vynechána, je nižší než pánská; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 9. 11. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "http://www.lamartona.com.ar/",
-    "email": "lamartona@lamartona.com.ar"
+    "email": "lamartona@lamartona.com.ar",
+    "phone": "+54 2226 49 1240"
   },
   "history": {
     "founded": 1975,
@@ -20,19 +121,7 @@
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

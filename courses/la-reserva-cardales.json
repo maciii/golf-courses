@@ -4,30 +4,106 @@
   "club": "La Reserva Cardales",
   "country": "AR",
   "region": "Buenos Aires",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 129,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.3,
+      "slopeRating": 126,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 75.4,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.8,
+      "slopeRating": 119,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.9,
+      "slopeRating": 120,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
   "lat": -34.2709935,
   "lon": -58.9068209,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); normy klubový systém Golfistics: https://www.lareservacardalesgolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 13. 3. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "contact": {
+    "phone": "+54 3489 46 6006",
+    "web": "https://www.lareservacardales.com/",
+    "email": "golf@lareservacardales.com"
+  },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

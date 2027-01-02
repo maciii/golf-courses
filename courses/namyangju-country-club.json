@@ -7,7 +7,17 @@
   "lat": 37.68017,
   "lon": 127.21481,
   "holeCount": 9,
-  "par": 36,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "back",
@@ -59,12 +69,8 @@
     }
   ],
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); delky a normy odpalist plati pro 18 jamek, dve kola; celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 남양주; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); delky a normy odpalist plati pro 18 jamek, dve kola; celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 남양주; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 4. 2. 2010, přečteno 2. 1. 2027)",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -74,5 +80,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

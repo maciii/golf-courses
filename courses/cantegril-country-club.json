@@ -67,22 +67,69 @@
       5
     ]
   },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.7,
+      "slopeRating": 131,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 129,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 133,
+          "par": 73
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.7,
+      "slopeRating": 128,
+      "par": 71,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 128,
+          "par": 73
+        }
+      }
+    }
+  ],
   "lat": -34.9239365,
   "lon": -54.9127967,
   "source": "manual",
-  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; karta v seznamu svazu nenese jméno klubu, ke Cantegrilu přiřazena vylučovací metodou; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; karta v seznamu svazu nenese jméno klubu, ke Cantegrilu přiřazena vylučovací metodou, pary 71 a 73 sedí s klubovým systémem; normy klubový systém Golfistics: https://www.cantegrilgolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+598 42 223 211",
     "email": "infogolf@cantegrilcountryclub.com.uy"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

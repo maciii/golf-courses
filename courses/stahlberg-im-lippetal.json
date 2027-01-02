@@ -5,10 +5,29 @@
   "country": "DE",
   "region": "Nordrhein-Westfalen",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
   "source": "manual",
-  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/4463; web klubu: https://www.golfclub-stahlberg.de/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Adresar klubu DGV: https://api-v2.golf.de/v1.0/clubs/4463; web klubu: https://www.golfclub-stahlberg.de/ (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary z dat třetí strany, ne z karty klubu (údaje z 16. 4. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "lat": 51.69604,
   "lon": 8.00413,
   "contact": {
@@ -17,10 +36,6 @@
     "email": "sekretariat@golfclub-stahlberg.de"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

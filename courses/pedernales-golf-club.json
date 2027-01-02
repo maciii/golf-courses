@@ -3,21 +3,27 @@
   "name": "Pedernales Golf Club",
   "country": "US",
   "region": "Texas",
-  "holeCount": 9,
   "lat": 30.40013,
   "lon": -98.053324,
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu http://cutnputt.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17650834, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu http://cutnputt.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17650834, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 26. 9. 2024, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "http://cutnputt.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

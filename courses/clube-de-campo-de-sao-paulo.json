@@ -5,7 +5,26 @@
   "country": "BR",
   "region": "São Paulo",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
   "tees": [
     {
       "id": "azul",
@@ -71,19 +90,14 @@
   "lat": -23.7361,
   "lon": -46.7205,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek: https://www.fpgolfe.com.br/clubes/clubes-2/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 20. 5. 2010, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.clubedecampodesp.com.br/",
     "phone": "+55 11 5923 5999",
     "email": "recepcao@ccsp.org.br"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

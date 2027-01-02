@@ -7,7 +7,26 @@
   "lat": -20.4445,
   "lon": 57.5216,
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "white",
@@ -88,7 +107,7 @@
     }
   ],
   "source": "manual",
-  "attribution": "Stránka hřiště a tabulky hendikepů Mauritius Golf Federation: https://mgfmu.com/courses/avalon-golf-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Stránka hřiště a tabulky hendikepů Mauritius Golf Federation: https://mgfmu.com/courses/avalon-golf-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 23. 3. 2016, přečteno 2. 1. 2027)",
   "contact": {
     "email": "golf@avalon.mu",
     "phone": "+230 430 5800"
@@ -98,14 +117,10 @@
     "source": "https://mgfmu.com/courses/avalon-golf-club"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

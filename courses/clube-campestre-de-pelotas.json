@@ -5,7 +5,17 @@
   "country": "BR",
   "region": "Rio Grande do Sul",
   "holeCount": 9,
-  "par": 36,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "azul",
@@ -81,19 +91,14 @@
   "lat": -31.7662,
   "lon": -52.4157,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek: https://www.frgg.com.br/clubes-filiados; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek: https://www.frgg.com.br/clubes-filiados; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 24. 5. 2011, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://campestrepelotas.com.br/",
     "phone": "+55 53 3275 5154",
     "email": "contato@campestrepelotas.com.br"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

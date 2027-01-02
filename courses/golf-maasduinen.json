@@ -5,7 +5,17 @@
   "country": "NL",
   "region": "Limburg",
   "holeCount": 9,
-  "par": 29,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "yellow",
@@ -39,19 +49,14 @@
   "lat": 51.500397,
   "lon": 6.1763,
   "source": "manual",
-  "attribution": "Popis klubu a tabulka norem, par 29, normy z tabulek klubu na 18 jamek: https://golfmaasduinen.nl/whs/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Popis klubu a tabulka norem, par 29, normy z tabulek klubu na 18 jamek: https://golfmaasduinen.nl/whs/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30; pary z dat třetí strany, ne z karty klubu (údaje z 14. 1. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://golfmaasduinen.nl",
     "phone": "+31 77 374 30 73",
     "email": "info@golfmaasduinen.nl"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "klub uvádí jamky par 3 a par 4, ale ne která je která"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

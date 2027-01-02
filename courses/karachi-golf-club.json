@@ -1,0 +1,189 @@
+{
+  "id": "karachi-golf-club",
+  "name": "Karachi Golf Club",
+  "club": "Karachi Golf Club",
+  "country": "PK",
+  "region": "Sindh",
+  "lat": 24.88661,
+  "lon": 67.10488,
+  "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    9,
+    7,
+    2,
+    6,
+    1,
+    5,
+    8,
+    3,
+    7,
+    2,
+    5,
+    8,
+    1,
+    4,
+    6,
+    9,
+    3,
+    3,
+    7,
+    8,
+    5,
+    4,
+    1,
+    9,
+    6,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "red",
+      "name": "Red",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3145
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 3013
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "distance": 2798
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2538
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3206
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 3051
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "distance": 2815
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2537
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "distance": 3007
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "distance": 2889
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "distance": 2685
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "distance": 2478
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://karachigolf.com.pk/",
+    "email": "info@karachigolf.com.pk",
+    "phone": "+92 21 99240200"
+  },
+  "history": {
+    "founded": 1888,
+    "notes": "Přestavbu hřiště navrhl Peter Harradine.",
+    "source": "https://karachigolf.com.pk/"
+  },
+  "source": "manual",
+  "attribution": "Scorekarta klubu (23. 10. 2020): https://karachigolf.com.pk/wp-content/uploads/2024/06/score_card.pdf (ověřeno 2027-01-02); délky v yardech přepočtené na metry; stroke index každé devítky je pořadí obtížnosti odvozené z indexů na kartě; poloha OpenStreetMap contributors (ODbL) 2027-01-02",
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "Karta uvádí normy jen pro dvojice devítek (Red a Blue / Red a Yellow / Blue a Yellow), bez určení pohlaví: Blue 72.5/127, 72.0/130, 72.1/128; White 71.0/124, 71.0/128, 71.0/125; Yellow 68.8/119, 68.7/122, 68.5/122; Red 71.2/119, 71.3/124, 71.3/123"
+    }
+  },
+  "updatedAt": "2027-01-02T00:00:00.000Z"
+}

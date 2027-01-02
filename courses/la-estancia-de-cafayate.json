@@ -4,29 +4,113 @@
   "club": "La Estancia de Cafayate",
   "country": "AR",
   "region": "Salta",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.5,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6949,
+      "ratings": {
+        "men": {
+          "courseRating": 75.5,
+          "slopeRating": 137
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 73.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 6251,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 5697,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5138,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.1,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4656,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 113
+        }
+      }
+    }
+  ],
   "lat": -26.0846859,
   "lon": -65.9294091,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); telefon adresář AAG; počet jamek, celkový par, normy, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/la-estancia-de-cafayate-golf, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 12. 3. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "contact": {
+    "phone": "+54 3868 42 1411"
+  },
+  "history": {
+    "architect": "Bob Cupp",
+    "source": "https://teedel1.com/canchas/la-estancia-de-cafayate-golf"
+  },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -7,7 +7,17 @@
   "lat": 13.95489,
   "lon": 75.49965,
   "holeCount": 9,
-  "par": 35,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
   "tees": [
     {
       "id": "course",
@@ -17,7 +27,7 @@
     }
   ],
   "source": "manual",
-  "attribution": "Devět jamek, par 35, 3236 yardů: https://www.golfindustrycentral.com.au/golf-industry-news/pacific-coast-designed-9-hole-development-opened-in-shimoga-karnataka/ (ověřeno 2027-01-01); poloha podle mapy na webu resortu",
+  "attribution": "Devět jamek, par 35, 3236 yardů: https://www.golfindustrycentral.com.au/golf-industry-news/pacific-coast-designed-9-hole-development-opened-in-shimoga-karnataka/ (ověřeno 2027-01-01); poloha podle mapy na webu resortu; pary z dat třetí strany, ne z karty klubu (údaje z 26. 12. 2024, přečteno 2. 1. 2027)",
   "contact": {
     "web": "https://kimmane.pages.dev/"
   },
@@ -27,10 +37,6 @@
     "source": "https://www.golfindustrycentral.com.au/golf-industry-news/pacific-coast-designed-9-hole-development-opened-in-shimoga-karnataka/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -40,5 +46,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }

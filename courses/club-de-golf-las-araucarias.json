@@ -5,7 +5,26 @@
   "country": "CL",
   "region": "Región Metropolitana de Santiago",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "blue",
@@ -67,8 +86,8 @@
   "lat": -33.763757,
   "lon": -70.7548701,
   "source": "manual",
-  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-Las-Araucarias/id:54579bd2-eeb4-4907-8929-36bd0a6407ac; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Club-de-Golf-Las-Araucarias/id:54579bd2-eeb4-4907-8929-36bd0a6407ac; délky převedeny z yardů; pary plánky jamek klubu: https://www.golfaraucarias.cl/nuestro-campo-de-golf/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.golfaraucarias.cl/",
     "phone": "+56 2 2821 0027",
@@ -79,13 +98,10 @@
     "source": "https://www.golfaraucarias.cl/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "Plánky klubu uvádějí index 1 i 11 dvakrát a 2 a 3 chybí."
     }
   }
 }

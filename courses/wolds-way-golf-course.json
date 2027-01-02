@@ -5,7 +5,17 @@
   "country": "GB",
   "region": "North Yorkshire",
   "holeCount": 9,
-  "par": 33,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
   "tees": [
     {
       "id": "course",
@@ -17,8 +27,8 @@
   "lat": 54.175,
   "lon": -0.514,
   "source": "manual",
-  "attribution": "Web klubu: https://www.woldswaygolf.co.uk/the-course, celkovy par 33 a delka 2325 yardu tamtez (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T13:45:00.000Z",
+  "attribution": "Web klubu: https://www.woldswaygolf.co.uk/the-course, celkovy par 33 a delka 2325 yardu tamtez (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 7. 1. 2021, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://www.woldswaygolf.co.uk/"
   },
@@ -27,10 +37,6 @@
     "source": "https://www.woldswaygolf.co.uk/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

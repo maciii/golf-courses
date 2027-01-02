@@ -4,7 +4,27 @@
   "club": "Country Club de Golf Granja Azul",
   "country": "PE",
   "region": "Lima",
-  "par": 71,
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
   "tees": [
     {
       "id": "blanco-azul",
@@ -55,21 +75,12 @@
   "lat": -12.0344,
   "lon": -76.8861,
   "source": "manual",
-  "attribution": "Normy a délky svazu: https://golfperu.pe/fg/tablaswhs/04ratings.pdf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Normy a délky svazu: https://golfperu.pe/fg/tablaswhs/04ratings.pdf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 7. 2. 2012, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "phone": "+51 1 356 0029"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -3,22 +3,28 @@
   "name": "Golf North Hills",
   "country": "US",
   "region": "Arkansas",
-  "holeCount": 9,
   "lat": 35.952114,
   "lon": -90.710475,
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://golfnorthhills.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://golfnorthhills.com/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 7. 6. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://golfnorthhills.com/",
     "phone": "+1 870 935 1880"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",

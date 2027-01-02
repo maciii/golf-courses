@@ -4,13 +4,32 @@
   "club": "Campo de Golf Zibatá",
   "country": "MX",
   "region": "Querétaro",
-  "holeCount": 18,
-  "par": 72,
   "lat": 20.6797896,
   "lon": -100.3271645,
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu: https://zibatagolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště podle webu klubu: https://zibatagolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 6. 11. 2013, přečteno 2. 1. 2027)",
+  "updatedAt": "2027-01-02T05:40:00.000Z",
   "contact": {
     "web": "https://zibatagolf.com",
     "phone": "+52 442 227 1351"
@@ -20,10 +39,6 @@
     "source": "https://zibatagolf.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

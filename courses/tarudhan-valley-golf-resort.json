@@ -7,7 +7,17 @@
   "lat": 28.2922,
   "lon": 76.9703,
   "holeCount": 9,
-  "par": 34,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    3,
+    3,
+    4,
+    3,
+    5
+  ],
   "tees": [
     {
       "id": "course",
@@ -17,7 +27,7 @@
     }
   ],
   "source": "manual",
-  "attribution": "Adresář indických hřišť gradygolf.in (ověřeno tam 21. srpna 2026): https://gradygolf.in/where-to-play/tarudhan-valley-golf-resort (ověřeno 2027-01-01); poloha podle adresáře gradygolf.in, v OpenStreetMap hřiště nenalezeno (2027-01-01)",
+  "attribution": "Adresář indických hřišť gradygolf.in (ověřeno tam 21. srpna 2026): https://gradygolf.in/where-to-play/tarudhan-valley-golf-resort (ověřeno 2027-01-01); poloha podle adresáře gradygolf.in, v OpenStreetMap hřiště nenalezeno (2027-01-01); pary z dat třetí strany, ne z karty klubu (údaje z 8. 8. 2014, přečteno 2. 1. 2027)",
   "contact": {
     "phone": "+91 1267285285"
   },
@@ -27,10 +37,6 @@
     "source": "https://gradygolf.in/where-to-play/tarudhan-valley-golf-resort"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -40,5 +46,5 @@
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T05:40:00.000Z"
 }
