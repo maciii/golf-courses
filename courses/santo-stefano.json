@@ -3,8 +3,18 @@
   "name": "Santo Stefano",
   "club": "Golf Club Santo Stefano",
   "country": "IT",
-  "holeCount": 9,
+  "holeCount": 18,
+  "physicalHoles": 9,
   "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
     4,
     3,
     4,
@@ -16,15 +26,24 @@
     3
   ],
   "strokeIndex": [
+    10,
+    6,
+    2,
+    4,
+    18,
+    8,
+    16,
+    12,
+    14,
+    9,
     5,
     3,
     1,
-    2,
-    9,
-    4,
-    8,
-    6,
-    7
+    17,
+    7,
+    15,
+    11,
+    13
   ],
   "tees": [
     {
@@ -39,8 +58,7 @@
           "courseRating": 63.6,
           "slopeRating": 107
         }
-      },
-      "holeCount": 18
+      }
     },
     {
       "id": "green",
@@ -53,8 +71,7 @@
           "courseRating": 61.5,
           "slopeRating": 102
         }
-      },
-      "holeCount": 18
+      }
     },
     {
       "id": "red",
@@ -68,8 +85,7 @@
           "courseRating": 65.5,
           "slopeRating": 104
         }
-      },
-      "holeCount": 18
+      }
     },
     {
       "id": "orange",
@@ -82,13 +98,12 @@
           "courseRating": 65.5,
           "slopeRating": 104
         }
-      },
-      "holeCount": 18
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=828 (varianta GIAL-ROS_25, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.santostefanogolf.it//golf-club-provincia-reggioemilia/?id=campo (klub: 9 buche) (overeno 2027-01-02)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=828 (varianta GIAL-ROS_25, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; hriste ma 9 jamek, karta je na 18, pocet jamek: https://www.santostefanogolf.it//golf-club-provincia-reggioemilia/?id=campo (klub: 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T16:00:00.000Z",
   "lat": 44.83251,
   "lon": 10.77239,
   "region": "Emilia-Romagna",
