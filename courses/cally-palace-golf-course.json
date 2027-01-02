@@ -28,21 +28,13 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště hotelu: https://bespokehotels.com/cally-palace-hotel; celkový par 71 podle Golf Monthly: https://golfmonthly.com/courses/uk-and-ireland/the-only-dumfries-and-galloway-hotel-with-its-very-own-golf-course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 2. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Hřiště hotelu: https://bespokehotels.com/cally-palace-hotel; celkový par 71 podle Golf Monthly: https://golfmonthly.com/courses/uk-and-ireland/the-only-dumfries-and-galloway-hotel-with-its-very-own-golf-course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 10. 2. 2012, přečteno 2. 1. 2027); stroke index a delky; GolfPass: https://www.golfpass.com/travel-advisor/courses/17092-cally-palace-hotel (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://bespokehotels.com/cally-palace-hotel"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
@@ -50,5 +42,87 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "strokeIndex": [
+    14,
+    16,
+    4,
+    8,
+    6,
+    18,
+    10,
+    2,
+    12,
+    15,
+    13,
+    17,
+    1,
+    9,
+    3,
+    7,
+    5,
+    11
+  ],
+  "women": {
+    "pars": [
+      4,
+      3,
+      4,
+      4,
+      4,
+      3,
+      4,
+      5,
+      4,
+      4,
+      4,
+      3,
+      5,
+      4,
+      5,
+      4,
+      3,
+      4
+    ],
+    "strokeIndex": [
+      14,
+      16,
+      4,
+      10,
+      8,
+      18,
+      12,
+      2,
+      6,
+      15,
+      13,
+      17,
+      1,
+      9,
+      3,
+      5,
+      7,
+      11
+    ]
+  },
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 71,
+      "distance": 5543
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 71,
+      "distance": 5218
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 71,
+      "distance": 4431
+    }
+  ]
 }

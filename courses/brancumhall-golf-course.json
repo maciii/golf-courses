@@ -8,26 +8,14 @@
   "lat": 55.77531,
   "lon": -4.14276,
   "source": "manual",
-  "attribution": "Hřiště pitch and putt, web provozovatele: https://www.slleisureandculture.co.uk/info/246/brancumhall_golf_development_centre (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:08:00.000Z",
+  "attribution": "Hřiště pitch and putt, web provozovatele: https://www.slleisureandculture.co.uk/info/246/brancumhall_golf_development_centre (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; karta a normy; GolfPass: https://www.golfpass.com/travel-advisor/courses/43834-brancumhall-golf-development-centre (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.slleisureandculture.co.uk/info/246/brancumhall_golf_development_centre",
     "email": "customer.services@southlanarkshireleisure.co.uk"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
@@ -35,5 +23,38 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "courseRating": 27.3,
+      "slopeRating": 87,
+      "par": 27,
+      "distance": 546,
+      "ratings": {
+        "men": {
+          "courseRating": 27.3,
+          "slopeRating": 87,
+          "par": 27
+        },
+        "women": {
+          "courseRating": 28.5,
+          "slopeRating": 89,
+          "par": 27
+        }
+      }
+    }
+  ]
 }

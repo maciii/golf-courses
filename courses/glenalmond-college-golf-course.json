@@ -8,8 +8,8 @@
   "lat": 56.4297,
   "lon": -3.67896,
   "source": "manual",
-  "attribution": "Školní hřiště, web školy: https://www.glenalmondcollege.co.uk/co-curricular/sports/golf-school (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:08:00.000Z",
+  "attribution": "Školní hřiště, web školy: https://www.glenalmondcollege.co.uk/co-curricular/sports/golf-school (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; karta a normy, par 35 souhlasi se skolou; GolfPass: https://www.golfpass.com/travel-advisor/courses/36407-glenalmond-college-golf-course (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.glenalmondcollege.co.uk/co-curricular/sports/golf-school"
   },
@@ -18,25 +18,53 @@
     "source": "https://www.glenalmondcollege.co.uk/co-curricular/sports/golf-school"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "photos": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    3,
+    9,
+    2,
+    6,
+    4,
+    7,
+    1
+  ],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "courseRating": 33.1,
+      "slopeRating": 115,
+      "par": 35,
+      "distance": 2663,
+      "ratings": {
+        "men": {
+          "courseRating": 33.1,
+          "slopeRating": 115,
+          "par": 35
+        },
+        "women": {
+          "courseRating": 33.6,
+          "slopeRating": 113,
+          "par": 35
+        }
+      }
+    }
+  ]
 }

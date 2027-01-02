@@ -8,26 +8,14 @@
   "lat": 57.19632,
   "lon": -3.8107,
   "source": "manual",
-  "attribution": "Stránka hřiště u Visit Cairngorms: https://www.visitcairngorms.com/listing/1338/macdonald-spey-valley-championship-golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:08:00.000Z",
+  "attribution": "Stránka hřiště u Visit Cairngorms: https://www.visitcairngorms.com/listing/1338/macdonald-spey-valley-championship-golf-course/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; karta a normy; GolfPass: https://www.golfpass.com/travel-advisor/courses/38278-spey-valley-9-hole-academy-golf-course (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.visitcairngorms.com/listing/1338/macdonald-spey-valley-championship-golf-course/",
     "phone": "+44 1479 812920"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
@@ -35,5 +23,48 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 30.3,
+      "slopeRating": 106,
+      "par": 31,
+      "distance": 2165,
+      "ratings": {
+        "men": {
+          "courseRating": 30.3,
+          "slopeRating": 106,
+          "par": 31
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 32.3,
+      "slopeRating": 108,
+      "par": 31,
+      "distance": 2106,
+      "ratings": {
+        "women": {
+          "courseRating": 32.3,
+          "slopeRating": 108,
+          "par": 31
+        }
+      }
+    }
+  ]
 }
