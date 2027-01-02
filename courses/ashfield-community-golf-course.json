@@ -3,40 +3,43 @@
   "name": "Ashfield Community Golf Course",
   "country": "US",
   "region": "Massachusetts",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "tees": [],
   "lat": 42.523611,
   "lon": -72.796772,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.ashfieldcommunitygolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29747748, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://www.ashfieldcommunitygolfcourse.com/course-info (pary, přečteno 2027-01-02); Hřiště podle webu klubu https://www.ashfieldcommunitygolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29747748, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.ashfieldcommunitygolfcourse.com/",
     "phone": "+1 413 628 4413"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

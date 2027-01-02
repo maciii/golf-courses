@@ -4,36 +4,97 @@
   "country": "US",
   "region": "Wisconsin",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5912
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5392,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 111,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 122,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.7,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5111
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 73,
+      "distance": 4358
+    }
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    11,
+    17,
+    9,
+    3,
+    1,
+    15,
+    5,
+    2,
+    12,
+    16,
+    14,
+    6,
+    8,
+    10,
+    18,
+    4
+  ],
   "lat": 44.936008,
   "lon": -88.774977,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.pinehillsgolf.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/338909338, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.pinehillsgolf.net/wp-content/uploads/2022/02/PineHills_Scorecard-2020_Page_2-small.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.pinehillsgolf.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/338909338, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.pinehillsgolf.net/",
     "phone": "+1 715 787 3778"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

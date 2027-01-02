@@ -3,39 +3,83 @@
   "name": "Rosedale Golf and Country Club",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "par": 72,
+      "distance": 6139
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5796
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5379
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 4974
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4631
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 3520
+    }
+  ],
   "lat": 27.451269,
   "lon": -82.45056,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.rosedalecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/450350384, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://rosedalecountryclub.com/Play/Golf/Course_Tour (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.rosedalecountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/450350384, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.rosedalecountryclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

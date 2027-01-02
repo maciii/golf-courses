@@ -3,40 +3,146 @@
   "name": "Indian Lake Hills Golf Course",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 35,
+          "distance": 2612
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2509
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 35,
+          "distance": 2229
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 2914
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2794
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2498
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "green",
+          "name": "Green",
+          "par": 36,
+          "distance": 3059
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2847
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "par": 36,
+          "distance": 2485
+        }
+      ]
+    }
+  ],
   "lat": 41.993488,
   "lon": -86.225378,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.indianlakehills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12558245, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.indianlakehills.com/images/score-card.jpg (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.indianlakehills.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/12558245, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.indianlakehills.com/",
     "phone": "+1 269 782 2540"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

@@ -3,40 +3,214 @@
   "name": "Tapawingo National Golf Club",
   "country": "US",
   "region": "Missouri",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    8,
+    3,
+    1,
+    9,
+    4,
+    6,
+    2,
+    5,
+    9,
+    6,
+    1,
+    2,
+    4,
+    8,
+    7,
+    3,
+    6,
+    7,
+    8,
+    5,
+    1,
+    9,
+    3,
+    4,
+    2
+  ],
+  "loops": [
+    {
+      "id": "woodlands",
+      "name": "Woodlands",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3219
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3015
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2802
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2646
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2417
+        }
+      ]
+    },
+    {
+      "id": "prairie",
+      "name": "Prairie",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3320
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3060
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2922
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2799
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2640
+        }
+      ]
+    },
+    {
+      "id": "meramec",
+      "name": "Meramec",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "par": 36,
+          "distance": 3194
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2932
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2768
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2531
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2322
+        }
+      ]
+    }
+  ],
   "lat": 38.531574,
   "lon": -90.428412,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.tapawingogolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6668441, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.tapawingogolf.com/wp-content/uploads/sites/7020/2018/05/Tapawingo-Scorecard.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.tapawingogolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6668441, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.tapawingogolf.com/",
     "phone": "+1 636 349 3100"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

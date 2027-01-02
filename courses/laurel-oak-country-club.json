@@ -1,42 +1,161 @@
 {
   "id": "laurel-oak-country-club",
-  "name": "Laurel Oak Country Club",
+  "name": "Laurel Oak Country Club - Jones Course",
+  "club": "Laurel Oak Country Club",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.2,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6340
+    },
+    {
+      "id": "black-gold",
+      "name": "Black/Gold",
+      "courseRating": 72.7,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6064
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.4,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 5824
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 69.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5533
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.3,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5391,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 140,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 66.6,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4934,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.0,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 4503,
+      "ratings": {
+        "women": {
+          "courseRating": 69.0,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.4,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 4249,
+      "ratings": {
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 125,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    5,
+    11,
+    13,
+    17,
+    1,
+    7,
+    10,
+    6,
+    12,
+    2,
+    16,
+    14,
+    18,
+    4,
+    8
+  ],
   "lat": 27.307792,
   "lon": -82.412718,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.laureloak.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16881694, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.laureloak.com/files/Jones%20Course%20Scorecard%203-20-24.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.laureloak.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16881694, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.laureloak.com/",
     "phone": "+1 941 378 3608"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

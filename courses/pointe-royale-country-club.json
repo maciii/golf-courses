@@ -3,40 +3,103 @@
   "name": "Pointe Royale Country Club",
   "country": "US",
   "region": "Missouri",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.2,
+      "slopeRating": 133,
+      "par": 70,
+      "distance": 5725,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 133,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.6,
+      "slopeRating": 129,
+      "par": 70,
+      "distance": 5402,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 129,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.4,
+      "slopeRating": 122,
+      "par": 70,
+      "distance": 4870,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 122,
+          "par": 70
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 66.6,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4128,
+      "ratings": {
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 117,
+          "par": 70
+        }
+      }
+    }
+  ],
   "lat": 36.598028,
   "lon": -93.283603,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://pointeroyalegolf.net/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://pointeroyalegolf.net/course-tour/ (pary, délky, normy, přečteno 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://pointeroyalegolf.net/ (ověřeno 2027-01-01); poloha klubu podle adresy na webu, US Census Geocoder, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://pointeroyalegolf.net/",
     "phone": "+1 417 334 4477"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

@@ -1,42 +1,98 @@
 {
   "id": "lafortune-park-golf-course",
-  "name": "LaFortune Park Golf Course",
+  "name": "LaFortune Park Golf Course - Championship Course",
+  "club": "LaFortune Park Golf Course",
   "country": "US",
   "region": "Oklahoma",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.9,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 6344
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 70.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5867
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 66.1,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 5113
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson",
+      "courseRating": 70.9,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 4703,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    15,
+    3,
+    1,
+    5,
+    7,
+    9,
+    11,
+    18,
+    16,
+    6,
+    8,
+    10,
+    14,
+    2,
+    12,
+    4
+  ],
   "lat": 36.082635,
   "lon": -95.917761,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://lafortuneparkgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/321460272, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lafortuneparkgolf.com/wp-content/uploads/2019/01/scorecard_back.webp, https://lafortuneparkgolf.com/wp-content/uploads/2019/01/scorecard_front.webp (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://lafortuneparkgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/321460272, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://lafortuneparkgolf.com/",
     "phone": "+1 918 496 6200"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

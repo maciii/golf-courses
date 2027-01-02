@@ -3,39 +3,215 @@
   "name": "TPC Stonebrae",
   "country": "US",
   "region": "California",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "tour",
+      "name": "Tour",
+      "courseRating": 74.8,
+      "slopeRating": 138,
+      "par": 72,
+      "distance": 6573,
+      "ratings": {
+        "men": {
+          "courseRating": 74.8,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "tour-black",
+      "name": "Tour/Black",
+      "courseRating": 73.4,
+      "slopeRating": 137,
+      "par": 72,
+      "distance": 6292,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 72.0,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5957,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "black-silver",
+      "name": "Black/Silver",
+      "courseRating": 71.0,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 5766,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "courseRating": 69.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 5515,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 126,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.4,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "silver-orange",
+      "name": "Silver/Orange",
+      "courseRating": 68.6,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5270,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 122,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 134,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 67.3,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5015,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 119,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "orange-gold",
+      "name": "Orange/Gold",
+      "courseRating": 66.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4779,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 64.2,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4365,
+      "ratings": {
+        "men": {
+          "courseRating": 64.2,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.3,
+          "slopeRating": 117,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    15,
+    11,
+    13,
+    1,
+    17,
+    3,
+    5,
+    6,
+    10,
+    4,
+    18,
+    14,
+    16,
+    12,
+    8,
+    2
+  ],
   "lat": 37.64596,
   "lon": -122.002209,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu http://stonebraecc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/174593429, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://stonebraecc.com/s/stonebraescorecard.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu http://stonebraecc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/174593429, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "http://stonebraecc.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

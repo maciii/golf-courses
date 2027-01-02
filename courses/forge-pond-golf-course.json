@@ -3,40 +3,87 @@
   "name": "Forge Pond Golf Course",
   "country": "US",
   "region": "New Jersey",
+  "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 59.4,
+      "slopeRating": 98,
+      "par": 60,
+      "distance": 3581
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "courseRating": 58.3,
+      "slopeRating": 95,
+      "par": 60,
+      "distance": 3327
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 60.5,
+      "slopeRating": 97,
+      "par": 60,
+      "distance": 3153,
+      "ratings": {
+        "women": {
+          "courseRating": 60.5,
+          "slopeRating": 97,
+          "par": 60
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    18,
+    2,
+    14,
+    6,
+    4,
+    16,
+    10,
+    7,
+    17,
+    15,
+    3,
+    1,
+    9,
+    5,
+    11,
+    13
+  ],
   "lat": 40.070061,
   "lon": -74.144706,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://oceancountyparks.org/frmForgePondGC (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/32432163, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.co.ocean.nj.us/WebContentFiles/fd51c498-8d97-439b-b9bf-96ef46a52210.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://oceancountyparks.org/frmForgePondGC (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/32432163, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://oceancountyparks.org/frmForgePondGC",
     "phone": "+1 732 920 8899"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

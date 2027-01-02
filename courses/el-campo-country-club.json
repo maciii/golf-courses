@@ -3,39 +3,42 @@
   "name": "El Campo Country Club",
   "country": "US",
   "region": "Texas",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "tees": [],
   "lat": 29.233024,
   "lon": -96.306394,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.elcampocountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/558068707, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://www.elcampocountryclub.com/golf-course/course-details (pary, přečteno 2027-01-02); Hřiště podle webu klubu https://www.elcampocountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/558068707, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.elcampocountryclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "popis jamek na webu klubu údaj neuvádí"
     }
   }
 }

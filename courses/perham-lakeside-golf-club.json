@@ -3,40 +3,387 @@
   "name": "Perham Lakeside Golf Club",
   "country": "US",
   "region": "Minnesota",
+  "holeCount": 27,
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "gold-red",
+      "name": "Gold/Red"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    3,
+    8,
+    5,
+    6,
+    1,
+    2,
+    4,
+    1,
+    5,
+    9,
+    4,
+    8,
+    2,
+    6,
+    7,
+    3,
+    2,
+    6,
+    5,
+    4,
+    7,
+    8,
+    1,
+    9,
+    3
+  ],
+  "loops": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 36.0,
+          "slopeRating": 132,
+          "par": 36,
+          "distance": 2943,
+          "ratings": {
+            "men": {
+              "courseRating": 36.0,
+              "slopeRating": 132,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 35.6,
+          "slopeRating": 130,
+          "par": 36,
+          "distance": 2839,
+          "ratings": {
+            "men": {
+              "courseRating": 35.6,
+              "slopeRating": 130,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "courseRating": 34.2,
+          "slopeRating": 118,
+          "par": 36,
+          "distance": 2562,
+          "ratings": {
+            "men": {
+              "courseRating": 34.2,
+              "slopeRating": 118,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 36.3,
+              "slopeRating": 130,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "gold-red",
+          "name": "Gold/Red",
+          "courseRating": 33.5,
+          "slopeRating": 114,
+          "par": 36,
+          "distance": 2404,
+          "ratings": {
+            "men": {
+              "courseRating": 33.5,
+              "slopeRating": 114,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 35.3,
+              "slopeRating": 126,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 32.9,
+          "slopeRating": 112,
+          "par": 36,
+          "distance": 2290,
+          "ratings": {
+            "men": {
+              "courseRating": 32.9,
+              "slopeRating": 112,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 34.6,
+              "slopeRating": 124,
+              "par": 36
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 36.5,
+          "slopeRating": 139,
+          "par": 36,
+          "distance": 3071,
+          "ratings": {
+            "men": {
+              "courseRating": 36.5,
+              "slopeRating": 139,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.0,
+          "slopeRating": 137,
+          "par": 36,
+          "distance": 2966,
+          "ratings": {
+            "men": {
+              "courseRating": 36.0,
+              "slopeRating": 137,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "courseRating": 34.7,
+          "slopeRating": 119,
+          "par": 36,
+          "distance": 2673,
+          "ratings": {
+            "men": {
+              "courseRating": 34.7,
+              "slopeRating": 119,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 37.3,
+              "slopeRating": 129,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "gold-red",
+          "name": "Gold/Red",
+          "courseRating": 34.0,
+          "slopeRating": 116,
+          "par": 36,
+          "distance": 2537,
+          "ratings": {
+            "men": {
+              "courseRating": 34.0,
+              "slopeRating": 116,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 36.5,
+              "slopeRating": 126,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 33.2,
+          "slopeRating": 113,
+          "par": 36,
+          "distance": 2383,
+          "ratings": {
+            "men": {
+              "courseRating": 33.2,
+              "slopeRating": 113,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 35.5,
+              "slopeRating": 121,
+              "par": 36
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "black",
+          "name": "Black",
+          "courseRating": 37.5,
+          "slopeRating": 142,
+          "par": 36,
+          "distance": 3221,
+          "ratings": {
+            "men": {
+              "courseRating": 37.5,
+              "slopeRating": 142,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.4,
+          "slopeRating": 144,
+          "par": 36,
+          "distance": 3008,
+          "ratings": {
+            "men": {
+              "courseRating": 36.4,
+              "slopeRating": 144,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "courseRating": 35.0,
+          "slopeRating": 133,
+          "par": 36,
+          "distance": 2721,
+          "ratings": {
+            "men": {
+              "courseRating": 35.0,
+              "slopeRating": 133,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 37.4,
+              "slopeRating": 140,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "gold-red",
+          "name": "Gold/Red",
+          "courseRating": 34.4,
+          "slopeRating": 130,
+          "par": 36,
+          "distance": 2595,
+          "ratings": {
+            "men": {
+              "courseRating": 34.4,
+              "slopeRating": 130,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 36.6,
+              "slopeRating": 137,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 33.4,
+          "slopeRating": 127,
+          "par": 36,
+          "distance": 2411,
+          "ratings": {
+            "men": {
+              "courseRating": 33.4,
+              "slopeRating": 127,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 35.5,
+              "slopeRating": 131,
+              "par": 36
+            }
+          }
+        }
+      ]
+    }
+  ],
   "lat": 46.614592,
   "lon": -95.571853,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://perhamlakesidegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/215184096, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://perhamlakesidegolf.com/wp-content/uploads/sites/210/2026/01/26-Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://perhamlakesidegolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/215184096, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://perhamlakesidegolf.com/",
     "phone": "+1 218 346 6070"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

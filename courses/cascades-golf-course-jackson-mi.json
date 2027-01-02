@@ -3,40 +3,95 @@
   "name": "Cascades Golf Course",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 18,
+  "pars": [
+    5,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.0,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 6082
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5838
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5272
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 4767,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    13,
+    5,
+    15,
+    11,
+    3,
+    17,
+    6,
+    16,
+    8,
+    12,
+    4,
+    10,
+    18,
+    2,
+    14
+  ],
   "lat": 42.222865,
   "lon": -84.442626,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.cascadesgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/90970676, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cascadesgolfcourse.com/wp-content/uploads/sites/8199/2021/06/CASCADES_SIDE_2.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.cascadesgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/90970676, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.cascadesgolfcourse.com/",
     "phone": "+1 517 788 4323"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

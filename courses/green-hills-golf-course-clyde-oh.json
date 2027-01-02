@@ -3,40 +3,109 @@
   "name": "Green Hills Golf Course",
   "country": "US",
   "region": "Ohio",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 69.9,
+      "slopeRating": 121,
+      "par": 71,
+      "distance": 5963
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.6,
+      "slopeRating": 115,
+      "par": 71,
+      "distance": 5532
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 67.2,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 5292
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "courseRating": 64.6,
+      "slopeRating": 106,
+      "par": 71,
+      "distance": 4866
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.5,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 4043,
+      "ratings": {
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 110,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "junior-orange",
+      "name": "Junior Orange",
+      "par": 71,
+      "distance": 2569
+    }
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    3,
+    7,
+    15,
+    11,
+    17,
+    1,
+    5,
+    10,
+    12,
+    6,
+    16,
+    18,
+    14,
+    2,
+    4,
+    8
+  ],
   "lat": 41.277624,
   "lon": -82.969406,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.greenhillsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/407607108, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/6a6a46_c4d54ac5983e4e5bbd124bcf0546775d~mv2.jpg/v1/fill/w_484,h_365,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/scorecard%20back%202025.jpg, https://static.wixstatic.com/media/6a6a46_e86b00b2a9cb404b9ee5e1467ebedeb6~mv2.jpg/v1/fill/w_484,h_365,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/scorecard%20front%202025.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.greenhillsgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/407607108, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.greenhillsgolf.com/",
     "phone": "+1 419 547 7947"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

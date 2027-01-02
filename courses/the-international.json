@@ -1,42 +1,119 @@
 {
   "id": "the-international",
-  "name": "The International",
+  "name": "The International - Pines Course",
+  "club": "The International",
   "country": "US",
   "region": "Massachusetts",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "i",
+      "name": "I",
+      "courseRating": 75.3,
+      "slopeRating": 140,
+      "par": 71,
+      "distance": 6476,
+      "ratings": {
+        "men": {
+          "courseRating": 75.3,
+          "slopeRating": 140,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "ii",
+      "name": "II",
+      "courseRating": 73.4,
+      "slopeRating": 138,
+      "par": 71,
+      "distance": 6154,
+      "ratings": {
+        "men": {
+          "courseRating": 73.4,
+          "slopeRating": 138,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "iii",
+      "name": "III",
+      "courseRating": 71.1,
+      "slopeRating": 135,
+      "par": 71,
+      "distance": 5680,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 135,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "iv",
+      "name": "IV",
+      "courseRating": 67.6,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 4934,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 128,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    7,
+    15,
+    1,
+    13,
+    11,
+    17,
+    3,
+    14,
+    6,
+    12,
+    8,
+    10,
+    2,
+    18,
+    4,
+    16
+  ],
   "lat": 42.432149,
   "lon": -71.652868,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.theinternational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29778520, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.theinternational.com/wp-content/uploads/2024/10/Pines-Scorecard_page-0001.jpg, https://www.theinternational.com/wp-content/uploads/2025/11/Pines-Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.theinternational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/29778520, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.theinternational.com/",
     "phone": "+1 978 779 6910"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

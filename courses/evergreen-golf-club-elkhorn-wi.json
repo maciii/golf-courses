@@ -3,39 +3,167 @@
   "name": "Evergreen Golf Club",
   "country": "US",
   "region": "Wisconsin",
+  "holeCount": 27,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "white-gold",
+      "name": "White/Gold"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2885
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2761
+        },
+        {
+          "id": "white-gold",
+          "name": "White/Gold",
+          "par": 36,
+          "distance": 2511
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2456
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3096
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2881
+        },
+        {
+          "id": "white-gold",
+          "name": "White/Gold",
+          "par": 36,
+          "distance": 2492
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2361
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2881
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2665
+        },
+        {
+          "id": "white-gold",
+          "name": "White/Gold",
+          "par": 36,
+          "distance": 2449
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2214
+        }
+      ]
+    }
+  ],
   "lat": 42.714883,
   "lon": -88.53553,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.evergreengolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/8703063, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://static.wixstatic.com/media/32a06a_3740c4548e6d46f4997dc4350accf518~mv2.png/v1/fill/w_834,h_425,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/scorecard%20inside%202026.png (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.evergreengolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/8703063, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.evergreengolf.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

@@ -1,42 +1,183 @@
 {
   "id": "geneva-national-golf-club",
-  "name": "Geneva National Golf Club",
+  "name": "Geneva National Golf Club - Player Course",
+  "club": "Geneva National Golf Club",
   "country": "US",
   "region": "Wisconsin",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 143,
+      "par": 72,
+      "distance": 6272
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.3,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 5860
+    },
+    {
+      "id": "gold-white",
+      "name": "Gold/White",
+      "courseRating": 69.3,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5569
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.9,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5464,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 127,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 144,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white-gray",
+      "name": "White/Gray",
+      "courseRating": 67.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5130,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gray",
+      "name": "Gray",
+      "courseRating": 65.5,
+      "slopeRating": 121,
+      "par": 72,
+      "distance": 4883,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 121,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 132,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gray-green",
+      "name": "Gray/Green",
+      "courseRating": 64.0,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 4634,
+      "ratings": {
+        "men": {
+          "courseRating": 64.0,
+          "slopeRating": 117,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 127,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 63.2,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4404,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    7,
+    17,
+    13,
+    11,
+    9,
+    3,
+    5,
+    2,
+    8,
+    4,
+    10,
+    18,
+    12,
+    14,
+    16,
+    6
+  ],
   "lat": 42.600598,
   "lon": -88.522266,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.destinationgn.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/8400251, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.destinationgn.com/_files/ugd/0348fe_ef2de04512ca4a019488f54a798e7e88.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.destinationgn.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/8400251, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.destinationgn.com/",
     "phone": "+1 262 245 7000"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

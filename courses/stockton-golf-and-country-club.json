@@ -3,40 +3,141 @@
   "name": "Stockton Golf and Country Club",
   "country": "US",
   "region": "California",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.5,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5931,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5690,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 129,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 133,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "blue-combo",
+      "name": "Blue Combo",
+      "courseRating": 69.2,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5485,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 123,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 69.5,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5493,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 125,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "gold-green-combo",
+      "name": "Gold/Green Combo",
+      "courseRating": 72.9,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5129,
+      "ratings": {
+        "women": {
+          "courseRating": 72.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    11,
+    1,
+    3,
+    13,
+    15,
+    17,
+    7,
+    8,
+    10,
+    18,
+    4,
+    12,
+    16,
+    14,
+    2,
+    6
+  ],
   "lat": 37.963402,
   "lon": -121.356779,
   "source": "manual",
-  "attribution": "Hřiště podle registru neziskových organizací IRS (přiznání za rok 2024 nebo novější) https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/43963270, 2027-01-02",
-  "updatedAt": "2027-01-02T01:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.stocktongolfcc.com/files/SGCC%20scorecard%20.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle registru neziskových organizací IRS (přiznání za rok 2024 nebo novější) https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/43963270, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.stocktongolfcc.com/",
     "phone": "+1 209 466 4313"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

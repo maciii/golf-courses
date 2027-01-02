@@ -3,39 +3,169 @@
   "name": "Lakeside Links",
   "country": "US",
   "region": "Michigan",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    }
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    7,
+    2,
+    4,
+    1,
+    8,
+    6,
+    5,
+    9,
+    7,
+    2,
+    4,
+    1,
+    6,
+    8,
+    5,
+    3,
+    9,
+    5,
+    3,
+    7,
+    6,
+    2,
+    4,
+    8,
+    1
+  ],
+  "loops": [
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 34,
+          "distance": 2635
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 34,
+          "distance": 2477
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 34,
+          "distance": 2079
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 37,
+          "distance": 3252
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 37,
+          "distance": 3087
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 37,
+          "distance": 2409
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 35,
+          "distance": 2637
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 35,
+          "distance": 2430
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 35,
+          "distance": 2180
+        }
+      ]
+    }
+  ],
   "lat": 43.900825,
   "lon": -86.408224,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://lakesidelinks.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/289800518, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lakesidelinks.com/wp-content/uploads/2023/05/lakeside-links-scorecards.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://lakesidelinks.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/289800518, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://lakesidelinks.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

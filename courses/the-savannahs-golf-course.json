@@ -3,40 +3,166 @@
   "name": "The Savannahs Golf Course",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 71.4,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5872,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 69.0,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5364,
+      "ratings": {
+        "men": {
+          "courseRating": 69.0,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 66.4,
+      "slopeRating": 112,
+      "par": 72,
+      "distance": 4897,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 112,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 64.1,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4441,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.8,
+          "slopeRating": 118,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 62.6,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 4107,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 105,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 113,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "courseRating": 59.3,
+      "slopeRating": 99,
+      "par": 67,
+      "distance": 3274,
+      "ratings": {
+        "men": {
+          "courseRating": 59.3,
+          "slopeRating": 99,
+          "par": 67
+        },
+        "women": {
+          "courseRating": 60.7,
+          "slopeRating": 102,
+          "par": 67
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    5,
+    3,
+    11,
+    13,
+    1,
+    17,
+    15,
+    16,
+    2,
+    8,
+    10,
+    14,
+    4,
+    12,
+    18,
+    6
+  ],
   "lat": 28.425348,
   "lon": -80.67919,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.spacecoastgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4015459, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.spacecoastgc.com/wp-content/uploads/sites/9932/2026/06/scorecard.webp, https://www.spacecoastgc.com/wp-content/uploads/sites/9932/2026/06/scorecard.webp?w=1024 (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.spacecoastgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/4015459, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.spacecoastgc.com/",
     "phone": "+1 321 455 1375"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

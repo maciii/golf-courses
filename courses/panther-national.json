@@ -3,39 +3,116 @@
   "name": "Panther National",
   "country": "US",
   "region": "Florida",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "jt",
+      "name": "JT",
+      "par": 72,
+      "distance": 7191
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6646
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "par": 72,
+      "distance": 6136
+    },
+    {
+      "id": "silver-gold",
+      "name": "Silver/Gold",
+      "par": 72,
+      "distance": 5894
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 5680
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold/Blue",
+      "par": 72,
+      "distance": 5417
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5127
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4626
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 4107
+    }
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    9,
+    1,
+    5,
+    13,
+    7,
+    17,
+    3,
+    10,
+    4,
+    8,
+    16,
+    2,
+    14,
+    18,
+    12,
+    6
+  ],
   "lat": 26.834028,
   "lon": -80.253945,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://panthernational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17513998, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://panthernational.com/wp-content/uploads/Scorecard.png (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://panthernational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/17513998, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://panthernational.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

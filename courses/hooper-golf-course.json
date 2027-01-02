@@ -4,35 +4,68 @@
   "country": "US",
   "region": "New Hampshire",
   "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 36,
+      "distance": 2773
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 35,
+      "distance": 2734
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 36,
+      "distance": 2452
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 35,
+      "distance": 2206
+    }
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    7,
+    5,
+    8,
+    2,
+    6,
+    3,
+    4
+  ],
   "lat": 43.062687,
   "lon": -72.418448,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.hoopergolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/47797210, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hoopergolfcourse.com/wp-content/uploads/2022/03/Hooper_GC_ScoreCard2.png, https://www.hoopergolfcourse.com/wp-content/uploads/2022/03/Hooper_GC_ScoreCard.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.hoopergolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/47797210, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.hoopergolfcourse.com/",
     "phone": "+1 603 756 4080"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

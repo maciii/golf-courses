@@ -3,40 +3,112 @@
   "name": "The Club at Olde Stone",
   "country": "US",
   "region": "Kentucky",
+  "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 76.7,
+      "slopeRating": 148,
+      "par": 72,
+      "distance": 6705
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.8,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6359
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.4,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 5966
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "courseRating": 71.1,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5720
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.1,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5465
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 67.1,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 4826
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "courseRating": 63.3,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4036
+    }
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    7,
+    9,
+    13,
+    17,
+    11,
+    15,
+    3,
+    2,
+    4,
+    8,
+    16,
+    18,
+    14,
+    12,
+    10,
+    6
+  ],
   "lat": 36.909138,
   "lon": -86.381501,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.olde-stone.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/456257159, 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://cdn.prod.website-files.com/65f44bca9daa9ff82046fcc2/65f44bca9daa9ff82046fde6_The_Club_at_Olde_Stone_Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.olde-stone.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/456257159, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.olde-stone.com/",
     "phone": "+1 270 393 4653"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

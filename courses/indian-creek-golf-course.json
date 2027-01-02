@@ -3,40 +3,119 @@
   "name": "Indian Creek Golf Course",
   "country": "US",
   "region": "Washington",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.6,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 5691
+    },
+    {
+      "id": "combo",
+      "name": "Combo",
+      "courseRating": 69.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5224,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 128,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5090,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 123,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 137,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 64.4,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4208,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 113,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    11,
+    1,
+    9,
+    15,
+    17,
+    7,
+    5,
+    18,
+    6,
+    2,
+    10,
+    14,
+    12,
+    8,
+    4,
+    16
+  ],
   "lat": 45.687351,
   "lon": -121.53969,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://indiancreekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/276425283, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://indiancreekgolf.com/wp-content/uploads/2021/09/IC_scorecard_2021-1030x773.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://indiancreekgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/276425283, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://indiancreekgolf.com/",
     "phone": "+1 541 386 7770"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

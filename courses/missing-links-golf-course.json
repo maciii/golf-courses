@@ -3,36 +3,57 @@
   "name": "Missing Links Golf Course",
   "country": "US",
   "region": "Wisconsin",
-  "holeCount": 18,
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "championship-black",
+      "name": "Championship Black",
+      "par": 27,
+      "distance": 1110
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 27,
+      "distance": 1034
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 27,
+      "distance": 838
+    }
+  ],
   "lat": 43.253209,
   "lon": -87.922215,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.missinglinksmequon.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292388756, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.missinglinksmequon.com/wp-content/uploads/sites/9165/2024/06/back-score-card.jpg, https://www.missinglinksmequon.com/wp-content/uploads/sites/9165/2024/06/front-scorecard.jpg (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.missinglinksmequon.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/292388756, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.missinglinksmequon.com/",
     "phone": "+1 262 243 5711"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

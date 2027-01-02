@@ -4,34 +4,116 @@
   "country": "US",
   "region": "North Carolina",
   "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 30.0,
+      "slopeRating": 118,
+      "par": 29,
+      "distance": 1779,
+      "ratings": {
+        "men": {
+          "courseRating": 30.0,
+          "slopeRating": 118,
+          "par": 29
+        },
+        "women": {
+          "courseRating": 31.5,
+          "slopeRating": 123,
+          "par": 29
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 29.2,
+      "slopeRating": 110,
+      "par": 29,
+      "distance": 1565,
+      "ratings": {
+        "men": {
+          "courseRating": 29.2,
+          "slopeRating": 110,
+          "par": 29
+        },
+        "women": {
+          "courseRating": 30.2,
+          "slopeRating": 116,
+          "par": 29
+        }
+      }
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 28.1,
+      "slopeRating": 95,
+      "par": 29,
+      "distance": 1299,
+      "ratings": {
+        "men": {
+          "courseRating": 28.1,
+          "slopeRating": 95,
+          "par": 29
+        },
+        "women": {
+          "courseRating": 29.4,
+          "slopeRating": 105,
+          "par": 29
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 27.3,
+      "slopeRating": 91,
+      "par": 29,
+      "distance": 1134,
+      "ratings": {
+        "men": {
+          "courseRating": 27.3,
+          "slopeRating": 91,
+          "par": 29
+        },
+        "women": {
+          "courseRating": 28.8,
+          "slopeRating": 101,
+          "par": 29
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    3,
+    9,
+    5,
+    7,
+    4,
+    1,
+    6
+  ],
   "lat": 35.221141,
   "lon": -83.057988,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://bearlakereserve.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13797660, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bearlakereserve.s3.us-east-2.amazonaws.com/Golf/BLR_250801_GolfScorecards_3.5x8_PRINT.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://bearlakereserve.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/13797660, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://bearlakereserve.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -3,40 +3,116 @@
   "name": "Happy Hollow Club",
   "country": "US",
   "region": "Nebraska",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 74.1,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 6237
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 72.7,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 6012
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.0,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5686
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "courseRating": 69.4,
+      "slopeRating": 127,
+      "par": 71,
+      "distance": 5412
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.0,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5126
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 65.7,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4716,
+      "ratings": {
+        "men": {
+          "courseRating": 65.7,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    17,
+    1,
+    9,
+    11,
+    13,
+    15,
+    7,
+    8,
+    2,
+    10,
+    14,
+    6,
+    18,
+    12,
+    16,
+    4
+  ],
   "lat": 41.242587,
   "lon": -96.068573,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.happyhollowclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/183920567, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.happyhollowclub.com/files/Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.happyhollowclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/183920567, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.happyhollowclub.com/",
     "phone": "+1 402 391 2341"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

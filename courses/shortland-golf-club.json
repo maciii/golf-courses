@@ -3,39 +3,65 @@
   "name": "Shortland Golf Club",
   "country": "US",
   "region": "Oregon",
+  "holeCount": 18,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "par": 54,
+      "distance": 1264
+    },
+    {
+      "id": "main",
+      "name": "Main",
+      "par": 54,
+      "distance": 1136
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "par": 54,
+      "distance": 946
+    }
+  ],
   "lat": 45.30987,
   "lon": -122.699791,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://shortlandgolfclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/22210964, 2027-01-02",
-  "updatedAt": "2027-01-02T01:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://shortlandgolfclub.com/wp-content/uploads/2025/07/shortland-scorecard-FULL-1024x514.jpg, https://shortlandgolfclub.com/wp-content/uploads/2025/07/shortland-scorecard-FULL.jpg (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://shortlandgolfclub.com/ (ověřeno 2027-01-02); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/22210964, 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://shortlandgolfclub.com/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "holeCount": {
-      "checked": "2027-01-02",
-      "reason": "not-published",
-      "note": "zdroj počet jamek neuvádí"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

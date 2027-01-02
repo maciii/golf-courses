@@ -4,35 +4,94 @@
   "country": "US",
   "region": "North Dakota",
   "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.9,
+      "slopeRating": 134,
+      "par": 73,
+      "distance": 6247
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 131,
+      "par": 73,
+      "distance": 5821
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "courseRating": 68.3,
+      "slopeRating": 125,
+      "par": 73,
+      "distance": 5223
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 124,
+      "par": 73,
+      "distance": 4953,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 124,
+          "par": 73
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    5,
+    17,
+    7,
+    3,
+    11,
+    1,
+    13,
+    16,
+    10,
+    2,
+    4,
+    8,
+    14,
+    12,
+    18,
+    6
+  ],
   "lat": 47.950634,
   "lon": -97.044038,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.valleygolfegf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296331946, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.valleygolfegf.com/wp-content/uploads/sites/9827/2026/01/scorecard-2025-1.png (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.valleygolfegf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/296331946, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.valleygolfegf.com/",
     "phone": "+1 218 773 1207"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -3,40 +3,170 @@
   "name": "MountainGate Country Club",
   "country": "US",
   "region": "California",
+  "holeCount": 27,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    }
+  ],
+  "strokeIndex": [
+    8,
+    5,
+    3,
+    9,
+    4,
+    1,
+    7,
+    2,
+    6,
+    8,
+    1,
+    7,
+    5,
+    3,
+    6,
+    9,
+    4,
+    2,
+    3,
+    5,
+    9,
+    6,
+    1,
+    8,
+    4,
+    7,
+    2
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2928
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2777
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2553
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 3216
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3037
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2629
+        }
+      ]
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2970
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2811
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2514
+        }
+      ]
+    }
+  ],
   "lat": 34.108534,
   "lon": -118.486655,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.mtngatecc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5201230, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.mtngatecc.com/wp-content/uploads/sites/54/2021/08/MountainGateScorecard.pdf (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.mtngatecc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/5201230, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.mtngatecc.com/",
     "phone": "+1 310 476 6215"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "note": "karta klubu normy pro jednotlivé devítky neuvádí"
     }
   }
 }

@@ -4,34 +4,85 @@
   "country": "US",
   "region": "Kansas",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.0,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5816
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.5,
+      "slopeRating": 128,
+      "par": 70,
+      "distance": 5516
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 4948,
+      "ratings": {
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 124,
+          "par": 72
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    1,
+    9,
+    15,
+    7,
+    5,
+    11,
+    3,
+    12,
+    16,
+    2,
+    14,
+    8,
+    6,
+    10,
+    18,
+    4
+  ],
   "lat": 39.198899,
   "lon": -96.567173,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.themanhattancountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/70405900, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.themanhattancountryclub.com/templates/yootheme/cache/91/scorecard-9179137e.jpeg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.themanhattancountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/70405900, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.themanhattancountryclub.com/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -4,35 +4,56 @@
   "country": "US",
   "region": "Arkansas",
   "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Men's",
+      "par": 35,
+      "distance": 2604
+    },
+    {
+      "id": "senior-mens",
+      "name": "Senior Men's",
+      "par": 35,
+      "distance": 2394
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies'",
+      "par": 36,
+      "distance": 2225
+    }
+  ],
   "lat": 33.657757,
   "lon": -91.812897,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.mcccountryclub.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.mcccountryclub.com/_files/ugd/7c98ce_32c1acfb9d9941de81fc475aeae53d50.pdf (pary, délky, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.mcccountryclub.com/ (ověřeno 2027-01-02); poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.mcccountryclub.com/",
     "phone": "+1 870 367 0384"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "strokeIndex": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     },
     "ratings": {
       "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }

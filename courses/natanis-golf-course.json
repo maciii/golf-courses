@@ -1,42 +1,84 @@
 {
   "id": "natanis-golf-course",
-  "name": "Natanis Golf Course",
+  "name": "Natanis Golf Course - Tomahawk Course",
+  "club": "Natanis Golf Course",
   "country": "US",
   "region": "Maine",
+  "holeCount": 18,
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6078
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5541
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "par": 72,
+      "distance": 4603
+    }
+  ],
+  "strokeIndex": [
+    11,
+    10,
+    17,
+    14,
+    12,
+    9,
+    13,
+    6,
+    1,
+    16,
+    7,
+    4,
+    18,
+    5,
+    3,
+    15,
+    8,
+    2
+  ],
   "lat": 44.417508,
   "lon": -69.673751,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.natanisgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/18747149, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.natanisgc.com/uploads/8/3/1/5/8315550/tomahawk-scorecard_orig.jpg (pary, délky, SI, přečteno okem 2027-01-02; délky převedeny z yardů); Hřiště podle webu klubu https://www.natanisgc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/18747149, 2027-01-01",
+  "updatedAt": "2027-01-02T14:00:00.000Z",
   "contact": {
     "web": "https://www.natanisgc.com/",
     "phone": "+1 207 622 3561"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "úvodní stránka klubu počet jamek neuvádí jednoznačně"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "karta klubu údaj neuvádí"
     }
   }
 }
