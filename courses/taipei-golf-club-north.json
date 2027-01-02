@@ -1,0 +1,104 @@
+{
+  "id": "taipei-golf-club-north",
+  "name": "Taipei Golf Club – North (A/B)",
+  "club": "Taipei Golf Club",
+  "country": "TW",
+  "region": "Taoyuan City",
+  "lat": 25.0653,
+  "lon": 121.3243,
+  "holeCount": 18,
+  "pars": [5, 5, 4, 3, 4, 3, 4, 4, 4, 5, 3, 4, 4, 4, 4, 3, 5, 4],
+  "strokeIndex": [2, 6, 9, 7, 3, 8, 1, 5, 4, 4, 6, 5, 2, 7, 3, 9, 8, 1],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6069
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5702
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 5036
+    }
+  ],
+  "loops": [
+    {
+      "id": "a",
+      "name": "A",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3204
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3035
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2694
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 2865
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2667
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2342
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "https://www.taipeigolf.com.tw/",
+    "phone": "+886 3 324 1311"
+  },
+  "history": {
+    "founded": 1983,
+    "architect": "陳火順",
+    "notes": "Klub vznikl v roce 1953 v Taipei, na dnešním místě je od roku 1978.",
+    "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0030361&gid=23"
+  },
+  "attribution": "původní název 台北高爾夫俱樂部 北區 (A, B); karta z webu klubu https://www.taipeigolf.com.tw/page/fairway.asp; délky jsou v kartě v yardech, převedeno na metry; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "source": "manual",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "klub uvádí jen Course Rating 71,6 bez Slope"
+    }
+  }
+}

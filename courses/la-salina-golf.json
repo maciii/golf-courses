@@ -25,9 +25,75 @@
     4,
     4
   ],
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70.6,
+      "slopeRating": 111,
+      "par": 70,
+      "distance": 5936,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 111
+        }
+      }
+    },
+    {
+      "id": "blanco-azul",
+      "name": "Blanco/Azul",
+      "courseRating": 69.4,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 5747,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 110
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 68.2,
+      "slopeRating": 108,
+      "par": 70,
+      "distance": 5539,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 108
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 65,
+      "slopeRating": 103,
+      "par": 70,
+      "distance": 4905,
+      "ratings": {
+        "men": {
+          "courseRating": 65,
+          "slopeRating": 103
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 113
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/11; ověřeno 2027-01-02",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+58 281 4181994"
   },
@@ -38,14 +104,6 @@
       "note": "OpenStreetMap má v místě dvě hřiště (Campo Sur a Campo Norte), není jasné, které to je"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

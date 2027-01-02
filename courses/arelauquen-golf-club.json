@@ -5,14 +5,78 @@
   "country": "AR",
   "region": "Río Negro",
   "holeCount": 18,
+  "par": 70,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 126,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.7,
+      "slopeRating": 125,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.4,
+      "slopeRating": 119,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.7,
+      "slopeRating": 125,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
   "lat": -41.1686283,
   "lon": -71.383236,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.arelauquengolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://arelauquen.com/",
-    "email": "info@arelauquen.com"
+    "email": "info@arelauquen.com",
+    "phone": "+54 294 446 7391"
   },
   "gaps": {
     "pars": {
@@ -23,12 +87,8 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

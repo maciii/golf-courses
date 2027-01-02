@@ -1,0 +1,122 @@
+{
+  "id": "chang-gung-golf-club",
+  "name": "Chang Gung Golf Club",
+  "club": "Chang Gung Golf Club",
+  "country": "TW",
+  "region": "Taoyuan City",
+  "lat": 25.0245,
+  "lon": 121.3787,
+  "holeCount": 27,
+  "pars": [3, 4, 5, 4, 4, 4, 5, 3, 4, 4, 4, 5, 3, 5, 4, 4, 3, 4, 5, 5, 4, 3, 4, 4, 3, 4, 4],
+  "strokeIndex": [7, 4, 6, 2, 1, 9, 3, 8, 5, 4, 6, 7, 9, 1, 3, 5, 8, 2, 6, 2, 5, 9, 4, 3, 7, 8, 1],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3324
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3104
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2807
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3296
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3136
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2867
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3324
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3178
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2693
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "web": "http://www.cggc.com.tw",
+    "phone": "+886 3 329 6354"
+  },
+  "history": {
+    "founded": 1980,
+    "architect": "渡邊弘",
+    "notes": "Veřejně otevřeno v roce 1983.",
+    "source": "http://www.taiwangca.org.tw/course/data.php?pid=1&id=308"
+  },
+  "attribution": "původní název 長庚高爾夫俱樂部; karta z webu klubu http://www.cggc.com.tw; délky jsou v kartě v yardech, převedeno na metry; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "source": "manual",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "not-published"
+    }
+  }
+}

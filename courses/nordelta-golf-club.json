@@ -25,21 +25,97 @@
     4,
     4
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.3,
+      "slopeRating": 139,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 74.3,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.1,
+      "slopeRating": 140,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71.1,
+      "slopeRating": 132,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.1,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 69.1,
+      "slopeRating": 128,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.2,
+      "slopeRating": 127,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 66.8,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
   "lat": -34.4114953,
   "lon": -58.6417685,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); pary OpenStreetMap contributors (ODbL), pary neověřené; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); pary OpenStreetMap contributors (ODbL), pary neověřené; normy klubový systém Golfistics: https://www.nordeltagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "https://www.nordelta.com/"
+    "web": "https://www.nordelta.com/",
+    "phone": "+54 11 4871 3103"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "strokeIndex": {

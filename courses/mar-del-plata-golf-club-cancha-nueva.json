@@ -8,23 +8,53 @@
   "par": 71,
   "tees": [
     {
-      "id": "men",
-      "name": "Men",
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.4,
+      "slopeRating": 116,
       "par": 71,
-      "distance": 5721
+      "distance": 5721,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 116
+        }
+      }
     },
     {
-      "id": "women",
-      "name": "Women",
+      "id": "white",
+      "name": "White",
+      "courseRating": 69.8,
+      "slopeRating": 113,
       "par": 71,
-      "distance": 5192
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 113
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.6,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5192,
+      "ratings": {
+        "women": {
+          "courseRating": 71.6,
+          "slopeRating": 119,
+          "par": 73
+        }
+      }
     }
   ],
   "lat": -38.0629467,
   "lon": -57.5822529,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://mardelplatagolfclub.com.ar/canchas/; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://mardelplatagolfclub.com.ar/canchas/; délky převedeny z yardů; normy klubový systém Golfistics: https://www.mardelplatagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.mardelplatagolfclub.com.ar/",
     "phone": "+54 223 486 2323",
@@ -40,10 +70,6 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

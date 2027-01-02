@@ -4,7 +4,27 @@
   "club": "Petrópolis Country Club",
   "country": "BR",
   "region": "Rio de Janeiro",
-  "par": 70,
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
   "tees": [
     {
       "id": "azul",
@@ -18,7 +38,8 @@
           "courseRating": 69.2,
           "slopeRating": 129
         }
-      }
+      },
+      "distance": 5614
     },
     {
       "id": "branco",
@@ -32,7 +53,8 @@
           "courseRating": 67.3,
           "slopeRating": 124
         }
-      }
+      },
+      "distance": 5240
     },
     {
       "id": "amarelo",
@@ -46,7 +68,8 @@
           "courseRating": 62.8,
           "slopeRating": 113
         }
-      }
+      },
+      "distance": 4340
     },
     {
       "id": "vermelho",
@@ -60,33 +83,21 @@
           "courseRating": 66.8,
           "slopeRating": 120
         }
-      }
+      },
+      "distance": 4340
     }
   ],
   "lat": -22.4217202,
   "lon": -43.1224429,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Jamky, délky a normy na webu klubu: https://www.petropolisgolf.com.br/ (9 greenů, 18 odpališť, každé kolo má vlastní pary); ověřeno 2027-01-02; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "phone": "+55 24 2221 2534"
+    "phone": "+55 24 2221 2534",
+    "web": "https://www.petropolisgolf.com.br/"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

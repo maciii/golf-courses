@@ -5,14 +5,87 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.7,
+      "slopeRating": 135,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.2,
+      "slopeRating": 130,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.2,
+      "slopeRating": 125,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.8,
+      "slopeRating": 121,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 121
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.1,
+      "slopeRating": 117,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
   "lat": -34.4673912,
   "lon": -58.9535314,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář klubů https://ar.digitalgolftour.com/; počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář klubů https://ar.digitalgolftour.com/; počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.pilaragolfclub.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://pilara.com.ar/",
-    "email": "oficinadegolf@pilaraclub.com.ar"
+    "email": "oficinadegolf@pilaraclub.com.ar",
+    "phone": "+54 230 444 1207"
   },
   "history": {
     "architect": "Jack Nicklaus",
@@ -27,12 +100,8 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

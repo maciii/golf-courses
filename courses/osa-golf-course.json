@@ -1,0 +1,102 @@
+{
+  "id": "osa-golf-course",
+  "name": "Osa Golf Course",
+  "club": "Osa Golf Course",
+  "country": "CR",
+  "region": "Puntarenas",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    13,
+    9,
+    11,
+    5,
+    1,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 38,
+      "slopeRating": 140,
+      "par": 37,
+      "distance": 3340,
+      "ratings": {
+        "men": {
+          "courseRating": 38,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 36.5,
+      "slopeRating": 132,
+      "par": 37,
+      "distance": 3035,
+      "ratings": {
+        "men": {
+          "courseRating": 36.5,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 35.2,
+      "slopeRating": 126,
+      "par": 37,
+      "distance": 2775,
+      "ratings": {
+        "men": {
+          "courseRating": 35.2,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 34.7,
+      "slopeRating": 116,
+      "par": 37,
+      "distance": 2444,
+      "ratings": {
+        "women": {
+          "courseRating": 34.7,
+          "slopeRating": 116
+        }
+      }
+    }
+  ],
+  "lat": 9.02758,
+  "lon": -83.57969,
+  "source": "manual",
+  "attribution": "karta na webu klubu https://osagolf.com/ (u modrých tabulka na webu uvádí jinou normu, platí karta); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://osagolf.com/",
+    "phone": "+506 6040-1363",
+    "email": "Osagolfcourse@gmail.com"
+  },
+  "history": {
+    "architect": "Dan Lavis",
+    "source": "https://osagolf.com/"
+  }
+}

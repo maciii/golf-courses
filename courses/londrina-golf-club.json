@@ -4,6 +4,7 @@
   "club": "Londrina Golf Club",
   "country": "BR",
   "region": "Paraná",
+  "holeCount": 18,
   "par": 72,
   "tees": [
     {
@@ -32,7 +33,8 @@
           "courseRating": 72.4,
           "slopeRating": 130
         }
-      }
+      },
+      "distance": 6327
     },
     {
       "id": "branco",
@@ -60,7 +62,8 @@
           "courseRating": 70.7,
           "slopeRating": 126
         }
-      }
+      },
+      "distance": 5977
     },
     {
       "id": "vermelho",
@@ -80,27 +83,18 @@
   "lat": -23.3086,
   "lon": -51.298,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek a délky na webu klubu: https://londrinagolf.com.br/o-campo/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://londrinagolf.com.br/"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
-    },
     "pars": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
