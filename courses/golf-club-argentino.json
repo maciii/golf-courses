@@ -5,11 +5,61 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 127,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70,
+      "slopeRating": 123,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.4,
+      "slopeRating": 128,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 73.4,
+          "slopeRating": 128,
+          "par": 74
+        }
+      }
+    }
+  ],
   "lat": -34.4787085,
   "lon": -58.7961157,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.golfclubargentino.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 2320 49 1190"
+  },
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
@@ -19,12 +69,8 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

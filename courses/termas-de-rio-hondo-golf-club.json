@@ -45,18 +45,89 @@
     8,
     10
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 75.8,
+      "slopeRating": 126,
+      "par": 73,
+      "ratings": {
+        "men": {
+          "courseRating": 75.8,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.9,
+      "slopeRating": 123,
+      "par": 73,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.2,
+      "slopeRating": 123,
+      "par": 73,
+      "ratings": {
+        "men": {
+          "courseRating": 70.2,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68,
+      "slopeRating": 114,
+      "par": 73,
+      "ratings": {
+        "men": {
+          "courseRating": 68,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 73.2,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 69.3,
+      "slopeRating": 117,
+      "par": 73,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 106
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 117
+        }
+      }
+    }
+  ],
   "lat": -27.5123855,
   "lon": -64.8838706,
   "source": "manual",
-  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://frgn.ar.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://frgn.ar.plus.golf/; normy klubový systém Golfistics: https://www.termasderiohondogolfclub.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

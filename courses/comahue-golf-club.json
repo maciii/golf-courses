@@ -10,30 +10,59 @@
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 70.3,
+      "slopeRating": 118,
       "par": 70,
-      "distance": 5675
+      "distance": 5675,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 118
+        }
+      }
     },
     {
       "id": "white",
       "name": "White",
+      "courseRating": 67.6,
+      "slopeRating": 118,
       "par": 70,
-      "distance": 5282
+      "distance": 5282,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 74.8,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.4,
+      "slopeRating": 123,
       "par": 70,
-      "distance": 4993
+      "distance": 4993,
+      "ratings": {
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 123
+        }
+      }
     }
   ],
   "lat": -38.9414766,
   "lon": -68.1713059,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: http://www.comahuegolfclub.com.ar/index.php/comahuegolfclub/la-cancha; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: http://www.comahuegolfclub.com.ar/index.php/comahuegolfclub/la-cancha; délky převedeny z yardů; normy klubový systém Golfistics: https://www.comahuegolfclub.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.comahuegolfclub.com.ar/",
-    "email": "secretaria@comahuegolfclub.com.ar"
+    "email": "secretaria@comahuegolfclub.com.ar",
+    "phone": "+54 299 444 0360"
   },
   "gaps": {
     "pars": {
@@ -41,10 +70,6 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

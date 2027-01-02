@@ -25,27 +25,170 @@
     4,
     5
   ],
+  "strokeIndex": [
+    13,
+    9,
+    17,
+    11,
+    7,
+    3,
+    15,
+    1,
+    5,
+    16,
+    14,
+    10,
+    6,
+    8,
+    2,
+    12,
+    4,
+    18
+  ],
+  "women": {
+    "pars": [
+      5,
+      4,
+      3,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      3,
+      4,
+      4,
+      5,
+      5,
+      4,
+      3,
+      4,
+      5
+    ],
+    "strokeIndex": [
+      7,
+      1,
+      17,
+      11,
+      9,
+      5,
+      15,
+      13,
+      3,
+      16,
+      12,
+      8,
+      18,
+      4,
+      6,
+      10,
+      2,
+      14
+    ]
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 71.9,
+      "slopeRating": 127,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 127
+        }
+      },
+      "distance": 6047
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.7,
+      "slopeRating": 125,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 136,
+          "par": 74
+        }
+      },
+      "distance": 5822
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 122,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 130,
+          "par": 74
+        }
+      },
+      "distance": 5418
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 72.8,
+      "slopeRating": 124,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 67.4,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 124,
+          "par": 74
+        }
+      },
+      "distance": 5264
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 64.8,
+      "slopeRating": 112,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 119,
+          "par": 74
+        }
+      }
+    }
+  ],
   "lat": -34.4889897,
   "lon": -58.5527412,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); pary OpenStreetMap contributors (ODbL), pary neověřené; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); karta 2019 na webu klubu: https://sigc.com.ar/wp-content/uploads/2019/10/tarjeta-SIGC-2019.pdf, délky převedeny z yardů; normy klubový systém Golfistics: https://www.sanisidrogolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://sigc.com.ar/",
+    "phone": "+54 11 4766 6625"
+  },
   "history": {
     "founded": 1928,
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }
