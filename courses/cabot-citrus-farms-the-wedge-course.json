@@ -3,8 +3,15 @@
   "name": "Cabot Citrus Farms the Wedge Course",
   "country": "US",
   "region": "Florida",
-  "holeCount": 11,
+  "holeCount": 18,
   "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
     3,
     3,
     3,
@@ -18,29 +25,39 @@
     3
   ],
   "tees": [],
+  "strokeIndex": [
+    5,
+    9,
+    11,
+    1,
+    7,
+    17,
+    13,
+    15,
+    3,
+    6,
+    10,
+    12,
+    2,
+    8,
+    18,
+    14,
+    16,
+    4
+  ],
   "lat": 28.685579,
   "lon": -82.478642,
   "source": "opengolfapi",
-  "attribution": "Počet jamek a samé pary 3: https://cabotcitrusfarms.com/golf/the-wedge/ (2027-01-02); OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8e7af3f1-2703-4ed7-bb59-5ac7ac211f9a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-02T15:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 8e7af3f1-2703-4ed7-bb59-5ac7ac211f9a, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-01T00:00:00.000Z",
   "contact": {
     "web": "https://cabotcitrusfarms.com/"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "starší karta počítala 18 jamek, k nynějšímu okruhu kartu nemáme"
-    },
     "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "starší karta počítala 18 jamek, k nynějšímu okruhu kartu nemáme"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "starší karta počítala 18 jamek, k nynějšímu okruhu kartu nemáme"
+      "checked": "2027-01-01",
+      "reason": "not-published",
+      "note": "OpenGolfAPI normu neuvádí nebo je nespolehlivá"
     }
   }
 }
