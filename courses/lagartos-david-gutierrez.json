@@ -25,50 +25,132 @@
     5,
     4
   ],
-  "women": {
-    "strokeIndex": [
-      8,
-      4,
-      18,
-      16,
-      12,
-      6,
-      14,
-      10,
-      2,
-      9,
-      5,
-      17,
-      3,
-      13,
-      11,
-      15,
-      1,
-      7
-    ]
-  },
+  "strokeIndex": [
+    8,
+    4,
+    18,
+    16,
+    12,
+    6,
+    14,
+    10,
+    2,
+    9,
+    5,
+    17,
+    3,
+    13,
+    11,
+    15,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "negras",
+      "name": "Negras",
+      "courseRating": 76.8,
+      "slopeRating": 148,
+      "par": 72,
+      "distance": 6926,
+      "ratings": {
+        "men": {
+          "courseRating": 76.8,
+          "slopeRating": 148
+        }
+      }
+    },
+    {
+      "id": "doradas",
+      "name": "Doradas",
+      "courseRating": 74.7,
+      "slopeRating": 144,
+      "par": 72,
+      "distance": 6499,
+      "ratings": {
+        "men": {
+          "courseRating": 74.7,
+          "slopeRating": 144
+        }
+      }
+    },
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 72.9,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6098,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 71.4,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5714,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 77.1,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "verdes",
+      "name": "Verdes",
+      "courseRating": 68.9,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5342,
+      "ratings": {
+        "men": {
+          "courseRating": 68.9,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "moradas",
+      "name": "Moradas",
+      "courseRating": 65.5,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4831,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 126
+        }
+      }
+    }
+  ],
   "lat": 4.7018,
   "lon": -74.0852,
   "source": "manual",
-  "attribution": "Karta kolumbijského svazu (turnajový systém): https://fcg.co.plus.golf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pánské pořadí svaz neuvádí, dámské je zapsané"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/los-lagartos/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.clublagartos.com/",
+    "phone": "+57 601 6438800",
+    "email": "deportes@clublagartos.com"
   }
 }

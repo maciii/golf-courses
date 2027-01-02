@@ -4,11 +4,100 @@
   "club": "Hesperia Isla Margarita Golf",
   "country": "VE",
   "region": "Nueva Esparta",
+  "par": 72,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 71.8,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 6137,
+      "ratings": {
+        "men": {
+          "courseRating": 71.8,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 78.8,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 71.6,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5894,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 77.2,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "blanco-azul",
+      "name": "Blanco/Azul",
+      "courseRating": 71.2,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5924,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 78,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "ocre-blanco",
+      "name": "Ocre/Blanco",
+      "courseRating": 67.9,
+      "slopeRating": 110,
+      "par": 72,
+      "distance": 5368,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 66,
+      "slopeRating": 102,
+      "par": 72,
+      "distance": 4841,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 102
+        }
+      }
+    }
+  ],
   "lat": 11.1249,
   "lon": -63.9196,
   "source": "manual",
-  "attribution": "Seznam hřišť venezuelského svazu: https://fvg.org; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Seznam hřišť venezuelského svazu: https://fvg.org; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/28 (svaz hřiště vede pod spolkem Golf para Todos AC Margarita); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "gaps": {
     "holeCount": {
       "checked": "2027-01-01",
@@ -24,14 +113,6 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

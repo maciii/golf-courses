@@ -25,9 +25,63 @@
     4,
     4
   ],
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 69.7,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5575,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 120
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 68.4,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 5361,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 70.4,
+          "slopeRating": 124,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 63.2,
+      "slopeRating": 106,
+      "par": 70,
+      "distance": 4652,
+      "ratings": {
+        "men": {
+          "courseRating": 63.2,
+          "slopeRating": 106
+        },
+        "women": {
+          "courseRating": 67.8,
+          "slopeRating": 118,
+          "par": 71
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/7; ověřeno 2027-01-02",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://junkogolf.com"
   },
@@ -42,14 +96,6 @@
       "note": "v OpenStreetMap hřiště není a svaz polohu neuvádí"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
