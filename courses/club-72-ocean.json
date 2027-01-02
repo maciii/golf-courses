@@ -7,7 +7,46 @@
   "lat": 37.47949,
   "lon": 126.47018,
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    14,
+    18,
+    10,
+    6,
+    8,
+    12,
+    2,
+    5,
+    13,
+    9,
+    7,
+    3,
+    15,
+    1,
+    17,
+    11
+  ],
   "tees": [
     {
       "id": "tournament",
@@ -81,20 +120,9 @@
     }
   ],
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 클럽72; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "attribution": "pary a stroke index: web klubu https://onetheclub.com/club72/course (2027-01-02); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 클럽72; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
+  "contact": {
+    "web": "https://onetheclub.com/club72/main"
+  }
 }

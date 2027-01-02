@@ -7,7 +7,46 @@
   "lat": 34.96405,
   "lon": 126.40561,
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    7,
+    9,
+    8,
+    2,
+    5,
+    4,
+    3,
+    6,
+    4,
+    9,
+    2,
+    6,
+    3,
+    7,
+    5,
+    8,
+    1
+  ],
   "tees": [
     {
       "id": "blue",
@@ -70,21 +109,160 @@
       "par": 72
     }
   ],
-  "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 무안; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "loops": [
+    {
+      "id": "west-a",
+      "name": "West A",
+      "holeCount": 9,
+      "strokeIndex": [
+        1,
+        7,
+        9,
+        8,
+        2,
+        5,
+        4,
+        3,
+        6
+      ],
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.6,
+          "slopeRating": 126,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.6,
+              "slopeRating": 126
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.1,
+          "slopeRating": 126,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.1,
+              "slopeRating": 126
+            },
+            "women": {
+              "courseRating": 39.0,
+              "slopeRating": 138
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 34.8,
+          "slopeRating": 122,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 34.8,
+              "slopeRating": 122
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.8,
+          "slopeRating": 122,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.8,
+              "slopeRating": 122
+            }
+          }
+        }
+      ]
     },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "west-b",
+      "name": "West B",
+      "holeCount": 9,
+      "strokeIndex": [
+        4,
+        9,
+        2,
+        6,
+        3,
+        7,
+        5,
+        8,
+        1
+      ],
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "courseRating": 36.6,
+          "slopeRating": 135,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 36.6,
+              "slopeRating": 135
+            }
+          }
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 35.6,
+          "slopeRating": 132,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 35.6,
+              "slopeRating": 132
+            },
+            "women": {
+              "courseRating": 38.4,
+              "slopeRating": 140
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 33.4,
+          "slopeRating": 123,
+          "par": 36,
+          "ratings": {
+            "men": {
+              "courseRating": 33.4,
+              "slopeRating": 123
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 35.4,
+          "slopeRating": 124,
+          "par": 36,
+          "ratings": {
+            "women": {
+              "courseRating": 35.4,
+              "slopeRating": 124
+            }
+          }
+        }
+      ]
     }
-  },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  ],
+  "source": "manual",
+  "attribution": "pary a stroke index: web klubu https://www.muancc.co.kr/course/course03 (2027-01-02); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); mistni nazev: 무안; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
+  "contact": {
+    "web": "https://www.muancc.co.kr/"
+  }
 }

@@ -7,16 +7,162 @@
   "lat": 36.34262,
   "lon": 129.37201,
   "holeCount": 27,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "white",
+      "name": "White"
+    },
+    {
+      "id": "gold",
+      "name": "Gold"
+    },
+    {
+      "id": "red",
+      "name": "Red"
+    }
+  ],
+  "loops": [
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3250
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 3060
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2843
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2615
+        }
+      ]
+    },
+    {
+      "id": "valley",
+      "name": "Valley",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3083
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2852
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2652
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2372
+        }
+      ]
+    },
+    {
+      "id": "beach",
+      "name": "Beach",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "par": 36,
+          "distance": 3155
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "par": 36,
+          "distance": 2896
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "par": 36,
+          "distance": 2672
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "par": 36,
+          "distance": 2459
+        }
+      ]
+    }
+  ],
   "contact": {
     "web": "https://www.oceanbeachcc.com"
   },
   "source": "manual",
-  "attribution": "existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 오션비치C.C; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a delky: web klubu https://www.oceanbeachcc.com/Course/Intro.asp (2027-01-02); existence a pocet jamek: seznam golfovych hrist ministerstva kultury, sportu a turistiky Koreje https://www.data.go.kr/data/15118920/fileData.do (stav 2024-12-31, overeno 2027-01-01); mistni nazev: 오션비치C.C; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
+    "strokeIndex": {
+      "checked": "2027-01-02",
+      "reason": "not-published"
+    },
+    "ratings": {
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T18:00:00.000Z"
 }
