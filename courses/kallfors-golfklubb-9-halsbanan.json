@@ -3,6 +3,7 @@
   "name": "Kallfors Golfklubb – 9-hålsbanan",
   "club": "Kallfors Golfklubb",
   "country": "SE",
+  "region": "Stockholm",
   "holeCount": 9,
   "pars": [
     3,
@@ -30,62 +31,114 @@
     {
       "id": "tee-5",
       "name": "Tee 5",
+      "courseRating": 68.5,
+      "slopeRating": 126,
       "par": 68,
       "distance": 5228,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "tee-4",
       "name": "Tee 4",
+      "courseRating": 66.9,
+      "slopeRating": 123,
       "par": 68,
       "distance": 4936,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "tee-3",
       "name": "Tee 3",
+      "courseRating": 65.4,
+      "slopeRating": 120,
       "par": 68,
       "distance": 4714,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "tee-2",
       "name": "Tee 2",
+      "courseRating": 63.8,
+      "slopeRating": 117,
       "par": 68,
       "distance": 4270,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 67.9,
+          "slopeRating": 119
+        }
+      }
     },
     {
       "id": "tee-1",
       "name": "Tee 1",
+      "courseRating": 62.5,
+      "slopeRating": 114,
       "par": 68,
       "distance": 3870,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 62.5,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 65.4,
+          "slopeRating": 113
+        }
+      }
     },
     {
       "id": "tee-0",
       "name": "Tee 0",
+      "courseRating": 61.6,
+      "slopeRating": 105,
       "par": 68,
       "distance": 3298,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 61.6,
+          "slopeRating": 105
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/kallfors-golf; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/kallfors-golf; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); normy: https://www.kallfors.com/wp-content/uploads/2024/05/KALLFORS-GOLF-9-halsbanan-Herrar.pdf (hodnoceni 2019-08-27, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 59.1087255,
   "lon": 17.5350767,
-  "region": "Stockholm",
   "contact": {
     "web": "https://www.kallfors.com",
     "phone": "+46 8 551 700 00",
     "email": "info@golfsouth.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo celý načíst, normy nejsou ani v Caddee"
-    }
   }
 }

@@ -3,6 +3,7 @@
   "name": "Brevikens Golfklubb",
   "club": "Brevikens Golfklubb",
   "country": "SE",
+  "region": "Västra Götaland",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,38 +49,65 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 70.3,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5775
+      "distance": 5775,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 77.6,
+          "slopeRating": 138
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.3,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 4927
+      "distance": 4927,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 68.7,
+      "slopeRating": 119,
       "par": 72,
-      "distance": 4432
+      "distance": 4432,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.7,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/brevikens-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/brevikens-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: https://www.breviken.se/wp-content/uploads/2026/07/Slope-Table-Brevikens-GK-M.pdf (hodnoceni 2025-09-02, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 58.44301,
   "lon": 14.3941031,
-  "region": "Västra Götaland",
   "contact": {
     "web": "https://www.breviken.se",
     "phone": "+46 505 590 75",
     "email": "kansli@breviken.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable",
-      "note": "web klubu se nám nepodařilo načíst celý, normy nejsou ani v Caddee; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

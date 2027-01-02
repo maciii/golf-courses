@@ -3,6 +3,7 @@
   "name": "Norrköping Söderköping Golfklubb - Hylinge 9-hålsbanan",
   "club": "Norrköping Söderköping Golfklubb",
   "country": "SE",
+  "region": "Östergötland",
   "holeCount": 9,
   "pars": [
     4,
@@ -30,54 +31,99 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 126,
       "par": 72,
       "distance": 5862,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.2,
+      "slopeRating": 127,
       "par": 72,
       "distance": 5602,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 132
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 67.9,
+      "slopeRating": 120,
       "par": 72,
       "distance": 5318,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.9,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 73.9,
+          "slopeRating": 128
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 72.0,
+      "slopeRating": 123,
       "par": 72,
       "distance": 5068,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.6,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 67.2,
+      "slopeRating": 114,
       "par": 72,
       "distance": 4256,
-      "holeCount": 18
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.2,
+          "slopeRating": 114
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Plany jamek na Banguider.se: https://banguider.se/norrkoping-soderkoping-gk/hylinge-9; pary, stroke indexy a delky jsou z planu jamek (GreenBird) na Banguider.se; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Plany jamek na Banguider.se: https://banguider.se/norrkoping-soderkoping-gk/hylinge-9; pary, stroke indexy a delky jsou z planu jamek (GreenBird) na Banguider.se (overeno 2026-12-31); normy: https://www.nsgk.se/wp-content/uploads/2024/01/Slope-Hylinge-2024.pdf (hodnoceni 2023-08-22, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 58.4937955,
   "lon": 16.1764828,
-  "region": "Östergötland",
   "contact": {
     "web": "https://www.nsgk.se",
     "phone": "+46 11 15 82 40",
     "email": "info@nsgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -3,6 +3,7 @@
   "name": "Tranås Golfklubb",
   "club": "Tranås Golfklubb",
   "country": "SE",
+  "region": "Jönköping",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,49 +49,99 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 72.6,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 6077
+      "distance": 6077,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.0,
+      "slopeRating": 132,
       "par": 72,
-      "distance": 5823
+      "distance": 5823,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.0,
+          "slopeRating": 132
+        },
+        "women": {
+          "courseRating": 78.0,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 68.2,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 5217
+      "distance": 5217,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.1,
+      "slopeRating": 123,
       "par": 72,
-      "distance": 4824
+      "distance": 4824,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.2,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 71.1,
+          "slopeRating": 123
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 66.3,
+      "slopeRating": 115,
       "par": 72,
-      "distance": 4022
+      "distance": 4022,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 66.3,
+          "slopeRating": 115
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Popis jamek na webu klubu: https://www.tranasgk.se/utforska-banan/; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://www.tranasgk.se/utforska-banan/ (overeno 2026-12-31); normy: https://www.tranasgk.se/wp-content/uploads/2026/02/Slope-Table-Norraby-banan-M.pdf (hodnoceni 2025-09-25, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 58.0500062,
   "lon": 15.0007256,
-  "region": "Jönköping",
   "contact": {
     "web": "https://www.tranasgk.se",
     "phone": "+46 140 311 661",
     "email": "kansli@tranasgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

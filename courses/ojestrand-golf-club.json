@@ -3,6 +3,7 @@
   "name": "Öjestrand Golf Club",
   "club": "Öjestrand Golf Club",
   "country": "SE",
+  "region": "Västernorrland",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,50 +49,99 @@
     {
       "id": "tee-60",
       "name": "Tee 60",
+      "courseRating": 72.6,
+      "slopeRating": 139,
       "par": 72,
-      "distance": 5963
+      "distance": 5963,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 139
+        }
+      }
     },
     {
       "id": "tee-55",
       "name": "Tee 55",
+      "courseRating": 69.8,
+      "slopeRating": 134,
       "par": 72,
-      "distance": 5446
+      "distance": 5446,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 134
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 137
+        }
+      }
     },
     {
       "id": "tee-50",
       "name": "Tee 50",
+      "courseRating": 67.7,
+      "slopeRating": 125,
       "par": 72,
-      "distance": 5027
+      "distance": 5027,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 131
+        }
+      }
     },
     {
       "id": "tee-45",
       "name": "Tee 45",
+      "courseRating": 64.8,
+      "slopeRating": 112,
       "par": 72,
-      "distance": 4521
+      "distance": 4521,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "tee-40",
       "name": "Tee 40",
+      "courseRating": 66.1,
+      "slopeRating": 117,
       "par": 72,
-      "distance": 3991
+      "distance": 3991,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 66.1,
+          "slopeRating": 117
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ojestrand-golf-club; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/ojestrand-golf-club; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: https://ojestrandgc.se/wp-content/uploads/2026/06/Slope-Herrar-2026.png (hodnoceni 2023-08-31, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 62.2417959,
   "lon": 17.3048153,
-  "region": "Västernorrland",
   "contact": {
     "web": "https://ojestrandgc.se",
     "phone": "+46 60 330 10",
     "email": "info@ojestrandgc.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

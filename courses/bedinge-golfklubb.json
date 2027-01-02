@@ -3,6 +3,7 @@
   "name": "Bedinge Golfklubb",
   "club": "Bedinge Golfklubb",
   "country": "SE",
+  "region": "Skåne",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,37 +49,65 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.1,
+      "slopeRating": 123,
       "par": 70,
-      "distance": 5385
+      "distance": 5385,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.1,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 75.3,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 70.1,
+      "slopeRating": 120,
       "par": 70,
-      "distance": 4615
+      "distance": 4615,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 120
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 66.7,
+      "slopeRating": 119,
       "par": 70,
-      "distance": 4058
+      "distance": 4058,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 66.7,
+          "slopeRating": 119
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Popis jamek na webu klubu: https://bedingegk.se/spela/bedinge-banguide/; CR a slope klub na webu neuvadi, prazdne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Popis jamek na webu klubu: https://bedingegk.se/spela/bedinge-banguide/ (overeno 2026-12-31); normy: https://bedingegk.se/wp-content/uploads/2026/08/Slopetabell-Herrar-20260601.jpg (hodnoceni 2026-06-01, overeno 2027-01-02), tabulka znaci odpaliste cisly 54, 47 a 41 podle delky; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 55.3690977,
   "lon": 13.4330279,
-  "region": "Skåne",
   "contact": {
     "web": "https://bedingegk.se",
     "phone": "+46 410 255 14",
     "email": "info@bedingegk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

@@ -3,6 +3,7 @@
   "name": "Vasatorps Golfklubb – Park Course",
   "club": "Vasatorps Golfklubb",
   "country": "SE",
+  "region": "Skåne",
   "holeCount": 12,
   "pars": [
     3,
@@ -37,43 +38,91 @@
       "id": "tee-35",
       "name": "Tee 35",
       "par": 45,
-      "distance": 3545
+      "distance": 3545,
+      "ratings": {
+        "men": {
+          "courseRating": 69.3,
+          "slopeRating": 127,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 76.0,
+          "slopeRating": 136,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "tee-33",
       "name": "Tee 33",
       "par": 45,
-      "distance": 3105
+      "distance": 3105,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 116,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 71.0,
+          "slopeRating": 128,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "tee-30",
       "name": "Tee 30",
       "par": 45,
-      "distance": 3033
+      "distance": 3033,
+      "ratings": {
+        "men": {
+          "courseRating": 64.6,
+          "slopeRating": 111,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 69.6,
+          "slopeRating": 124,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
     },
     {
       "id": "tee-26",
       "name": "Tee 26",
       "par": 45,
-      "distance": 2593
+      "distance": 2593,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 104,
+          "par": 68,
+          "holeCount": 18
+        },
+        "women": {
+          "courseRating": 65.8,
+          "slopeRating": 111,
+          "par": 68,
+          "holeCount": 18
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/vasatorps-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji; hriste ma 12 jamek, stroke index je z planu pro 18 jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/vasatorps-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji; hriste ma 12 jamek, stroke index je z planu pro 18 jamek (overeno 2026-12-31); normy: https://www.vasatorp.golf/wp-content/uploads/2026/08/Slope-Table-Parkbanan-M.pdf (hodnoceni 2025-10-09, overeno 2027-01-02), hriste ma 12 jamek, norma plati pro 18 jamek (par 68); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 56.0559729,
   "lon": 12.796281,
-  "region": "Skåne",
   "contact": {
     "web": "https://www.vasatorp.golf",
     "phone": "+46 42 450 85 00",
     "email": "info@vasatorp.golf"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP"
-    }
   }
 }

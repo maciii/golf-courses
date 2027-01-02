@@ -4,35 +4,73 @@
   "club": "Kungsbacka Golfklubb",
   "country": "SE",
   "region": "Halland",
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 51.4,
+      "slopeRating": 73,
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.4,
+          "slopeRating": 73
+        },
+        "women": {
+          "courseRating": 54.0,
+          "slopeRating": 81
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 54.0,
+      "slopeRating": 81,
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.4,
+          "slopeRating": 73
+        },
+        "women": {
+          "courseRating": 54.0,
+          "slopeRating": 81
+        }
+      }
+    }
+  ],
   "lat": 57.491338,
   "lon": 11.97372,
   "source": "manual",
-  "attribution": "Web klubu: https://www.kungsbackagk.se (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Popis klubu, 9 jamek par 3, a normy spolecne pro zluta a cervena odpaliste (hodnoceni 2024-09-18): https://www.kungsbackagk.se/spela/pay-play-korthaalsbanan/ (overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.kungsbackagk.se",
     "phone": "+46 31 93 81 89",
     "email": "kansli@kungsbackagk.se"
   },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }

@@ -3,6 +3,7 @@
   "name": "Carlskrona Golfklubb",
   "club": "Carlskrona Golfklubb",
   "country": "SE",
+  "region": "Blekinge",
   "holeCount": 18,
   "pars": [
     3,
@@ -48,50 +49,99 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 133,
       "par": 70,
-      "distance": 5679
+      "distance": 5679,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 69.4,
+      "slopeRating": 125,
       "par": 70,
-      "distance": 5406
+      "distance": 5406,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 75.1,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 66.7,
+      "slopeRating": 115,
       "par": 70,
-      "distance": 4831
+      "distance": 4831,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 72.0,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 69.8,
+      "slopeRating": 124,
       "par": 70,
-      "distance": 4544
+      "distance": 4544,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 69.8,
+          "slopeRating": 124
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 63.7,
+      "slopeRating": 111,
       "par": 70,
-      "distance": 3577
+      "distance": 3577,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 63.7,
+          "slopeRating": 111
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/carlskrona-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/carlskrona-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, kartu jsme na webu klubu ani svazu nenasli; klub neni pripojeny k Caddee a plan jamek neschvalil, udaje nemusi byt nejnovejsi (overeno 2026-12-31); normy: https://www.carlskronagk.com/wp-content/uploads/sites/20/2026/09/Slope-Table-18-halsslingan-Men.pdf (hodnoceni 2026-08-21, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 56.1590947,
   "lon": 15.4503537,
-  "region": "Blekinge",
   "contact": {
     "web": "https://www.carlskronagk.com",
     "phone": "+46 457 351 23",
     "email": "kansli@carlskronagk.com"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP; plán jamek v Caddee klub neschválil, ověřit pary a délky u klubu"
-    }
   }
 }

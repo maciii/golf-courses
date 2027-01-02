@@ -3,6 +3,7 @@
   "name": "Kristinehamns Golfklubb",
   "club": "Kristinehamns Golfklubb",
   "country": "SE",
+  "region": "Värmland",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,38 +49,65 @@
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 71.3,
+      "slopeRating": 130,
       "par": 72,
-      "distance": 5584
+      "distance": 5584,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76.2,
+          "slopeRating": 136
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 71.9,
+      "slopeRating": 127,
       "par": 72,
-      "distance": 4847
+      "distance": 4847,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 67.8,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 71.9,
+          "slopeRating": 127
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Orange",
+      "courseRating": 67.1,
+      "slopeRating": 116,
       "par": 72,
-      "distance": 4087
+      "distance": 4087,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.1,
+          "slopeRating": 116
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/kristinehamns-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta v aplikaci Caddee: https://www.caddee.se/klubb/kristinehamns-golfklubb; pary, stroke indexy a delky jsou z verejne stranky klubu v aplikaci Caddee, protoze je klub ani svaz jinde neuvadeji (overeno 2026-12-31); normy: https://www.kristinehamnsgk.se/wp-content/uploads/2023/08/KRISTINEHAMNS_GK_Course_Men.pdf (hodnoceni 2017-10-05, overeno 2027-01-02); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 59.3377624,
   "lon": 14.1394176,
-  "region": "Värmland",
   "contact": {
     "web": "https://www.kristinehamnsgk.se",
     "phone": "+46 550 823 10",
     "email": "kansli@kristinehamnsgk.se"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published",
-      "note": "klub na webu CR a slope neuvádí nebo je má jen v kalkulačce herního HCP"
-    }
   }
 }
