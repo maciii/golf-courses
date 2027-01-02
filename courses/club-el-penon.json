@@ -4,36 +4,115 @@
   "club": "Club El Peñón",
   "country": "CO",
   "region": "Cundinamarca",
+  "holeCount": 18,
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    12,
+    14,
+    10,
+    6,
+    8,
+    16,
+    2,
+    3,
+    17,
+    9,
+    15,
+    5,
+    11,
+    7,
+    13,
+    1
+  ],
+  "tees": [
+    {
+      "id": "garza",
+      "name": "Garza",
+      "courseRating": 74,
+      "slopeRating": 133,
+      "par": 72,
+      "distance": 6465,
+      "ratings": {
+        "men": {
+          "courseRating": 74,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "ardilla",
+      "name": "Ardilla",
+      "courseRating": 71.9,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6137,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blanca-roja",
+      "name": "Blanca Roja",
+      "par": 72,
+      "distance": 6090,
+      "ratings": {
+        "women": {
+          "courseRating": 78.9,
+          "slopeRating": 144
+        }
+      }
+    },
+    {
+      "id": "babilla",
+      "name": "Babilla",
+      "courseRating": 67.5,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5293,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 128
+        }
+      }
+    }
+  ],
   "lat": 4.3169,
   "lon": -74.7651,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/el-penon/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://condominiocampestreelpenon.com/",
+    "phone": "+57 601 8333773",
+    "email": "deportesgolf@condominiocampestreelpenon.com"
   }
 }

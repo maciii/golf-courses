@@ -47,44 +47,118 @@
   ],
   "tees": [
     {
-      "id": "azules",
-      "name": "Azules",
-      "par": 73
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 75.7,
+      "slopeRating": 140,
+      "par": 73,
+      "distance": 6778,
+      "ratings": {
+        "men": {
+          "courseRating": 75.7,
+          "slopeRating": 140
+        }
+      }
     },
     {
-      "id": "blancas",
-      "name": "Blancas",
-      "par": 73
+      "id": "blanca",
+      "name": "Blanca",
+      "courseRating": 72.7,
+      "slopeRating": 136,
+      "par": 73,
+      "distance": 6407,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "blancas-rojas",
+      "name": "Blancas Rojas",
+      "par": 73,
+      "distance": 6328,
+      "ratings": {
+        "women": {
+          "courseRating": 80.3,
+          "slopeRating": 155
+        }
+      }
+    },
+    {
+      "id": "amarilla",
+      "name": "Amarilla",
+      "courseRating": 69.7,
+      "slopeRating": 130,
+      "par": 73,
+      "distance": 5913,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 130
+        }
+      }
     },
     {
       "id": "rojas",
       "name": "Rojas",
       "par": 73,
-      "distance": 5523
+      "distance": 5523,
+      "ratings": {
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 141
+        }
+      }
     },
     {
       "id": "grises",
       "name": "Grises",
       "par": 73,
-      "distance": 5185
+      "distance": 5185,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "negras",
+      "name": "Negras",
+      "courseRating": 64,
+      "slopeRating": 114,
+      "par": 73,
+      "distance": 4757,
+      "ratings": {
+        "men": {
+          "courseRating": 64,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "verdes",
+      "name": "Verdes",
+      "par": 73,
+      "distance": 4312,
+      "ratings": {
+        "women": {
+          "courseRating": 65.7,
+          "slopeRating": 127
+        }
+      }
     }
   ],
+  "lat": 3.3261,
+  "lon": -76.5405,
   "source": "manual",
-  "attribution": "Karta kolumbijského svazu (turnajový systém): https://fcg.co.plus.golf; ověřeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "location": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "v OpenStreetMap hřiště není a svaz polohu neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/farallones/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://clubfarallones.org/",
+    "phone": "+57 602 6820663",
+    "email": "golf@clubfarallones.org"
   }
 }

@@ -25,11 +25,63 @@
     3,
     5
   ],
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 73.2,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 6326,
+      "ratings": {
+        "men": {
+          "courseRating": 73.2,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 70.6,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5966,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 76.5,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "rojo",
+      "name": "Rojo",
+      "courseRating": 65.5,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5015,
+      "ratings": {
+        "men": {
+          "courseRating": 65.5,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
   "lat": 10.682,
   "lon": -71.7385,
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T16:57:08.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/6; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+58 261 7180150"
   },
@@ -39,14 +91,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -3,34 +3,87 @@
   "name": "Casa de Campo, Mesa de los Santos",
   "club": "Club Campestre de Bucaramanga",
   "country": "CO",
+  "region": "Santander",
   "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    7,
+    1,
+    9,
+    6,
+    4,
+    8,
+    3
+  ],
+  "tees": [
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 74.4,
+      "slopeRating": 140,
+      "par": 72,
+      "distance": 6626,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 74.4,
+          "slopeRating": 140
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 72.9,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6324,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 79,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "rojas",
+      "name": "Rojas",
+      "par": 72,
+      "distance": 5664,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 137
+        }
+      }
+    }
+  ],
   "lat": 6.8527,
   "lon": -73.0277,
   "source": "manual",
-  "attribution": "Web klubu: https://campestrebucaramanga.com/en/casa-de-campo/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/cc-bucaramanga/ (karta svazu je na dvě kola, stroke index přepočtený na pořadí 1 až 9); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL) 2026-12-30",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "https://campestrebucaramanga.com/en/casa-de-campo/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "klub uvádí jen délku 3600 yardů"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "klub uvádí jen délku 3600 yardů"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  },
-  "region": "Santander"
+    "web": "https://campestrebucaramanga.com/en/casa-de-campo/",
+    "phone": "+57 607 6803030",
+    "email": "deportes@campestrebucaramanga.com"
+  }
 }

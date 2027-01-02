@@ -4,36 +4,125 @@
   "club": "La Cima Golf Club",
   "country": "CO",
   "region": "Cundinamarca",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    15,
+    11,
+    13,
+    17,
+    7,
+    5,
+    9,
+    18,
+    12,
+    2,
+    10,
+    8,
+    16,
+    14,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "6074",
+      "name": "6074",
+      "courseRating": 69,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5554,
+      "ratings": {
+        "men": {
+          "courseRating": 69,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "5846",
+      "name": "5846",
+      "courseRating": 67.7,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5346,
+      "ratings": {
+        "men": {
+          "courseRating": 67.7,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.5,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "5286",
+      "name": "5286",
+      "courseRating": 65.2,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4834,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 117
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 138
+        }
+      }
+    },
+    {
+      "id": "4894",
+      "name": "4894",
+      "courseRating": 63.4,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 4475,
+      "ratings": {
+        "men": {
+          "courseRating": 63.4,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 68.5,
+          "slopeRating": 133
+        }
+      }
+    }
+  ],
   "lat": 4.6954,
   "lon": -73.974,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/la-cima/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://clubdegolflacima.com/",
+    "phone": "+57 601 8609857",
+    "email": "comercial@clubdegolflacima.com"
   }
 }

@@ -4,36 +4,109 @@
   "club": "Briceño 18",
   "country": "CO",
   "region": "Cundinamarca",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    14,
+    16,
+    4,
+    8,
+    6,
+    18,
+    2,
+    15,
+    17,
+    5,
+    3,
+    7,
+    11,
+    13,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "negras",
+      "name": "Negras",
+      "courseRating": 72.9,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6692,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 72.6,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6436,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 69.2,
+      "slopeRating": 127,
+      "par": 72,
+      "distance": 5908,
+      "ratings": {
+        "men": {
+          "courseRating": 69.2,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "rojas",
+      "name": "Rojas",
+      "par": 72,
+      "distance": 5160,
+      "ratings": {
+        "women": {
+          "courseRating": 70.1,
+          "slopeRating": 139
+        }
+      }
+    }
+  ],
   "lat": 4.9355,
   "lon": -73.9691,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/briceno-18/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://briceno18.co/"
   }
 }

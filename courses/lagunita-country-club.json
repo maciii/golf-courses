@@ -47,24 +47,83 @@
       5
     ]
   },
+  "tees": [
+    {
+      "id": "negro",
+      "name": "Negro",
+      "courseRating": 71.5,
+      "slopeRating": 118,
+      "par": 70,
+      "distance": 6320,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 118
+        }
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70.9,
+      "slopeRating": 114,
+      "par": 70,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 69.8,
+      "slopeRating": 110,
+      "par": 70,
+      "distance": 5885,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 75.5,
+          "slopeRating": 131,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 66.3,
+      "slopeRating": 105,
+      "par": 70,
+      "distance": 5274,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 105
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 10.4213,
   "lon": -66.8132,
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/2 (modrá odpaliště mají u svazu stejnou délku jako černá, proto délka chybí); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+58 212 906 1000"
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

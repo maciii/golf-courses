@@ -4,36 +4,155 @@
   "club": "Club Campestre de Cartagena",
   "country": "CO",
   "region": "Bolívar",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    7,
+    3,
+    15,
+    1,
+    5,
+    17,
+    11,
+    8,
+    6,
+    18,
+    14,
+    10,
+    16,
+    2,
+    12,
+    4
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      9,
+      7,
+      3,
+      11,
+      1,
+      5,
+      17,
+      15,
+      8,
+      6,
+      18,
+      14,
+      10,
+      16,
+      2,
+      12,
+      4
+    ]
+  },
+  "tees": [
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 70.9,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5963,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 68.7,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5594,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "amarillas",
+      "name": "Amarillas",
+      "courseRating": 63.5,
+      "slopeRating": 113,
+      "par": 71,
+      "distance": 4620,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 68.3,
+          "slopeRating": 121
+        }
+      }
+    },
+    {
+      "id": "negras",
+      "name": "Negras",
+      "courseRating": 62.9,
+      "slopeRating": 107,
+      "par": 71,
+      "distance": 4278,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 107
+        }
+      }
+    },
+    {
+      "id": "verdes",
+      "name": "Verdes",
+      "par": 71,
+      "distance": 4221,
+      "ratings": {
+        "women": {
+          "courseRating": 67.5,
+          "slopeRating": 115
+        }
+      }
+    }
+  ],
   "lat": 10.3499,
   "lon": -75.4541,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/cc-cartagena/ (stroke index se mezi odpališti mírně liší, zapsané je nejčastější pořadí); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.clubcampestredecartagena.com/",
+    "phone": "+57 605 6731112",
+    "email": "gerencia@clubcampestredecartagena.com"
   }
 }

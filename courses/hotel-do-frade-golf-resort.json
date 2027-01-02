@@ -4,6 +4,7 @@
   "club": "Hotel do Frade Golf & Resort",
   "country": "BR",
   "region": "Rio de Janeiro",
+  "holeCount": 18,
   "par": 72,
   "tees": [
     {
@@ -18,7 +19,8 @@
           "courseRating": 71.4,
           "slopeRating": 126
         }
-      }
+      },
+      "distance": 5558
     },
     {
       "id": "branco",
@@ -32,7 +34,8 @@
           "courseRating": 69,
           "slopeRating": 120
         }
-      }
+      },
+      "distance": 5162
     },
     {
       "id": "vermelho",
@@ -46,34 +49,25 @@
           "courseRating": 70.4,
           "slopeRating": 122
         }
-      }
+      },
+      "distance": 4606
     }
   ],
   "lat": -22.9728,
   "lon": -44.4414,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; počet jamek a délky a kontakt: https://fgerj.com.br/frade-hotel-marina-golf-e-vilas/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+55 24 3369 9500"
+  },
   "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "svaz uvádí par a normu jen pro osmnáctijamkové kolo"
-    },
     "pars": {
       "checked": "2027-01-01",
       "reason": "not-published",
       "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
     },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
