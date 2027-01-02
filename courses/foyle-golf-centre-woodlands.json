@@ -15,10 +15,31 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 54,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 51.2,
+          "slopeRating": 85,
+          "par": 54
+        },
+        "women": {
+          "courseRating": 53.8,
+          "slopeRating": 88,
+          "par": 54
+        }
+      },
+      "courseRating": 51.2,
+      "slopeRating": 85
+    }
+  ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.foylegolfcentre.co.uk/par-3-course/; devet jamek, vsechny par 3, dlouhe 120 az 180 yardu; poloha stred celeho arealu (overeno 2026-12-31); delky klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.foylegolfcentre.co.uk/par-3-course/; devet jamek, vsechny par 3, dlouhe 120 az 180 yardu; poloha stred celeho arealu (overeno 2026-12-31); delky klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy za 18 jamek (2x9) nejsou z karty klubu: adresar GolfPass, https://www.golfpass.com/travel-advisor/courses/18832-foyle-international-golf-centre-woodlands/scorecard-and-layout (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 55.0395,
   "lon": -7.29084,
   "region": "County Londonderry",
@@ -29,10 +50,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     },

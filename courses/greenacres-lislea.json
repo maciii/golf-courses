@@ -15,10 +15,37 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "par": 27,
+      "ratings": {
+        "men": {
+          "courseRating": 27.3,
+          "slopeRating": 87,
+          "par": 27
+        }
+      },
+      "courseRating": 27.3,
+      "slopeRating": 87
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 27,
+      "ratings": {
+        "women": {
+          "courseRating": 28.5,
+          "slopeRating": 89,
+          "par": 27
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.greenacresgolfcentre.co.uk/18-hole-course/; devet jamek par 3; poloha stred celeho arealu (overeno 2026-12-31); delky klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.greenacresgolfcentre.co.uk/18-hole-course/; devet jamek par 3; poloha stred celeho arealu (overeno 2026-12-31); delky klub neuvadi; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy nejsou z karty klubu: adresar GolfPass, https://www.golfpass.com/travel-advisor/courses/29118-greenacres-golf-centre-lislea/scorecard-and-layout (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 54.72847,
   "lon": -6.00282,
   "region": "County Antrim",
@@ -29,10 +56,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    },
-    "ratings": {
       "checked": "2026-12-31",
       "reason": "not-published"
     },

@@ -18,24 +18,57 @@
     4,
     4
   ],
+  "strokeIndex": [
+    11,
+    1,
+    3,
+    13,
+    17,
+    7,
+    9,
+    15,
+    5
+  ],
   "source": "manual",
-  "attribution": "Obecní správa: https://www.midandeastantrim.gov.uk/resident/sport-and-leisure/bentra-golf-course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30; pary z dat třetí strany, ne z karty klubu (údaje z 23. 4. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Obecní správa: https://www.midandeastantrim.gov.uk/resident/sport-and-leisure/bentra-golf-course (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30; pary z dat třetí strany, ne z karty klubu (údaje z 23. 4. 2010, přečteno 2. 1. 2027); stroke index a normy za 18 jamek (2x9) nejsou z karty klubu: adresar GolfPass, https://www.golfpass.com/travel-advisor/courses/18669-bentra-golf-course/scorecard-and-layout, stroke index souhlasi s GolfingRecord (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.midandeastantrim.gov.uk/resident/sport-and-leisure/bentra-golf-course"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 121,
+          "par": 72
+        }
+      },
+      "courseRating": 70.7,
+      "slopeRating": 121
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "par": 72,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "par": 72
+        }
+      }
+    }
+  ]
 }
