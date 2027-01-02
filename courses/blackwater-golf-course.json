@@ -28,10 +28,37 @@
     3,
     3
   ],
-  "tees": [],
+  "strokeIndex": [
+    2,
+    6,
+    18,
+    14,
+    3,
+    17,
+    7,
+    4,
+    12,
+    9,
+    10,
+    16,
+    11,
+    15,
+    1,
+    5,
+    13,
+    8
+  ],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "par": 54,
+      "distance": 2172
+    }
+  ],
   "source": "manual",
-  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org; 18 triparu, hriste par 3 podle https://www.visitwexford.ie/directory/blackwater-golf-course/, pary po jamkach neoverene u klubu (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T13:00:00.000Z",
+  "attribution": "Pary jamek: OpenStreetMap contributors (ODbL), https://www.openstreetmap.org; 18 triparu, hriste par 3 podle https://www.visitwexford.ie/directory/blackwater-golf-course/, pary po jamkach neoverene u klubu (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; stroke index a delka: GolfingRecord (data treti strany, ne z karty klubu), https://www.golfingrecord.com/golf-scorecard/849fa030-db35-4e73-8643-9632c48de292, delky brany jako metry podle mereni jamek v OpenStreetMap (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "lat": 52.4809,
   "lon": -6.3107,
   "region": "Wexford",
@@ -39,15 +66,7 @@
     "phone": "+353539127199"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
