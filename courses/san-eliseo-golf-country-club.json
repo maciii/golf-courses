@@ -5,30 +5,136 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    1,
+    15,
+    9,
+    3,
+    11,
+    17,
+    13,
+    8,
+    2,
+    16,
+    6,
+    14,
+    10,
+    4,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.7,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6447,
+      "ratings": {
+        "men": {
+          "courseRating": 73.7,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 71.6,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 6080,
+      "ratings": {
+        "men": {
+          "courseRating": 71.6,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.6,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5545,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 127
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 67.6,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 5357,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.5,
+      "slopeRating": 120,
+      "par": 72,
+      "distance": 4923,
+      "ratings": {
+        "men": {
+          "courseRating": 65.2,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 70.5,
+          "slopeRating": 120
+        }
+      }
+    }
+  ],
   "lat": -34.9945691,
   "lon": -58.4603258,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; telefon adresář AAG; normy klubový systém Golfistics: https://golf.saneliseogolf.com.ar/golf/calculadorahcpjuego.php, stáří normy neuvedeno; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/san-eliseo-golf-country-club, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+54 2225 48 0034"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

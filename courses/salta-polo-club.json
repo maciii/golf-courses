@@ -45,22 +45,62 @@
     18,
     16
   ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.1,
+      "slopeRating": 126,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.1,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.3,
+      "slopeRating": 122,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.3,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.9,
+      "slopeRating": 127,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 70.9,
+          "slopeRating": 127
+        }
+      }
+    }
+  ],
   "lat": -24.7546031,
   "lon": -65.4174631,
   "source": "manual",
-  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://frgn.ar.plus.golf/; nejnovější karta, okruh A, ze září 2026; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://frgn.ar.plus.golf/; nejnovější karta, okruh A, ze září 2026; telefon adresář AAG; normy dopočtené z převodní tabulky hendikepů klubu 2026, řešení je jednoznačné: https://saltapoloclub.com.ar/wp-content/uploads/2026/11/COURSE-HANDICAP-PAR-72-2026.pdf; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "phone": "+54 387 439 3549"
+    "phone": "+54 387 439 3549",
+    "web": "https://saltapoloclub.com.ar/",
+    "email": "secretaria@saltapoloclub.com.ar"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Plány jamek na webu klubu uvádějí délky pro jamky 2 až 18, jamka 1 chybí: https://saltapoloclub.com.ar/cancha-de-golf-2/"
     }
   }
 }

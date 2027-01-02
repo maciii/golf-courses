@@ -5,7 +5,46 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    13,
+    15,
+    9,
+    11,
+    17,
+    1,
+    7,
+    6,
+    2,
+    14,
+    16,
+    18,
+    4,
+    10,
+    12,
+    8
+  ],
   "tees": [
     {
       "id": "blue",
@@ -13,6 +52,7 @@
       "courseRating": 72.1,
       "slopeRating": 127,
       "par": 72,
+      "distance": 6133,
       "ratings": {
         "men": {
           "courseRating": 72.1,
@@ -26,6 +66,7 @@
       "courseRating": 70,
       "slopeRating": 123,
       "par": 72,
+      "distance": 5870,
       "ratings": {
         "men": {
           "courseRating": 70,
@@ -39,6 +80,7 @@
       "courseRating": 73.4,
       "slopeRating": 128,
       "par": 72,
+      "distance": 5335,
       "ratings": {
         "men": {
           "courseRating": 67.9,
@@ -55,23 +97,13 @@
   "lat": -34.4787085,
   "lon": -58.7961157,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.golfclubargentino.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.golfclubargentino.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/golf-club-argentino (podle https://www.argentinogolf.com/es/), ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+54 2320 49 1190"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "not-published"
-    }
+  "history": {
+    "architect": "Luther Koontz",
+    "source": "https://teedel1.com/canchas/golf-club-argentino"
   }
 }

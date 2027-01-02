@@ -5,7 +5,46 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    17,
+    9,
+    13,
+    15,
+    5,
+    7,
+    1,
+    2,
+    18,
+    16,
+    12,
+    4,
+    14,
+    8,
+    6,
+    10
+  ],
   "tees": [
     {
       "id": "blue",
@@ -41,6 +80,7 @@
       "courseRating": 67.1,
       "slopeRating": 117,
       "par": 72,
+      "distance": 5145,
       "ratings": {
         "men": {
           "courseRating": 67.1,
@@ -74,7 +114,7 @@
   "lat": -37.0967686,
   "lon": -56.8594843,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; délky převedeny z yardů; normy klubový systém Golfistics: https://www.golfpinamar.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://www.golfmarysierras.com/clubes; délky převedeny z yardů; normy klubový systém Golfistics: https://www.golfpinamar.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/links-pinamar, ne z karty klubu; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.golfpinamar.com.ar/",
@@ -85,15 +125,5 @@
     "architect": "Emilio Serra",
     "notes": "První devítka navazuje na původní malé hřiště Luthera Koontze, druhá je z roku 1977 podle rady Roberta de Vicenza.",
     "source": "https://golfpinamar.com.ar/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

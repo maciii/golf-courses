@@ -5,7 +5,46 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    11,
+    17,
+    9,
+    15,
+    13,
+    1,
+    5,
+    12,
+    18,
+    2,
+    8,
+    16,
+    4,
+    14,
+    6,
+    10
+  ],
   "tees": [
     {
       "id": "black",
@@ -27,6 +66,7 @@
       "courseRating": 71.5,
       "slopeRating": 130,
       "par": 72,
+      "distance": 5947,
       "ratings": {
         "men": {
           "courseRating": 71.5,
@@ -40,6 +80,7 @@
       "courseRating": 70.6,
       "slopeRating": 128,
       "par": 72,
+      "distance": 5742,
       "ratings": {
         "men": {
           "courseRating": 70.6,
@@ -58,6 +99,7 @@
       "courseRating": 73.4,
       "slopeRating": 131,
       "par": 72,
+      "distance": 5267,
       "ratings": {
         "men": {
           "courseRating": 67.8,
@@ -74,7 +116,7 @@
   "lat": -34.5606183,
   "lon": -58.5346484,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://sites.google.com/view/sagc-es/la-cancha; délky převedeny z yardů; normy klubový systém Golfistics: https://tyc.sagc.ar/golf/calculadorahcpjuego.php, stáří normy neuvedeno; klub barvu u délky neuvádí, přiřazena podle CR; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://sites.google.com/view/sagc-es/la-cancha; délky převedeny z yardů; normy klubový systém Golfistics: https://tyc.sagc.ar/golf/calculadorahcpjuego.php, stáří normy neuvedeno; klub barvu u délky neuvádí, přiřazena podle CR; telefon adresář AAG; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/san-andres-golf-club, ne z karty klubu; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://sagc.org.ar/",
@@ -83,15 +125,5 @@
   "history": {
     "architect": "Mungo Park",
     "source": "https://sites.google.com/view/sagc-es/la-cancha"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

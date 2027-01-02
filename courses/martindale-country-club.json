@@ -5,7 +5,46 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    1,
+    15,
+    3,
+    17,
+    11,
+    13,
+    9,
+    12,
+    18,
+    2,
+    4,
+    14,
+    16,
+    6,
+    8,
+    10
+  ],
   "tees": [
     {
       "id": "black",
@@ -13,6 +52,7 @@
       "courseRating": 73.6,
       "slopeRating": 130,
       "par": 72,
+      "distance": 6364,
       "ratings": {
         "men": {
           "courseRating": 73.6,
@@ -26,6 +66,7 @@
       "courseRating": 72.9,
       "slopeRating": 128,
       "par": 72,
+      "distance": 6323,
       "ratings": {
         "men": {
           "courseRating": 72.9,
@@ -39,6 +80,7 @@
       "courseRating": 70.6,
       "slopeRating": 126,
       "par": 72,
+      "distance": 5885,
       "ratings": {
         "men": {
           "courseRating": 70.6,
@@ -65,6 +107,7 @@
       "courseRating": 72.5,
       "slopeRating": 125,
       "par": 72,
+      "distance": 5174,
       "ratings": {
         "men": {
           "courseRating": 67.4,
@@ -81,7 +124,7 @@
   "lat": -34.4773666,
   "lon": -58.8653176,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.martindalegolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.martindalegolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/martindale-country-club, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+54 230 440 6700"
@@ -92,14 +135,6 @@
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
       "checked": "2027-01-02",
       "reason": "not-published"

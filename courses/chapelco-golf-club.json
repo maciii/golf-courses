@@ -25,21 +25,53 @@
     4,
     4
   ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6550
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "par": 72,
+      "distance": 6225
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 5951
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5453
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4623
+    }
+  ],
   "lat": -40.119219,
   "lon": -71.2048453,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); pary OpenStreetMap contributors (ODbL), součet souhlasí s parem 72, který uvádí klub; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); pary OpenStreetMap contributors (ODbL), součet souhlasí s parem 72, který uvádí klub; délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/chapelco-golf-resort, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.chapelcogolf.com/",
     "email": "golf@chapelcogolf.com"
   },
+  "history": {
+    "architect": "Jack Nicklaus, Jack Nicklaus II",
+    "source": "https://teedel1.com/canchas/chapelco-golf-resort"
+  },
   "gaps": {
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
