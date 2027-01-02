@@ -5,7 +5,28 @@
   "country": "BR",
   "region": "Mato Grosso do Sul",
   "holeCount": 9,
-  "par": 36,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    2,
+    6,
+    1,
+    3,
+    4,
+    8,
+    7
+  ],
   "tees": [
     {
       "id": "preto",
@@ -33,7 +54,8 @@
           "courseRating": 75,
           "slopeRating": 137
         }
-      }
+      },
+      "distance": 6664
     },
     {
       "id": "azul",
@@ -51,7 +73,8 @@
           "courseRating": 71.4,
           "slopeRating": 122
         }
-      }
+      },
+      "distance": 5975
     },
     {
       "id": "branco",
@@ -103,24 +126,9 @@
   "lat": -20.4699957,
   "lon": -54.4864101,
   "source": "manual",
-  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://terrasdogolfe.com.br; ověřeno 2027-01-01; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Par a normy brazilského svazu CBG: https://scoring-br.cbgolfe.com.br/scripts/calcplayhcp_general.asp?calctype=BR; adresář hřišť CBG: https://cbgolfe.com.br/onde-jogar/; Popis klubu: https://terrasdogolfe.com.br; Karta klubu: https://terrasdogolfe.com.br/campo/ (délky jamek patří k odpališti se slope 133, tedy modrému); ověřeno 2027-01-02; poloha z mapy hřišť CBG, OpenStreetMap hřiště nemá",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://terrasdogolfe.com.br"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pary jamek neuvádí klub, svaz ani OpenStreetMap"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

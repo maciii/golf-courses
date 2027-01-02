@@ -47,11 +47,84 @@
       5
     ]
   },
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 71.5,
+      "slopeRating": 115,
+      "par": 70,
+      "distance": 6037,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 115
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 70.1,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 5771,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 76,
+          "slopeRating": 126,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 68.3,
+      "slopeRating": 110,
+      "par": 71,
+      "distance": 5400,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 110
+        },
+        "women": {
+          "courseRating": 74,
+          "slopeRating": 120,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "rojo",
+      "name": "Rojo",
+      "courseRating": 61.8,
+      "slopeRating": 101,
+      "par": 70,
+      "distance": 4144,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 101
+        },
+        "women": {
+          "courseRating": 65.1,
+          "slopeRating": 108,
+          "par": 72
+        }
+      }
+    }
+  ],
   "lat": 10.1814,
   "lon": -68.0514,
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/9; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://guataparocc.com",
     "phone": "+58 241 826 0522"
@@ -62,14 +135,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -4,36 +4,80 @@
   "club": "Club de Golf Infantas",
   "country": "CO",
   "region": "Santander",
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    2,
+    5,
+    1,
+    7,
+    3,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 72.7,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 6099,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.7,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "blanca",
+      "name": "Blanca",
+      "courseRating": 71,
+      "slopeRating": 136,
+      "par": 72,
+      "distance": 5660,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "roja",
+      "name": "Roja",
+      "par": 72,
+      "distance": 5172,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 134
+        }
+      }
+    }
+  ],
   "lat": 6.9433,
   "lon": -73.7715,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/internacional/ (karta svazu je na dvě kola, stroke index přepočtený na pořadí 1 až 9); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+57 607 6239797"
   }
 }

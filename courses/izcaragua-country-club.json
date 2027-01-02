@@ -47,11 +47,104 @@
       4
     ]
   },
+  "tees": [
+    {
+      "id": "negro",
+      "name": "Negro",
+      "courseRating": 71.9,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5979,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 77.3,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70.6,
+      "slopeRating": 128,
+      "par": 71,
+      "distance": 5760,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 76.4,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 68.4,
+      "slopeRating": 126,
+      "par": 71,
+      "distance": 5394,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 66.1,
+      "slopeRating": 114,
+      "par": 71,
+      "distance": 4808,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 69.9,
+          "slopeRating": 124
+        }
+      }
+    },
+    {
+      "id": "verde",
+      "name": "Verde",
+      "courseRating": 64.1,
+      "slopeRating": 109,
+      "par": 69,
+      "distance": 4457,
+      "ratings": {
+        "men": {
+          "courseRating": 64.1,
+          "slopeRating": 109
+        },
+        "women": {
+          "courseRating": 67.7,
+          "slopeRating": 119,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 10.4989,
   "lon": -66.6889,
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/4; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+58 212 341 4444"
   },
@@ -61,14 +154,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

@@ -25,32 +25,93 @@
     3,
     4
   ],
+  "strokeIndex": [
+    5,
+    13,
+    1,
+    11,
+    7,
+    17,
+    9,
+    15,
+    3,
+    4,
+    10,
+    18,
+    6,
+    14,
+    2,
+    12,
+    16,
+    8
+  ],
   "tees": [
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 71.5,
+      "slopeRating": 133,
+      "par": 71,
+      "distance": 5819,
+      "ratings": {
+        "men": {
+          "courseRating": 71.5,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 68.4,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5444,
+      "ratings": {
+        "men": {
+          "courseRating": 68.4,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 74.2,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "amarillas",
+      "name": "Amarillas",
+      "courseRating": 67.6,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5293,
+      "ratings": {
+        "men": {
+          "courseRating": 67.6,
+          "slopeRating": 123
+        }
+      }
+    },
     {
       "id": "roja",
       "name": "Roja",
       "par": 71,
-      "distance": 5122
+      "distance": 5122,
+      "ratings": {
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 130
+        }
+      }
     }
   ],
   "lat": 4.9932,
   "lon": -73.9758,
   "source": "manual",
-  "attribution": "Karta kolumbijského svazu (turnajový systém): https://fcg.co.plus.golf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "svaz uvádí pořadí jen pro první devítku: 5 13 1 11 7 17 9 15 3"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/la-sabana/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://clublasabana.org/",
+    "email": "atencionalasociado@clublasabana.org"
   }
 }

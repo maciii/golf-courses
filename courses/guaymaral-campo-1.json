@@ -25,6 +25,26 @@
     5,
     4
   ],
+  "strokeIndex": [
+    10,
+    8,
+    6,
+    2,
+    4,
+    18,
+    12,
+    14,
+    16,
+    11,
+    13,
+    5,
+    1,
+    17,
+    9,
+    15,
+    7,
+    3
+  ],
   "women": {
     "strokeIndex": [
       12,
@@ -49,30 +69,108 @@
   },
   "tees": [
     {
-      "id": "tee-49",
-      "name": "Tee 49",
+      "id": "7-1",
+      "name": "7.1",
+      "courseRating": 72.4,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 4882
+      "distance": 6470,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "6-5",
+      "name": "6.5",
+      "courseRating": 69.4,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5891,
+      "ratings": {
+        "men": {
+          "courseRating": 69.4,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 147
+        }
+      }
+    },
+    {
+      "id": "5-9",
+      "name": "5.9",
+      "courseRating": 67.1,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5379,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 118
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "5-4",
+      "name": "5.4",
+      "courseRating": 63.5,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4882,
+      "ratings": {
+        "men": {
+          "courseRating": 63.5,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 69.1,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "5212",
+      "name": "5212",
+      "courseRating": 63.6,
+      "slopeRating": 100,
+      "par": 72,
+      "distance": 4766,
+      "ratings": {
+        "men": {
+          "courseRating": 63.6,
+          "slopeRating": 100
+        }
+      }
+    },
+    {
+      "id": "4774",
+      "name": "4774",
+      "par": 72,
+      "distance": 4365,
+      "ratings": {
+        "women": {
+          "courseRating": 65.3,
+          "slopeRating": 124
+        }
+      }
     }
   ],
   "lat": 4.8265,
   "lon": -74.0428,
   "source": "manual",
-  "attribution": "Karta kolumbijského svazu (turnajový systém): https://fcg.co.plus.golf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "pánské pořadí svaz neuvádí, dámské je zapsané"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/guaymaral/ (stroke index se mezi odpališti mírně liší, zapsané je nejčastější pořadí); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://clubguaymaral.com.co/",
+    "phone": "+57 601 5895000",
+    "email": "coordinadordeportes@clubguaymaral.com.co"
   }
 }

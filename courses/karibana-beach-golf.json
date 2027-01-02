@@ -47,31 +47,82 @@
   ],
   "tees": [
     {
-      "id": "tee-56",
-      "name": "Tee 56",
+      "id": "nicklaus",
+      "name": "Nicklaus",
+      "courseRating": 73.8,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 5622
+      "distance": 6507,
+      "ratings": {
+        "men": {
+          "courseRating": 73.8,
+          "slopeRating": 135
+        }
+      }
     },
     {
-      "id": "tee-48",
-      "name": "Tee 48",
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 71.3,
+      "slopeRating": 128,
       "par": 72,
-      "distance": 4812
+      "distance": 6030,
+      "ratings": {
+        "men": {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "blanca",
+      "name": "Blanca",
+      "courseRating": 68.6,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 5622,
+      "ratings": {
+        "men": {
+          "courseRating": 68.6,
+          "slopeRating": 111
+        }
+      }
+    },
+    {
+      "id": "amarillas-senior",
+      "name": "Amarillas Senior",
+      "courseRating": 64.7,
+      "slopeRating": 111,
+      "par": 72,
+      "distance": 4812,
+      "ratings": {
+        "men": {
+          "courseRating": 64.7,
+          "slopeRating": 111
+        }
+      }
+    },
+    {
+      "id": "roja",
+      "name": "Roja",
+      "par": 72,
+      "distance": 4602,
+      "ratings": {
+        "women": {
+          "courseRating": 69.4,
+          "slopeRating": 112
+        }
+      }
     }
   ],
   "lat": 10.6135,
   "lon": -75.4525,
   "source": "manual",
-  "attribution": "Karta kolumbijského svazu (turnajový systém): https://fcg.co.plus.golf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/corporacion-karibana-beach-golf-marina-club/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.karibanaclub.com.co/",
+    "phone": "+57 605 6424700",
+    "email": "deportes@karibanaclub.com.co"
   }
 }

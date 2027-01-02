@@ -26,46 +26,143 @@
     4
   ],
   "strokeIndex": [
-    9,
-    15,
     5,
     17,
+    9,
+    11,
     7,
     1,
+    15,
     13,
-    11,
     3,
     8,
-    10,
+    12,
     2,
     6,
     18,
-    16,
-    12,
     14,
+    10,
+    16,
     4
   ],
+  "women": {
+    "strokeIndex": [
+      5,
+      13,
+      15,
+      9,
+      7,
+      1,
+      11,
+      17,
+      3,
+      8,
+      16,
+      4,
+      12,
+      14,
+      2,
+      18,
+      10,
+      6
+    ]
+  },
   "tees": [
     {
-      "id": "cedro",
-      "name": "Cedro",
+      "id": "roble-73",
+      "name": "Roble 73",
+      "courseRating": 73.5,
+      "slopeRating": 143,
       "par": 72,
-      "distance": 6318
+      "distance": 6676,
+      "ratings": {
+        "men": {
+          "courseRating": 73.5,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "cedro-69",
+      "name": "Cedro 69",
+      "courseRating": 72.2,
+      "slopeRating": 135,
+      "par": 72,
+      "distance": 6318,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 135
+        },
+        "women": {
+          "courseRating": 78.7,
+          "slopeRating": 155
+        }
+      }
+    },
+    {
+      "id": "aliso-64",
+      "name": "Aliso 64",
+      "courseRating": 69.8,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5933,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.9,
+          "slopeRating": 149
+        }
+      }
+    },
+    {
+      "id": "sauco-58",
+      "name": "Sauco 58",
+      "courseRating": 66.1,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5346,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 72.4,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "cerezo-49",
+      "name": "Cerezo 49",
+      "courseRating": 62.6,
+      "slopeRating": 101,
+      "par": 72,
+      "distance": 4503,
+      "ratings": {
+        "men": {
+          "courseRating": 62.6,
+          "slopeRating": 101
+        },
+        "women": {
+          "courseRating": 66.8,
+          "slopeRating": 126
+        }
+      }
     }
   ],
   "lat": 4.7044,
   "lon": -74.2447,
   "source": "manual",
-  "attribution": "Karta kolumbijského svazu (turnajový systém): https://fcg.co.plus.golf; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/serrezuela/ (stroke index se mezi odpališti mírně liší, zapsané je nejčastější pořadí); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.serrezuela.com/",
+    "phone": "+57 601 4221200",
+    "email": "golf@serrezuela.com"
   }
 }

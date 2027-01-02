@@ -4,36 +4,143 @@
   "club": "Club Los Lagartos",
   "country": "CO",
   "region": "Bogotá",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    9,
+    1,
+    7,
+    11,
+    17,
+    3,
+    13,
+    14,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    18,
+    16
+  ],
+  "tees": [
+    {
+      "id": "negras",
+      "name": "Negras",
+      "courseRating": 71,
+      "slopeRating": 132,
+      "par": 70,
+      "distance": 6083,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "azules",
+      "name": "Azules",
+      "courseRating": 68.7,
+      "slopeRating": 125,
+      "par": 71,
+      "distance": 5646,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 125
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 66.7,
+      "slopeRating": 119,
+      "par": 71,
+      "distance": 5260,
+      "ratings": {
+        "men": {
+          "courseRating": 66.7,
+          "slopeRating": 119
+        },
+        "women": {
+          "courseRating": 71.4,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "verdes",
+      "name": "Verdes",
+      "courseRating": 63.7,
+      "slopeRating": 122,
+      "par": 71,
+      "distance": 4891,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 69.7,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "moradas",
+      "name": "Moradas",
+      "courseRating": 61.8,
+      "slopeRating": 112,
+      "par": 71,
+      "distance": 4509,
+      "ratings": {
+        "men": {
+          "courseRating": 61.8,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 66.9,
+          "slopeRating": 133
+        }
+      }
+    }
+  ],
   "lat": 4.7018,
   "lon": -74.0852,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/los-lagartos/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.clublagartos.com/",
+    "phone": "+57 601 6438800",
+    "email": "deportes@clublagartos.com"
   }
 }
