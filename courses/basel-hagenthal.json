@@ -3,6 +3,7 @@
   "name": "Basel - Hagenthal",
   "club": "Golf & Country Club Basel",
   "country": "FR",
+  "region": "Grand Est",
   "holeCount": 18,
   "pars": [
     4,
@@ -48,44 +49,70 @@
     {
       "id": "tee-62",
       "name": "Tee 62",
+      "courseRating": 73.9,
+      "slopeRating": 135,
       "par": 72,
-      "distance": 6249
+      "distance": 6249,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 135
+        }
+      }
     },
     {
       "id": "tee-59",
       "name": "Tee 59",
+      "courseRating": 72.2,
+      "slopeRating": 133,
       "par": 72,
-      "distance": 5930
+      "distance": 5930,
+      "ratings": {
+        "men": {
+          "courseRating": 72.2,
+          "slopeRating": 133
+        }
+      }
     },
     {
       "id": "tee-55",
       "name": "Tee 55",
-      "par": 72
+      "courseRating": 75.9,
+      "slopeRating": 134,
+      "par": 72,
+      "ratings": {
+        "women": {
+          "courseRating": 75.9,
+          "slopeRating": 134
+        }
+      }
     },
     {
       "id": "tee-53",
       "name": "Tee 53",
+      "courseRating": 74.3,
+      "slopeRating": 131,
       "par": 72,
-      "distance": 5250
+      "distance": 5250,
+      "ratings": {
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 131
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gccbasel.ch/platz-1.html; delka je soucet jamek; u odpaliste 55 klub chybne tiskne delku jamky 14, proto je bez delky; chybi: CR a SR klub zverejnuje jen jako tabulky, z nichz se nedaji precist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gccbasel.ch/platz-1.html; delka je soucet jamek; u odpaliste 55 klub chybne tiskne delku jamky 14, proto je bez delky; chybi: CR a SR klub zverejnuje jen jako tabulky, z nichz se nedaji precist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy z GolfPass: https://www.golfpass.com/travel-advisor/courses/24123-basel-golf-country-club/scorecard-and-layout (delky odpalist sedi na 2 m, 62 a 59 jsou panske, 55 a 53 damske; overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 47.54022,
   "lon": 7.47794,
-  "region": "Grand Est",
   "contact": {
     "web": "https://www.gccbasel.ch",
     "phone": "+33 3 89 68 50 91",
     "email": "info@gccbasel.ch"
   },
   "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "CR a SR klub zverejnuje jen jako tabulky, z nichz se nedaji precist"
-    },
     "distance": {
       "checked": "2026-12-31",
       "reason": "not-published"

@@ -3,6 +3,7 @@
   "name": "Saint-Gabriel – 6 trous",
   "club": "Golf Saint Gabriel",
   "country": "FR",
+  "region": "Occitanie",
   "holeCount": 6,
   "pars": [
     3,
@@ -12,13 +13,19 @@
     3,
     3
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "par": 18,
+      "distance": 659
+    }
+  ],
   "source": "manual",
-  "attribution": "Web klubu: https://golfsaintgabriel.com/; pary jamek z OpenStreetMap contributors (ODbL), pary neoverene, klub je neuvadi; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T11:29:00.000Z",
+  "attribution": "Web klubu: https://golfsaintgabriel.com/; pary jamek z OpenStreetMap contributors (ODbL), pary neoverene, klub je neuvadi; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; delka z GolfPass: https://www.golfpass.com/travel-advisor/courses/41283-saint-gabriel-golf-club-6-hole-compact-course/scorecard-and-layout (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 43.6475,
   "lon": 1.5363,
-  "region": "Occitanie",
   "contact": {
     "web": "https://golfsaintgabriel.com/"
   },
@@ -28,10 +35,6 @@
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

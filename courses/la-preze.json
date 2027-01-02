@@ -5,12 +5,109 @@
   "country": "FR",
   "region": "Nouvelle-Aquitaine",
   "holeCount": 18,
-  "par": 72,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    10,
+    4,
+    14,
+    12,
+    6,
+    16,
+    18,
+    5,
+    11,
+    17,
+    1,
+    7,
+    9,
+    3,
+    13,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 72.4,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 5994,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 70.1,
+      "slopeRating": 129,
+      "par": 72,
+      "distance": 5549,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 129
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 73.1,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 5066,
+      "ratings": {
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 70.2,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 4543,
+      "ratings": {
+        "women": {
+          "courseRating": 70.2,
+          "slopeRating": 118
+        }
+      }
+    }
+  ],
   "lat": 45.71149,
   "lon": 0.58481,
   "source": "manual",
-  "attribution": "Web klubu: https://www.golfdelapreze.com (par 72, 5 994 m, ověřeno 2027-01-01); Web obce Rouzède, 18 jamek a pitch and putt s 18 jamkami: https://www.rouzede.com/annuaire/golf-de-la-preze/; záznam z září 2026: Recensement des équipements sportifs, Ministère des Sports (Licence Ouverte 2.0), https://equipements.sports.gouv.fr (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T13:10:00.000Z",
+  "attribution": "Web klubu: https://www.golfdelapreze.com (par 72, 5 994 m, ověřeno 2027-01-01); Web obce Rouzède, 18 jamek a pitch and putt s 18 jamkami: https://www.rouzede.com/annuaire/golf-de-la-preze/; záznam z září 2026: Recensement des équipements sportifs, Ministère des Sports (Licence Ouverte 2.0), https://equipements.sports.gouv.fr (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; pary, stroke index, delky a normy z karty plnene hraci GolfingRecord: https://www.golfingrecord.com/golf-scorecard/f790061e-739f-41af-b41f-fd0037791d02 (par 72 a 5994 m sedi s klubem, delky vsech odpalist i s GolfPass: https://www.golfpass.com/travel-advisor/courses/24377-preze-golf-club/scorecard-and-layout; normy modrych a cervenych jsou damske, urceno podle vyse CR; karta klubu ani svazu neni dostupna, overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.golfdelapreze.com",
     "phone": "+33 5 45 23 24 74",
@@ -19,24 +116,5 @@
   "history": {
     "founded": 1990,
     "source": "https://equipements.sports.gouv.fr"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "klub uvádí jen celkovou délku bez odpaliště"
-    }
   }
 }

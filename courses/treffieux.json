@@ -3,6 +3,7 @@
   "name": "Treffieux",
   "club": "Golf de Treffieux",
   "country": "FR",
+  "region": "Pays de la Loire",
   "holeCount": 9,
   "pars": [
     5,
@@ -15,27 +16,86 @@
     4,
     4
   ],
-  "tees": [],
+  "strokeIndex": [
+    17,
+    7,
+    13,
+    3,
+    11,
+    9,
+    1,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 66.9,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 5138,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.9,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 66.4,
+      "slopeRating": 117,
+      "par": 70,
+      "distance": 4928,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 66.4,
+          "slopeRating": 117
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 68.6,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4612,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 67.6,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 4452,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 67.6,
+          "slopeRating": 114
+        }
+      }
+    }
+  ],
   "source": "manual",
-  "attribution": "Turisticky web departementu Loire-Atlantique: https://admin-rando.loire-atlantique.fr/api/fr/touristiccontents/175637/golf-de-treffieux.pdf; pary jamek z OpenStreetMap contributors (ODbL), soucet 35 odpovida paru v letaku; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T11:29:00.000Z",
+  "attribution": "Turisticky web departementu Loire-Atlantique: https://admin-rando.loire-atlantique.fr/api/fr/touristiccontents/175637/golf-de-treffieux.pdf; pary jamek z OpenStreetMap contributors (ODbL), soucet 35 odpovida paru v letaku; chybi: stroke index, odpaliste, CR a SR (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; stroke index, delky a normy z GolfPass: https://www.golfpass.com/travel-advisor/courses/35846-golf-de-treffieux/scorecard-and-layout (norma, par a delka odpalist jsou za 18 jamek; normy modrych a cervenych jsou damske, urceno podle vyse CR; overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 47.63563,
   "lon": -1.52605,
-  "region": "Pays de la Loire",
   "contact": {},
   "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "contact": {
       "checked": "2027-01-01",
       "reason": "not-published"
