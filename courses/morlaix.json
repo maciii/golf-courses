@@ -4,6 +4,7 @@
   "club": "Golf de la baie de Morlaix",
   "country": "FR",
   "holeCount": 18,
+  "physicalHoles": 9,
   "pars": [
     4,
     4,
@@ -48,42 +49,84 @@
     {
       "id": "white",
       "name": "White",
+      "courseRating": 65.9,
+      "slopeRating": 126,
       "par": 68,
-      "distance": 4685
+      "distance": 4685,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 70.6,
+          "slopeRating": 129
+        }
+      }
     },
     {
       "id": "yellow",
       "name": "Yellow",
+      "courseRating": 65.1,
+      "slopeRating": 115,
       "par": 68,
-      "distance": 4395
+      "distance": 4395,
+      "ratings": {
+        "men": {
+          "courseRating": 65.1,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 68.9,
+          "slopeRating": 126
+        }
+      }
     },
     {
       "id": "blue",
       "name": "Blue",
+      "courseRating": 64.9,
+      "slopeRating": 115,
       "par": 68,
-      "distance": 4357
+      "distance": 4357,
+      "ratings": {
+        "men": {
+          "courseRating": 64.9,
+          "slopeRating": 115
+        },
+        "women": {
+          "courseRating": 68.6,
+          "slopeRating": 125
+        }
+      }
     },
     {
       "id": "red",
       "name": "Red",
+      "courseRating": 62.9,
+      "slopeRating": 111,
       "par": 68,
-      "distance": 3954
+      "distance": 3954,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 111
+        },
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 109
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-baiedemorlaix.bzh/; devet greenu, druha devitka ma na jamkach 10 a 12 jina odpaliste a par; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-baiedemorlaix.bzh/; devet greenu, druha devitka ma na jamkach 10 a 12 jina odpaliste a par; chybi: CR a SR klub na webu neuvadi (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-la-baie-de-morlaix (Carantec; etalonnage 2014, overeno [292, 283, 210, 86, 217, 411, 104, 149, 221, 339, 283, 147, 86, 217, 411, 104, 160, 221]); delky odpalist klubu se od svazu lisi nejvys o 15 m; hriste ma 9 jamek, karta je na 18, pocet jamek: https://www.golf-baiedemorlaix.bzh (9 trous a Carantec) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 48.65901,
   "lon": -3.90581,
   "region": "Bretagne",
   "contact": {
     "web": "https://www.golf-baiedemorlaix.bzh",
     "phone": "+33 2 19 00 56 80"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

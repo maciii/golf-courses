@@ -3,32 +3,47 @@
   "name": "Les Confins",
   "club": "La Clusaz Golf Club",
   "country": "FR",
+  "holeCount": 12,
+  "physicalHoles": 6,
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3
+  ],
+  "tees": [
+    {
+      "id": "combined",
+      "name": "Combined",
+      "par": 39,
+      "distance": 1721
+    }
+  ],
   "region": "Auvergne-Rhône-Alpes",
-  "holeCount": 10,
   "lat": 45.92116,
   "lon": 6.47826,
   "source": "manual",
-  "attribution": "Turistický web La Clusaz, 10 jamek, sezona 2026: https://www.laclusaz.com/en/details/golf-des-confins/; seznam svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/la-clusaz-golf-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Stranka turisticke kancelare se vsemi jamkami: https://www.laclusaz.com/details/golf-des-confins/ (6 jamek, kazda se dvema odpalisti, prvni kolo zlute 882 m, druhe cervene 839 m, par 39; anglicka verze pise 10 jamek; overeno 2027-01-02); Turistický web La Clusaz, 10 jamek, sezona 2026: https://www.laclusaz.com/en/details/golf-des-confins/; seznam svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/la-clusaz-golf-club (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.laclusaz.com/en/details/golf-des-confins/",
     "phone": "+33 6 37 48 35 99"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }
