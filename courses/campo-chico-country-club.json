@@ -5,11 +5,77 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.5,
+      "slopeRating": 125,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 72.5,
+          "slopeRating": 125
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 70.7,
+      "slopeRating": 123,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 70.7,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.5,
+      "slopeRating": 122,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 74.6,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "par": 72,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 112
+        },
+        "women": {
+          "courseRating": 71.2,
+          "slopeRating": 125
+        }
+      }
+    }
+  ],
   "lat": -34.4111558,
   "lon": -58.8170238,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; normy klubový systém Golfistics: https://www.campochicogolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+54 3484 46 9400"
+  },
   "history": {
     "founded": 1976,
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
@@ -23,12 +89,8 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "distance": {
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "reason": "not-published"
     }
   }
