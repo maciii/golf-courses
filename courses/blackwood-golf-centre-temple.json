@@ -53,29 +53,39 @@
       "id": "blue",
       "name": "Blue",
       "par": 54,
-      "distance": 2279
+      "distance": 2279,
+      "ratings": {
+        "men": {
+          "courseRating": 54.4,
+          "slopeRating": 87,
+          "par": 54
+        }
+      },
+      "courseRating": 54.4,
+      "slopeRating": 87
     },
     {
       "id": "green",
       "name": "Green",
       "par": 54,
-      "distance": 1893
+      "distance": 1893,
+      "ratings": {
+        "women": {
+          "courseRating": 55.1,
+          "slopeRating": 89,
+          "par": 54
+        }
+      }
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://blackwoodmaheegolfclub.co.uk/wp-content/uploads/2026/07/Temple_Scorecard.jpg; kartu zverejnuje domaci klub Blackwood Mahee; vsechny jamky par 3; poloha stred celeho arealu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://blackwoodmaheegolfclub.co.uk/wp-content/uploads/2026/07/Temple_Scorecard.jpg; kartu zverejnuje domaci klub Blackwood Mahee; vsechny jamky par 3; poloha stred celeho arealu (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy nejsou z karty klubu: adresar GolfPass, https://www.golfpass.com/travel-advisor/courses/18845-blackwood-golf-centre-temple/scorecard-and-layout, delky a stroke index tam souhlasi s kartou klubu (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 54.63063,
   "lon": -5.72616,
   "region": "County Down",
   "contact": {
     "web": "https://www.theblackwoodgc.com",
     "phone": "+44 28 9185 2706"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "not-published"
-    }
   }
 }

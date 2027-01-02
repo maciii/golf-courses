@@ -4,6 +4,10 @@
   "club": "Hill Valley Golf",
   "country": "GB",
   "holeCount": 18,
+  "holeCountVerified": {
+    "checked": "2027-01-02",
+    "source": "https://hillvalleygolfcentre.co.uk/golf-course/"
+  },
   "pars": [
     3,
     3,
@@ -24,28 +28,45 @@
     3,
     3
   ],
+  "strokeIndex": [
+    9,
+    11,
+    3,
+    5,
+    17,
+    15,
+    13,
+    1,
+    7,
+    10,
+    8,
+    6,
+    18,
+    4,
+    14,
+    12,
+    16,
+    2
+  ],
   "tees": [],
   "source": "manual",
-  "attribution": "Pary OpenStreetMap contributors (ODbL), stav 2026-12-31: osmnact jamek, vsechny par 3 (znacky golf:course=18_hole, golf:par=3); soucet 54 souhlasi s adresarem Golfshake, klub ani svaz par neuvadi; stroke index, delky a normy jsme na webu klubu nenasli, proto chybi (overeno 2026-12-31). Poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Pary OpenStreetMap contributors (ODbL), stav 2026-12-31: osmnact jamek, vsechny par 3 (znacky golf:course=18_hole, golf:par=3); soucet 54 souhlasi s adresarem Golfshake, klub ani svaz par neuvadi; stroke index, delky a normy jsme na webu klubu nenasli, proto chybi (overeno 2026-12-31). Poloha OpenStreetMap contributors (ODbL) 2026-12-31; web klubu https://hillvalleygolfcentre.co.uk/golf-course/ potvrzuje 18 jamek par 3, par 54 a 2609 yardu; stroke index neni z karty klubu: adresar GolfingRecord, https://www.golfingrecord.com/golf-scorecard/cefef839-4fe6-4d38-8b46-a4cb9544949e, soucet delek tam souhlasi s klubem (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "lat": 54.7921,
   "lon": -7.4862,
   "region": "County Tyrone",
   "contact": {
+    "web": "https://hillvalleygolfcentre.co.uk",
     "phone": "+44 28 8165 9599"
   },
   "gaps": {
-    "strokeIndex": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
-    },
     "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
+      "checked": "2027-01-02",
+      "reason": "not-published"
     },
     "distance": {
-      "checked": "2026-12-31",
-      "reason": "unreachable"
+      "checked": "2027-01-02",
+      "reason": "not-published"
     }
   }
 }
