@@ -3,67 +3,55 @@
   "name": "Čapí hnízdo",
   "club": "Český Golfový Klub",
   "country": "CZ",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
     3,
-    4,
-    3,
-    3,
-    3,
-    4,
     3,
     4,
     3,
     3,
     3,
-    4,
-    3,
-    4,
     3,
     3,
-    3,
-    4
+    3
   ],
   "tees": [
     {
       "id": "yellow",
       "name": "Yellow",
-      "courseRating": 60.2,
-      "slopeRating": 108,
-      "par": 60,
-      "distance": 3339
+      "par": 56,
+      "distance": 2358,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "courseRating": 58.7,
-      "slopeRating": 105,
-      "par": 60,
-      "distance": 2844
+      "par": 56,
+      "distance": 1906,
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    14,
-    2,
-    5,
-    17,
-    8,
-    11,
+    7,
     13,
     1,
-    4,
-    16,
-    7,
-    10,
     15,
     3,
-    6,
-    18,
-    9,
-    12
+    11,
+    5,
+    17,
+    9
   ],
   "lat": 49.682222,
   "lon": 14.651389,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "Scorekarta klubu, 2 x 9 jamek: https://www.capihnizdo.cz/userfiles/golf-capihnizdo-scorecard-16189947584738-df839290.pdf (overeno 2027-01-02); okruh ma 9 jamek, par a delky odpalist plati za 18 jamek (2x9)",
+  "gaps": {
+    "ratings": {
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "karta uvádí u obou odpališť stejnou normu 54/85"
+    }
+  },
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

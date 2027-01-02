@@ -53,7 +53,8 @@ for (const file of files) {
   }
 
   // Důvody chybějících údajů patří do chybi.json, scorekarta pro aplikaci je nenese.
-  const { gaps, ...scorecard } = course
+  // Doklad o počtu jamek je jen pro kontrolu katalogu.
+  const { gaps, holeCountVerified, ...scorecard } = course
   writeFileSync(join(distDir, 'course', `${course.id}.json`), JSON.stringify(scorecard))
 
   // Rejstřík nese jen to, podle čeho se hřiště hledá a vybírá. Scorekarta se
