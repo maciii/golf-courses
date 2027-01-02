@@ -9,8 +9,8 @@
   "lat": -32.9220946,
   "lon": -60.7619152,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář klubů https://ar.digitalgolftour.com/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); počet jamek a par: https://argolfreview.com.ar/canchas/rosario-golf-club (ověřeno 2027-01-02)",
-  "updatedAt": "2027-01-02T17:09:00.000Z",
+  "attribution": "Hřiště doloženo: adresář klubů https://ar.digitalgolftour.com/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); počet jamek a par: https://argolfreview.com.ar/canchas/rosario-golf-club (ověřeno 2027-01-02); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30336-rosario-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://rosariogolfclub.golf/",
     "email": "info@rosariogolfclub.com",
@@ -24,14 +24,64 @@
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6032,
+      "par": 71,
+      "courseRating": 71.9,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5838,
+      "par": 71,
+      "courseRating": 70.8,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5571,
+      "par": 71,
+      "courseRating": 68.8,
+      "slopeRating": 119,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 119
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5240,
+      "par": 71,
+      "courseRating": 73.3,
+      "slopeRating": 124,
+      "ratings": {
+        "women": {
+          "courseRating": 73.3,
+          "slopeRating": 124
+        }
+      }
+    }
+  ]
 }

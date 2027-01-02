@@ -5,7 +5,6 @@
   "country": "CL",
   "region": "Antofagasta",
   "holeCount": 9,
-  "par": 30,
   "tees": [
     {
       "id": "red",
@@ -56,20 +55,32 @@
   "lat": -23.706276,
   "lon": -70.4270055,
   "source": "manual",
-  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Autoclub-Antofagasta/id:544fbabc-71c4-48cc-9077-4a8b4a36c020; délky převedeny z yardů; počet jamek: https://golferos.com/clubes/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Chilský golfový svaz: https://chilegolf.cl/sitio/clubes/view/Autoclub-Antofagasta/id:544fbabc-71c4-48cc-9077-4a8b4a36c020; délky převedeny z yardů; počet jamek: https://golferos.com/clubes/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary, stroke index z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30063-autoclub-antofagasta-golf-course/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://www.autoclubantofagasta.cl/",
     "phone": "+56 55 289 2590"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
-  }
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    11,
+    13,
+    7,
+    9,
+    15,
+    3,
+    17,
+    5
+  ]
 }

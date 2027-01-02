@@ -48,19 +48,39 @@
   "lat": -27.4428298,
   "lon": -55.8923366,
   "source": "manual",
-  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://fgnea.ar.plus.golf/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Turnajové karty regionálního svazu, pary a stroke index: https://fgnea.ar.plus.golf/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30303-tacuru-social-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "phone": "+54 376 448 0524"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6161,
+      "par": 72,
+      "courseRating": 72.4,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 128
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5357,
+      "par": 72,
+      "courseRating": 73.8,
+      "slopeRating": 128,
+      "ratings": {
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 128
+        }
+      }
     }
-  }
+  ]
 }

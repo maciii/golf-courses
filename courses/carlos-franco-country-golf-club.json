@@ -46,21 +46,61 @@
     2
   ],
   "source": "manual",
-  "attribution": "Turnajové karty, pary a stroke index ze systému paraguayského svazu APG: https://apg.py.plus.golf/; karta z roku 2019; hřiště na Ruta 3, km 56,5, Arroyos y Esteros: https://infonegocios.com.py/infoviajes/carlos-franco-country-golf-club-la-iniciativa-del-golfista-que-recibe-unos-4-000-huespedes-al-ano; ověřeno 2027-01-01; OpenStreetMap hřiště nemá nebo ho nejde jednoznačně určit",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty, pary a stroke index ze systému paraguayského svazu APG: https://apg.py.plus.golf/; karta z roku 2019; hřiště na Ruta 3, km 56,5, Arroyos y Esteros: https://infonegocios.com.py/infoviajes/carlos-franco-country-golf-club-la-iniciativa-del-golfista-que-recibe-unos-4-000-huespedes-al-ano; ověřeno 2027-01-01; OpenStreetMap hřiště nemá nebo ho nejde jednoznačně určit; normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30051-carlos-franco-country-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "location": {
       "checked": "2027-01-01",
       "reason": "unclear",
       "note": "Hřiště v OpenStreetMap není nebo nejde jednoznačně určit."
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6367,
+      "par": 71,
+      "courseRating": 74.1,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 74.1,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 6009,
+      "par": 71,
+      "courseRating": 71.9,
+      "slopeRating": 136,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 136
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5049,
+      "par": 71,
+      "courseRating": 73.8,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 68.1,
+          "slopeRating": 124
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 130
+        }
+      }
+    }
+  ]
 }

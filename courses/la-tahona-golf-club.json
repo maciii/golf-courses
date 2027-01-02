@@ -90,8 +90,8 @@
   "lat": -34.7850275,
   "lon": -55.9724002,
   "source": "manual",
-  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; dámský stroke index zvlášť; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; dámský stroke index zvlášť; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30054-la-tahona-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://www.ltgc.uy/",
     "phone": "+598 2684 0004",
@@ -102,14 +102,63 @@
     "architect": "Enrique Muñoz, Jorge Armas",
     "source": "https://www.ltgc.uy/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 5945,
+      "par": 71,
+      "courseRating": 71.2,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 71.2,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 77.5,
+          "slopeRating": 138,
+          "par": 72
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5449,
+      "par": 71,
+      "courseRating": 68.7,
+      "slopeRating": 122,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 122
+        },
+        "women": {
+          "courseRating": 75.2,
+          "slopeRating": 135,
+          "par": 72
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5005,
+      "par": 72,
+      "courseRating": 72.2,
+      "slopeRating": 127,
+      "ratings": {
+        "men": {
+          "courseRating": 66.3,
+          "slopeRating": 116,
+          "par": 71
+        },
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      }
     }
-  }
+  ]
 }

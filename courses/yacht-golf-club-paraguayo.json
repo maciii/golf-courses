@@ -48,20 +48,66 @@
   "lat": -25.3732799,
   "lon": -57.6291317,
   "source": "manual",
-  "attribution": "Turnajové karty, pary a stroke index ze systému paraguayského svazu APG: https://apg.py.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty, pary a stroke index ze systému paraguayského svazu APG: https://apg.py.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30052-paraguay-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://www.marriott.com/en-us/hotels/asutx-yacht-and-golf-club-paraguayo-a-tribute-portfolio-resort/overview/",
     "phone": "+595 21 906 121"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6111,
+      "par": 73,
+      "courseRating": 72.3,
+      "slopeRating": 138,
+      "ratings": {
+        "men": {
+          "courseRating": 72.3,
+          "slopeRating": 138
+        },
+        "women": {
+          "courseRating": 79.2,
+          "slopeRating": 146
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5809,
+      "par": 73,
+      "courseRating": 70.6,
+      "slopeRating": 136,
+      "ratings": {
+        "men": {
+          "courseRating": 70.6,
+          "slopeRating": 136
+        },
+        "women": {
+          "courseRating": 76.8,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5496,
+      "par": 73,
+      "courseRating": 72.7,
+      "slopeRating": 137,
+      "ratings": {
+        "men": {
+          "courseRating": 67.2,
+          "slopeRating": 127
+        },
+        "women": {
+          "courseRating": 72.7,
+          "slopeRating": 137
+        }
+      }
     }
-  }
+  ]
 }

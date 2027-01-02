@@ -70,8 +70,8 @@
   "lat": -34.8960445,
   "lon": -56.2649521,
   "source": "manual",
-  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30058-cerro-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://www.cgc.com.uy/",
     "phone": "+598 2313 8433",
@@ -82,14 +82,34 @@
     "notes": "Podle svazu první golfový klub v zemi.",
     "source": "https://www.aug.com.uy/"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "distance": 5833,
+      "par": 73,
+      "courseRating": 71.7,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 71.7,
+          "slopeRating": 123
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "women",
+      "name": "Women",
+      "distance": 5073,
+      "par": 74,
+      "courseRating": 72.2,
+      "slopeRating": 122,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 122
+        }
+      }
     }
-  }
+  ]
 }

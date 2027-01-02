@@ -8,8 +8,8 @@
   "lat": -33.1243824,
   "lon": -58.3231418,
   "source": "manual",
-  "attribution": "Seznam klubů uruguayského svazu AUG: https://www.aug.com.uy/; svaz uvádí 9 jamek a par 71, pary v OpenStreetMap (35) s ním nesedí, proto chybí; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Seznam klubů uruguayského svazu AUG: https://www.aug.com.uy/; svaz uvádí 9 jamek a par 71, pary v OpenStreetMap dávají 35 stejně jako převzatá karta; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary, stroke index z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30062-fray-bentos-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "phone": "+598 5627 224",
     "email": "fraybentosgolf@adinet.com.uy",
@@ -21,15 +21,6 @@
     "source": "https://golfclubfraybentos.uy/cancha-de-golf-fray-bentos/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "Popis jamek na webu klubu si odporuje, součty nesedí s uvedeným parem 35 a 36: https://golfclubfraybentos.uy/cancha-de-golf-fray-bentos/"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -38,5 +29,27 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    13,
+    1,
+    11,
+    3,
+    9,
+    5,
+    17
+  ]
 }

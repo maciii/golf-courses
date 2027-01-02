@@ -48,21 +48,63 @@
   "lat": -34.8804624,
   "lon": -54.8394782,
   "source": "manual",
-  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty, pary a stroke index z turnajových karet svazu AUG: https://aug.uy.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30059-la-barra-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "contact": {
     "web": "https://labarragolf.com/",
     "phone": "+598 4277 4440",
     "email": "labarragolfclub@gmail.com"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6030,
+      "par": 72,
+      "courseRating": 73.1,
+      "slopeRating": 135,
+      "ratings": {
+        "men": {
+          "courseRating": 73.1,
+          "slopeRating": 135
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5647,
+      "par": 72,
+      "courseRating": 70.5,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4989,
+      "par": 72,
+      "courseRating": 72.3,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 67.1,
+          "slopeRating": 120
+        },
+        "women": {
+          "courseRating": 72.3,
+          "slopeRating": 126
+        }
+      }
     }
-  }
+  ]
 }

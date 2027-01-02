@@ -48,20 +48,54 @@
   "lat": -25.2496783,
   "lon": -57.5614415,
   "source": "manual",
-  "attribution": "Turnajové karty, pary a stroke index ze systému paraguayského svazu APG: https://apg.py.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Turnajové karty, pary a stroke index ze systému paraguayského svazu APG: https://apg.py.plus.golf/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); normy a délky odpališť (převedeny z yardů) z adresáře GolfPass, klub ani svaz je nezveřejňují: https://www.golfpass.com/travel-advisor/courses/30050-asuncion-golf-club/scorecard-and-layout (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:28:00.000Z",
   "history": {
     "founded": 1926,
     "source": "https://www.openstreetmap.org/way/273210614"
   },
-  "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 6069,
+      "par": 72,
+      "courseRating": 72.0,
+      "slopeRating": 132,
+      "ratings": {
+        "men": {
+          "courseRating": 72.0,
+          "slopeRating": 132
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5867,
+      "par": 72,
+      "courseRating": 70.8,
+      "slopeRating": 130,
+      "ratings": {
+        "men": {
+          "courseRating": 70.8,
+          "slopeRating": 130
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 5098,
+      "par": 72,
+      "courseRating": 71.7,
+      "slopeRating": 130,
+      "ratings": {
+        "women": {
+          "courseRating": 71.7,
+          "slopeRating": 130
+        }
+      }
     }
-  }
+  ]
 }
