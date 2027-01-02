@@ -4,36 +4,80 @@
   "club": "Club de Golf La Florida",
   "country": "CO",
   "region": "Cundinamarca",
+  "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    6,
+    1,
+    8,
+    5,
+    2,
+    7,
+    4
+  ],
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 72.6,
+      "slopeRating": 141,
+      "par": 72,
+      "distance": 6073,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 141
+        }
+      }
+    },
+    {
+      "id": "blanca",
+      "name": "Blanca",
+      "courseRating": 69.6,
+      "slopeRating": 139,
+      "par": 72,
+      "distance": 5757,
+      "holeCount": 18,
+      "ratings": {
+        "men": {
+          "courseRating": 69.6,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "roja",
+      "name": "Roja",
+      "par": 72,
+      "distance": 5283,
+      "holeCount": 18,
+      "ratings": {
+        "women": {
+          "courseRating": 72.8,
+          "slopeRating": 145
+        }
+      }
+    }
+  ],
   "lat": 4.7292,
   "lon": -74.153,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/la-florida/ (karta svazu je na dvě kola, stroke index přepočtený na pořadí 1 až 9); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "phone": "+57 601 2288209"
   }
 }

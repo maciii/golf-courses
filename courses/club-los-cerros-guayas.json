@@ -3,7 +3,7 @@
   "name": "Club Los Cerros",
   "club": "Club Los Cerros",
   "country": "EC",
-  "region": "Guayas",
+  "region": "Pichincha",
   "holeCount": 18,
   "pars": [
     4,
@@ -26,52 +26,80 @@
     4
   ],
   "strokeIndex": [
-    7,
-    11,
     13,
-    3,
+    11,
     15,
     1,
-    5,
-    17,
+    7,
+    3,
     9,
-    18,
-    16,
-    6,
-    2,
+    17,
+    5,
     12,
-    14,
-    10,
+    18,
     8,
-    4
+    2,
+    10,
+    16,
+    14,
+    4,
+    6
   ],
+  "women": {
+    "strokeIndex": [
+      11,
+      13,
+      15,
+      5,
+      3,
+      9,
+      7,
+      17,
+      1,
+      12,
+      18,
+      10,
+      6,
+      4,
+      14,
+      16,
+      2,
+      8
+    ]
+  },
   "tees": [
     {
       "id": "azul",
       "name": "Azul",
-      "par": 72
+      "par": 72,
+      "distance": 6476
     },
     {
       "id": "blanco",
       "name": "Blanco",
-      "par": 72
+      "par": 72,
+      "distance": 5917
     },
     {
       "id": "dorado",
       "name": "Dorado",
-      "par": 72
+      "par": 72,
+      "distance": 5507
     },
     {
       "id": "rojo",
       "name": "Rojo",
-      "par": 72
+      "par": 72,
+      "distance": 5246
     }
   ],
   "source": "manual",
-  "attribution": "Karta ekvádorského svazu (turnajový systém): https://feg.ec.plus.golf (karty 07/2026); ověřeno 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta ekvádorského svazu (turnajový systém): https://feg.ec.plus.golf (karty 07/2026); stroke index a délky z plánků jamek na webu klubu: https://clubloscerros.com/golf/ (svaz v turnajovém systému vede pořadí 7, 11, 13, 3, 15, 1, 5, 17, 9, 18, 16, 6, 2, 12, 14, 10, 8, 4); ověřeno 2027-01-02",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "https://clubloscerros.com"
+    "web": "https://clubloscerros.com",
+    "email": "cerros@clubloscerros.com",
+    "phone": "+593 2 287 0115"
   },
   "history": {
     "architect": "Rafael a Jaime Villegas",
@@ -84,10 +112,6 @@
       "note": "v OpenStreetMap hřiště není a svaz polohu neuvádí"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

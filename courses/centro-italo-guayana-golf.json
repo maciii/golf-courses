@@ -4,13 +4,67 @@
   "club": "Centro Ítalo Venezolano de Guayana",
   "country": "VE",
   "region": "Bolívar",
+  "par": 54,
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 51.4,
+      "slopeRating": 75,
+      "par": 54,
+      "distance": 1816,
+      "ratings": {
+        "men": {
+          "courseRating": 51.4,
+          "slopeRating": 75
+        },
+        "women": {
+          "courseRating": 54,
+          "slopeRating": 82
+        }
+      }
+    },
+    {
+      "id": "blanco-azul",
+      "name": "Blanco/Azul",
+      "courseRating": 50.9,
+      "slopeRating": 74,
+      "par": 54,
+      "distance": 1686,
+      "ratings": {
+        "men": {
+          "courseRating": 50.9,
+          "slopeRating": 74
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 50.4,
+      "slopeRating": 72,
+      "par": 54,
+      "distance": 1556,
+      "ratings": {
+        "men": {
+          "courseRating": 50.4,
+          "slopeRating": 72
+        },
+        "women": {
+          "courseRating": 52.8,
+          "slopeRating": 77
+        }
+      }
+    }
+  ],
   "lat": 8.2789,
   "lon": -62.7095,
   "source": "manual",
-  "attribution": "Seznam hřišť venezuelského svazu: https://fvg.org; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Seznam hřišť venezuelského svazu: https://fvg.org; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/203; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "web": "https://www.civg.com.ve/"
+    "web": "https://www.civg.com.ve/",
+    "phone": "+58 286 9620201"
   },
   "history": {
     "founded": 1974,
@@ -27,14 +81,6 @@
       "reason": "not-published"
     },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

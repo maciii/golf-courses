@@ -47,13 +47,68 @@
       4
     ]
   },
+  "tees": [
+    {
+      "id": "azul",
+      "name": "Azul",
+      "courseRating": 70.1,
+      "slopeRating": 135,
+      "par": 70,
+      "distance": 5784,
+      "ratings": {
+        "men": {
+          "courseRating": 70.1,
+          "slopeRating": 135
+        }
+      }
+    },
+    {
+      "id": "blanco",
+      "name": "Blanco",
+      "courseRating": 68.8,
+      "slopeRating": 131,
+      "par": 70,
+      "distance": 5580,
+      "ratings": {
+        "men": {
+          "courseRating": 68.8,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 74.1,
+          "slopeRating": 142,
+          "par": 71
+        }
+      }
+    },
+    {
+      "id": "ocre",
+      "name": "Ocre",
+      "courseRating": 66,
+      "slopeRating": 126,
+      "par": 70,
+      "distance": 5006,
+      "ratings": {
+        "men": {
+          "courseRating": 66,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 70.8,
+          "slopeRating": 131,
+          "par": 71
+        }
+      }
+    }
+  ],
   "lat": 10.4731,
   "lon": -66.8648,
   "source": "manual",
-  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pary jamek venezuelského svazu: https://fvg.ve.plus.golf/article/59/; normy a délky venezuelského svazu: https://fvg.org/Clubsites/mostrarClub/1; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
-    "email": "info@vallearriba.com"
+    "email": "info@vallearriba.com",
+    "phone": "+58 212 9912244"
   },
   "history": {
     "founded": 1942,
@@ -61,14 +116,6 @@
   },
   "gaps": {
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }

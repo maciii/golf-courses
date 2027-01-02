@@ -4,36 +4,161 @@
   "club": "Ruitoque Golf Country Club",
   "country": "CO",
   "region": "Santander",
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    3,
+    11,
+    15,
+    1,
+    5,
+    7,
+    9,
+    14,
+    12,
+    8,
+    16,
+    4,
+    10,
+    2,
+    18,
+    6
+  ],
+  "women": {
+    "strokeIndex": [
+      13,
+      17,
+      7,
+      11,
+      15,
+      5,
+      1,
+      3,
+      9,
+      14,
+      12,
+      8,
+      16,
+      4,
+      10,
+      2,
+      18,
+      6
+    ]
+  },
+  "tees": [
+    {
+      "id": "6592",
+      "name": "6592",
+      "courseRating": 71.9,
+      "slopeRating": 142,
+      "par": 71,
+      "distance": 6028,
+      "ratings": {
+        "men": {
+          "courseRating": 71.9,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "6251",
+      "name": "6251",
+      "courseRating": 69.8,
+      "slopeRating": 131,
+      "par": 71,
+      "distance": 5716,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 131
+        }
+      }
+    },
+    {
+      "id": "blancas",
+      "name": "Blancas",
+      "courseRating": 67.3,
+      "slopeRating": 129,
+      "par": 71,
+      "distance": 5390,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 129
+        },
+        "women": {
+          "courseRating": 73.7,
+          "slopeRating": 150
+        }
+      }
+    },
+    {
+      "id": "blanca-roja",
+      "name": "Blanca-Roja",
+      "courseRating": 64.8,
+      "slopeRating": 116,
+      "par": 71,
+      "distance": 4901,
+      "ratings": {
+        "men": {
+          "courseRating": 64.8,
+          "slopeRating": 116
+        },
+        "women": {
+          "courseRating": 71,
+          "slopeRating": 133
+        }
+      }
+    },
+    {
+      "id": "roja",
+      "name": "Roja",
+      "courseRating": 62.9,
+      "slopeRating": 101,
+      "par": 71,
+      "distance": 4338,
+      "ratings": {
+        "men": {
+          "courseRating": 62.9,
+          "slopeRating": 101
+        },
+        "women": {
+          "courseRating": 66.5,
+          "slopeRating": 126
+        }
+      }
+    }
+  ],
   "lat": 7.0238,
   "lon": -73.0817,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/ruitoque/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://ruitoquegolfclub.com/",
+    "phone": "+57 607 6782793",
+    "email": "deportes@ruitoquegolf.com"
   }
 }

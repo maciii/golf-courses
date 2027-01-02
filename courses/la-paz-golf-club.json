@@ -25,7 +25,33 @@
     5,
     4
   ],
+  "strokeIndex": [
+    5,
+    13,
+    3,
+    7,
+    17,
+    1,
+    15,
+    9,
+    11,
+    14,
+    4,
+    12,
+    2,
+    18,
+    6,
+    10,
+    8,
+    16
+  ],
   "tees": [
+    {
+      "id": "negras",
+      "name": "Negras",
+      "par": 71,
+      "distance": 6265
+    },
     {
       "id": "doradas",
       "name": "Doradas",
@@ -50,7 +76,8 @@
           "courseRating": 71.4,
           "slopeRating": 124
         }
-      }
+      },
+      "distance": 5941
     },
     {
       "id": "blancas",
@@ -63,7 +90,8 @@
           "courseRating": 67.1,
           "slopeRating": 117
         }
-      }
+      },
+      "distance": 5546
     },
     {
       "id": "roja",
@@ -74,25 +102,16 @@
           "courseRating": 64.6,
           "slopeRating": 112
         }
-      }
+      },
+      "distance": 5133
     }
   ],
   "lat": -16.5684,
   "lon": -68.1036,
   "source": "manual",
-  "attribution": "Pánské normy bolivijského svazu: https://www.boliviagolf.org/es/handicap; pary jamek OpenStreetMap contributors (ODbL), součet souhlasí s parem svazu; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Pánské normy bolivijského svazu: https://www.boliviagolf.org/es/handicap; pary jamek OpenStreetMap contributors (ODbL), součet souhlasí s parem svazu; Jamky, stroke index a délky na webu klubu: https://lapazgolfclub.com/golf/ (jamka 12 má dva greeny, zapsaný je A; norma černých odpališť se neuvádí); ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://lapazgolfclub.com"
-  },
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
   }
 }

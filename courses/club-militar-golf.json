@@ -4,36 +4,155 @@
   "club": "Club Militar de Golf",
   "country": "CO",
   "region": "Cundinamarca",
+  "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    1,
+    13,
+    5,
+    17,
+    11,
+    15,
+    3,
+    4,
+    2,
+    16,
+    14,
+    10,
+    12,
+    8,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "6735",
+      "name": "6735",
+      "courseRating": 71,
+      "slopeRating": 131,
+      "par": 72,
+      "distance": 6158,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 131
+        },
+        "women": {
+          "courseRating": 76.9,
+          "slopeRating": 150
+        }
+      }
+    },
+    {
+      "id": "6347",
+      "name": "6347",
+      "courseRating": 69.8,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5804,
+      "ratings": {
+        "men": {
+          "courseRating": 69.8,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 75.8,
+          "slopeRating": 147
+        }
+      }
+    },
+    {
+      "id": "6120",
+      "name": "6120",
+      "courseRating": 67.3,
+      "slopeRating": 130,
+      "par": 72,
+      "distance": 5596,
+      "ratings": {
+        "men": {
+          "courseRating": 67.3,
+          "slopeRating": 130
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 143
+        }
+      }
+    },
+    {
+      "id": "5870",
+      "name": "5870",
+      "courseRating": 66.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5368,
+      "ratings": {
+        "men": {
+          "courseRating": 66.1,
+          "slopeRating": 123
+        },
+        "women": {
+          "courseRating": 72.1,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "negras",
+      "name": "Negras",
+      "courseRating": 62,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4851,
+      "ratings": {
+        "men": {
+          "courseRating": 62,
+          "slopeRating": 113
+        }
+      }
+    },
+    {
+      "id": "verdes",
+      "name": "Verdes",
+      "par": 72,
+      "distance": 4300,
+      "ratings": {
+        "women": {
+          "courseRating": 64.4,
+          "slopeRating": 130
+        }
+      }
+    }
+  ],
   "lat": 4.9403,
   "lon": -73.9954,
   "source": "manual",
-  "attribution": "Adresář klubů kolumbijského svazu: https://federacioncolombianadegolf.com; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published",
-      "note": "počet jamek zdroj neuvádí"
-    },
-    "contact": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Karty a normy kolumbijského svazu: https://federacioncolombianadegolf.com/clubes/club-militar/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.clubmilitardegolf.com.co/",
+    "phone": "+57 601 8713640",
+    "email": "deportes@clubmilitardegolf.com.co"
   }
 }
