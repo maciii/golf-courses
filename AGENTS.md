@@ -126,6 +126,11 @@ Nejrychlejší je vyjít z hotového záznamu:
   se vynechá. Neuvádí-li klub, pro koho norma je, vyplň jen dvojici a `ratings` vynech.
 - **Devítka s normou na 18 jamek** (CR kolem 60 až 72): u odpaliště `"holeCount": 18`
   a `par` i `distance` také za 18 jamek. `pars` zůstává na devět hodnot.
+- **Osmnáct řádků na kartě není osmnáct jamek.** Než zapíšeš `"holeCount": 18`, porovnej obě
+  devítky. Shodné pary nebo stroke index po dvojicích (11/12) znamenají nejspíš devítku hranou
+  dvakrát, trojice šestku hranou třikrát. Skutečný počet jamek dolož klubem nebo svazem;
+  opravdovou osmnáctku se shodnými pary potvrď polem `holeCountVerified` (README, „Tři pasti“).
+  Šestku zatím nech vedenou jako 18 jamek. Opravu počtu jamek zapiš do `zmeny-jamek/<KÓD>.json`.
 - **`contact`**: web, telefon s předvolbou země, obecný e-mail klubu.
 - **`history`**: rok založení, architekt, přestavby, když na ně narazíš; vždy se `source`.
   Piš vlastními slovy.
