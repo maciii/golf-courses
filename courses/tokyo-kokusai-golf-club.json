@@ -8,36 +8,84 @@
   "lon": 139.41544,
   "contact": {
     "phone": "+81 42-797-7676",
-    "web": "http://www.kokusai-net.co.jp/tkgc/"
+    "web": "https://tokyo.chateraisegolf.jp/"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東京国際ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://tokyo.chateraisegolf.jp/course/ (overeno 2027-01-02); delky k hlavnimu greenu (bent); delky prepocteny z yardu; Clensky seznam Kanto Golf Association: https://www.kga.gr.jp/club/ (overeno 2027-01-01); mistni nazev: 東京国際ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub uvádí jen Course Rate bez Slope Ratingu."
     }
-  }
+  },
+  "holeCount": 18,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    1,
+    7,
+    13,
+    11,
+    5,
+    17,
+    4,
+    10,
+    16,
+    14,
+    8,
+    2,
+    12,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "distance": 6054
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "distance": 5584
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "distance": 5348
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "distance": 4700
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "distance": 4689
+    }
+  ]
 }

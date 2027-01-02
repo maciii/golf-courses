@@ -28,23 +28,65 @@
     5
   ],
   "source": "manual",
-  "attribution": "mistni nazev: 花屋敷ゴルフ倶楽部ひろのコース; pocet jamek a poloha https://www.openstreetmap.org/way/649020437 OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 17. 12. 2009, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
-  "gaps": {
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+  "attribution": "Scorekarta klubu: http://www.hanayashikigc.co.jp/hironocourse/course/ (overeno 2027-01-02); delky prepocteny z yardu; mistni nazev: 花屋敷ゴルフ倶楽部ひろのコース; pocet jamek a poloha https://www.openstreetmap.org/way/649020437 OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
+  "strokeIndex": [
+    11,
+    17,
+    3,
+    7,
+    15,
+    13,
+    1,
+    5,
+    9,
+    6,
+    12,
+    2,
+    16,
+    14,
+    8,
+    18,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6137,
+      "courseRating": 72.6,
+      "slopeRating": 137,
+      "ratings": {
+        "men": {
+          "courseRating": 72.6,
+          "slopeRating": 137
+        }
+      }
     },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5837,
+      "courseRating": 70.5,
+      "slopeRating": 133,
+      "ratings": {
+        "men": {
+          "courseRating": 70.5,
+          "slopeRating": 133
+        }
+      }
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Funkční web klubu se nenašel, hřiště je vedené v OpenStreetMap a v seznamu golfových hřišť."
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5057,
+      "ratings": {
+        "women": {
+          "courseRating": 72.5,
+          "slopeRating": 129
+        }
+      }
     }
-  }
+  ]
 }

@@ -22,17 +22,47 @@
     {
       "id": "black",
       "name": "Black",
-      "distance": 2516
+      "distance": 2516,
+      "courseRating": 67.5,
+      "slopeRating": 126,
+      "ratings": {
+        "men": {
+          "courseRating": 67.5,
+          "slopeRating": 126
+        }
+      },
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 2435
+      "distance": 2435,
+      "courseRating": 65.8,
+      "slopeRating": 123,
+      "ratings": {
+        "men": {
+          "courseRating": 65.8,
+          "slopeRating": 123
+        }
+      },
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "gold",
       "name": "Gold",
-      "distance": 2307
+      "distance": 2307,
+      "courseRating": 65.4,
+      "slopeRating": 117,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 117
+        }
+      },
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "ladies",
@@ -45,12 +75,13 @@
     "phone": "+81 95-865-1155"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://nagasaki-gc.sakura.ne.jp/courese/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 長崎カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://nagasaki-gc.sakura.ne.jp/courese/ (overeno 2027-01-01); klub nejdelsi odpaliste v tabulce norem nazyva Back; delky prepocteny z yardu; mistni nazev: 長崎カンツリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Norma na webu klubu chybí nebo je nejasná u: Ladies."
     },
     "strokeIndex": {
       "checked": "2027-01-01",

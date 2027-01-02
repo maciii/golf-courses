@@ -32,20 +32,116 @@
     "phone": "+81 574-64-1131"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://www.c-kokusaigc.com/course_out_test.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 中部国際ゴルフクラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.c-kokusaigc.com/course.html (overeno 2027-01-02); delky a normy k greenu bent; Scorekarta klubu: http://www.c-kokusaigc.com/course_out_test.html (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 中部国際ゴルフクラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
     }
-  }
+  },
+  "tees": [
+    {
+      "id": "bt",
+      "name": "BT",
+      "distance": 5953,
+      "courseRating": 72.9,
+      "slopeRating": 142,
+      "ratings": {
+        "men": {
+          "courseRating": 72.9,
+          "slopeRating": 142
+        },
+        "women": {
+          "courseRating": 79.5,
+          "slopeRating": 149
+        }
+      }
+    },
+    {
+      "id": "rt",
+      "name": "RT",
+      "distance": 5714,
+      "courseRating": 71.4,
+      "slopeRating": 139,
+      "ratings": {
+        "men": {
+          "courseRating": 71.4,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 77.9,
+          "slopeRating": 146
+        }
+      }
+    },
+    {
+      "id": "ft",
+      "name": "FT",
+      "distance": 5530,
+      "courseRating": 70.4,
+      "slopeRating": 139,
+      "ratings": {
+        "men": {
+          "courseRating": 70.4,
+          "slopeRating": 139
+        },
+        "women": {
+          "courseRating": 76.7,
+          "slopeRating": 142
+        }
+      }
+    },
+    {
+      "id": "st",
+      "name": "ST",
+      "distance": 5142,
+      "courseRating": 68.2,
+      "slopeRating": 133,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 133
+        },
+        "women": {
+          "courseRating": 74.3,
+          "slopeRating": 139
+        }
+      }
+    },
+    {
+      "id": "lt",
+      "name": "LT",
+      "distance": 4634,
+      "courseRating": 65.4,
+      "slopeRating": 128,
+      "ratings": {
+        "men": {
+          "courseRating": 65.4,
+          "slopeRating": 128
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "pt",
+      "name": "PT",
+      "distance": 3928,
+      "courseRating": 62.5,
+      "slopeRating": 114,
+      "ratings": {
+        "men": {
+          "courseRating": 62.5,
+          "slopeRating": 114
+        },
+        "women": {
+          "courseRating": 66.4,
+          "slopeRating": 122
+        }
+      }
+    }
+  ]
 }

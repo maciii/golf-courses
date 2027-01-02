@@ -47,22 +47,34 @@
     18,
     10
   ],
-  "tees": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "distance": 6336
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "distance": 5903
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "distance": 5345
+    }
+  ],
   "contact": {
     "web": "https://www.hirakatagolf.co.jp/",
     "phone": "+81 72-858-8331"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.hirakatagolf.co.jp/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 枚方カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hirakatagolf.co.jp/course/ (overeno 2027-01-02); Scorekarta klubu: https://www.hirakatagolf.co.jp/ (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 枚方カントリー倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear"
     }
   }
 }

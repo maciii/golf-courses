@@ -8,32 +8,176 @@
   "lon": 138.00301,
   "holeCount": 27,
   "contact": {
-    "web": "http://www.mcci.or.jp/www/asama-cc/index.htm",
+    "web": "https://asama-cc.jp/",
     "phone": "+81 263-46-4646"
   },
   "source": "manual",
-  "attribution": "Web klubu: http://www.mcci.or.jp/www/asama-cc/index.htm (overeno 2027-01-01); mistni nazev: 松本浅間カントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://asama-cc.jp/course-guide (overeno 2027-01-02); delky prepocteny z yardu; mistni nazev: 松本浅間カントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta po jamkách není v textu webu klubu nebo se ji nepodařilo spolehlivě přečíst."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     }
-  }
+  },
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    8,
+    1,
+    4,
+    7,
+    3,
+    9,
+    6,
+    2,
+    8,
+    5,
+    1,
+    7,
+    4,
+    3,
+    6,
+    9,
+    5,
+    2,
+    8,
+    1,
+    7,
+    4,
+    6,
+    9,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "front",
+      "name": "Front"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "norikura",
+      "name": "Norikura",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3124
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2953
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2779
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2630
+        }
+      ]
+    },
+    {
+      "id": "johnen",
+      "name": "Johnen",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3127
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2951
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2790
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2618
+        }
+      ]
+    },
+    {
+      "id": "hakuba",
+      "name": "Hakuba",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "back",
+          "name": "Back",
+          "distance": 3052
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2875
+        },
+        {
+          "id": "front",
+          "name": "Front",
+          "distance": 2704
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2598
+        }
+      ]
+    }
+  ]
 }

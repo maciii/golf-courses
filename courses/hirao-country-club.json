@@ -9,31 +9,157 @@
   "holeCount": 27,
   "contact": {
     "phone": "+81 533-87-5221",
-    "web": "http://www.hirao-cc.com/"
+    "web": "http://www.hirao-cc.com/",
+    "email": "info@hirao-cc.com"
   },
   "source": "manual",
-  "attribution": "Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 平尾カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://www.hirao-cc.com/course_layout.php (overeno 2027-01-02); delky prepocteny z yardu; Clensky seznam Nihon Golf-jo Keieisha Kyokai: https://www.golf-ngk.or.jp/ (overeno 2027-01-01); mistni nazev: 平尾カントリークラブ; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unreachable",
-      "note": "Web svazu JGA s normami je mimo provoz."
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "Karta na webu klubu není v čitelné tabulce."
+      "checked": "2027-01-02",
+      "reason": "not-published",
+      "note": "Klub normy s Course Ratingem a Slope Ratingem neuvádí."
     }
-  }
+  },
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    3,
+    1,
+    2,
+    5,
+    7,
+    9,
+    6,
+    4,
+    9,
+    3,
+    8,
+    5,
+    1,
+    7,
+    4,
+    2,
+    6,
+    4,
+    1,
+    6,
+    7,
+    9,
+    8,
+    2,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion"
+    },
+    {
+      "id": "regular",
+      "name": "Regular"
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies"
+    }
+  ],
+  "loops": [
+    {
+      "id": "east",
+      "name": "East",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3247
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2818
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2446
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3367
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2922
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2449
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "champion",
+          "name": "Champion",
+          "distance": 3094
+        },
+        {
+          "id": "regular",
+          "name": "Regular",
+          "distance": 2779
+        },
+        {
+          "id": "ladies",
+          "name": "Ladies",
+          "distance": 2506
+        }
+      ]
+    }
+  ]
 }
