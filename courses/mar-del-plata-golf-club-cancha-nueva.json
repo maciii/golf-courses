@@ -5,7 +5,46 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
-  "par": 71,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    17,
+    3,
+    13,
+    1,
+    7,
+    15,
+    11,
+    14,
+    12,
+    18,
+    2,
+    8,
+    6,
+    16,
+    4,
+    10
+  ],
   "tees": [
     {
       "id": "blue",
@@ -27,6 +66,7 @@
       "courseRating": 69.8,
       "slopeRating": 113,
       "par": 71,
+      "distance": 5802,
       "ratings": {
         "men": {
           "courseRating": 69.8,
@@ -53,7 +93,7 @@
   "lat": -38.0629467,
   "lon": -57.5822529,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://mardelplatagolfclub.com.ar/canchas/; délky převedeny z yardů; normy klubový systém Golfistics: https://www.mardelplatagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); údaje o hřišti: https://mardelplatagolfclub.com.ar/canchas/; délky převedeny z yardů; normy klubový systém Golfistics: https://www.mardelplatagolf.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/mar-del-plata-golf-club-tulsa, ne z karty klubu; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.mardelplatagolfclub.com.ar/",
@@ -62,16 +102,7 @@
   },
   "history": {
     "founded": 1956,
-    "source": "https://mardelplatagolfclub.com.ar/canchas/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+    "source": "https://mardelplatagolfclub.com.ar/canchas/; https://teedel1.com/canchas/mar-del-plata-golf-club-tulsa",
+    "architect": "Ricardo W. Mackinlay"
   }
 }

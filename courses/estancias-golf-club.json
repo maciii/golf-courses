@@ -5,31 +5,137 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    7,
+    9,
+    17,
+    13,
+    15,
+    5,
+    1,
+    2,
+    10,
+    12,
+    16,
+    18,
+    8,
+    14,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 73.9,
+      "slopeRating": 132,
+      "par": 72,
+      "distance": 6448,
+      "ratings": {
+        "men": {
+          "courseRating": 73.9,
+          "slopeRating": 132
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 72.4,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 6208,
+      "ratings": {
+        "men": {
+          "courseRating": 72.4,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.9,
+      "slopeRating": 128,
+      "par": 72,
+      "distance": 5950,
+      "ratings": {
+        "men": {
+          "courseRating": 70.9,
+          "slopeRating": 128
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 73.1,
+      "slopeRating": 123,
+      "par": 72,
+      "distance": 5316,
+      "ratings": {
+        "men": {
+          "courseRating": 68.7,
+          "slopeRating": 126
+        },
+        "women": {
+          "courseRating": 73.1,
+          "slopeRating": 123
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.9,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 5031,
+      "ratings": {
+        "men": {
+          "courseRating": 65.9,
+          "slopeRating": 113
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 122
+        }
+      }
+    }
+  ],
   "lat": -34.4900616,
   "lon": -59.0062485,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; telefon adresář AAG; normy klubový systém Golfistics: https://golf.estanciasgolfclub.com/golf/calculadorahcpjuego.php, stáří normy neuvedeno; pary a stroke index, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/estancias-golf-club, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.estanciasgolfclub.com/",
     "phone": "+54 11 6385 0699"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "history": {
+    "architect": "Randall Thompson",
+    "source": "https://teedel1.com/canchas/estancias-golf-club"
   }
 }

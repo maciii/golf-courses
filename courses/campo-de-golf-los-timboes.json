@@ -4,31 +4,80 @@
   "club": "Campo de Golf Los Timboes",
   "country": "AR",
   "region": "Santa Fe",
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    4,
+    9,
+    5,
+    3,
+    6,
+    8,
+    1,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 34.9,
+      "slopeRating": 113,
+      "par": 35,
+      "distance": 2848,
+      "ratings": {
+        "men": {
+          "courseRating": 34.9,
+          "slopeRating": 113
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 33.2,
+      "slopeRating": 114,
+      "par": 35,
+      "distance": 2584,
+      "ratings": {
+        "men": {
+          "courseRating": 33.2,
+          "slopeRating": 114
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 33.8,
+      "slopeRating": 108,
+      "par": 35,
+      "distance": 2242,
+      "ratings": {
+        "women": {
+          "courseRating": 33.8,
+          "slopeRating": 108
+        }
+      }
+    }
+  ],
   "lat": -30.9586458,
   "lon": -61.5301334,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); karta klubu 2020: https://www.lostimboes.com.ar/wp-content/uploads/2020/05/Tarjeta-Score-LOS-TIMBOES_1.jpg, normy na 9 jamek, stroke index přepočtený na 1 až 9; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "contact": {
+    "web": "https://www.lostimboes.com.ar/",
+    "email": "lostimboesgolf@gmail.com"
   }
 }

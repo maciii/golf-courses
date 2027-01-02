@@ -5,31 +5,129 @@
   "country": "AR",
   "region": "Buenos Aires",
   "holeCount": 18,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    17,
+    1,
+    15,
+    9,
+    7,
+    3,
+    5,
+    4,
+    8,
+    2,
+    10,
+    18,
+    14,
+    12,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "courseRating": 74.5,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6600,
+      "ratings": {
+        "men": {
+          "courseRating": 74.5,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 72.8,
+      "slopeRating": 126,
+      "par": 72,
+      "distance": 6314,
+      "ratings": {
+        "men": {
+          "courseRating": 72.8,
+          "slopeRating": 126
+        }
+      }
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 71,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 5959,
+      "ratings": {
+        "men": {
+          "courseRating": 71,
+          "slopeRating": 122
+        }
+      }
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 68.5,
+      "slopeRating": 116,
+      "par": 72,
+      "distance": 5439,
+      "ratings": {
+        "men": {
+          "courseRating": 68.5,
+          "slopeRating": 116
+        }
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 63.8,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 4656,
+      "ratings": {
+        "men": {
+          "courseRating": 63.8,
+          "slopeRating": 106
+        }
+      }
+    }
+  ],
   "lat": -35.0492689,
   "lon": -58.7819705,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; telefon adresář AAG; pary a stroke index, normy, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/canuelas-golf-club, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.canuelasgolfclub.com/",
     "phone": "+54 11 4729 8921"
   },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    }
+  "history": {
+    "architect": "Emilio Serra",
+    "source": "https://teedel1.com/canchas/canuelas-golf-club"
   }
 }

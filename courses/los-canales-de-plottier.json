@@ -4,20 +4,48 @@
   "club": "Los Canales de Plottier",
   "country": "AR",
   "region": "Neuquén",
+  "holeCount": 18,
+  "par": 72,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "par": 72,
+      "distance": 6629
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "par": 72,
+      "distance": 6132
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "par": 72,
+      "distance": 5552
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 72,
+      "distance": 4961
+    }
+  ],
   "lat": -38.9726006,
   "lon": -68.227778,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); telefon adresář AAG; počet jamek, celkový par, délky: cestovní agentura TEEDEL1, https://teedel1.com/canchas/los-canales-golf-club, ne z karty klubu; délky převedeny z yardů; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
   "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "phone": "+54 299 493 3140"
   },
+  "history": {
+    "architect": "Jack Nicklaus",
+    "source": "https://teedel1.com/canchas/los-canales-golf-club"
+  },
   "gaps": {
     "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
@@ -26,10 +54,6 @@
       "reason": "not-published"
     },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
