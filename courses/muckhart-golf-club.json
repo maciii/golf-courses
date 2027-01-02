@@ -144,24 +144,180 @@
     {
       "id": "arndean",
       "name": "Arndean",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 34.0,
+          "slopeRating": 125,
+          "par": 35,
+          "distance": 2580,
+          "ratings": {
+            "men": {
+              "courseRating": 34.0,
+              "slopeRating": 125,
+              "par": 35
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 33.5,
+          "slopeRating": 123,
+          "par": 35,
+          "distance": 2480,
+          "ratings": {
+            "men": {
+              "courseRating": 33.5,
+              "slopeRating": 123,
+              "par": 35
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 32.7,
+          "slopeRating": 117,
+          "par": 35,
+          "distance": 2357,
+          "ratings": {
+            "men": {
+              "courseRating": 32.7,
+              "slopeRating": 117,
+              "par": 35
+            },
+            "women": {
+              "courseRating": 35.3,
+              "slopeRating": 128,
+              "par": 36
+            }
+          }
+        }
+      ]
     },
     {
       "id": "cowden",
       "name": "Cowden",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.2,
+          "slopeRating": 135,
+          "par": 36,
+          "distance": 2973,
+          "ratings": {
+            "men": {
+              "courseRating": 36.2,
+              "slopeRating": 135,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.6,
+          "slopeRating": 132,
+          "par": 36,
+          "distance": 2854,
+          "ratings": {
+            "men": {
+              "courseRating": 35.6,
+              "slopeRating": 132,
+              "par": 36
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 34.3,
+          "slopeRating": 129,
+          "par": 36,
+          "distance": 2505,
+          "ratings": {
+            "men": {
+              "courseRating": 34.3,
+              "slopeRating": 129,
+              "par": 36
+            },
+            "women": {
+              "courseRating": 36.2,
+              "slopeRating": 134,
+              "par": 36
+            }
+          }
+        }
+      ]
     },
     {
       "id": "naemoor",
       "name": "Naemoor",
-      "holeCount": 9
+      "holeCount": 9,
+      "tees": [
+        {
+          "id": "white",
+          "name": "White",
+          "courseRating": 36.3,
+          "slopeRating": 131,
+          "par": 35,
+          "distance": 2931,
+          "ratings": {
+            "men": {
+              "courseRating": 36.3,
+              "slopeRating": 131,
+              "par": 35
+            }
+          }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "courseRating": 35.5,
+          "slopeRating": 128,
+          "par": 35,
+          "distance": 2779,
+          "ratings": {
+            "men": {
+              "courseRating": 35.5,
+              "slopeRating": 128,
+              "par": 35
+            }
+          }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "courseRating": 33.9,
+          "slopeRating": 121,
+          "par": 35,
+          "distance": 2433,
+          "ratings": {
+            "men": {
+              "courseRating": 33.9,
+              "slopeRating": 121,
+              "par": 35
+            },
+            "women": {
+              "courseRating": 35.8,
+              "slopeRating": 131,
+              "par": 36
+            }
+          }
+        }
+      ]
     }
   ],
   "lat": 56.18271,
   "lon": -3.60482,
   "source": "manual",
-  "attribution": "Scorekarty klubu: https://www.muckhartgolf.com/sc-and-hc-charts (overeno 2026-12-31); tri devitky, delka odpaliste je soucet vsech 27 jamek; stroke index je poradi obtiznosti uvnitr devitky podle karet kombinaci; klub uvadi normy jen pro kombinace, muzi z bilych: Arndean/Cowden 70,2/130, Arndean/Naemoor 70,3/128, Naemoor/Cowden 72,5/133; zeny z cervenych: 71,5/131, 71,1/130, 72,0/133; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarty klubu: https://www.muckhartgolf.com/sc-and-hc-charts (overeno 2026-12-31); tri devitky, delka odpaliste je soucet vsech 27 jamek; stroke index je poradi obtiznosti uvnitr devitky podle karet kombinaci; klub uvadi normy jen pro kombinace, muzi z bilych: Arndean/Cowden 70,2/130, Arndean/Naemoor 70,3/128, Naemoor/Cowden 72,5/133; zeny z cervenych: 71,5/131, 71,1/130, 72,0/133; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; devitkove normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (trat Muckhart Arndean, Cowden a Naemoor), 2027-01-02, soucty souhlasi s normami kombinaci na webu klubu (u zlutych Arndean/Naemoor o 0,5 mene)",
+  "updatedAt": "2027-01-02T17:30:00.000Z",
   "contact": {
     "web": "https://www.muckhartgolf.com",
     "phone": "+44 1259 781423",
@@ -170,12 +326,5 @@
   "history": {
     "founded": 1908,
     "source": "https://www.muckhartgolf.com/"
-  },
-  "gaps": {
-    "ratings": {
-      "checked": "2026-12-31",
-      "reason": "unclear",
-      "note": "klub uvadi normy jen pro kombinace devitek"
-    }
   }
 }

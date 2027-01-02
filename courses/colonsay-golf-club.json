@@ -5,12 +5,11 @@
   "country": "GB",
   "region": "Argyll and Bute",
   "holeCount": 18,
-  "par": 70,
   "lat": 56.0611,
   "lon": -6.24411,
   "source": "manual",
-  "attribution": "Web vlastníka (Colonsay Estate), par 35 ven a 35 zpět, 4752 yardů: https://www.colonsayholidays.co.uk/the-island/things-to-do/activities/605 (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:08:00.000Z",
+  "attribution": "Web vlastníka (Colonsay Estate), par 35 ven a 35 zpět, 4752 yardů: https://www.colonsayholidays.co.uk/the-island/things-to-do/activities/605 (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary po jamkach, soucet i delka souhlasi s vlastnikem; GolfingRecord: https://www.golfingrecord.com/golf-scorecard/9d74ec28-e1e8-4bd8-b039-3a76b0a97458 (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.colonsayholidays.co.uk/the-island/things-to-do/activities/605"
   },
@@ -19,10 +18,6 @@
     "source": "https://www.colonsayholidays.co.uk/the-island/things-to-do/activities/605"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -31,13 +26,37 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "photos": {
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 70,
+      "distance": 4345
+    }
+  ]
 }

@@ -8,27 +8,15 @@
   "lat": 60.15923,
   "lon": -1.25859,
   "source": "manual",
-  "attribution": "Web klubu: https://www.astagolfcourse.com/our-course; první polovinu měsíce trať Classic, druhou polovinu trať New z jiných odpališť (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:08:00.000Z",
+  "attribution": "Web klubu: https://www.astagolfcourse.com/our-course; první polovinu měsíce trať Classic, druhou polovinu trať New z jiných odpališť (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; karta trati Classic (trat New neni zapsana); GolfPass: https://www.golfpass.com/travel-advisor/courses/32269-asta-golf-club-classic-course (data treti strany, ne z karty klubu, 2027-01-02)",
+  "updatedAt": "2027-01-02T18:00:00.000Z",
   "contact": {
     "web": "https://www.astagolfcourse.com",
     "phone": "+44 7936 832971",
     "email": "mail@astagolfcourse.com"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "distance": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },
@@ -36,5 +24,41 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "pars": [
+    3,
+    5,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    2,
+    9,
+    4,
+    8,
+    5,
+    3,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "par": 31,
+      "distance": 1850
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "par": 31,
+      "distance": 1590
+    }
+  ]
 }
