@@ -4,35 +4,71 @@
   "country": "US",
   "region": "New York",
   "holeCount": 18,
+  "physicalHoles": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Men's",
+      "courseRating": 68.3,
+      "slopeRating": 120,
+      "par": 70,
+      "distance": 5134,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 120,
+          "par": 70
+        }
+      }
+    }
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    3,
+    15,
+    11,
+    17,
+    1,
+    5,
+    9,
+    2,
+    16,
+    4,
+    14,
+    12,
+    18,
+    10,
+    6,
+    8
+  ],
   "lat": 42.942684,
   "lon": -75.885636,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://cazgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16349674, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta a popis jamek klubu: https://cazgolfclub.com/course/ (pary, délky, SI, norma, ověřeno 2027-01-02; délky převedeny z yardů); hriste ma 9 jamek (9 greenů, dvě sady odpališť), karta je na 18, pocet jamek: https://cazgolfclub.com/ (overeno 2027-01-02); Hřiště podle webu klubu https://cazgolfclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16349674, 2027-01-01",
+  "updatedAt": "2027-01-02T16:00:00.000Z",
   "contact": {
     "web": "https://cazgolfclub.com/",
     "phone": "+1 315 655 8575"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }
