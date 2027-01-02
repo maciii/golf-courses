@@ -4,24 +4,37 @@
   "club": "Bolívar Golf Club",
   "country": "AR",
   "region": "Buenos Aires",
-  "holeCount": 9,
+  "holeCount": 18,
+  "physicalHoles": 9,
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
   "lat": -36.2175135,
   "lon": -61.125042,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek z popisu klubu: https://ar.digitalgolftour.com/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); pary a stroke index z turnajové karty klubu https://digitalgolf.pro/bolivargolfclub/; hřiště má 9 jamek, počet jamek: https://argolfreview.com.ar/canchas/bolivar-golf-club (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T17:09:00.000Z",
   "contact": {
     "phone": "+54 2314 42 4504"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "ratings": {
       "checked": "2027-01-01",
       "reason": "not-published"
@@ -30,5 +43,25 @@
       "checked": "2027-01-01",
       "reason": "not-published"
     }
-  }
+  },
+  "strokeIndex": [
+    5,
+    17,
+    11,
+    1,
+    3,
+    9,
+    13,
+    15,
+    7,
+    4,
+    18,
+    10,
+    2,
+    12,
+    8,
+    14,
+    16,
+    6
+  ]
 }
